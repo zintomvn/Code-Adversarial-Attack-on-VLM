@@ -316,7 +316,11 @@ Quy trình sẽ là idea (search nhiều kỹ thuật hiệu quả như tôi nó
 Có thể chạy trên nhiều trình duyệt và nhiều accounts có thể thiết kế để tôi chạy giúp để nhanh chóng
 
 ### Hypothesis Insight
-- Text embedding làm loss tối ưu hơn chỉ dùng image embedding
+- Text (target and source) embedding làm loss tối ưu hơn chỉ dùng image embedding
+- update perturabtion toàn ảnh sẽ tốt hơn (MPCAttack)
+- 
+
+
 ## Preprocessing
 ### Attention map
 ### Counterfactual
@@ -325,9 +329,6 @@ Note những hướng đào tiếp:
 - concept trong không gian vision-language: https://papers.nips.cc/paper_files/paper/2025/hash/407106f4b56040b2e8dcad75a6e461e5-Abstract-Conference.html
 - Concept loại bỏ khiến vision-language caption thay đổi mạnh nhất: https://aclanthology.org/2025.emnlp-main.88/
 - 
-
-
-
 
 chỉnh lại logic dùng prompt:
 Task: Decompose the provided image caption into explicit, visually meaningful concepts.
@@ -389,3 +390,87 @@ python -u generate_adversarial_examples_MPCAttack.py \
 | `--max_seconds` | `4500` | Giới hạn toàn lần gọi CLI: **75 phút**, gồm chuẩn bị bank, load model, attack, chờ review và hậu xử lý. Không phải 75 phút cho mỗi ảnh. |
 | `--review_dir` | `<output>/reviews` | Thư mục đọc file review ở các điểm dừng bank, update 1 và complete. |
 | `--approved_plan` | Không có | Đường dẫn file ghi nhận approval. **Không tham gia thuật toán**, nhưng bản code hiện tại bắt buộc kiểm tra nó trước khi chạy. |
+
+
+cd .\My-Attack-V3
+conda create -n myattack-v3 python=3.11 -y
+conda activate myattack-v3
+
+python -m pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+python -m pip install -r requirements.txt
+
+# Design the algorithm
+
+Stage 1. Create caption bank
+- generate K captions with VLM (Qwen3-VL)
+  + input: target and source images, prompt, K
+  + output: K source captions, K source captions 
+
+Stage 2. Create negative samples 
+- concept decomposition -> tách các concept quan trọng trong caption
+  + input: positive caption: str, prompt: str, n_limit
+  + output: concept_list = [...]
+- embedding K source captions, K target captions -> K
+- select concept words:
+  + input: concepts_list, model surrogate f, N
+  + output: concept_candidates_list = [c1, c2, ...]
+  (chọn theo concepts nào có ảnh hưởng semantic nhất (thường là subject-object --> relation --> ))
+- generate negative samples: có 2 techniques 
+  1. Semantic LLM: 2 captions + concept_candidates_list -> select hard negative concepts theo semantic => output: list negative_captions 
+  2. Replace words: LLM tự đưa từ đó thay thế words trong caption
+
+Output: K negative captions (optimize to hard negatives) = neg_text_captions (list(str))
+
+Stage 3. Embedding vector
+- input: K text captions (tar, src), tar images, src images
+- output: source_image_vector, target_image_vector, K source_text_vectors, K neg_text_vectors, K targe_text_vectors
+
+- tokens: CLS cho image, EOS cho text
+- layers: 2 hướng (late layers | late layers + middle layers)
+- output: lấy mean theo layers v tokens
+
+
+Stage 4. Algorithm ?!?!? --> select top vector or anchor vector
+
+
+Stage 5. Transformation images
+- Crop image region (target and source)
+- augmentation
+
+Stage 6. Optimization
+- Initialize perturbation
+- Crop regions of adv and tar
+
+- loss: alpha_1 * loss_concept + alpha_2 * loss_InfoNCE
+  + loss_concept
+  + loss_InfoNCE: tính theo mean k positives + k negatives
+- update: x_adv = x_adv + per (toàn ảnh)
+
+Note:
+- stage 1: kiểm soát halucination
+- stage 3:
+  + vector dim: lọc theo phân bố của concept ảnh hưởng tới semantic trong ảnh
+  + Select components:
+    + layers: Hidden states
+    + tokens:  local tokens (concepts, patch tokens), EOS, CLS
+    + vector dimension
+    + MLP, FFN, Attention
+
+- stage 5: 
+  + crop random thì grad hơi 
+  + embedding thì lấy mean
+
+- Khảo sát thêm - này chạy analysis: 
+  + Loại ảnh nào thì tương ứng với semantic ở layers nào, token nào, dim nào mạnh hơn
+  + Concept và words trong caption nào semantic ở layers nào, token nào, dim nào mạnh hơn | giữa các model có khác nhau không
+  + Vùng textual semantic, visual semantic 
+  + Semantic structure nào được chia sẻ 
+
+
+
+
+
+
+
+
+contraint: không được viết lại toàn bộ hàm trong các file đã có, khi muốn thêm cái gì mới thì tạo hàm hoặc class để viết thêm và thêm vào run_attack để tôi check, ghi docstring đầy đủ để tôi nắm, code sạch, theo format không ghi liền nhau, không xuống hàng vô cớ

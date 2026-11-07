@@ -58,6 +58,35 @@ class LayoutTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             match_source_target_paths(source, ['1/2.jpg'])
 
+    def test_pairing_checks_exact_selected_cohort_only(self):
+        from generate_adversarial_examples_MPCAttack import match_source_target_paths
+        source = ['nips17/0.png', 'nips17/1.png', 'nips17/extra.png']
+        targets = ['1/1.jpg', '1/0.jpg']
+        self.assertEqual(match_source_target_paths(source, targets, 0, 2),
+                         [('nips17/0.png', '1/0.jpg'), ('nips17/1.png', '1/1.jpg')])
+        with self.assertRaisesRegex(ValueError, 'Missing target'):
+            match_source_target_paths(source, targets, 1, 2)
+        with self.assertRaisesRegex(ValueError, 'fewer pairs'):
+            match_source_target_paths(source, targets, 3, 2)
+
+    def test_failed_bank_reports_original_error_without_touching_evidence(self):
+        from generate_adversarial_examples_MPCAttack import check_failed_negative_bank
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)
+            check_failed_negative_bank(root, '11')
+            (root / 'bank_generations').mkdir()
+            call = root / 'bank_generations/call_0001.json'
+            call.write_text('{"state":"COMPLETE"}')
+            provenance = root / 'bank_provenance.json'
+            provenance.write_text(json.dumps({
+                'error': 'RuntimeError: Only 4 distinct captions; need 10',
+                'caption_attempts': [{'raw_output': f'caption {i % 4}'} for i in range(80)],
+            }))
+            before = {p: p.read_bytes() for p in (call, provenance)}
+            with self.assertRaisesRegex(RuntimeError, 'Sample 11:.*80 caption attempts, 4 distinct'):
+                check_failed_negative_bank(root, '11')
+            self.assertEqual(before, {p: p.read_bytes() for p in before})
+
     def test_synthetic_mpc_loop_saves_png_without_evaluation(self):
         import numpy as np
         from PIL import Image

@@ -265,11 +265,17 @@ def _messages_negobj(caption_text: str, obj_phrase: str, replace_index_1based: i
     return msgs
 
 
-def build_negobj_prompt(tokenizer, caption: str, obj_phrase: str, replace_index_1based: int) -> str:
+def build_negobj_prompt(tokenizer, caption: str, obj_phrase: str, replace_index_1based: int, feedback=()) -> str:
     """Final chat prompt for negative replacement, with an explicit index (1-based) to replace."""
     cap_trunc = _truncate_caption_first_tokens(tokenizer, caption, 512)
+    messages = _messages_negobj(cap_trunc, obj_phrase, replace_index_1based)
+    if feedback:
+        messages[-1]['content'] += (
+            '\nPrevious rejected outputs for this caption:\n' + '\n'.join(feedback[-5:])
+            + '\nChoose a different valid replacement. Preserve the requested slot and its exact determiner; '
+              'do not repeat rejected replacements. Return only PHRASE=<...>.')
     return tokenizer.apply_chat_template(
-        _messages_negobj(cap_trunc, obj_phrase, replace_index_1based), tokenize=False,
+        messages, tokenize=False,
         add_generation_prompt=True, enable_thinking=False,
     )
 
@@ -347,6 +353,10 @@ def _validate_single_replacement(original_phrase, new_phrase,
     return True
 
 
+class NegativeValidationError(ValueError):
+    """Generated content failed validation; infrastructure errors still propagate."""
+
+
 class NegativeBank:
     """Generate ten frozen negatives with a private slot-selection RNG.
 
@@ -364,7 +374,8 @@ class NegativeBank:
         self.provenance = {}
 
     @staticmethod
-    def reconstruct_caption(caption, old_item, new_item):
+    def reconstruct_caption(caption, old_item, new_item, occurrence_index=None, expected_occurrences=None,
+                            object_context=()):
         old_words = re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", old_item)
         new_words = re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)*", new_item)
         common = 0
@@ -382,18 +393,47 @@ class NegativeBank:
             new = " ".join(new_core[index:]) if len(new_core) > index else " ".join(new_core)
             pattern = re.compile(r"\b" + re.escape(old).replace(r"\ ", r"\s+") + r"\b", re.I)
             hits = list(pattern.finditer(caption))
-            if len(hits) == 1 and new:
-                hit = hits[0]
+            # A standalone object must not consume the head of another compound object.
+            protected = []
+            for other in object_context:
+                other_core = _core(other)
+                if other_core == _core(old_item) or len(other_core.split()) <= len(old.split()):
+                    continue
+                other_pattern = re.compile(r'\b' + re.escape(other_core).replace(r'\ ', r'\s+') + r'\b', re.I)
+                protected.extend((m.start(), m.end()) for m in other_pattern.finditer(caption))
+            hits = [hit for hit in hits if not any(start <= hit.start() and hit.end() <= end
+                                                  for start, end in protected)]
+            selected_hit = None
+            if occurrence_index is None and len(hits) == 1:
+                selected_hit = hits[0]
+            elif (occurrence_index is not None and len(hits) == expected_occurrences
+                  and 0 <= occurrence_index < len(hits)):
+                selected_hit = hits[occurrence_index]
+            if selected_hit is not None and new:
+                hit = selected_hit
                 changed = caption[:hit.start()] + new + caption[hit.end():]
                 if changed.casefold() != caption.casefold():
                     return changed
+        # The object extractor explicitly groups repeated, unquantified nouns as plurals.
+        # Align those labels with singular mentions while retaining each mention's number.
+        if (occurrence_index is None and len(old_core) == len(new_core) == 1
+                and not _PREFIX.match(old_item) and not _PREFIX.match(new_item)):
+            singular_old, singular_new = _singular(old_core[0]), _singular(new_core[0])
+            if singular_old != old_core[0].casefold() and singular_new != new_core[0].casefold():
+                pattern = re.compile(r'\b' + re.escape(singular_old) + r'\b', re.I)
+                if len(list(pattern.finditer(caption))) >= 2:
+                    return pattern.sub(singular_new, caption)
         return None
 
     def generate_captions(self, image):
         captions = []
         seen = set()
+        duplicate_count = 0
         for attempt in range(self.caption_attempts):
-            raw = self.captioner.caption(image, sample=True)
+            if duplicate_count and hasattr(self.captioner, 'caption_diverse'):
+                raw = self.captioner.caption_diverse(image, captions, attempt + 1)
+            else:
+                raw = self.captioner.caption(image, sample=True)
             caption = raw.strip()
             key = ' '.join(caption.casefold().split())
             accepted = bool(key) and key not in seen
@@ -402,9 +442,11 @@ class NegativeBank:
             if accepted:
                 captions.append(caption)
                 seen.add(key)
+            else:
+                duplicate_count += 1
             if len(captions) == self.k:
                 return captions
-        raise RuntimeError(f'Only {len(captions)} distinct captions; need {self.k}')
+        return captions
 
     def extract_objects(self, caption):
         prompt = build_objects_prompt(self.captioner.processor.tokenizer, caption)
@@ -415,16 +457,17 @@ class NegativeBank:
                   'raw_prompt': prompt, 'raw_output': raw}
         self.provenance['object_attempts'].append(record)
         if not 1 <= len(objects) <= 5:
-            raise ValueError(f'Invalid FINER object list: {raw}')
+            raise NegativeValidationError(f'Invalid FINER object list: {raw}')
         return record
 
     def generate_negative(self, object_record, forbidden=()):
         caption = object_record['caption']
         phrase = object_record['phrase']
         objects = object_record['objects']
+        feedback = []
         for attempt in range(self.negative_retries):
             index = self.rng.randint(1, len(objects))
-            prompt = build_negobj_prompt(self.captioner.processor.tokenizer, caption, phrase, index)
+            prompt = build_negobj_prompt(self.captioner.processor.tokenizer, caption, phrase, index, feedback)
             raw = self.captioner.generate(prompt, max_new_tokens=80)
             new_phrase = parse_objects_output(raw)
             new_objects = _split_objects_phrase(new_phrase)
@@ -432,7 +475,13 @@ class NegativeBank:
 
 
             new_item = new_objects[index - 1] if len(new_objects) >= index else None
-            changed = self.reconstruct_caption(caption, objects[index - 1], new_item) if valid else None
+            repeated_slots = [i for i, item in enumerate(objects)
+                              if _core(item) == _core(objects[index - 1])]
+            occurrence = repeated_slots.index(index - 1) if len(repeated_slots) > 1 else None
+            changed = self.reconstruct_caption(
+                caption, objects[index - 1], new_item, occurrence,
+                len(repeated_slots) if occurrence is not None else None,
+                object_context=objects) if valid else None
             key = ' '.join(changed.casefold().split()) if changed else ''
             accepted = bool(key) and key not in forbidden
             record = {
@@ -440,6 +489,7 @@ class NegativeBank:
                 'replaced_position': index, 'old_item': objects[index - 1],
                 'new_item': new_item, 'raw_prompt': prompt, 'raw_output': raw,
                 'attempt': attempt + 1, 'accepted': accepted,
+                'source_occurrence_1based': occurrence + 1 if occurrence is not None else None,
                 'rejection_reason': None if accepted else (
                     'invalid_replacement' if not valid else
                     'ambiguous_reconstruction' if not changed else 'duplicate_caption'),
@@ -447,7 +497,8 @@ class NegativeBank:
             self.provenance['negative_attempts'].append(record)
             if accepted:
                 return record
-        raise RuntimeError(f'No validated FINER negative for: {caption}')
+            feedback.append(raw)
+        raise NegativeValidationError(f'No validated FINER negative for: {caption}')
 
     def create(self, source_image):
         self.provenance = {
@@ -455,18 +506,27 @@ class NegativeBank:
             'caption_attempts': [], 'object_attempts': [], 'negative_attempts': [],
             'grounding_verified': False, 'caption_generation_provenance': 'external wrapper',
             'caption_attempt_limit': self.caption_attempts, 'negative_retry_limit': self.negative_retries,
+            'caption_policy': 'unique-source-adaptive-prompt-v2',
         }
         try:
             source = self.generate_captions(source_image)
-            objects = [self.extract_objects(caption) for caption in source]
+            objects = []
             forbidden = {' '.join(c.casefold().split()) for c in source}
             
             negatives = []
-            for record in objects:
-                negative = self.generate_negative(record, forbidden)
+            self.provenance['skipped_captions'] = []
+            for caption in source:
+                try:
+                    record = self.extract_objects(caption)
+                    objects.append(record)
+                    negative = self.generate_negative(record, forbidden)
+                except NegativeValidationError as error:
+                    self.provenance['skipped_captions'].append({'caption': caption, 'reason': str(error)})
+                    continue
                 negatives.append(negative)
                 forbidden.add(' '.join(negative['caption'].casefold().split()))
             return {
+                'requested_negative_count': self.k, 'actual_negative_count': len(negatives),
                 'source_captions': source, 'source_objects': objects,
                 'negative_captions': [record['caption'] for record in negatives],
                 'negative_details': negatives,
@@ -545,9 +605,32 @@ class NegativeCaptionGenerator:
         return text
 
     def caption(self, image, sample=False):
+        return self._caption_with_instruction(
+            image, 'Describe this image in one concise sentence, no longer than 20 words.', sample)
+
+    def caption_diverse(self, image, previous_captions, attempt):
+        """Change the prompt after duplicates; retain image grounding and the attempt cap."""
+        angles = (
+            'Start with the main visible subject.',
+            'Start with the visible setting, then name the main subject.',
+            'Describe the main subject and a visible color or texture.',
+            'Describe the main subject and its visible position or action.',
+            'Use a different sentence structure while describing the same visible scene.',
+        )
+        instruction = (
+            'Describe this image in one truthful sentence, no longer than 20 words. '
+            'Include the main visible object and at least one visible attribute. '
+            'Do not invent objects, counts, actions, or attributes. '
+            + angles[(attempt - 1) % len(angles)]
+            + '\nUse different wording from every earlier sentence below, but remain faithful to the image:\n'
+            + '\n'.join(f'- {caption}' for caption in previous_captions)
+            + '\nReturn only the new sentence.')
+        return self._caption_with_instruction(image, instruction, True)
+
+    def _caption_with_instruction(self, image, instruction, sample):
         messages = [{'role': 'user', 'content': [
             {'type': 'image'},
-            {'type': 'text', 'text': 'Describe this image in one concise sentence, no longer than 20 words.'}]}]
+            {'type': 'text', 'text': instruction}]}]
         prompt = self.processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
         return self._generate(prompt, image=image, sample=sample, max_new_tokens=50)
 
@@ -561,3 +644,102 @@ class NegativeCaptionGenerator:
         gc.collect()
         if self.device.type == 'cuda':
             torch.cuda.empty_cache()
+
+
+def main(argv=None):
+    """Test bank creation on one image and retain evidence even on failure.
+
+    Example (run from the repository root)::
+
+        python src/My-Attack-V3/negatives.py --image path/to/image.jpg
+
+    Use a fresh output directory for each run; raw model calls are never resumed.
+    """
+    import argparse
+    from collections import Counter
+    from datetime import datetime
+    from pathlib import Path
+    import sys
+    import time
+    from utils import atomic_write_json
+
+    parser = argparse.ArgumentParser(description=main.__doc__)
+    parser.add_argument('--image', type=Path, required=True)
+    parser.add_argument('--model', default='Qwen/Qwen3-VL-8B-Instruct')
+    parser.add_argument('--device', default='cuda:0')
+    parser.add_argument('--output-dir', type=Path,
+                        help='Fresh directory; defaults to a timestamped negative_tests directory.')
+    parser.add_argument('--seed', type=int, default=2026)
+    parser.add_argument('--num-negatives', type=int, default=10)
+    parser.add_argument('--caption-attempts', type=int, default=CAPTION_ATTEMPTS)
+    parser.add_argument('--negative-retries', type=int, default=NEGATIVE_RETRIES)
+    parser.add_argument('--timeout-seconds', type=float, default=None,
+                        help='Optional deadline checked between model calls (includes loading).')
+    args = parser.parse_args(argv)
+    if not args.image.is_file():
+        parser.error(f'Image does not exist: {args.image}')
+    if args.num_negatives < 1 or args.caption_attempts < args.num_negatives or args.negative_retries < 1:
+        parser.error('Require num-negatives >= 1, caption-attempts >= num-negatives, negative-retries >= 1')
+    if args.timeout_seconds is not None and args.timeout_seconds <= 0:
+        parser.error('timeout-seconds must be positive')
+    output_dir = args.output_dir or Path('negative_tests') / datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+    if output_dir.exists() and any(output_dir.iterdir()):
+        parser.error(f'Use a fresh output directory: {output_dir}')
+    output_dir.mkdir(parents=True, exist_ok=True)
+    max_calls = args.caption_attempts + args.num_negatives * (1 + args.negative_retries)
+    config = {key: str(value) if isinstance(value, Path) else value
+              for key, value in vars(args).items()}
+    config.update(output_dir=str(output_dir.resolve()), max_calls=max_calls)
+    atomic_write_json(output_dir / 'config.json', config)
+    generator = None
+    bank = None
+    started = time.time()
+    status = 1
+    try:
+        import torch
+        from PIL import Image
+        torch.manual_seed(args.seed)
+        if torch.cuda.is_available():
+            torch.cuda.manual_seed_all(args.seed)
+        with Image.open(args.image) as source:
+            image = source.convert('RGB')
+        print(f'Generating {args.num_negatives} negatives; call budget={max_calls}', flush=True)
+        print(f'Output: {output_dir.resolve()}', flush=True)
+        generator = NegativeCaptionGenerator(
+            args.model, output_dir / 'bank_generations', max_calls=max_calls,
+            device=args.device,
+            deadline=started + args.timeout_seconds if args.timeout_seconds is not None else None)
+        bank = NegativeBank(generator, seed=args.seed, k=args.num_negatives,
+                            caption_attempts=args.caption_attempts, negative_retries=args.negative_retries)
+        result = bank.create(image)
+        atomic_write_json(output_dir / 'bank.json', result)
+        for index, (source, negative) in enumerate(zip(result['source_captions'], result['negative_captions']), 1):
+            print(f'[{index}] source:   {source}\n    negative: {negative}', flush=True)
+        status = 0
+    except Exception as error:
+        atomic_write_json(output_dir / 'failure.json', {
+            'error': f'{type(error).__name__}: {error}',
+            'provenance': bank.provenance if bank is not None else {},
+        })
+        print(f'FAILED: {type(error).__name__}: {error}', file=sys.stderr, flush=True)
+    finally:
+        provenance = bank.provenance if bank is not None else {}
+        attempts = provenance.get('negative_attempts', [])
+        summary = {
+            'success': status == 0,
+            'elapsed_seconds': time.time() - started,
+            'model_calls': generator.calls if generator is not None else None,
+            'accepted_sources': sum(a['accepted'] for a in provenance.get('caption_attempts', [])),
+            'object_extractions': len(provenance.get('object_attempts', [])),
+            'accepted_negatives': sum(a['accepted'] for a in attempts),
+            'rejections': dict(Counter(a['rejection_reason'] for a in attempts if not a['accepted'])),
+        }
+        atomic_write_json(output_dir / 'summary.json', summary)
+        print(f'Summary: {summary}', flush=True)
+        if generator is not None:
+            generator.close()
+    return status
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

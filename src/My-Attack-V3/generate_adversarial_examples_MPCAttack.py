@@ -48,8 +48,14 @@ class ImageFolderWithPaths(torchvision.datasets.ImageFolder):
         return image, label, self.samples[index][0]
 
 
-def match_source_target_paths(source_paths, target_paths):
+def match_source_target_paths(source_paths, target_paths, start_index=0, num_samples=None):
     """Retain ImageFolder loading while pairing IDs rather than relying on sort order."""
+    if start_index < 0 or (num_samples is not None and num_samples < 1):
+        raise ValueError('Invalid cohort start_index or num_samples')
+    stop = None if num_samples is None else start_index + num_samples
+    source_paths = source_paths[start_index:stop]
+    if num_samples is not None and len(source_paths) != num_samples:
+        raise ValueError('Dataset contains fewer pairs than the configured cohort')
     source_ids = [Path(path).stem for path in source_paths]
     target_ids = [Path(path).stem for path in target_paths]
     if len(set(source_ids)) != len(source_ids) or len(set(target_ids)) != len(target_ids):
@@ -104,6 +110,26 @@ def negative_bank_identity(args, image_org, source_path, target_path, seed):
                          'object_max_tokens': 80, 'num_beams': 1}}
 
 
+def check_failed_negative_bank(sample_dir, sample_id):
+    """Surface the original recorded failure without rerolling an exhausted bank."""
+    sample_dir = Path(sample_dir)
+    provenance_path = sample_dir / 'bank_provenance.json'
+    if not provenance_path.is_file() or not any((sample_dir / 'bank_generations').glob('call_*.json')):
+        return
+    provenance = json.loads(provenance_path.read_text(encoding='utf-8'))
+    if not provenance.get('error'):
+        return
+    attempts = provenance.get('caption_attempts', [])
+    distinct = len({' '.join(row['raw_output'].casefold().split())
+                    for row in attempts if row.get('raw_output', '').strip()})
+    raise RuntimeError(
+        f'Sample {sample_id}: saved negative-bank generation failed: {provenance["error"]}. '
+        f'{len(attempts)} caption attempts, {distinct} distinct source captions. '
+        f'Preserved evidence: {provenance_path}. '
+        'Stopped without regenerating the bank, skipping this sample, or changing the attempt limit.'
+    )
+
+
 def prepare_negative_bank(args, image_org, source_path, target_path, sample_dir, seed=None, deadline=None):
     """Added: the notebook's source-only caption/object-replacement bank."""
     seed = args.seed if seed is None else seed
@@ -115,6 +141,7 @@ def prepare_negative_bank(args, image_org, source_path, target_path, sample_dir,
         if bank.get('identity') != identity:
             raise ValueError(f'Negative bank does not match this pair/configuration: {bank_path}')
     else:
+        check_failed_negative_bank(sample_dir, Path(source_path).stem)
         devices = [torch.device(args.device).index or 0] if str(args.device).startswith('cuda') else []
         # Bank generation must not consume the attack's initialization/crop RNG.
         with torch.random.fork_rng(devices=devices):
@@ -136,8 +163,12 @@ def prepare_negative_bank(args, image_org, source_path, target_path, sample_dir,
                 atomic_write_json(sample_dir / 'bank_provenance.json', builder.provenance)
                 generator.close()
     captions = bank.get('negative_captions', [])
-    if len(captions) != args.num_negatives or len({' '.join(text.casefold().split()) for text in captions}) != len(captions):
-        raise ValueError('The negative bank must contain the configured number of distinct captions')
+    if len(captions) > args.num_negatives or any(not text.strip() for text in captions) or len({' '.join(text.casefold().split()) for text in captions}) != len(captions):
+        raise ValueError('The negative bank must contain distinct, nonempty captions up to the requested count')
+    bank['requested_negative_count'] = args.num_negatives
+    bank['actual_negative_count'] = len(captions)
+    if len(captions) < args.num_negatives:
+        print(f'Negative bank: using {len(captions)}/{args.num_negatives} valid negatives', flush=True)
     atomic_write_json(sample_dir / 'negative_bank.json', bank)
     return bank
 
@@ -148,8 +179,8 @@ def build_negative_features(args, source_clip, negative_text, source_internvl, s
         args.lam * source_clip[index] + (1 - args.lam) * negative_text[index]
         for index in source_clip
     ], dim=1)
-    return torch.cat([clip_negatives, source_internvl.expand(args.num_negatives, -1),
-                      source_dino.expand(args.num_negatives, -1)], dim=1).detach()
+    return torch.cat([clip_negatives, source_internvl.expand(clip_negatives.shape[0], -1),
+                      source_dino.expand(clip_negatives.shape[0], -1)], dim=1).detach()
 
 
 def run_attack(args):
@@ -159,7 +190,7 @@ def run_attack(args):
     if not (0 <= args.lam <= 1) or args.steps < 1 or args.num_samples < 1 or args.num_negatives < 1:
         raise ValueError('Invalid fusion weight, sample count, steps or negative count')
     if (args.start_index < 0 or args.input_res < 1 or args.save_every < 1 or args.max_seconds < 1
-            or args.caption_attempts < args.num_negatives or args.negative_retries < 1
+            or args.caption_attempts < 1 or args.negative_retries < 1
             or not 0 < args.crop_scale[0] <= args.crop_scale[1] <= 1
             or any(not math.isfinite(value) or value <= 0
                    for value in (args.alpha, args.epsilon, args.tau, args.omega))):
@@ -174,15 +205,16 @@ def run_attack(args):
         transforms.CenterCrop(args.input_res),
         transforms.Lambda(lambda image: to_tensor(image)),
     ])
-
+    
     source_crop = transforms.RandomResizedCrop(args.input_res, scale=args.crop_scale)
     source_dataset = ImageFolderWithPaths(args.cle_data_path, transform=transform_fn)
     target_dataset = ImageFolderWithPaths(args.tgt_data_path, transform=transform_fn)
 
+    # prepare pair 
     pairs = match_source_target_paths([row[0] for row in source_dataset.samples],
-                                      [row[0] for row in target_dataset.samples])
-    pairs = pairs[args.start_index:args.start_index + args.num_samples]
-
+                                      [row[0] for row in target_dataset.samples],
+                                      args.start_index, args.num_samples)
+    
     if len(pairs) != args.num_samples:
         raise ValueError('Dataset contains fewer pairs than the configured cohort')
     source_indices = {path: index for index, (path, _) in enumerate(source_dataset.samples)}
@@ -224,6 +256,11 @@ def run_attack(args):
         # prepare and inspect the K-negative bank before optimization.
         bank = prepare_negative_bank(args, image_org, source_path, target_path, sample_dir,
                                      seed=current_seed, deadline=deadline)
+        if not bank['negative_captions']:
+            atomic_write_json(sample_dir / 'attack_skipped.json',
+                              {'reason': 'No valid negative captions', 'negative_count': 0})
+            print(f'Skipping {sample_id}: no valid negative captions', flush=True)
+            continue
         if models is None:
             models = load_models(args)
     
