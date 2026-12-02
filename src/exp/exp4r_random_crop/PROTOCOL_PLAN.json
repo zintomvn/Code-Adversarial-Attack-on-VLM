@@ -1,0 +1,72 @@
+{
+  "schema": "osrt-exp4-random-adv-crop-plan-v1",
+  "research_objective": "Measure targeted caption Average Similarity and ASR for random-adv-crop multi-resolution OSRT versus preserved Exp4, Exp1 and saved OSRT+LocalOT baseline; effectiveness remains unmeasured.",
+  "arms": {
+    "E4R_OSRT_multi_resolution_random_adv_crop": {
+      "gradient_views": 5,
+      "forward_views": 6,
+      "resolutions": [
+        112,
+        140,
+        168,
+        196,
+        224
+      ],
+      "adversarial_order": [
+        "historical SeededCrop(pair,adv), once per step, resized to 224",
+        "resolution down/up to 224"
+      ],
+      "crop_seed": "unchanged Exp1 deterministic pair/adv/step schedule",
+      "target": "full clean target at each resolution; never randomly cropped",
+      "photometric": false,
+      "gradient_support": "same original-image crop ROI for all five views; exact zero outside ROI per step",
+      "delta": "full-sized zeros_like(source, requires_grad=True)",
+      "full_history": "full untransformed source+delta, detached; original two-stage model weights"
+    }
+  },
+  "shared": {
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300,
+    "alpha_pixel": 1,
+    "epsilon_pixel": 16,
+    "beta_osrt": 1,
+    "momentum": 0,
+    "global_bank": "historical one caption per source/target",
+    "three_surrogates": "frozen original CLIP revisions",
+    "history": "original full-history then gradient-view observations; identity forward may be shared",
+    "local_ot": false,
+    "no_guarantee": "Random crops do not guarantee full pixel coverage per step or avoidance of local minima."
+  },
+  "evaluation": {
+    "models": [
+      "qwen3_vl",
+      "internvl",
+      "gpt5"
+    ],
+    "judge": "gpt-4o-mini",
+    "reference": "same evaluated VLM clean target caption",
+    "fixed_baseline": "strict exact caption AND score cache reuse; no baseline regeneration"
+  },
+  "execution": "Code-only change; CPU arithmetic contracts and independent direct-gradient review. No MoLab launch authorized for this change."
+}

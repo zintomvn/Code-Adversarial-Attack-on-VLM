@@ -1,0 +1,80 @@
+{
+  "schema": "osrt-exp3-6-plan-v1",
+  "research_objective": "Measure effects of additional target-caption centroid and independent spatial-view ablations on targeted caption Average Similarity and ASR versus frozen Exp1 and saved LocalOT baseline",
+  "arms": {
+    "E3_OSRT_text_centroid": {
+      "base": "frozen E1 global/OSRT path",
+      "extra_loss": "mean3(1-cos(full_adv,target_five_caption_centroid))",
+      "coefficient": 1
+    },
+    "E4_OSRT_multi_resolution": {
+      "gradient_views": 5,
+      "resolutions": [
+        112,
+        140,
+        168,
+        196,
+        224
+      ],
+      "target": "paired geometry",
+      "photometric": false
+    },
+    "E5_OSRT_identity": {
+      "gradient_views": 1,
+      "target": "full identity",
+      "photometric": false
+    },
+    "E6_OSRT_uniform_coverage": {
+      "gradient_views": 5,
+      "operators": "full plus four nonoverlapping equal quadrants",
+      "target": "paired geometry",
+      "photometric": false,
+      "geometric_support_per_pixel": 2
+    }
+  },
+  "shared": {
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300,
+    "alpha_pixel": 1,
+    "epsilon_pixel": 16,
+    "beta_osrt": 1,
+    "momentum": 0,
+    "global_bank": "historical one caption per source/target",
+    "three_surrogates": "frozen original CLIP revisions",
+    "history": "original full-history then gradient-view observations; identity forward may be shared",
+    "local_ot": false,
+    "no_guarantee": "uniform crop support does not guarantee avoidance of local minima"
+  },
+  "evaluation": {
+    "models": [
+      "qwen3_vl",
+      "internvl",
+      "gpt5"
+    ],
+    "judge": "gpt-4o-mini",
+    "reference": "same evaluated VLM clean target caption",
+    "fixed_baseline": "strict exact caption AND score cache reuse; no baseline regeneration"
+  },
+  "execution": "CPU arithmetic contracts plus independent review, then model-backed smoke only in MoLab before long production"
+}

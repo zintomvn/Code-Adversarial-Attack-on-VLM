@@ -1,0 +1,576 @@
+{
+  "schema": "experiment-source-migration-v1",
+  "copied_utc": "2026-12-02T05:54:23.022476+00:00",
+  "policy": "Byte-identical copy; original snapshots retained; no weights/results/archives/bytecode copied; no code executed or imported.",
+  "source_file_count": 80,
+  "python_ast_checked": 73,
+  "files": [
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\artifact_utils.py",
+      "destination": "src/exp/exp1_osrt_no_ot/artifact_utils.py",
+      "sha256": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+      "bytes": 2969,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\attack.py",
+      "destination": "src/exp/exp1_osrt_no_ot/attack.py",
+      "sha256": "af23c918bdd9bdbdc293e645f01da9bd730b9e27dc89ac096dc8b4be46c8ab03",
+      "bytes": 14977,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\build_bundle.py",
+      "destination": "src/exp/exp1_osrt_no_ot/build_bundle.py",
+      "sha256": "f859ae19e4f13f9e9c41a8264962f98fcb6b6b726512a6875216c5234d54aa47",
+      "bytes": 810,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\core.py",
+      "destination": "src/exp/exp1_osrt_no_ot/core.py",
+      "sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "bytes": 9359,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\evaluation.py",
+      "destination": "src/exp/exp1_osrt_no_ot/evaluation.py",
+      "sha256": "b0c2b780b0f0c2c1e415d81f10cc61589a196c5be3bacfd529e3ab9d6d010e7d",
+      "bytes": 32820,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\models.py",
+      "destination": "src/exp/exp1_osrt_no_ot/models.py",
+      "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "bytes": 5361,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\README.md",
+      "destination": "src/exp/exp1_osrt_no_ot/README.md",
+      "sha256": "51089897ed8e14d247dcc05115e8a7c5630c1a63ded9137dd3105ad8e9747b1b",
+      "bytes": 3484,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\tests\\test_attack.py",
+      "destination": "src/exp/exp1_osrt_no_ot/tests/test_attack.py",
+      "sha256": "67e896bb2e0dce9306b8ae5a205304ce29851932913df27ba5e8a3f4a678b98c",
+      "bytes": 6624,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\vendor\\eval_protocol_v32.py",
+      "destination": "src/exp/exp1_osrt_no_ot/vendor/eval_protocol_v32.py",
+      "sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+      "bytes": 25143,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\vendor\\historical_ladder.py",
+      "destination": "src/exp/exp1_osrt_no_ot/vendor/historical_ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\vendor\\ladder.py",
+      "destination": "src/exp/exp1_osrt_no_ot/vendor/ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp1\\verify_run.py",
+      "destination": "src/exp/exp1_osrt_no_ot/verify_run.py",
+      "sha256": "dd708ccc37996c4620874c3a9712a207f305230d85981df14a826e1da3f24923",
+      "bytes": 3287,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\anchor_only.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/anchor_only.py",
+      "sha256": "42f0b7a7272df115891a6f339916d4321734aff9da4c77748fcfac2ecb30f3da",
+      "bytes": 5556,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\artifact_utils.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/artifact_utils.py",
+      "sha256": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+      "bytes": 2969,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\attack.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/attack.py",
+      "sha256": "66171a361b598658ac2fd424bdec56590fdb2354cfc9e04c943cb19ac78c0d91",
+      "bytes": 17209,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\augment.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/augment.py",
+      "sha256": "4ec9df4c1d7a540ec8402402a03f09ff388a2504e260cb857ffadfec4025ae85",
+      "bytes": 5197,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\build_bundle.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/build_bundle.py",
+      "sha256": "81d1fee0fd60f92f699b2925d08e4ff5d411178ccde5d978ebaff8c0a2444b02",
+      "bytes": 867,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\core.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/core.py",
+      "sha256": "8e43e9e72c8336686f2ee45cc07aaf2823f090bf7f55349377631277902d56b6",
+      "bytes": 5508,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\evaluation.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/evaluation.py",
+      "sha256": "44626fee2c7a7111ed2afaaed2604fdb9394b142ea6b9660336a4f54fb2cacf7",
+      "bytes": 32828,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\models.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/models.py",
+      "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "bytes": 5361,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\phrases.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/phrases.py",
+      "sha256": "21c760c6123720d5f396119e2e61d99f03be10453b5e52620528a68bd6b3f5a3",
+      "bytes": 5110,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\README.md",
+      "destination": "src/exp/exp2_osrt_visual_anchor/README.md",
+      "sha256": "e7479328d4e23e0eb90083224e5ae29e80ed950bc54c25ec27ef36ccd01f29c3",
+      "bytes": 3401,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\tests\\test_anchor.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/tests/test_anchor.py",
+      "sha256": "f122cf98c1ecba57b64ab47cd3ec3a9b7b66611097e774daa727566b4b7cd914",
+      "bytes": 6106,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\vendor\\eval_protocol_v32.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/vendor/eval_protocol_v32.py",
+      "sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+      "bytes": 25143,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\vendor\\historical_ladder.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/vendor/historical_ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\vendor\\ladder.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/vendor/ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\code_exp2\\verify_run.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/verify_run.py",
+      "sha256": "735b355ec29b8e93b8fc147f3266489963b12e3fffed60981d5f8f56472626f6",
+      "bytes": 5597,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\artifact_utils.py",
+      "destination": "src/exp/exp3_6_osrt/artifact_utils.py",
+      "sha256": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+      "bytes": 2969,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\attack.py",
+      "destination": "src/exp/exp3_6_osrt/attack.py",
+      "sha256": "5fa73e675117ef03887c0f356d77aa1ab926d37fd33a8d57ec943336259e5b6d",
+      "bytes": 19328,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\build_bundle.py",
+      "destination": "src/exp/exp3_6_osrt/build_bundle.py",
+      "sha256": "0761a858b18332ffbcf09867ac721bceccf5bbd1c0aa24910941127b42cfe175",
+      "bytes": 925,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\core.py",
+      "destination": "src/exp/exp3_6_osrt/core.py",
+      "sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "bytes": 9359,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\evaluation.py",
+      "destination": "src/exp/exp3_6_osrt/evaluation.py",
+      "sha256": "96c11699536f5a4c270398dd62e9af30feacef773766c1f9ecae112e7a236ad2",
+      "bytes": 35266,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\historical_base.py",
+      "destination": "src/exp/exp3_6_osrt/historical_base.py",
+      "sha256": "af23c918bdd9bdbdc293e645f01da9bd730b9e27dc89ac096dc8b4be46c8ab03",
+      "bytes": 14977,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\models.py",
+      "destination": "src/exp/exp3_6_osrt/models.py",
+      "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "bytes": 5361,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\pixel_diagnostics.py",
+      "destination": "src/exp/exp3_6_osrt/pixel_diagnostics.py",
+      "sha256": "b3d0c955d7a2bfd1e239a3228402da82752d60a0a7fc48c53b68994011418612",
+      "bytes": 2741,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\PROTOCOL_PLAN.json",
+      "destination": "src/exp/exp3_6_osrt/PROTOCOL_PLAN.json",
+      "sha256": "7493854610e7f4d776b27240dcd5cb16bbb2a095530415d0d9ad36c9d3d77233",
+      "bytes": 2186,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\README.md",
+      "destination": "src/exp/exp3_6_osrt/README.md",
+      "sha256": "d0ad88e580362d934b5ba440faf56f9605edb8670b3d6b6f0e6d488fc72aac01",
+      "bytes": 5337,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\tests\\test_attack.py",
+      "destination": "src/exp/exp3_6_osrt/tests/test_attack.py",
+      "sha256": "0d94edeaef3f708df2057d39b841d3646a5c698eaa2bb7c179f8e532c4386ff6",
+      "bytes": 7659,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\text_centroid.py",
+      "destination": "src/exp/exp3_6_osrt/text_centroid.py",
+      "sha256": "381ccf888aa717babddb586abde83a955faaa6d3e827d46305ad033581f97438",
+      "bytes": 1714,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\vendor\\eval_protocol_v32.py",
+      "destination": "src/exp/exp3_6_osrt/vendor/eval_protocol_v32.py",
+      "sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+      "bytes": 25143,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\vendor\\historical_ladder.py",
+      "destination": "src/exp/exp3_6_osrt/vendor/historical_ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\vendor\\ladder.py",
+      "destination": "src/exp/exp3_6_osrt/vendor/ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\verify_run.py",
+      "destination": "src/exp/exp3_6_osrt/verify_run.py",
+      "sha256": "659e83b690ce63d1128225ba6198b3399e72f65de2f0fcf6614ab0fe0e83b7b7",
+      "bytes": 7628,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\code\\view_arms.py",
+      "destination": "src/exp/exp3_6_osrt/view_arms.py",
+      "sha256": "7c9afd13f546593117d4b7de11b4103f4ad9cf619a4c493510a9d23faa98dd5f",
+      "bytes": 2152,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\artifact_utils.py",
+      "destination": "src/exp/exp4r_random_crop/artifact_utils.py",
+      "sha256": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+      "bytes": 2969,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\attack.py",
+      "destination": "src/exp/exp4r_random_crop/attack.py",
+      "sha256": "41db05f8fc451acac230436b265a451c484d04a7dd9f80decb369c85cfdbae66",
+      "bytes": 20380,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\build_bundle.py",
+      "destination": "src/exp/exp4r_random_crop/build_bundle.py",
+      "sha256": "3a840ff64cce49e509a895d4934af1c9c1aefd25391ea192f4fdd4a71409230e",
+      "bytes": 935,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\core.py",
+      "destination": "src/exp/exp4r_random_crop/core.py",
+      "sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "bytes": 9359,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\evaluation.py",
+      "destination": "src/exp/exp4r_random_crop/evaluation.py",
+      "sha256": "b213dc0839cc07513cbaa9aad4b63c0e37243e94753c679bda45176806e1856c",
+      "bytes": 35283,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\historical_base.py",
+      "destination": "src/exp/exp4r_random_crop/historical_base.py",
+      "sha256": "af23c918bdd9bdbdc293e645f01da9bd730b9e27dc89ac096dc8b4be46c8ab03",
+      "bytes": 14977,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\models.py",
+      "destination": "src/exp/exp4r_random_crop/models.py",
+      "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "bytes": 5361,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\pixel_diagnostics.py",
+      "destination": "src/exp/exp4r_random_crop/pixel_diagnostics.py",
+      "sha256": "b3d0c955d7a2bfd1e239a3228402da82752d60a0a7fc48c53b68994011418612",
+      "bytes": 2741,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\PROTOCOL_PLAN.json",
+      "destination": "src/exp/exp4r_random_crop/PROTOCOL_PLAN.json",
+      "sha256": "43ba0f9f2ab116d95cd7678b6bdeaf50fb2012631a78e5ab8fb1a010f6a9ead6",
+      "bytes": 2285,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\README.md",
+      "destination": "src/exp/exp4r_random_crop/README.md",
+      "sha256": "f13341684ace76282f6c308bfcb280bc29e48c2946d00667e455ad42c5242c7f",
+      "bytes": 3456,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\tests\\test_attack.py",
+      "destination": "src/exp/exp4r_random_crop/tests/test_attack.py",
+      "sha256": "0d94edeaef3f708df2057d39b841d3646a5c698eaa2bb7c179f8e532c4386ff6",
+      "bytes": 7659,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\text_centroid.py",
+      "destination": "src/exp/exp4r_random_crop/text_centroid.py",
+      "sha256": "381ccf888aa717babddb586abde83a955faaa6d3e827d46305ad033581f97438",
+      "bytes": 1714,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\vendor\\eval_protocol_v32.py",
+      "destination": "src/exp/exp4r_random_crop/vendor/eval_protocol_v32.py",
+      "sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+      "bytes": 25143,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\vendor\\historical_ladder.py",
+      "destination": "src/exp/exp4r_random_crop/vendor/historical_ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\vendor\\ladder.py",
+      "destination": "src/exp/exp4r_random_crop/vendor/ladder.py",
+      "sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "bytes": 31856,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\verify_run.py",
+      "destination": "src/exp/exp4r_random_crop/verify_run.py",
+      "sha256": "e41e883e7d1156e469de644def5a6a74ab521f5727938833a4f9056fef0804ca",
+      "bytes": 8659,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\code\\view_arms.py",
+      "destination": "src/exp/exp4r_random_crop/view_arms.py",
+      "sha256": "47f3a0904057d02854ed2be6b4813375c7a2c56697fa327bd005b886fb47750c",
+      "bytes": 2238,
+      "role": "frozen_source_snapshot"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\exp1_molab_pipeline.py",
+      "destination": "src/exp/exp1_osrt_no_ot/orchestration/exp1_molab_pipeline.py",
+      "sha256": "20c7f92d97e3f20221bb525d3859229227947209509f951e87f5325ef897e846",
+      "bytes": 6807,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\ablation_persistence_cell.py",
+      "destination": "src/exp/exp1_osrt_no_ot/orchestration/ablation_persistence_cell.py",
+      "sha256": "a94b436240c43b1a33ba787322a9f62f6a6ea6aed9b1e5a314dcdcf6909d37d1",
+      "bytes": 5163,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\ablation_progress_cell.py",
+      "destination": "src/exp/exp1_osrt_no_ot/orchestration/ablation_progress_cell.py",
+      "sha256": "7b6411750aaf0a5f50fc7bcba27669ddae764c50af1d46aff55109e50e22186f",
+      "bytes": 2239,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\resume_evaluation_only.py",
+      "destination": "src/exp/exp1_osrt_no_ot/orchestration/resume_evaluation_only.py",
+      "sha256": "5fadd2a63eda7de8ec127e1f61d3056769691857e29e1d8eb0f61c415a4f11a8",
+      "bytes": 2181,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\exp2_molab_queue.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/orchestration/exp2_molab_queue.py",
+      "sha256": "bcbdab15bb4990f1e13c05d3635dbecb5ad4aa2301dd8ed9b8144e112e0f9e23",
+      "bytes": 4631,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\ablation_e2_cache_repair_cell.py",
+      "destination": "src/exp/exp2_osrt_visual_anchor/orchestration/ablation_e2_cache_repair_cell.py",
+      "sha256": "318cdcd64f9861b03b062789a2240cd62143ffa86158385b9ceb5e9e9936d90e",
+      "bytes": 3621,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\molab_pipeline.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/molab_pipeline.py",
+      "sha256": "2ba0bfea6ac59528390a1770c1ddeb174f518ff2044dee8ec1402e3282310249",
+      "bytes": 8528,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\molab_preflight.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/molab_preflight.py",
+      "sha256": "b7fea77b8c96f8274c91ce19c36dec6816c1734d3ef46e4bb74a5c67f9944ae5",
+      "bytes": 3666,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\persistence_cell.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/persistence_cell.py",
+      "sha256": "bef61bea377c08a677e592f204408e582582a7fba971c738c4102eaecaa8ad2b",
+      "bytes": 5315,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\progress_definitions_cell.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/progress_definitions_cell.py",
+      "sha256": "899c96d02b0ed7d7b8f5f621502296420341ed0ab92f76be1f52088c7ee23101",
+      "bytes": 3209,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\progress_display_cell.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/progress_display_cell.py",
+      "sha256": "67da0e213ad47ad815b887d450c86897bddd5f5fa98f3bbfec6468569ce784e8",
+      "bytes": 41,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\pipeline.py",
+      "destination": "src/exp/exp4r_random_crop/orchestration/pipeline.py",
+      "sha256": "fa6c224d2e69fcaf376611312ce3e84cdc02fd5ea7971ae86e2a9819acbd2ea1",
+      "bytes": 2640,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\notebook_support.py",
+      "destination": "src/exp/exp4r_random_crop/orchestration/notebook_support.py",
+      "sha256": "7ea77c9610fe78069ffec78d9a948a7566ee032ca1d1cd67fc71ef71fe459559",
+      "bytes": 6913,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\progress_definitions_deployed.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/progress_definitions_deployed.py",
+      "sha256": "8d4aa31ac961c969b7f79722fe6ae4cd3c1f81668f11966553f6a4a72369a6e6",
+      "bytes": 3420,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\surrogate_inventory.json",
+      "destination": "src/exp/exp3_6_osrt/orchestration/surrogate_inventory.json",
+      "sha256": "254da80a9771fb8c809890c7f89027c1fbd644f45f6a9bc5bb972a05e3dd6333",
+      "bytes": 2613,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_rerun2_20261202\\pipeline.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/exp4_rerun2/pipeline.py",
+      "sha256": "38e7aa39cd245920886699aede9da75182555543da5e275af7bc0ec100bc4a84",
+      "bytes": 3066,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_rerun2_20261202\\notebook_support.py",
+      "destination": "src/exp/exp3_6_osrt/orchestration/exp4_rerun2/notebook_support.py",
+      "sha256": "7521c49c4550c96247e2352740c332331ab0b7733a43e1b827b52a3408757b07",
+      "bytes": 6449,
+      "role": "historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\downloaded_results\\frozen_helpers.py",
+      "destination": "src/exp/exp4r_random_crop/orchestration/frozen_helpers.py",
+      "sha256": "b05ca0c80ce31c691e1ee08254e472416605714fd2d100600e13cccc835fc368",
+      "bytes": 8547,
+      "role": "exported_historical_molab_orchestration"
+    },
+    {
+      "original_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp4_random_crop_20261202\\downloaded_results\\preflight.py",
+      "destination": "src/exp/exp4r_random_crop/orchestration/preflight.py",
+      "sha256": "1599498e7cb93d26a1d5ae7f9839a0378e3dab86976f3b3f98e130040bed1abc",
+      "bytes": 3685,
+      "role": "exported_historical_molab_orchestration"
+    }
+  ],
+  "verification": {
+    "all_original_and_destination_sha256_match": true,
+    "python_ast_parse": "passed",
+    "source_code_modified": false,
+    "model_imports_or_runs": false,
+    "archives_or_weights_copied": false
+  }
+}

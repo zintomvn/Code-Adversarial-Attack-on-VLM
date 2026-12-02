@@ -1,0 +1,17 @@
+{
+  "source": "src/exp/exp1_osrt_no_ot",
+  "sha256": {
+    "artifact_utils.py": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+    "attack.py": "af23c918bdd9bdbdc293e645f01da9bd730b9e27dc89ac096dc8b4be46c8ab03",
+    "build_bundle.py": "f859ae19e4f13f9e9c41a8264962f98fcb6b6b726512a6875216c5234d54aa47",
+    "core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+    "evaluation.py": "b0c2b780b0f0c2c1e415d81f10cc61589a196c5be3bacfd529e3ab9d6d010e7d",
+    "models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+    "README.md": "51089897ed8e14d247dcc05115e8a7c5630c1a63ded9137dd3105ad8e9747b1b",
+    "verify_run.py": "dd708ccc37996c4620874c3a9712a207f305230d85981df14a826e1da3f24923",
+    "tests\\test_attack.py": "67e896bb2e0dce9306b8ae5a205304ce29851932913df27ba5e8a3f4a678b98c",
+    "vendor\\eval_protocol_v32.py": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+    "vendor\\historical_ladder.py": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+    "vendor\\ladder.py": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0"
+  }
+}

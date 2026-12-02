@@ -1,0 +1,1 @@
+exp36_live_progress(exp36_refresh.value)
