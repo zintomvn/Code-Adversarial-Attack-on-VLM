@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/xiaosen-wang/SIT",
+  "commit": "6d5432d4165a85753c8ae8fdee5cfd3362509a97",
+  "file": "attack.py",
+  "sha256": "f79b44fa15f71f60e7c9661acfe76032f27448af68e3cf7fd401ad40885cd8b1",
+  "adaptation": "SIA blocktransform ten transforms ported to differentiable out-of-place assembly, explicit Python RNG plus seeded torch RNG; no classifier/momentum code reused"
+}

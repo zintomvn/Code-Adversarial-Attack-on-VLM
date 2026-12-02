@@ -1,0 +1,103 @@
+{
+  "schema": "osrt-fgv2-independent-review-v1",
+  "reviewed_utc": "2026-11-30T18:22:40.173455+00:00",
+  "review_role": "Independent implementation/formula review and CPU fixtures",
+  "status": "cpu_verified_molab_smoke_pending",
+  "ready_for_molab_smoke": true,
+  "ready_for_production": false,
+  "local_pretrained_weights_loaded": false,
+  "external_model_requests": 0,
+  "test_result": {
+    "passed": 29,
+    "failed": 0,
+    "skipped": 0,
+    "command": "python -X utf8 -m unittest discover -s src/OSRT-FG-V2-Attack/tests -p test_*.py -v",
+    "groups": {
+      "evaluation": 14,
+      "independent_artifact_review": 2,
+      "implementation_contracts": 4,
+      "independent_math": 9
+    }
+  },
+  "checks": [
+    {
+      "name": "target_self_match_fixed_point",
+      "result": "passed_cpu",
+      "evidence": "Ten random feature seeds: identical input gives abs total/anchor below1e-6 and both positive floors below1e-7."
+    },
+    {
+      "name": "target_stop_gradient",
+      "result": "passed_cpu",
+      "evidence": "Target seed/reference/global/local tensors detach; changed adv hidden features receive finite nonzero gradients."
+    },
+    {
+      "name": "loss_formula",
+      "result": "passed_cpu",
+      "evidence": "Perquery anchor+.5globalSmoothL1+.5localSmoothL1; positive deficit only; normalized detached family/deficit weights."
+    },
+    {
+      "name": "gradient_surgery",
+      "result": "passed_cpu",
+      "evidence": "Asymmetric projection removes negative FG component along global, preserves global and OSRT coefficient1; lambda limited afterprojection."
+    },
+    {
+      "name": "actual_gradient_accounting",
+      "result": "passed_cpu",
+      "evidence": "Artifact verifier reconstructs actual gradient norm from G/O/projectedFG norms/dots, checks vector residual and distinguishes raw objective from projected update."
+    },
+    {
+      "name": "views_and_reduction",
+      "result": "passed_cpu",
+      "evidence": "Actual arithmetic runner produces10views,3surrogates and5FGfullviews, with paired mild source/target parameters; verifier independently reconstructs /10,/30,/15 component sums."
+    },
+    {
+      "name": "checkpoint_provenance",
+      "result": "passed_cpu",
+      "evidence": "Perpair factaudit exact spans, family caps/baseweights, target selfmatch evidence, SHA binding, finalRGBPNG budget and corruptedpairedtransform rejection."
+    },
+    {
+      "name": "evaluation_contract",
+      "result": "passed_cpu",
+      "evidence": "20pair5step artifact rejected as production; GPT5 exact returnedmodel; cleanreference import exact keys/identity; historicalbaseline source/target/budget validated as external images."
+    }
+  ],
+  "resolved_findings": [
+    {
+      "severity": "major",
+      "finding": "Initial target textpool compared with a different adv visualpool gave positive clean-target selfloss0.183?0.294 on arithmetic fixtures.",
+      "resolution": "Introduced detached textselected seed followed by same visual readout for target and adv, separate calibration logs. Regression now requires zero selfloss."
+    },
+    {
+      "severity": "moderate",
+      "finding": "Copied V1 evaluation/bundle settings had historical six arms/old plan and absent baseline reuse integration.",
+      "resolution": "Evaluation only accepts FGV2_anchor, reuses exact targetrefs and validates historicalLocalOT PNGs without pretending a new optimizer run. Bundle allowlist targets V2 only."
+    }
+  ],
+  "required_molab_checks": [
+    "Real pinned CLIP, spaCy and device/dependency sanity; no silent parser fallback.",
+    "One or two fixedFOApairs smoke: target selfmatchzero on each encoder, meaningful finiteFGgradient with some active projectedcontribution, exact10views and savedPNGbudget.",
+    "Review actual query audit familycoverage, fallbackpercentage and textselection versus visualreference attention. Sharpattention alone does not establish grounding.",
+    "Run independent verify_run.py over actual smoke output before longproduction; success must have status passed and passed true.",
+    "Measure actual throughput afterwarmup, persist full factaudit and model-free artifacts. Never export model or NLP weights."
+  ],
+  "limitations": [
+    "CPU fixture success establishes contracts and algebra, not attack effectiveness or semantics of vanillaCLIP dense features.",
+    "Protection is a continuous gradient relation; sign and projection do not guarantee monotonic targetdistance or VLMsimilarity.",
+    "Pilot combines representation, objective and augmentation changes; historicalcomparison cannot isolate a single causal contribution.",
+    "No pretrained FineLIP/FLAIR head is claimed. This is a documented adaptation of ideas on frozen CLIP surrogates.",
+    "MoLab model-backed smoke and VLM scoring have not run as part of this review."
+  ],
+  "source_sha256": {
+    "core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+    "attack.py": "cc3dfc741df8cf3c491fb7cbd57991ccb32da78e3284012ec8d92b9ac9635a3d",
+    "models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+    "augment.py": "4ec9df4c1d7a540ec8402402a03f09ff388a2504e260cb857ffadfec4025ae85",
+    "phrases.py": "21c760c6123720d5f396119e2e61d99f03be10453b5e52620528a68bd6b3f5a3",
+    "evaluation.py": "d3c65e12cd912ad4807f9f88df34e8de25bd7f873fad3fb2d19b4313aa324fa3",
+    "verify_run.py": "7fc14aaadd36f845a969996da3bb5ef4f0184917ae46f416f7befcc5eb47dacb",
+    "artifact_utils.py": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+    "config_n20.json": "b6263a6f08b86785cc5b4c16cc78489f81278db56944a6effdf396c3a100ecac",
+    "requirements.txt": "81e2ce9dd9a5181f69caa24536522079cf0661dfd0fb9f2910eb2baa3901dd02",
+    "README.md": "69144638de6d9223d9e46c1c36e93a50fe3a0163e53489fafdef1ce0ec6e5fd2"
+  }
+}

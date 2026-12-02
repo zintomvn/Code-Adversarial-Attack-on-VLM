@@ -1,0 +1,65 @@
+{
+  "reviewed_at_utc": "2026-11-28T18:00:47.978268+00:00",
+  "local_date": "2026-11-29",
+  "timezone": "Asia/Bangkok",
+  "status": "cpu_contracts_passed_ready_for_molab_model_smoke",
+  "long_run_authorized_by_review": false,
+  "verification": {
+    "command": "python -m unittest discover -s src/OSRT-V2-Attack/tests -p 'test_*.py'",
+    "tests_run": 15,
+    "failures": 0,
+    "errors": 0,
+    "no_pretrained_models_loaded_locally": true,
+    "no_api_requests_in_cpu_checks": true
+  },
+  "preserved": [
+    "50 FOA pair IDs 0000-0049 for full run",
+    "300 steps; alpha 1 pixel; L-infinity 16 pixel",
+    "zero momentum; surrogate ensemble dynamic history weights",
+    "image-text fusion image=.6 and text=.4",
+    "original CLIP B16/B32/LAION-g14 revision inventory",
+    "independent LLaVA caption bank; evaluated VLM captions never enter optimizer"
+  ],
+  "reviewed_behavior": [
+    "text-only local readout depends differentiably on image patches; fixed text embeddings alone would yield zero image gradient",
+    "five-caption readouts average before final normalization; this differs from mean independent cosine-loss gradients",
+    "CLIP content token masks exclude BOS, EOS and padding; image patch tokens project into joint CLIP space",
+    "15 views include exact full-frame identity anchor; delta optimized in full-image coordinates",
+    "OSR coefficient temporal/distance/gradient arms; no finite-step convergence guarantee claimed",
+    "raw gradient first-order gradient-aware property does not imply descent after sign/projection",
+    "final adv.png is primary; best_anchor.png diagnostic only",
+    "atomic receipt/index crash window repaired on resume",
+    "attack protocol fingerprint includes code hashes and model revisions",
+    "evaluation full GPT-5 snapshot gpt-5-2025-08-07, Qwen3-VL-8B, InternVL3-8B; judge gpt-4o overrides historical mini rule",
+    "evaluation compares same VLM clean target caption vs that VLM evaluated image caption",
+    "caption and judge caches include model revision, protocol source hash, prompt, image hash, generation settings and text content",
+    "saved RGB224 PNG receipt integrity and L-infinity independently checked before evaluation",
+    "mean judge score primary; ASR .3/.5/.7 secondary; paired 10000 bootstrap resamples image ID with all VLM scores retained"
+  ],
+  "limitations": [
+    "No real CLIP forward/backward or GPU memory feasibility checked locally by design; MoLab smoke still required",
+    "No attack effectiveness or 50-pair results measured yet",
+    "Patch-level CLIP projections are an exploratory alignment proxy; CLIP final projection is trained at global level",
+    "SIT aug operations reviewed from code; real torch-dct and pretrained graph behavior await MoLab smoke",
+    "Six arms jointly change more than one factor vs historical baseline; do not attribute gains to any individual factor without ablations",
+    "Pinned GPT-5 endpoint and credentials need live MoLab availability validation"
+  ],
+  "required_molab_smoke": [
+    "At least one image per representation; all three controllers preferably exercised",
+    "Finite component losses and nonzero finite image gradients for text and concat",
+    "No GPU OOM across repeated steps and surrogate graph lifetime",
+    "Receipt SHA, five-caption bank provenance and saved PNG bound pass",
+    "Trajectory count matches steps; full-frame identity and crop transform logs retained",
+    "Actual step latency and model load time logged for ETA before long run"
+  ],
+  "source_sha256": {
+    "attack.py": "65771763b16ec62639e26b1edde77e2591342318286b24250b8a7a33cb0ec9f0",
+    "core.py": "0cd0fdef8bcc1d7050392c7dce0e22651a62c7981064c3838b4e229372464c99",
+    "augment.py": "8b6bee4bba7f6ce99691eaa9b641f064e5c03cb39237cc7089ed49b562e31cff",
+    "models.py": "155d062abfce29a049494318216aeb0170f009d70db831f557942c0d5cc05055",
+    "evaluation.py": "b24a8bbc7fb242c4f7530ab3fc82e3b28f9e10bbdb103c08e3e3be515faec259",
+    "tests/test_core.py": "bff5cc9948890d3d25d9112198c4d938b6b9189f41fc850d88013c19af06d3ec",
+    "tests/test_evaluation.py": "114f4ff53d5039168000a49dfec544a0c70b485d8fe5025098e2a32bc0d46ea4",
+    "vendor/ladder.py": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0"
+  }
+}

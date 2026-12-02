@@ -1,0 +1,79 @@
+{
+  "research_objective": "Improve caption similarity and ASR versus OSRT+LocalOT on fixed FOA n20",
+  "arms": [
+    "B_OT",
+    "B_readout",
+    "G_dynamic",
+    "F_fixed",
+    "F_dynamic",
+    "M_dynamic"
+  ],
+  "pairs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "steps": 300,
+  "seed": 0,
+  "epsilon_pixel": 16,
+  "alpha_pixel": 1,
+  "beta": 1,
+  "spatial": [
+    "full",
+    "crop_area_0.5_0.9"
+  ],
+  "scales": [
+    0.25,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "full_transforms": [
+    "resize",
+    "blur",
+    "gamma",
+    "noise"
+  ],
+  "gradient_controller": {
+    "ema": 0.9,
+    "ratio": 0.25,
+    "instant_cap_ratio": 0.5,
+    "lambda_max": 10,
+    "near_zero_ratio": 0.001
+  },
+  "local_ot": {
+    "clusters": 10,
+    "source": "vendor/foa_base.py",
+    "minimizing_loss": "1-original_OT_similarity"
+  },
+  "ranking": {
+    "margin": 0.05,
+    "temperature": 0.07,
+    "attention_temperature": 0.1
+  },
+  "negative_policy": "surrogate_screened_candidates_not_ground_truth",
+  "caption_models": [
+    "Qwen3-VL-8B",
+    "InternVL3-8B",
+    "gpt-5-2025-08-07"
+  ],
+  "judge": "gpt-4o-mini"
+}

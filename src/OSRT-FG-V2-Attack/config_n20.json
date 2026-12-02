@@ -1,0 +1,159 @@
+{
+  "research_objective": "Improve ASR and target-caption similarity by target-visual fact anchors over prior F_fixed while retaining OSRT beta1",
+  "code_version": "osrt-fgv2-anchor-2026-12-01-selfconsistent-v1",
+  "arms": [
+    "FGV2_anchor"
+  ],
+  "pairs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "steps": 300,
+  "seed": 0,
+  "epsilon_pixel": 16,
+  "alpha_pixel": 1,
+  "beta": 1,
+  "momentum": 0,
+  "global_fusion": {
+    "image": 0.6,
+    "text_centroid": 0.4,
+    "captions_per_image": 5
+  },
+  "surrogate_aggregation": {
+    "G": "weighted sum, weights sum3",
+    "O": "mean3",
+    "FG": "mean3"
+  },
+  "views": {
+    "adv_total": 10,
+    "global_osrt": 10,
+    "FG_full": 5,
+    "full_scales": [
+      0.85,
+      0.95,
+      1,
+      1.05,
+      1.15
+    ],
+    "full_gain": [
+      0.95,
+      1.05
+    ],
+    "full_identity_index": 2,
+    "full_ops": [
+      "resize",
+      "blur",
+      "gamma",
+      "noise"
+    ],
+    "full_resize": [
+      0.9,
+      1
+    ],
+    "full_blur_sigma": [
+      0.2,
+      0.6
+    ],
+    "full_gamma": [
+      0.95,
+      1.05
+    ],
+    "full_noise_pixel": 1,
+    "crop_area": [
+      0.5,
+      0.9
+    ],
+    "crop_scales": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "crop_gain": [
+      0.5,
+      1.5
+    ],
+    "crop_SIT": true,
+    "target_FG_transform": "same seeded mild fullframe transform as adv",
+    "target_global": "spatial-only per view; full target fixed",
+    "target_crop": "independent seeded broad crop"
+  },
+  "local_feature": "L2(concat(L2(raw mid depth//2 patches), L2(raw final patches))); vision tower only",
+  "attention": {
+    "temperature": 0.5,
+    "top_fraction": 0.25,
+    "minimum_patches": 4,
+    "std_floor": 0.02,
+    "std_detached": true,
+    "target_text_flat_fallback": "uniform",
+    "target_readout_flat_fallback": "uniform",
+    "adv_readout_flat_fallback": "uniform",
+    "seed": "target text-selected hidden pooled vector",
+    "self_consistent_reference": "same seed attention operator on target and adv"
+  },
+  "facts": {
+    "parser": "en_core_web_sm",
+    "parser_model_version": "3.8.0",
+    "spacy_version": "3.8.7",
+    "families": [
+      "full",
+      "entity",
+      "relation"
+    ],
+    "max_per_family": 6,
+    "cap_selection": "caption round-robin",
+    "base_weights": "equal mass per active family; uniform per query within family",
+    "dynamic_factor": "clamp(1+detach(Lq)/(mean(detach(Lq))+eps),.5,2), then base*factor normalized",
+    "negative_queries": false
+  },
+  "loss": {
+    "anchor": 1,
+    "global_positive_floor": 0.5,
+    "local_positive_floor": 0.5,
+    "floor": "SmoothL1(relu(target_score-adv_score),0,beta=.1)",
+    "anchor_distance_clamp_min": 0
+  },
+  "gradient": {
+    "projection": "FG only against G if dot<0; OSRT unchanged",
+    "ema": 0.9,
+    "target_norm_ratio": 0.35,
+    "instantaneous_norm_cap": 0.5,
+    "lambda_max": 10,
+    "near_zero_ratio": 0.001,
+    "projection_epsilon": 1e-20
+  },
+  "diagnostic_steps": [
+    1,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "caption_models": [
+    "Qwen3-VL-8B",
+    "InternVL3-8B",
+    "gpt-5-2025-08-07"
+  ],
+  "judge": "gpt-4o-mini"
+}

@@ -1,0 +1,12 @@
+# Install only in MoLab for model-backed work. Reuse existing torch/CUDA first.
+torch
+torchvision
+numpy
+Pillow
+transformers
+huggingface-hub
+torch-dct
+accelerate
+bitsandbytes
+einops
+openai

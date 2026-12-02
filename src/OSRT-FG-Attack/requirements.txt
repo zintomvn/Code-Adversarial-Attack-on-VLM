@@ -1,0 +1,15 @@
+# Install only in MoLab for model-backed work. Reuse existing torch/CUDA first.
+torch
+torchvision
+numpy
+Pillow
+transformers
+huggingface-hub
+torch-dct
+accelerate
+bitsandbytes
+einops
+openai
+kmeans-pytorch @ git+https://github.com/subhadarship/kmeans_pytorch.git@f7f36bd1cb4e3a761d73d584866d0a9c6b4d2805
+tqdm
+tenacity
