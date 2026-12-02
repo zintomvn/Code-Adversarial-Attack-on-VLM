@@ -1,5 +1,5 @@
 # Generated experiment outputs and local scratch files
-/outputs/
+# /outputs/
 /tmp/
 /src/SAGA/attacked_images/images/
 /src/SAGA/attacked_images/targets.jsonl
@@ -21,7 +21,7 @@ molab/
 !/src/My-Attack-V3/molab/
 /src/My-Attack-V3/molab/*
 !/src/My-Attack-V3/molab/README.md
-!/src/My-Attack-V3/molab/my_attack_v3_molab.py
+!/src/My-Attack-V3/molab/my_attack_v3_molab.py                                                  
 !/src/My-Attack-V3/molab/workflow.py
 !/src/My-Attack-V3/molab/evaluation.py
 !/src/My-Attack-V3/molab/caption_judge_protocol.py
@@ -33,9 +33,24 @@ molab/
 !/src/My-Attack-V3/molab/final_archive.py
 !/src/My-Attack-V3/molab/recover_negative_bank.py
 !/src/My-Attack-V3/molab/source_repairs.py
+
+/src/MPCAttack
+/src/M-Attack-V2
+/src/My-Attack-V2
+
 docs/research/hypo
 docs/research/context
 docs/research/insights
 docs
 
 tests/
+.codex
+.claude
+.gemini
+.opencode
+.agents
+outputs
+api_keys.yaml
+.venv/
+.pytest_cache/
+.idea/
