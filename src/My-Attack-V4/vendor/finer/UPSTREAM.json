@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/ExplainableML/finer",
+  "commit": "d67831696e122d01c9823114835f7f50fa07b44c",
+  "sha256": {
+    "params.py": "92f1e7dbdf202300ff765fb3463ecd69cde157ed8c2c994b7c67cb8f172971a1",
+    "generate_obj.py": "6d0b188df842e37f8afd22814ff6131514919d4d3b539a197fca7937925eff82",
+    "generate_attr.py": "ab08ac99c5a62f48eb4b621377117b2f846253ec77ac75110eecaf6028217d9e",
+    "generate_rel.py": "eba8e65a16937b6010e5be15b85771c5d4b4fad47a974b3ddbdae5bc8c5f85d0",
+    "utils/general_utils.py": "ae6f1b520f3dae9b5ed1b54d4d04342d0b7766347ea332dc391c50749f457ae4",
+    "utils/object_utils.py": "0df1cf9ca3842691c0d7f256377cec54ee8c5a36f7b2a6cde93550f4cecc829c",
+    "utils/attribute_utils.py": "cd09d6656f38865e09e0b49ba8505e386bf6a0bc7cbcf22a4548c1640b5ac54c",
+    "utils/relation_utils.py": "855fa9e123a776f9cc86634ecfc5721bcd67e1816a591c1158b88c827816c7d7",
+    "prompts/object_prompts.py": "4834a17db74b9a716865954a98b78fd3dafcaebc2434f1ad78fd2a8336d9fd77",
+    "prompts/attribute_prompts.py": "d46635acacceb6bba00c2e12b95ea7e5d3db8ea7544c5956250741c9c8d7635a",
+    "prompts/relation_prompts.py": "85c4ef04aa23e8ff4ad25deaae1cce7cdb33f32046f27d6d6b736bc922747814"
+  }
+}

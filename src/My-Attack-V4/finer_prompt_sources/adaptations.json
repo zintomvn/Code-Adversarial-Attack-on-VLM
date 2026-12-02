@@ -1,0 +1,430 @@
+{
+  "extraction": {
+    "object": [
+      {
+        "caption": "A bustling street scene with three blue buses at the curb, two red cars in traffic, a tall glass office building behind them, and a bronze statue with a raised arm in the plaza.",
+        "original_answer": "PHRASE=three buses, two cars, an office building and a statue",
+        "adapted_answer": {
+          "status": "ok",
+          "reason": "",
+          "objects": [
+            {
+              "name": "three buses",
+              "head": {
+                "text": "buses",
+                "occurrence": 0
+              },
+              "quantifier": {
+                "text": "three",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "two cars",
+              "head": {
+                "text": "cars",
+                "occurrence": 0
+              },
+              "quantifier": {
+                "text": "two",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "an office building",
+              "head": {
+                "text": "office building",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "a statue",
+              "head": {
+                "text": "statue",
+                "occurrence": 0
+              }
+            }
+          ]
+        },
+        "canonical_objects": [
+          "three buses",
+          "two cars",
+          "an office building",
+          "a statue"
+        ]
+      },
+      {
+        "caption": "On a wooden table, a cast-iron skillet sits beside a blue ceramic vase of sunflowers, with red apples and green pears piled high in a stainless steel bowl.",
+        "original_answer": "PHRASE=a skillet, a vase, apples, pears and a bowl",
+        "adapted_answer": {
+          "status": "ok",
+          "reason": "",
+          "objects": [
+            {
+              "name": "a skillet",
+              "head": {
+                "text": "skillet",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "a vase",
+              "head": {
+                "text": "vase",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "apples",
+              "head": {
+                "text": "apples",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "pears",
+              "head": {
+                "text": "pears",
+                "occurrence": 0
+              }
+            },
+            {
+              "name": "a bowl",
+              "head": {
+                "text": "bowl",
+                "occurrence": 0
+              }
+            }
+          ]
+        },
+        "canonical_objects": [
+          "a skillet",
+          "a vase",
+          "apples",
+          "pears",
+          "a bowl"
+        ]
+      }
+    ],
+    "attribute": [
+      {
+        "caption": "At the park entrance, a worn leather backpack with frayed straps lies on a bench. A red umbrella leans against the bench, and a silver water bottle sits to the right. A small stitched patch on the backpack reads \"MT-42\".",
+        "original_answer": "PHRASE=a worn leather backpack with frayed straps and with the text \"MT-42\"",
+        "adapted_answer": {
+          "status": "ok",
+          "reason": "",
+          "head": {
+            "text": "backpack",
+            "occurrence": 0
+          },
+          "phrase": "a worn leather backpack with frayed straps and with the text \"MT-42\"",
+          "units": [
+            {
+              "phrase": "worn leather",
+              "source": {
+                "text": "worn leather",
+                "occurrence": 0
+              },
+              "evidence": [
+                {
+                  "text": "worn leather",
+                  "occurrence": 0
+                }
+              ]
+            },
+            {
+              "phrase": "with frayed straps",
+              "source": {
+                "text": "with frayed straps",
+                "occurrence": 0
+              },
+              "evidence": [
+                {
+                  "text": "with frayed straps",
+                  "occurrence": 0
+                }
+              ]
+            },
+            {
+              "phrase": "with the text \"MT-42\"",
+              "source": null,
+              "evidence": [
+                {
+                  "text": "A small stitched patch on the backpack reads \"MT-42\"",
+                  "occurrence": 0
+                }
+              ],
+              "reason_if_uneditable": "Canonical with-clause is rephrased from a separate patch sentence; no equivalent contiguous caption span has its grammatical shape."
+            }
+          ]
+        }
+      },
+      {
+        "caption": "A yellow sports car idles at the start line. Black racing stripes run over the hood, and the number 27 is painted on the door. The car points slightly to the left while orange cones line the track.",
+        "original_answer": "PHRASE=a yellow sports car with black racing stripes, with the number 27, and with its nose pointing to the left",
+        "adapted_answer": {
+          "status": "ok",
+          "reason": "",
+          "head": {
+            "text": "car",
+            "occurrence": 0
+          },
+          "phrase": "a yellow sports car with black racing stripes, with the number 27, and with its nose pointing to the left",
+          "units": [
+            {
+              "phrase": "yellow sports",
+              "source": {
+                "text": "yellow sports",
+                "occurrence": 0
+              },
+              "evidence": [
+                {
+                  "text": "yellow sports",
+                  "occurrence": 0
+                }
+              ]
+            },
+            {
+              "phrase": "with black racing stripes",
+              "source": null,
+              "evidence": [
+                {
+                  "text": "Black racing stripes run over the hood",
+                  "occurrence": 0
+                }
+              ],
+              "reason_if_uneditable": "Canonical with-clause has no equivalent contiguous with-clause in the caption."
+            },
+            {
+              "phrase": "with the number 27",
+              "source": null,
+              "evidence": [
+                {
+                  "text": "the number 27 is painted on the door",
+                  "occurrence": 0
+                }
+              ],
+              "reason_if_uneditable": "Canonical with-clause is rephrased from a separate sentence."
+            },
+            {
+              "phrase": "with its nose pointing to the left",
+              "source": null,
+              "evidence": [
+                {
+                  "text": "The car points slightly to the left",
+                  "occurrence": 0
+                }
+              ],
+              "reason_if_uneditable": "Canonical with-clause is rephrased from a separate sentence; the word nose is not literal evidence."
+            }
+          ]
+        }
+      }
+    ],
+    "relation": [
+      {
+        "caption": "A warmly lit dining scene shows a table draped in white, red, and pink cloth. In front, two plates hold juicy hamburgers with bacon, cheese, lettuce, and tomato, with glasses of wine nearby. The nearer hamburger, set before the photographer, sits on a plate; the other hamburger is across the table for a companion.",
+        "original_answer": "PHRASE=The near hamburger is on a plate, is in front of the other hamburger, and is beside a glass of wine",
+        "adapted_answer": {
+          "status": "ok",
+          "reason": "",
+          "head": {
+            "text": "nearer hamburger",
+            "occurrence": 0
+          },
+          "phrase": "The near hamburger is on a plate, is in front of the other hamburger, and is beside a glass of wine",
+          "units": [
+            {
+              "phrase": "is on a plate",
+              "source": {
+                "text": "sits on a plate",
+                "occurrence": 0
+              },
+              "evidence": [
+                {
+                  "text": "sits on a plate",
+                  "occurrence": 0
+                }
+              ],
+              "kind": "spatial",
+              "targets": [
+                {
+                  "text": "a plate",
+                  "occurrence": 0
+                }
+              ]
+            },
+            {
+              "phrase": "is in front of the other hamburger",
+              "source": null,
+              "evidence": [
+                {
+                  "text": "The nearer hamburger",
+                  "occurrence": 0
+                },
+                {
+                  "text": "the other hamburger is across the table for a companion",
+                  "occurrence": 0
+                }
+              ],
+              "reason_if_uneditable": "Preserved upstream canonical relation is not stated as a literal directed predicate; retain for audit only.",
+              "kind": "spatial",
+              "targets": [
+                {
+                  "text": "other hamburger",
+                  "occurrence": 0
+                }
+              ]
+            },
+            {
+              "phrase": "is beside a glass of wine",
+              "source": null,
+              "evidence": [
+                {
+                  "text": "with glasses of wine nearby",
+                  "occurrence": 0
+                }
+              ],
+              "reason_if_uneditable": "Upstream example rephrases nearby glasses as beside a glass; no literal predicate grounds that specific head-target relation.",
+              "kind": "spatial",
+              "targets": [
+                {
+                  "text": "glasses",
+                  "occurrence": 0
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "replacement": {
+    "object": [
+      {
+        "original_input": "Caption:\nA small yellow school bus is parked next to two red cars in front of a brick office building.\nPHRASE=a bus, two cars and an office building\nREPLACE_INDEX=1",
+        "original_answer": "PHRASE=a boat, two cars and an office building",
+        "phrase": "a bus, two cars and an office building",
+        "requested_index": 1,
+        "unit_index": 1,
+        "selected_source": "a bus",
+        "replacement": "a boat",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "Caption:\nTwo hikers stand on a wooden bridge with their dog beside them over a calm river.\nPHRASE=two hikers, a dog, a bridge and a river\nREPLACE_INDEX=2",
+        "original_answer": "PHRASE=two hikers, a bicycle, a bridge and a river",
+        "phrase": "two hikers, a dog, a bridge and a river",
+        "requested_index": 2,
+        "unit_index": 2,
+        "selected_source": "a dog",
+        "replacement": "a bicycle",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "Caption:\nOn a side table there is a bowl of fruit, a ceramic vase, and a brass lamp.\nPHRASE=a bowl of fruit, a vase and a lamp\nREPLACE_INDEX=3",
+        "original_answer": "PHRASE=a bowl of fruit, a vase and a clock",
+        "phrase": "a bowl of fruit, a vase and a lamp",
+        "requested_index": 3,
+        "unit_index": 3,
+        "selected_source": "a lamp",
+        "replacement": "a clock",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "Caption:\nA dashboard card labeled 'Latency' shows a graph with a menu icon and a legend for several lines.\nPHRASE=a card, a graph, a menu icon, a legend and lines\nREPLACE_INDEX=3",
+        "original_answer": "PHRASE=a card, a graph, a slider, a legend and lines",
+        "phrase": "a card, a graph, a menu icon, a legend and lines",
+        "requested_index": 3,
+        "unit_index": 3,
+        "selected_source": "a menu icon",
+        "replacement": "a slider",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "Caption:\nA booking screen shows a highlighted 12:05–12:30 time slot, a search box, an entry for Animal Kingdom Villas, a restaurant icon, and a market link.\nPHRASE=a time slot, a box, an entry, a restaurant and a market\nREPLACE_INDEX=4",
+        "original_answer": "PHRASE=a time slot, a box, an entry, a ticket counter and a market",
+        "phrase": "a time slot, a box, an entry, a restaurant and a market",
+        "requested_index": 4,
+        "unit_index": 4,
+        "selected_source": "a restaurant",
+        "replacement": "a ticket counter",
+        "adaptation_note": ""
+      }
+    ],
+    "attribute": [
+      {
+        "original_input": "ATTRIBUTE_INDEX=1\nPHRASE=a lightweight wooden chair with a curved backrest",
+        "original_answer": "PHRASE=a heavyweight metal chair with a curved backrest",
+        "phrase": "a lightweight wooden chair with a curved backrest",
+        "requested_index": 1,
+        "unit_index": 1,
+        "selected_source": "lightweight wooden",
+        "replacement": "heavyweight metal",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "ATTRIBUTE_INDEX=3\nPHRASE=a blue taxi with a rectangular plate, with shiny wheels, and with a transparent windscreen",
+        "original_answer": "PHRASE=a blue taxi with a rectangular plate, with shiny wheels, and with an opaque windscreen",
+        "phrase": "a blue taxi with a rectangular plate, with shiny wheels, and with a transparent windscreen",
+        "requested_index": 3,
+        "unit_index": 4,
+        "selected_source": "with a transparent windscreen",
+        "replacement": "with an opaque windscreen",
+        "adaptation_note": "Original requested index differs from the unit changed in the upstream answer; the JSON label follows the actual changed unit."
+      },
+      {
+        "original_input": "ATTRIBUTE_INDEX=2\nPHRASE=a square, white ceramic plate with a serving of dark tan, very thin noodles, with chopped vegetables including mushrooms, carrots, onions, and peppers, and with sesame seeds scattered throughout",
+        "original_answer": "PHRASE=a square, white ceramic plate with a serving of snow white, very thick noodles, with chopped vegetables including mushrooms, carrots, onions, and peppers, and with sesame seeds scattered throughout",
+        "phrase": "a square, white ceramic plate with a serving of dark tan, very thin noodles, with chopped vegetables including mushrooms, carrots, onions, and peppers, and with sesame seeds scattered throughout",
+        "requested_index": 2,
+        "unit_index": 2,
+        "selected_source": "with a serving of dark tan, very thin noodles",
+        "replacement": "with a serving of snow white, very thick noodles",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "ATTRIBUTE_INDEX=5\nPHRASE=a clear plastic bottle with a blue cap",
+        "original_answer": "PHRASE=a clear plastic bottle with a red cap",
+        "phrase": "a clear plastic bottle with a blue cap",
+        "requested_index": 5,
+        "unit_index": 2,
+        "selected_source": "with a blue cap",
+        "replacement": "with a red cap",
+        "adaptation_note": "Original requested index differs from the unit changed in the upstream answer; the JSON label follows the actual changed unit."
+      }
+    ],
+    "relation": [
+      {
+        "original_input": "CLAUSE_INDEX=2\nPHRASE=The hamburger is on a plate, is in front of a glass of wine, and is beside napkins",
+        "original_answer": "PHRASE=The hamburger is on a plate, is behind a glass of wine, and is beside napkins",
+        "phrase": "The hamburger is on a plate, is in front of a glass of wine, and is beside napkins",
+        "requested_index": 2,
+        "unit_index": 2,
+        "selected_source": "is in front of a glass of wine",
+        "replacement": "is behind a glass of wine",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "CLAUSE_INDEX=4\nPHRASE=The armor is in front of Pepper Potts, is facing the camera, is on a display stand, and has a transparent faceplate",
+        "original_answer": "PHRASE=The armor is in front of Pepper Potts, is facing the camera, is on a display stand, and has an opaque faceplate",
+        "phrase": "The armor is in front of Pepper Potts, is facing the camera, is on a display stand, and has a transparent faceplate",
+        "requested_index": 4,
+        "unit_index": 4,
+        "selected_source": "has a transparent faceplate",
+        "replacement": "has an opaque faceplate",
+        "adaptation_note": ""
+      },
+      {
+        "original_input": "CLAUSE_INDEX=5\nPHRASE=The drone is above a field, is facing north, has four propellers, is carrying a small package, and is moving slowly",
+        "original_answer": "PHRASE=The drone is above a field, is facing north, has four propellers, is carrying a small package, and is hovering motionless",
+        "phrase": "The drone is above a field, is facing north, has four propellers, is carrying a small package, and is moving slowly",
+        "requested_index": 5,
+        "unit_index": 5,
+        "selected_source": "is moving slowly",
+        "replacement": "is hovering motionless",
+        "adaptation_note": ""
+      }
+    ]
+  }
+}

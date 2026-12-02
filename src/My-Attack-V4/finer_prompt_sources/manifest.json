@@ -1,0 +1,22 @@
+{
+  "source_commit": "d67831696e122d01c9823114835f7f50fa07b44c",
+  "sources": {
+    "object_prompts.py": {
+      "url": "https://raw.githubusercontent.com/ExplainableML/finer/d67831696e122d01c9823114835f7f50fa07b44c/train/generate_training_data/prompts/object_prompts.py",
+      "sha256": "4834a17db74b9a716865954a98b78fd3dafcaebc2434f1ad78fd2a8336d9fd77"
+    },
+    "attribute_prompts.py": {
+      "url": "https://raw.githubusercontent.com/ExplainableML/finer/d67831696e122d01c9823114835f7f50fa07b44c/train/generate_training_data/prompts/attribute_prompts.py",
+      "sha256": "d46635acacceb6bba00c2e12b95ea7e5d3db8ea7544c5956250741c9c8d7635a"
+    },
+    "relation_prompts.py": {
+      "url": "https://raw.githubusercontent.com/ExplainableML/finer/d67831696e122d01c9823114835f7f50fa07b44c/train/generate_training_data/prompts/relation_prompts.py",
+      "sha256": "85c4ef04aa23e8ff4ad25deaae1cce7cdb33f32046f27d6d6b736bc922747814"
+    }
+  },
+  "adaptation": {
+    "file": "adaptations.json",
+    "sha256": "46ae8a07e25e5991cc2a34c1e3a21138864c8e8a7777cc04124f807d82f463f5",
+    "version": "finer_oar_v1"
+  }
+}
