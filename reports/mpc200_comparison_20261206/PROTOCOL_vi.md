@@ -42,6 +42,8 @@ Subagent chuẩn bị và kiểm tra code; subagent độc lập review contract
 
 Sau source review, chạy GPU smoke trên vài cặp để kiểm finite, budget PNG, parity Exp1 với adapter, khác biệt đúng chủ đích của Exp15/16/A, checkpoint identity và storage readback. Chọn số worker theo VRAM và throughput đo thật; không tăng số tiến trình khi chỉ làm giảm tốc hoặc gây OOM. Các nhánh/chunk độc lập và API có thể chạy song song; không cho nhiều worker ghi chung cache/index thiếu khóa. Mỗi model caption local nên xử lý nhiều nhánh khi đã load để tránh load lại liên tục.
 
+Amendment lịch chạy trước attack production: xử lý các mốc prefix20→50→100→200 của manifest đã khóa. Tại mỗi mốc, hoàn tất cả năm nhánh attack mới trên cùng chunk trước khi chấm, rồi so với MPC trên đúng prefix đó. Giữ300bước và protocol/fingerprint full200; `--pairs` chỉ chọn shard thực thi. Caption/judge cache tăng đơn điệu theo mốc, không sinh lại caption hay judge đã khớp identity. Lưu snapshot provisional trước khi mở rộng. Mỗi bảng tạm cần đủ sáu phương pháp trên cùngNpair và baVLM; bảng200 cuối vẫn là kết quả chính. Không chọn prefix theo điểm và không dừng nhánh vì kết quả tạm thấp. Amendment chỉ đổi thứ tự để rút ngắn thời gian có tín hiệu ghép cặp.
+
 Log hiển thị notebook URL, GPU, stage, method, pair, step, loss, thời điểm cập nhật, completed/200 và errors. Log API có retry hữu hạn và không in secret. Checkpoint/archive lưu atomic, có receipt readback và hash. Chỉ resume khi code/config/input identity khớp. Không nhận status lịch sử làm tiến độ mới.
 
 ## Phân tích và hoàn tất
