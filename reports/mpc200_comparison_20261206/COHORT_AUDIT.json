@@ -1,0 +1,21 @@
+{
+  "archive": "outputs/mpc_negative_n200_20261104_r2_final.zip",
+  "archive_sha256": "360f6f836545ddfa0ffaa4a2c6b9d99be5e2f2c255618428d0eab28145217407",
+  "pairs": 200,
+  "mpc_adversarial_pngs": 200,
+  "historical_png_validation_rows": 200,
+  "historical_max_saved_linf": 16,
+  "archive_bank_generator": {
+    "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+    "model_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "seed": 2026,
+    "preprocess": "Resize bicubic / CenterCrop / RGB pixel0..255"
+  },
+  "archive_bank_eligible_as_independent_llava": false,
+  "old_evaluation_protocol": {
+    "victim": "Qwen2.5-VL-7B-Instruct",
+    "judge": "gpt-4o-mini",
+    "threshold": 0.5
+  },
+  "reuse_old_scores": false
+}
