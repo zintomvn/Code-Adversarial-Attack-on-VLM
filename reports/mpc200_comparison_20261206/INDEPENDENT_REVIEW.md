@@ -49,4 +49,16 @@ Existing seven-arm diagnostic results may be linked to a new wrapper release wit
 
 The final source patch is277574bytes with SHA256 `548b1e7e6d7d43a01ab21ed5f401fe4bf498dfdf3832da66bbe917336f5dd36d`. Independent ZIP inspection verified all nine FOA members against the unchanged `FOA_SOURCE_SHA256` inventory, including the original baseline YAML. For each member, packaged bytes equal the historical local source after only CRLF-to-LF normalization; the packaged bytes match the pre-existing frozen hash. The nine-entry packaging receipt records both source and packaged hashes. The source guard and scientific code were not relaxed. This patch passes source/CPU freeze review; the real GPU/durability admission remains a separate receipt.
 
+## Actual GPU and persistence admission
+
+The deployment agent supplied actual final-release evidence for all seven short runs, with no reused diagnostics: Exp1, Exp15, Exp16, LocalOT and CG1A/B/Z each completed pair0 at three steps, with three finite trajectory rows and saved PNG L-infinity3. Exp1/B/Z PNG hashes match exactly: `ebf240e62a3b0fc3faafd93e104d1d8d160a561fbadeb75716b5fbb384d40f8d`.
+
+Independent checkpoint evidence from actual `torch.load` inside MoLab confirms A/B/Z checkpoint step3, finite delta with L-infinity3, arm/pair/fingerprint/release identity, RNG, controller histories and optimizer alpha1/epsilon16/eta1/momentum0. These checkpoints contain attack state, not pretrained weights.
+
+The persistent archive contains190 members and3180540bytes, including all three CG1 checkpoints. ZIP SHA256 is `5f1e1a5a999d1fe7221729fc4e1e3e297f607e51fe5ba7c70c5ea5f46a2b14c0`. Actual nested persistent-pickle readback recovered the same ZIP bytes and passed ZIP integrity checks; pickle SHA256 is `5127a165be4aabb0f3f2799d647fc43a9be6b95e42b04581653b6567450504a3`.
+
+Reviewer `/root/verify_run` explicitly approved atomic production gate publication bound to release SHA256 `299e375c24d892ba380083730a41dd0ab9d6414ae38b5f0c374df0fba1c0aeb2` and cohort-adapter SHA256 `f3d28c3158f5418ec59a0172dcf57ef1bfac3fa297c53e68690d86b22029508f`. The authorized scope is the reviewed progressive20/50/100/200 queue with300-step endpoints and epsilon16. Runtime evidence paths are `smoke/review_evidence.json`, `smoke/independent_checkpoint_evidence.json`, `smoke/persistent_readback_receipt.json` and the resulting `smoke/independent_review.json`.
+
+This admission establishes execution and restoration checks for the short diagnostics. It does not establish attack effectiveness, full200 production completion, or a comparative win.
+
 All pretrained execution and weights must remain inside MoLab. No GPU run or new three-model score was verified by these offline checks.
