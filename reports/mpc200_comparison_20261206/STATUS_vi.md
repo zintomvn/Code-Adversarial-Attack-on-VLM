@@ -4,7 +4,15 @@ Ngày 06/12/2026, Asia/Bangkok. Protocol khóa trước chạy tại commit `df5
 
 Notebook: https://molab.marimo.io/notebooks/nb_i3ncXds1evRTzCCSjVY77d
 
-## Trạng thái mới nhất: production đã bắt đầu
+## Trạng thái mới nhất: khôi phục sandbox, bỏ Exp15
+
+Người dùng yêu cầu bỏ Exp15 rồi tiếp tục. Phạm vi còn **MPC, Local OT, Exp1, Exp16 và H-CG1 A**; tổng mục tiêu 3.000 điểm judge, không xếp thêm công việc Exp15. Giữ artifact cũ riêng.
+
+Kiểm tra Chrome cho thấy sandbox cũ đã bị MoLab thu hồi, nên các worker cũ đã dừng. Relaunch được chấp nhận cho sandbox `sb-074886d48c2dd679`; đang chờ kernel và kiểm tra các archive được khôi phục. Chưa xác nhận hàng đợi mới đã chạy. Source scheduler mới đặt ngoài cây code đã khóa để giữ fingerprint và cache của các nhánh còn lại; không tự reset ledger H-CG1. Review chuyển tiếp và kiểm tra số artifact thực khôi phục là điều kiện trước resume.
+
+Các đoạn production đang chạy bên dưới là lịch sử của sandbox cũ.
+
+## Lịch sử: production đã bắt đầu ở sandbox cũ
 
 Gate độc lập đã được ghi atomic sau khi đủ bảy smoke GPU, parity B/Z và checkpoint/storage readback. Đã quan sát job `timing_sequential_exp1`, pair0, yêu cầu300bước, thực chạy đến bước70 với49,013giây tối ưu. Endpoint này được tính vào production và dùng đo throughput; không phải chạy lại pilot.
 

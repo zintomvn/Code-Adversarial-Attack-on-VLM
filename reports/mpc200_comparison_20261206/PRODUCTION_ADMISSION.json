@@ -1,7 +1,7 @@
 {
   "date_local": "2026-12-06",
   "timezone": "Asia/Bangkok",
-  "status": "production_running",
+  "status": "sandbox_reclaimed_restoring_five_method_scope",
   "notebook_url": "https://molab.marimo.io/notebooks/nb_i3ncXds1evRTzCCSjVY77d",
   "runtime_root": "/marimo/__marimo__/cache/n200_compare_20261206",
   "source_patch_sha256": "548b1e7e6d7d43a01ab21ed5f401fe4bf498dfdf3832da66bbe917336f5dd36d",
@@ -24,6 +24,10 @@
     "archive_byte_hash_and_zip_integrity_verified": true
   },
   "production_complete": false,
+  "current_scope": ["mpc", "local_ot", "exp1", "exp16", "cg1_a"],
+  "user_excluded_methods": ["exp15"],
+  "target_judge_scores": 3000,
+  "restored_production_running_confirmed": false,
   "runtime_gate_written_atomically": true,
   "review_evidence_sha256": "6586c2ec6cdf63e698570a6facd812e8d2f51c705fc29b93b4eccb68699436b7",
   "persistent_evidence_sha256": "7fa031f12fc4d9e01b212698aec65fdbba67e3a43cb54c1608cbbf0a99e8d98e",
@@ -37,5 +41,5 @@
     "observed_elapsed_seconds": 49.013,
     "endpoint_credited_to_production": true
   },
-  "notes": "All seven smokes were rerun on the final release; no diagnostic identity remapping was used. Independent approval was written to the exact hash-bound runtime gate. The evidence collector observed an actual 300-step production job at step70; this is not a completed endpoint or a complete six-method benchmark."
+  "notes": "GPU admission and observed production below are historical proof from the reclaimed sandbox. User subsequently excluded Exp15. Restore must verify durable artifacts, retain the spent CG1 ledger, and bind the five-method scheduling overlay outside the frozen source tree before resuming. No resumed worker has yet been confirmed."
 }

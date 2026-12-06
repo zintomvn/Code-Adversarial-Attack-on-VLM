@@ -1,6 +1,14 @@
-# So sánh sáu phương pháp trên bộ MPC200
+# So sánh các phương pháp trên bộ MPC200
 
 Ngày lập: 06/12/2026, Asia/Bangkok. Người dùng đã yêu cầu upload và chạy attack, caption, evaluation trên MoLab, có log trực tiếp và tối ưu chạy song song.
+
+## Điều chỉnh theo yêu cầu người dùng: bỏ Exp15
+
+Ngày 06/12/2026, người dùng yêu cầu bỏ Exp15 và tiếp tục các phương pháp còn lại. Phạm vi hiện hành gồm **MPC, Local OT, Exp1, Exp16 và H-CG1 A**, cùng 200 cặp và ba VLM: tổng **3.000 điểm judge** khi hoàn tất. Exp15 không được xếp thêm attack, caption hoặc judge và không nằm trong bảng so sánh hiện hành. Giữ artifact Exp15 cũ riêng để bảo toàn provenance. Đây là thay đổi phạm vi do người dùng yêu cầu, không phải kết luận về hiệu quả Exp15.
+
+Giữ nguyên input, caption bank, model revisions, loss, seed, epsilon và 300 bước của các nhánh còn lại. Scheduler loại Exp15 đặt ngoài cây source đã khóa, vì Local OT đưa toàn bộ wrapper source vào fingerprint; không đổi fingerprint hoặc sửa receipt của endpoint đã hoàn tất. Review chuyển tiếp ràng buộc release cũ, hash scheduler mới và phạm vi năm phương pháp. Sandbox cũ đã bị MoLab thu hồi; chỉ tái sử dụng endpoint/cache đã khôi phục và xác minh từ archive bền vững. Ledger ngân sách H-CG1 được giữ nguyên.
+
+Các phần mô tả sáu nhánh bên dưới là protocol gốc; điều chỉnh phạm vi này được ưu tiên khi xếp lịch và lập bảng mới. Các mốc 20/50/100/200 hiện phải ghép đúng năm phương pháp còn lại.
 
 ## Mục tiêu nghiên cứu
 
