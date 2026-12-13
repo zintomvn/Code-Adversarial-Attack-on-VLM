@@ -1,0 +1,184 @@
+{
+  "schema": "exp26-molab-deployment-v1",
+  "checked_at_utc": "2026-12-12T03:29:15.832992+00:00",
+  "checked_at_plus07": "2026-12-12T01:18:47+07:00",
+  "status": "complete_retained_summary_artifacts_unavailable",
+  "phase": "done_reported_in_retained_output",
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "notebook_title": "Exp26 — CERT — FOA20 — 20261212",
+  "workspace": "Lung Thị Linh Le's Workspace",
+  "compute": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_total_gb": 101.98,
+    "cpu": 4,
+    "memory_gib": 32
+  },
+  "remote_root": "/marimo/exp26_cert_20261212",
+  "started_utc": "2026-12-11T18:02:07Z",
+  "supervisor_pid": 35388,
+  "runner": "h57_ops_cur_zz20261211T180005Z_exp26.py",
+  "runner_sha256": "8b2b806a41ec165b150703547c035b78a35c1eac1492524483ea6c0a5f1a6d8a",
+  "bundle_sha256": "32154291e9e1ddc25b0588055e8394ff5536272a343e441ee4630b9e496aec0a",
+  "independent_verification": {
+    "receipt": "exp26_verifier_v1.json",
+    "status": "pass",
+    "cpu_tests_passed": 81
+  },
+  "cohort": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "arms": [
+    "E26A_10V",
+    "E26B_10V_OT",
+    "E26C_10V_ERT",
+    "E26D_10V_CERT"
+  ],
+  "expected_production_runs": 80,
+  "steps_per_run": 300,
+  "expected_production_rows": 24000,
+  "completed_production_runs": 80,
+  "lanes": {
+    "a": {
+      "pairs": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "total_runs": 40,
+      "state": "running",
+      "active": {
+        "arm": "E26C_10V_ERT",
+        "pair_id": 0,
+        "step": 49,
+        "G": -2.4753,
+        "O": 0.0147,
+        "L_E": 0.5835,
+        "L_R": 0.2657,
+        "D": 0.1803,
+        "cos_OL": 0.0357,
+        "seconds_per_step": 1.62,
+        "current_run_remaining_seconds": 405
+      }
+    },
+    "b": {
+      "pairs": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "total_runs": 40,
+      "state": "running",
+      "active": {
+        "arm": "E26C_10V_ERT",
+        "pair_id": 1,
+        "step": 49,
+        "G": -2.2211,
+        "O": 0.1289,
+        "L_E": 0.679,
+        "L_R": 0.3067,
+        "D": 0.2575,
+        "cos_OL": 0.1552,
+        "seconds_per_step": 1.62,
+        "current_run_remaining_seconds": 405
+      }
+    }
+  },
+  "smoke": {
+    "status": "pass",
+    "pair_id": 0,
+    "steps_per_arm": 3,
+    "arms": {
+      "E26A_10V": "ok",
+      "E26B_10V_OT": "ok",
+      "E26C_10V_ERT": "ok",
+      "E26D_10V_CERT": "ok"
+    },
+    "gate": "Verified supervisor requires exactly3rows, finiteG/O/D/linf,linf<=16 for all4arms; CERT requires positive h_norm_G and h_norm_O every smoke step. Passed status is visibly rendered before lanes.",
+    "numeric_receipt_remote": "/marimo/exp26_cert_20261212/run/smoke/smoke_checks.json",
+    "numeric_receipt_exported": false
+  },
+  "cache_reused": "/marimo/exp19_step_momentum_20261211/hf_cache",
+  "prefetch": {
+    "clip_b16": "cached",
+    "clip_b32": "cached",
+    "laion_g14": "cached"
+  },
+  "visible_logs": {
+    "actual_render_verified": true,
+    "refresh_seconds": 20,
+    "in_place": true,
+    "columns": [
+      "stage",
+      "timestamp",
+      "completed/80",
+      "lane",
+      "arm",
+      "pair",
+      "step/300",
+      "G",
+      "O",
+      "L_E",
+      "L_R",
+      "D",
+      "cos(O,L)",
+      "seconds/step",
+      "current run remaining"
+    ],
+    "evidence": "MOLAB_VISIBLE_PROGRESS_20261211T181847Z.txt",
+    "monitor_left_running": false
+  },
+  "log_paths": {
+    "supervisor": "/marimo/exp26_cert_20261212/logs/supervisor_20261211T180005Z.log",
+    "lane_a": "/marimo/exp26_cert_20261212/logs/lane_a.log",
+    "lane_b": "/marimo/exp26_cert_20261212/logs/lane_b.log",
+    "trajectory_template": "/marimo/exp26_cert_20261212/run/<arm>/<FOA_ID_4digits>/trajectory.jsonl",
+    "status": "/marimo/exp26_cert_20261212/status.json"
+  },
+  "no_duplicate_launch": true,
+  "no_model_weights_local": true,
+  "no_package_install": true,
+  "no_judge_or_caption_calls": true,
+  "prior_exp19_archive_preserved": true,
+  "research_objective": "Test10spatialviews,entity-relationtransport,andfirst-orderconflictcost on20FOApairs with4ablations; surrogate diagnostics only, heldoutcache-onlymeasurementafterattack; no caption/ASRclaim.",
+  "completed_runs_reported": 80,
+  "completed_displayed_utc": "2026-12-11T23:09:33Z",
+  "latest_result_report": "RESULTS_vi.md",
+  "final_audit": "FINAL_AUDIT.json",
+  "artifact_verification": "blocked_artifacts_missing",
+  "current_state_file_available": false,
+  "read_only_status_runner": "h57_ops_cur_zz20261212T032700Z_exp26_recovery_probe.py",
+  "new_attack_launched": false
+}

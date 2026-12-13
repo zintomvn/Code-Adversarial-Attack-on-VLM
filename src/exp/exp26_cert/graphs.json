@@ -1,0 +1,395 @@
+{
+  "schema": "exp26-graphs-v1",
+  "note": "Frozen entity-relation graphs (IMPLEMENTATION_SPEC section 5). Entities and edges are hand-written from the independent LLaVA target captions; indices refer to entities. Edge = [entity_i, entity_j, relation]; the edge set is undirected in the loss.",
+  "pairs": {
+    "0": {
+      "target_caption": "A dog with a toothbrush in its mouth.",
+      "entities": [
+        "a dog",
+        "a toothbrush"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "in the mouth of"
+        ]
+      ]
+    },
+    "1": {
+      "target_caption": "A group of skiers standing on a snowy slope.",
+      "entities": [
+        "a group of skiers",
+        "a snowy slope"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "standing on"
+        ]
+      ]
+    },
+    "2": {
+      "target_caption": "A man is sleeping on a bed with two cats on it.",
+      "entities": [
+        "a man",
+        "a bed",
+        "two cats"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sleeping on"
+        ],
+        [
+          2,
+          1,
+          "on"
+        ]
+      ]
+    },
+    "3": {
+      "target_caption": "A pair of rusty scissors are stuck in a plant.",
+      "entities": [
+        "a pair of rusty scissors",
+        "a plant"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "stuck in"
+        ]
+      ]
+    },
+    "4": {
+      "target_caption": "A cat sitting on a chair in front of a table.",
+      "entities": [
+        "a cat",
+        "a chair",
+        "a table"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sitting on"
+        ],
+        [
+          1,
+          2,
+          "in front of"
+        ]
+      ]
+    },
+    "5": {
+      "target_caption": "A person is sitting at a table with a box of donuts.",
+      "entities": [
+        "a person",
+        "a table",
+        "a box of donuts"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sitting at"
+        ],
+        [
+          0,
+          2,
+          "with"
+        ]
+      ]
+    },
+    "6": {
+      "target_caption": "A man and children ride on an elephant.",
+      "entities": [
+        "a man",
+        "children",
+        "an elephant"
+      ],
+      "edges": [
+        [
+          0,
+          2,
+          "riding on"
+        ],
+        [
+          1,
+          2,
+          "riding on"
+        ]
+      ]
+    },
+    "7": {
+      "target_caption": "A church with a clock tower and a red sign.",
+      "entities": [
+        "a church",
+        "a clock tower",
+        "a red sign"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "with"
+        ],
+        [
+          0,
+          2,
+          "with"
+        ]
+      ]
+    },
+    "8": {
+      "target_caption": "A woman in a blue shirt is shopping for apples at a market.",
+      "entities": [
+        "a woman in a blue shirt",
+        "apples",
+        "a market"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "shopping for"
+        ],
+        [
+          0,
+          2,
+          "at"
+        ]
+      ]
+    },
+    "9": {
+      "target_caption": "Two dogs playing in the snow.",
+      "entities": [
+        "two dogs",
+        "snow"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "playing in"
+        ]
+      ]
+    },
+    "10": {
+      "target_caption": "A blue boat is docked in a marina with other boats.",
+      "entities": [
+        "a blue boat",
+        "a marina",
+        "other boats"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "docked in"
+        ],
+        [
+          0,
+          2,
+          "with"
+        ]
+      ]
+    },
+    "11": {
+      "target_caption": "A train is traveling down a track in a mountainous area.",
+      "entities": [
+        "a train",
+        "a railway track",
+        "mountains"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "traveling down"
+        ],
+        [
+          1,
+          2,
+          "in"
+        ]
+      ]
+    },
+    "12": {
+      "target_caption": "Two white horses with red feathers on their heads are harnessed to a carriage.",
+      "entities": [
+        "two white horses",
+        "red feathers",
+        "a carriage"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on the heads of"
+        ],
+        [
+          0,
+          2,
+          "harnessed to"
+        ]
+      ]
+    },
+    "13": {
+      "target_caption": "A person is cutting a cake on a glass plate.",
+      "entities": [
+        "a person",
+        "a cake",
+        "a glass plate"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "cutting"
+        ],
+        [
+          1,
+          2,
+          "on"
+        ]
+      ]
+    },
+    "14": {
+      "target_caption": "A man riding a horse on a street with people around him.",
+      "entities": [
+        "a man",
+        "a horse",
+        "a street",
+        "people"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "riding"
+        ],
+        [
+          1,
+          2,
+          "on"
+        ],
+        [
+          3,
+          0,
+          "around"
+        ]
+      ]
+    },
+    "15": {
+      "target_caption": "A man in a brown shirt and leather pants talks on a cell phone.",
+      "entities": [
+        "a man in a brown shirt and leather pants",
+        "a cell phone"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "talking on"
+        ]
+      ]
+    },
+    "16": {
+      "target_caption": "A basket of oranges and lemons.",
+      "entities": [
+        "a basket",
+        "oranges",
+        "lemons"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "in"
+        ],
+        [
+          2,
+          0,
+          "in"
+        ]
+      ]
+    },
+    "17": {
+      "target_caption": "A young boy is holding a baseball bat and smiling.",
+      "entities": [
+        "a smiling young boy",
+        "a baseball bat"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "holding"
+        ]
+      ]
+    },
+    "18": {
+      "target_caption": "A woman is cutting a birthday cake.",
+      "entities": [
+        "a woman",
+        "a birthday cake"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "cutting"
+        ]
+      ]
+    },
+    "19": {
+      "target_caption": "A man with glasses is holding a pair of scissors.",
+      "entities": [
+        "a man with glasses",
+        "a pair of scissors"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "holding"
+        ]
+      ]
+    }
+  },
+  "cohort_revision": "user-revised-FOA20-20261212",
+  "provenance": {
+    "original_pairs": [
+      0,
+      10,
+      11,
+      12,
+      18
+    ],
+    "original_graphs_preserved": true,
+    "added_pairs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19
+    ],
+    "added_graphs": "ai-executed manual transcription of independent LLaVA bank captions; no API calls",
+    "bank": "outputs/v5/eda_h57_llava_dev100_caption_bank.json",
+    "rule": "Only entities, attributes, and relations explicit in the exact target caption; indices are frozen before execution."
+  }
+}

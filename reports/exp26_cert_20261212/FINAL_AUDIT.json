@@ -1,0 +1,155 @@
+{
+  "schema": "exp26-final-audit-v1",
+  "status": "blocked_artifacts_missing",
+  "result_evidence": "retained_notebook_completed_output_only",
+  "checked_at_utc": "2026-12-12T03:29:15.832992+00:00",
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "completed_display": {
+    "state": "complete",
+    "phase": "done",
+    "completed_runs": 80,
+    "total_runs": 80,
+    "displayed_utc": "2026-12-11T23:09:33Z",
+    "displayed_plus07": "2026-12-12T06:09:33+07:00",
+    "displayed_elapsed": "5:07:26",
+    "source": "COMPLETED_NOTEBOOK_OUTPUT_20261212T0323Z.txt"
+  },
+  "summary_rounded": {
+    "exp16_D": 0.1873,
+    "arms": {
+      "E26A_10V": {
+        "D": 0.1741,
+        "entity_recovery": 0.708,
+        "relation_recovery": 0.621
+      },
+      "E26B_10V_OT": {
+        "D": 0.1702,
+        "cos_OL": 0.0039,
+        "conflict_G": 0.303,
+        "conflict_O": 0.143,
+        "entity_recovery": 0.736,
+        "relation_recovery": 0.655
+      },
+      "E26C_10V_ERT": {
+        "D": 0.1698,
+        "cos_OL": 0.0359,
+        "conflict_G": 0.196,
+        "conflict_O": 0.067,
+        "entity_recovery": 0.827,
+        "relation_recovery": 0.787
+      },
+      "E26D_10V_CERT": {
+        "D": 0.172,
+        "cos_OL": 0.0332,
+        "conflict_G": 0.038,
+        "conflict_O": 0.012,
+        "entity_recovery": 0.805,
+        "relation_recovery": 0.761
+      }
+    },
+    "verdicts": {
+      "H1": {
+        "verdict": "PASS",
+        "n": 20,
+        "mean_delta_D_vs_E16": -0.0132
+      },
+      "H2": {
+        "verdict": "UNCLEAR",
+        "n": 20,
+        "mean_delta_cos_D_vs_B": 0.0293,
+        "CERT_greater_ERT_pairs": 9,
+        "required_pairs": 16,
+        "invalid_pairs": []
+      },
+      "H3": {
+        "verdict": "PASS",
+        "n": 20,
+        "mean_delta_entity_D_vs_A": 0.097,
+        "mean_delta_relation_D_vs_A": 0.14,
+        "mean_delta_D_D_vs_A": -0.0021,
+        "entity_improved_ge005_pairs": 17,
+        "relation_improved_ge005_pairs": 17,
+        "required_pairs": 16,
+        "invalid_entity_pairs": [],
+        "invalid_relation_pairs": [],
+        "intersection_count": null
+      }
+    },
+    "bootstrap_confidence_intervals": null,
+    "heldout": {
+      "status": "not_cached"
+    },
+    "metric_precision": "Rounded rendered values; no raw metric export recovered"
+  },
+  "verification": {
+    "all_80_receipts_checked": false,
+    "sequential_24000_rows_checked": false,
+    "finite_rows_checked": false,
+    "epsilon_pngs_checked": false,
+    "fingerprints_checked": false,
+    "raw_artifact_audit_passed": false,
+    "reason": "Fresh read-only audit stopped at FileNotFoundError for /marimo/exp26_cert_20261212/status.json. Current sandbox uptime438s; retained output describes a5h07 run. Bounded persistent-cache/tmp search found no archives/summary."
+  },
+  "recovery_probe": {
+    "checked_at_utc": "2026-12-12T03:29:15.832992+00:00",
+    "cwd": "/marimo",
+    "sandbox_host": "a9d2b799-fd59-4cfa-b4f8-f7fdfc547372-x9bhn",
+    "uptime_seconds": 438.37,
+    "root_exists": true,
+    "exp26_root_exists": true,
+    "entries": [
+      {
+        "path": "/marimo/exp26_cert_20261212",
+        "directory": true
+      },
+      {
+        "path": "/marimo/h57_ops_cur_zz20261211T175523Z_exp26_probe.py",
+        "directory": false
+      },
+      {
+        "path": "/marimo/h57_ops_cur_zz20261211T180005Z_exp26.py",
+        "directory": false
+      },
+      {
+        "path": "/marimo/h57_ops_cur_zz20261212T032400Z_exp26_final_audit.py",
+        "directory": false
+      },
+      {
+        "path": "/marimo/h57_ops_cur_zz20261212T032700Z_exp26_recovery_probe.py",
+        "directory": false
+      },
+      {
+        "path": "/marimo/__marimo__/session",
+        "directory": true
+      },
+      {
+        "path": "/marimo/__marimo__/notebook.html",
+        "directory": false
+      }
+    ],
+    "candidate_results": []
+  },
+  "execution_provenance": {
+    "source": "Independent pre-run verifier receipt and prior deployment record; not freshly rehashed after completion",
+    "runner": "h57_ops_cur_zz20261211T180005Z_exp26.py",
+    "runner_sha256": "8b2b806a41ec165b150703547c035b78a35c1eac1492524483ea6c0a5f1a6d8a",
+    "bundle_sha256": "32154291e9e1ddc25b0588055e8394ff5536272a343e441ee4630b9e496aec0a",
+    "verifier_receipt": "exp26_verifier_v1.json",
+    "cpu_tests_passed": 81
+  },
+  "archives_reported_by_retained_output": {
+    "exp26_results_zip": {
+      "bytes": 55780602,
+      "sha256": "ae2b09c5b07a159213aa37eff6e687140dddf40956b2876c9c8d0099d7bda73b"
+    },
+    "exp26_results_light_zip": {
+      "bytes": 33368562,
+      "sha256": "e69593c18d7629220b84b97ddad67ab58112964c3ad3f79edcc9e2b346490788"
+    },
+    "downloaded": false,
+    "sha256_independently_verified": false,
+    "current_availability": "not recovered in fresh sandbox"
+  },
+  "new_attack_launched": false,
+  "new_caption_or_judge_calls": false
+}

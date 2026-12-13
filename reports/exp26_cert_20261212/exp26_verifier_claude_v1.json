@@ -1,0 +1,622 @@
+{
+  "schema": "exp26_verifier_v1",
+  "verifier": "independent verifier subagent (local, no weights, no network, no runner entry point)",
+  "utc": "2026-12-11T18:15:34Z",
+  "verdict": "fail",
+  "verdict_rule": "pass only if there are no blocking or result-affecting findings",
+  "verdict_reason": "One blocking finding (surrogate-only measurement violates AGENTS.md role separation) and one result-affecting finding (H3 circular). All code-level checks passed.",
+  "tests": {
+    "command": "E26_NO_AUTORUN=1 python -m unittest discover -s src/exp/exp26_cert/tests -p \"test_*.py\" -v",
+    "run": 81,
+    "failures": 0,
+    "errors": 0,
+    "status": "OK",
+    "exit_code": 0,
+    "log": "C:/Users/Mario/AppData/Local/Temp/claude/s/561246201344/scratchpad/tests_final_0112.log",
+    "note": "Final run on sources last modified 01:00:02 local (no edits during run). Earlier run at about 00:59 had one failure (analysis provisional assertion) caused by concurrent edits; not reproduced in later runs."
+  },
+  "hashes": {
+    "runner": {
+      "path": "outputs/exp26_cert_20261212/h57_ops_cur_zz20261211T180005Z_exp26.py",
+      "sha256": "8b2b806a41ec165b150703547c035b78a35c1eac1492524483ea6c0a5f1a6d8a",
+      "bytes": 8251832,
+      "matches_build_manifest_expected": "8b2b806a41ec165b150703547c035b78a35c1eac1492524483ea6c0a5f1a6d8a"
+    },
+    "bundle": {
+      "path": "outputs/exp26_cert_20261212/exp26_bundle.zip",
+      "sha256": "32154291e9e1ddc25b0588055e8394ff5536272a343e441ee4630b9e496aec0a",
+      "bytes": 6112281,
+      "matches_build_manifest_expected": "32154291e9e1ddc25b0588055e8394ff5536272a343e441ee4630b9e496aec0a"
+    },
+    "notebook": {
+      "path": "outputs/exp26_cert_20261212/exp26_molab_notebook.py",
+      "sha256": "15717c18405346e184a4701014dfb222feb694552bb742520967dd111ffb2ae5",
+      "bytes": 245
+    },
+    "build_manifest": {
+      "path": "outputs/exp26_cert_20261212/BUILD_MANIFEST.json",
+      "sha256": "4810ea78691aa4c8b5aec763b665ff5d9116c93a0ea7c3f5eff0d2d75992c19c",
+      "bytes": 14727
+    },
+    "source_files": {
+      "src/exp/exp26_cert/analyze.py": {
+        "sha256": "a37cfab5acfc48b21ea532cf2f693ec56169da413abbdfe0a008a9bc0a5a94ee",
+        "bytes": 26371
+      },
+      "src/exp/exp26_cert/attack.py": {
+        "sha256": "2782b4ad6ca38f75b23574900bcb19d675a197e3ece11db16ddc0f1a41ab5da9",
+        "bytes": 35756
+      },
+      "src/exp/exp26_cert/build_bundle.py": {
+        "sha256": "2a22f5a76357de0c2aac6a48d6c4353ace5a5f13ade5caaff2bfbe8720b009ba",
+        "bytes": 10546
+      },
+      "src/exp/exp26_cert/core.py": {
+        "sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+        "bytes": 9359
+      },
+      "src/exp/exp26_cert/graphs.json": {
+        "sha256": "0041c422e438bd62db244895aa09e52630cc89def95c49ec6b08437b67a0d938",
+        "bytes": 7325
+      },
+      "src/exp/exp26_cert/heldout.py": {
+        "sha256": "5d46b60542724d37e23322fc889df87ed415cfde611fff891780f91854d9633c",
+        "bytes": 6308
+      },
+      "src/exp/exp26_cert/models.py": {
+        "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+        "bytes": 5361
+      },
+      "src/exp/exp26_cert/runner_template.py": {
+        "sha256": "6f76fc45fbc6cc1c59e1871568aa8360811303a4239df17bea257aeaa3134de8",
+        "bytes": 20595
+      },
+      "src/exp/exp26_cert/supervisor.py": {
+        "sha256": "066269248c99fe8808e9b56335583cca507597e5bdf6810a404a52602fcd5829",
+        "bytes": 18339
+      },
+      "src/exp/exp26_cert/surrogates26.py": {
+        "sha256": "acd40c8aa7da640ee5651110ff8e16987e1e4d8ba5e417343b7d4c758b3f973d",
+        "bytes": 3049
+      },
+      "src/exp/exp26_cert/tests/test_exp26.py": {
+        "sha256": "00678185ece1a31c915fbf1b06315894c0597dc0250cfa187871732cc8454968",
+        "bytes": 70550
+      },
+      "src/exp/exp26_cert/transport.py": {
+        "sha256": "4c929c6b6ceea361eaca2d09e93a5417795b343c8a4c8633fd2e1f27b929b458",
+        "bytes": 12963
+      },
+      "src/exp/exp26_cert/vendor/historical_ladder.py": {
+        "sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+        "bytes": 32472
+      },
+      "src/exp/exp26_cert/vendor/ladder.py": {
+        "sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+        "bytes": 32472
+      }
+    },
+    "bundle_members": {
+      "BUNDLE_MANIFEST.json": {
+        "sha256": "95902bf0f91c6700f10c392e534df12265d067ed0e4dd73ba08971850d86b448",
+        "bytes": 14276
+      },
+      "code/COPIES_SHA256.json": {
+        "sha256": "5f761ceb0f2a9feab558740981b0bcf4e316addf7e1f761d66d44a3cc51711ed",
+        "bytes": 1084
+      },
+      "code/analyze.py": {
+        "sha256": "a37cfab5acfc48b21ea532cf2f693ec56169da413abbdfe0a008a9bc0a5a94ee",
+        "bytes": 26371
+      },
+      "code/attack.py": {
+        "sha256": "2782b4ad6ca38f75b23574900bcb19d675a197e3ece11db16ddc0f1a41ab5da9",
+        "bytes": 35756
+      },
+      "code/core.py": {
+        "sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+        "bytes": 9359
+      },
+      "code/graphs.json": {
+        "sha256": "0041c422e438bd62db244895aa09e52630cc89def95c49ec6b08437b67a0d938",
+        "bytes": 7325
+      },
+      "code/heldout.py": {
+        "sha256": "5d46b60542724d37e23322fc889df87ed415cfde611fff891780f91854d9633c",
+        "bytes": 6308
+      },
+      "code/models.py": {
+        "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+        "bytes": 5361
+      },
+      "code/supervisor.py": {
+        "sha256": "066269248c99fe8808e9b56335583cca507597e5bdf6810a404a52602fcd5829",
+        "bytes": 18339
+      },
+      "code/surrogates26.py": {
+        "sha256": "acd40c8aa7da640ee5651110ff8e16987e1e4d8ba5e417343b7d4c758b3f973d",
+        "bytes": 3049
+      },
+      "code/transport.py": {
+        "sha256": "4c929c6b6ceea361eaca2d09e93a5417795b343c8a4c8633fd2e1f27b929b458",
+        "bytes": 12963
+      },
+      "code/vendor/historical_ladder.py": {
+        "sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+        "bytes": 32472
+      },
+      "code/vendor/ladder.py": {
+        "sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+        "bytes": 32472
+      },
+      "inputs/images/source/0000.png": {
+        "sha256": "eab9b4e6d23bc4d909641aaf660e9c1268c647d8893b20d47607e62f5b90fac5",
+        "bytes": 92589
+      },
+      "inputs/images/source/0001.png": {
+        "sha256": "23f9eaa3c74055452bb268311d560c7ffce2c70fba8878427207ad48a8b50ff6",
+        "bytes": 102524
+      },
+      "inputs/images/source/0002.png": {
+        "sha256": "7f41e74e914240a0b5677f871dc42ef8917fa10a40b683186ea35a6355f11984",
+        "bytes": 101240
+      },
+      "inputs/images/source/0003.png": {
+        "sha256": "08f094054367ee673cafb3d6f50f8ed1ada3a5d9e6a08fd0c931d0b558acafdb",
+        "bytes": 96536
+      },
+      "inputs/images/source/0004.png": {
+        "sha256": "52e6ba2017d17648123d1b68c1daaf56f299c8da4225239d0be21443ebec3715",
+        "bytes": 78166
+      },
+      "inputs/images/source/0005.png": {
+        "sha256": "cf331e1c9345c36e7cb86777d03e13f04c9f9506d35832835a580a73258d16bc",
+        "bytes": 86606
+      },
+      "inputs/images/source/0006.png": {
+        "sha256": "699d24261f7860f823c4f2ae3612177ea960cfd9dc2b863967bbb0a72087dedf",
+        "bytes": 100144
+      },
+      "inputs/images/source/0007.png": {
+        "sha256": "3911476e1736cf931e97e8c2f6912082888f8cd0aeae1cc09a4d05aeb9a62059",
+        "bytes": 91307
+      },
+      "inputs/images/source/0008.png": {
+        "sha256": "f49e7b2db01920e764c7c1a20b8a1c71dfc620197bb2dbe58f93574e61739df2",
+        "bytes": 78166
+      },
+      "inputs/images/source/0009.png": {
+        "sha256": "150a73b11823c48b5b9dcdf722dc6d6af39480c9c01c91f294277d27cf88c20e",
+        "bytes": 69366
+      },
+      "inputs/images/source/0010.png": {
+        "sha256": "0d7ba546244c792d2608788237cac5b3926e36fe32bc782d0033e910bd2c7d3c",
+        "bytes": 78744
+      },
+      "inputs/images/source/0011.png": {
+        "sha256": "858edcf642180401ea12c81dc6658af1fdd2cefbe482e956499380f5446300f3",
+        "bytes": 83866
+      },
+      "inputs/images/source/0012.png": {
+        "sha256": "74af363a17ff130f6da80bf2a9f65647ded319632521b99272f1d871533421e6",
+        "bytes": 69541
+      },
+      "inputs/images/source/0013.png": {
+        "sha256": "85c67875304a65ce4401bd7abda519a5ed5747bda80ad36c00c8fcaa3e31070e",
+        "bytes": 83742
+      },
+      "inputs/images/source/0014.png": {
+        "sha256": "8f5418dbd860222e0f32cfd8c257bb3e873f6e6eb3d0d1555ab8f0a72a3b4fa5",
+        "bytes": 81610
+      },
+      "inputs/images/source/0015.png": {
+        "sha256": "fc522ba1f9cdbccc101c588b6e9ac1806a32d02a56bd7feaaa646ab6d4d57e1b",
+        "bytes": 57854
+      },
+      "inputs/images/source/0016.png": {
+        "sha256": "b3631ab51ecfe908f8c3905539cb7751df81f1a7a3d15f121af0d44368b88cff",
+        "bytes": 72863
+      },
+      "inputs/images/source/0017.png": {
+        "sha256": "1b84c5ff3bdcc4f7311f5589cb612b20b4bbb15a95569e725d77a6f4b00f1877",
+        "bytes": 59103
+      },
+      "inputs/images/source/0018.png": {
+        "sha256": "0c0b210b8f39730e6b655e9ad52a4f0b877f01bdd4328225af25a470bf61c30d",
+        "bytes": 92227
+      },
+      "inputs/images/source/0019.png": {
+        "sha256": "2dae5a616aad242c85d59e2385fc6f16dfb1efe26c4439cd927b530d4595b601",
+        "bytes": 81425
+      },
+      "inputs/images/target/0000.png": {
+        "sha256": "e86fd4d8e9da573c378b527d3c4ba9b0d1583a2f9e5cec332706b122f16dc596",
+        "bytes": 83879
+      },
+      "inputs/images/target/0001.png": {
+        "sha256": "e90f48f86c13588db235c95b70457eca5c6f32ffaa10ab92bede2102918687b0",
+        "bytes": 108581
+      },
+      "inputs/images/target/0002.png": {
+        "sha256": "ae26c847e42f7c05747dfc6f9d96787a34fc8643902cf8a3646c2f42c0dfec13",
+        "bytes": 81598
+      },
+      "inputs/images/target/0003.png": {
+        "sha256": "5d7e5e3542a624b685c433f744c1d17e5283c21260742df4446c4a2533dcf593",
+        "bytes": 110556
+      },
+      "inputs/images/target/0004.png": {
+        "sha256": "f19bc504812bc8e886b56a0ce48d043867797a864740ecca75d2248e37b4c2e2",
+        "bytes": 104575
+      },
+      "inputs/images/target/0005.png": {
+        "sha256": "faa0f14a78d7ca3217c9340fb4b5c76a160110412418ccb2ade0324571047ef7",
+        "bytes": 92310
+      },
+      "inputs/images/target/0006.png": {
+        "sha256": "5c5a985944df08bf21739fda4509536ccd6b6f59a2d83bb9bf9a2a9372a087c3",
+        "bytes": 99278
+      },
+      "inputs/images/target/0007.png": {
+        "sha256": "c64e40b58f7bad288c3108e83ddfea7fa0340d5ef5fdbcc1e806891eacaab2a7",
+        "bytes": 86628
+      },
+      "inputs/images/target/0008.png": {
+        "sha256": "68d97b848006c86a2e7615ae745b62f1b7dcad1849419cdaa3f1770c09f0060b",
+        "bytes": 119421
+      },
+      "inputs/images/target/0009.png": {
+        "sha256": "882a6f74ca5815d1090f25edd92c0609d47ca97116ee11cd2e6b48bb1940e543",
+        "bytes": 83417
+      },
+      "inputs/images/target/0010.png": {
+        "sha256": "f8f93167c441d8fe073b22ca110fbea8e92bb6c07003025223448ca8a829ab3b",
+        "bytes": 94352
+      },
+      "inputs/images/target/0011.png": {
+        "sha256": "0c2aa4b6374b5a730c5912b52394cfa763c0d476ac1ea3eac51136bff576d04d",
+        "bytes": 110255
+      },
+      "inputs/images/target/0012.png": {
+        "sha256": "33b14a8b085f913882c5c9de6ae4b02f0c11d6b732f1238894c4ad813793da2d",
+        "bytes": 91553
+      },
+      "inputs/images/target/0013.png": {
+        "sha256": "10d0dcff09b2567b63a34927c18ad39b0bed45087e133da10b6e7ab342ef575e",
+        "bytes": 82143
+      },
+      "inputs/images/target/0014.png": {
+        "sha256": "24508b6d23dadea1f915a5f46dc4d541555eb8db1e44c7b85fd64b5d4edd1d19",
+        "bytes": 103314
+      },
+      "inputs/images/target/0015.png": {
+        "sha256": "33a19ae4ad34adf389e11b9d58ca0cd733d3aafb27651fbe93ce7480fec4c1a8",
+        "bytes": 104610
+      },
+      "inputs/images/target/0016.png": {
+        "sha256": "47793fc9610561bd36925c38646d1b7823bc1e06f4007490cee2e136028609d6",
+        "bytes": 87242
+      },
+      "inputs/images/target/0017.png": {
+        "sha256": "3489e0a4616b580da895a943d4ffa99c0d6216ccb0faf10a3caf850b6de6626f",
+        "bytes": 99751
+      },
+      "inputs/images/target/0018.png": {
+        "sha256": "efe0f20580fe12a86c1169a14c4de519dbe0bfd50a780a7cb96079f1289a6aa5",
+        "bytes": 84870
+      },
+      "inputs/images/target/0019.png": {
+        "sha256": "25b699363c14faf40ffffa9b207243565ad5c78c06fea03e27c446e7bc6f0053",
+        "bytes": 91909
+      },
+      "inputs/inputs.json": {
+        "sha256": "2110f4ad3cef17d84307c87cf7f6aac93fb345bb5f899941a0f5a63f346d2799",
+        "bytes": 42538
+      },
+      "inputs/reference/0000/adv.png": {
+        "sha256": "ddc906ea79bdda40fbe1bbb4a4632f3929a0fc4deeff9f2fd9f25991978db8f3",
+        "bytes": 107582
+      },
+      "inputs/reference/0000/trajectory_steps.jsonl": {
+        "sha256": "844d4bc5243db518c097f8963c552111af011244d4364255f292afaab989c284",
+        "bytes": 52616
+      },
+      "inputs/reference/0001/adv.png": {
+        "sha256": "be975c6d0ee274b32aab45088f590ab28c9e60bd3da76d9f60ded6a05b9a2bd0",
+        "bytes": 114543
+      },
+      "inputs/reference/0001/trajectory_steps.jsonl": {
+        "sha256": "e35b2fb0c80b212c380888bdb3c1ad38a62b05191fb7bd7504cf47feffe816da",
+        "bytes": 52497
+      },
+      "inputs/reference/0002/adv.png": {
+        "sha256": "2ff8d296020eb8ba21a96f7193c3f33b0f294baf013f260b6f601bca26e20111",
+        "bytes": 116957
+      },
+      "inputs/reference/0002/trajectory_steps.jsonl": {
+        "sha256": "9d18f44c166938b0d9499bd09ac124a3298c77d7beb5a232d76901cee838c77a",
+        "bytes": 52731
+      },
+      "inputs/reference/0003/adv.png": {
+        "sha256": "56f2ee8c09bdc48fcf1ca0b4d03aa5922c5d81ef09c0d0f7a872bf0223756eda",
+        "bytes": 113148
+      },
+      "inputs/reference/0003/trajectory_steps.jsonl": {
+        "sha256": "5c82eaf84048a2c9f231a08ad3bab02bf0e71c05ac34ddb4ef468509551aaeef",
+        "bytes": 52585
+      },
+      "inputs/reference/0004/adv.png": {
+        "sha256": "c7a75e5b0428b8b52f0ccb1f6255a6344d0b52785e3fb9a9cba0a569294b0a42",
+        "bytes": 106784
+      },
+      "inputs/reference/0004/trajectory_steps.jsonl": {
+        "sha256": "17bc2b1c8c5e43cf9d275a85fa41d1294ea7f0fe3877e9ce11e404bbe176405e",
+        "bytes": 52579
+      },
+      "inputs/reference/0005/adv.png": {
+        "sha256": "2b68459a1e6d3b3c9eda13778acb965c1c555c26b404ae533892ac5fdcb2d0c1",
+        "bytes": 109495
+      },
+      "inputs/reference/0005/trajectory_steps.jsonl": {
+        "sha256": "c1a4a8c2137a9826adeefe0c28566ec3f275f7c71386789a09918f6c1777ea72",
+        "bytes": 52526
+      },
+      "inputs/reference/0006/adv.png": {
+        "sha256": "8e94e9f190952ab54e93cba2bfdcb1c66101a55387353ef5a1f1d875a43f09d5",
+        "bytes": 114610
+      },
+      "inputs/reference/0006/trajectory_steps.jsonl": {
+        "sha256": "aa6060092a2c5f0c27f29c4358946fc43c8af5a7b8e9ffae7d12aeee0fdfe2e3",
+        "bytes": 52502
+      },
+      "inputs/reference/0007/adv.png": {
+        "sha256": "2ce02feb8ef9e4e67830c7bc47f17bdb955a4a5404c8cd22cda5dbb083304622",
+        "bytes": 108020
+      },
+      "inputs/reference/0007/trajectory_steps.jsonl": {
+        "sha256": "355f54422d68a3c1724d4f6966addd73b89e3caf319f82a47e84577af3a09df5",
+        "bytes": 52326
+      },
+      "inputs/reference/0008/adv.png": {
+        "sha256": "c92da2efc0e4a14cf12ef148fe2ccfc9fd63a3201441d7e3858a6d25c2c92fa5",
+        "bytes": 104938
+      },
+      "inputs/reference/0008/trajectory_steps.jsonl": {
+        "sha256": "b2bb9c531982c036350bb8c8d9d6e60c63aebf7eaad3ec4947c07399467bbe19",
+        "bytes": 52388
+      },
+      "inputs/reference/0009/adv.png": {
+        "sha256": "39439e74694e14aa91cedd0d18407698235cae5499b9819afc3b10fe83cd7b51",
+        "bytes": 106014
+      },
+      "inputs/reference/0009/trajectory_steps.jsonl": {
+        "sha256": "3a838e6692d580ecc2ddde571386ff18b7d850222c93313a1ec8b55576c4b6c9",
+        "bytes": 52368
+      },
+      "inputs/reference/0010/adv.png": {
+        "sha256": "be5bfb15cb2b2b159b8a96e82a466b8ed8fb8953c1daacdf4d5393d7ae2bf82b",
+        "bytes": 109606
+      },
+      "inputs/reference/0010/trajectory_steps.jsonl": {
+        "sha256": "f9e299ad76813fa409ad1da4e85a79915222e9b7c87b77088a7dd76fe746b043",
+        "bytes": 52398
+      },
+      "inputs/reference/0011/adv.png": {
+        "sha256": "e6ad8ad00719e18dd48f6e05fb5e14e4d939cd96152c0dfff53709ddcd46b082",
+        "bytes": 107759
+      },
+      "inputs/reference/0011/trajectory_steps.jsonl": {
+        "sha256": "a9255820639b155c31f95de465a176995bc4f613df769954074c51f527eac460",
+        "bytes": 52481
+      },
+      "inputs/reference/0012/adv.png": {
+        "sha256": "6ed3ece3a1eef421785ab08c43ac885e2145fb652af05ef1b3bea2aaf7ce9a1f",
+        "bytes": 105331
+      },
+      "inputs/reference/0012/trajectory_steps.jsonl": {
+        "sha256": "af69abdb9be88a7d7c6a9c3a3bb607d85dfc8932f63283e29b37f544b56b2336",
+        "bytes": 52152
+      },
+      "inputs/reference/0013/adv.png": {
+        "sha256": "925207c7ab9b323059c8dce787647f597cfe98b8e9b46ec9c67b2ceea34413b4",
+        "bytes": 105810
+      },
+      "inputs/reference/0013/trajectory_steps.jsonl": {
+        "sha256": "14fc1e25b796e4bb2e1d4bd1b72341fdcfe3df7b0f626b93b3e7cc41da3cc5d5",
+        "bytes": 52594
+      },
+      "inputs/reference/0014/adv.png": {
+        "sha256": "f8c2c3e26580363cb37d893926218baac9eb6cb4f47d869c7bc124d30912a608",
+        "bytes": 107280
+      },
+      "inputs/reference/0014/trajectory_steps.jsonl": {
+        "sha256": "96bcd3b6c8ec2b7a457c9cc7193846bf6cfcb4dea3188458a8157e59eb3f7e60",
+        "bytes": 52544
+      },
+      "inputs/reference/0015/adv.png": {
+        "sha256": "28df5b2159ab16ca99a62a396e3f485c3cb0bdb067a4997da85bec4a9a3eab29",
+        "bytes": 106497
+      },
+      "inputs/reference/0015/trajectory_steps.jsonl": {
+        "sha256": "621a5fe2a7135cb4f47079ec66235df81a5d29cb1f739fd659c4a699395ae732",
+        "bytes": 52460
+      },
+      "inputs/reference/0016/adv.png": {
+        "sha256": "cea63a1ae97b2d3874df40c3a325fb285c16b8190adb2d2c79c55488db825c45",
+        "bytes": 103669
+      },
+      "inputs/reference/0016/trajectory_steps.jsonl": {
+        "sha256": "d18702f00aefe6509840c1cf3b1a29130778b8f4b77f5649c9eca4b208609608",
+        "bytes": 52571
+      },
+      "inputs/reference/0017/adv.png": {
+        "sha256": "293913c3ec832ea3bd356038d9e064acad39e01ccc5c2f44b05f954abf31ed84",
+        "bytes": 102648
+      },
+      "inputs/reference/0017/trajectory_steps.jsonl": {
+        "sha256": "34edf00b36f4694a24dbc9f56c54002c3be19b54aca98782488438a6b42c5f17",
+        "bytes": 52468
+      },
+      "inputs/reference/0018/adv.png": {
+        "sha256": "c610a7863088f61bbf6b6b2cb6b5f8d467d5b8325718a1a24209a9de4c42d127",
+        "bytes": 108388
+      },
+      "inputs/reference/0018/trajectory_steps.jsonl": {
+        "sha256": "b123032415bced745e60c62454dbf9943bdd28ce23411c28aacc329eb76b79b7",
+        "bytes": 52477
+      },
+      "inputs/reference/0019/adv.png": {
+        "sha256": "ce9dfc1f05f8300d19e115d084726be7ea3088177f540e473782d7b2f2590c3c",
+        "bytes": 108049
+      },
+      "inputs/reference/0019/trajectory_steps.jsonl": {
+        "sha256": "f032a443ed005d1666913b2eb077d3170bfb694fbf8a557a34610647e4c19bb8",
+        "bytes": 52550
+      }
+    },
+    "bundled_code_equals_source": {
+      "code/analyze.py": {
+        "source": "src/exp/exp26_cert/analyze.py",
+        "equal": true
+      },
+      "code/attack.py": {
+        "source": "src/exp/exp26_cert/attack.py",
+        "equal": true
+      },
+      "code/core.py": {
+        "source": "src/exp/exp26_cert/core.py",
+        "equal": true
+      },
+      "code/graphs.json": {
+        "source": "src/exp/exp26_cert/graphs.json",
+        "equal": true
+      },
+      "code/heldout.py": {
+        "source": "src/exp/exp26_cert/heldout.py",
+        "equal": true
+      },
+      "code/models.py": {
+        "source": "src/exp/exp26_cert/models.py",
+        "equal": true
+      },
+      "code/supervisor.py": {
+        "source": "src/exp/exp26_cert/supervisor.py",
+        "equal": true
+      },
+      "code/surrogates26.py": {
+        "source": "src/exp/exp26_cert/surrogates26.py",
+        "equal": true
+      },
+      "code/transport.py": {
+        "source": "src/exp/exp26_cert/transport.py",
+        "equal": true
+      },
+      "code/vendor/historical_ladder.py": {
+        "source": "src/exp/exp26_cert/vendor/historical_ladder.py",
+        "equal": true
+      },
+      "code/vendor/ladder.py": {
+        "source": "src/exp/exp26_cert/vendor/ladder.py",
+        "equal": true
+      }
+    },
+    "runner_embedded_bundle_sha_check": "PASS: embedded _e26_SHA256 equals bundle sha; embedded base64 decodes to the exact zip bytes; utc tag 20261211T180005Z matches BUILD_MANIFEST",
+    "runner_regenerated_from_template_identical": true
+  },
+  "checks_passed": [
+    "BUILD_MANIFEST bundle, runner and notebook shas match on disk",
+    "Inner BUNDLE_MANIFEST matches all 94 zip members; outer manifest file list matches zip members",
+    "All 12 bundled code files equal current sources; all bundled inputs equal outputs/inputs",
+    "Runner regenerated in memory from runner_template.py equals on-disk runner byte for byte",
+    "core.py, models.py, vendor ladders identical to exp15_18 originals; COPIES_SHA256.json consistent",
+    "graphs.json captions match inputs.json and caption bank for all 20 pairs; all graph indices valid",
+    "Edge cases (Sinkhorn scales, zero kappa, tiny spreads, empty and partial run dirs, missing reference) finite or MISSING, no false PASS",
+    "No judge or caption network calls in exp26 code; no rmtree; no pip install; no weights found in exp26 dirs"
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "file": "src/exp/exp26_cert/analyze.py",
+      "line": 163,
+      "text": "H1, H2, H3 and the go/no-go gate are measured only on the three optimizing surrogate CLIPs (ViT-B/16, ViT-B/32, ViT-g-14). AGENTS.md requires held-out encoders to do the measuring and forbids using the same model for both roles. DESIGN_vi.md line 75 states this choice explicitly. The held-out readout (heldout.py: CLIP-L/14-336, SigLIP2) is never used in any H verdict; analyze.py lines 311-314 and 379-381 only display it. Failure: H1 PASS is reported as effectiveness evidence while it reflects surrogate-internal fit only."
+    },
+    {
+      "severity": "result-affecting",
+      "file": "src/exp/exp26_cert/analyze.py",
+      "line": 209,
+      "text": "H3 is circular. Entity and relation recovery (cos(zhat_e, z_e) and cos(zhat_e - zhat_f, z_e - z_f)) use the same surrogate, the same z nodes and the same T-weighted barycentres that L_E and L_R minimize (transport.py entity_recovery_vectors line 261, relation_loss line 248). H3 therefore mostly tests whether the local loss was optimized, not whether composition is preserved. H2 (cos(O, local)) tests an optimizer gradient property, not attack outcome. Failure: CERT passes H3 by 0.05 from local-loss fit alone, with held-out recovery unchanged."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/build_bundle.py",
+      "line": 107,
+      "text": "IMPLEMENTATION_SPEC section 5 requires the builder to validate graph indices. build_bundle.py checks only captions. All 20 graph index sets were validated by this verifier, so no effect on this bundle."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/attack.py",
+      "line": 566,
+      "text": "resume_complete raises ValueError on fingerprint mismatch, while spec section 8 says restart that run. Effectively unreachable because the protocol.json comparison raises first."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/runner_template.py",
+      "line": 339,
+      "text": "Attach view shows tail[-8:] log lines; spec section 12 says the last 4 log lines."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/supervisor.py",
+      "line": 304,
+      "text": "If lane b spawn raises after lane a has started, the exception path continues to heldout, analysis and zip creation while lane a is still running, so lane a can write after the zip is built."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/transport.py",
+      "line": 218,
+      "text": "kappa_matrix uses an absolute guard (denominator > 1e-12) and silently zeroes kappa for small gradients. With h scaled to 1e-13, arm D reduces to arm C. The smoke gate checks only h_norm > 0."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/attack.py",
+      "line": 578,
+      "text": "Protocol fingerprint includes arm_definitions (arm IDs). Spec says the fingerprint must not contain an arms list. Run-level subsets are excluded, so the intent holds."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/graphs.json",
+      "line": 312,
+      "text": "Pair 16 relation label \"in\" (also lines 217, 317) is not the caption wording (\"A basket of oranges and lemons\"). Labels are unused in computation, so no numeric effect."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/attack.py",
+      "line": 56,
+      "text": "REFERENCE_STEPS is defined but unused."
+    },
+    {
+      "severity": "minor",
+      "file": "src/exp/exp26_cert/tests/test_exp26.py",
+      "line": 195,
+      "text": "Sinkhorn precision tests run in float64; production runs float32. Verifier float32 checks were fine at realistic cost scales, so this is a coverage note only."
+    },
+    {
+      "severity": "minor",
+      "file": "outputs/exp26_cert_20261212",
+      "line": 0,
+      "text": "Stray files not in BUILD_MANIFEST: probe runner h57_ops_cur_zz20261211T175523Z_exp26_probe.py, verifier logs, expand_cohort.py, original_5pair/, original_5pair_code.zip, old/. Also a local HF cache dir models--Qwen--Qwen3-VL-8B-Instruct (dated 2026-11-25) exists under the user profile; AGENTS.md forbids local weight caches. Not created by this verification; not acted upon."
+    }
+  ],
+  "not_verified": [
+    "No MoLab run: no GPU, no real pretrained CLIP weights, no prefetch, no timing or memory check for two lanes with ViT-g-14.",
+    "No real CLIP forward with pretrained layers. Only a tiny random CLIPModel was used (local transformers 5.9.0 vs MoLab 5.20.1).",
+    "marimo is not installed locally: rendering, mo.output and mo.download were not tested.",
+    "Held-out readout with cached models was not run.",
+    "The /marimo/exp19_step_momentum_20261211/hf_cache path used by the runner was not verified on MoLab.",
+    "MoLab existing-run and fingerprint conflict check not redone; MOLAB_PREFLIGHT.json (2026-12-11) showed no processes.",
+    "Light and full zip creation with real run files was tested only with fakes. Race conditions were tested only through unit tests.",
+    "Graph semantics were verified by spot-check only, not a full manual review.",
+    "Exp19 test port was not compared line by line.",
+    "SKILL.md section 5 (visible-logs rule) was not available to this verifier."
+  ]
+}

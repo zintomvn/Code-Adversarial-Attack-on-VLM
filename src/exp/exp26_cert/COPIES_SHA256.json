@@ -1,0 +1,25 @@
+{
+  "note": "Byte-identical copies of src/exp/exp15_18_support_optimization files (core, models, vendor ladders)",
+  "files": {
+    "core.py": {
+      "original_sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "copy_sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "identical": true
+    },
+    "models.py": {
+      "original_sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "copy_sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "identical": true
+    },
+    "vendor/historical_ladder.py": {
+      "original_sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "copy_sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "identical": true
+    },
+    "vendor/ladder.py": {
+      "original_sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "copy_sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "identical": true
+    }
+  }
+}
