@@ -1,0 +1,35 @@
+{
+  "recorded_local": "2026-12-03T01:24:16.844912",
+  "state": "blocked_browser_connector",
+  "last_verified_remote": "2026-12-03T00:58:20+07:00",
+  "remote_root": "/marimo/osrt_exp12_14_20261203",
+  "gpu_last_verified": "RTX PRO6000 Blackwell97887MiB CUDA available torch2.11.0cu130",
+  "final_scientific_bundle_sha256": "f0ab643f6afc8826e19fc111c410ea46eb24b08d6284bf5ddf8106271025dd84",
+  "inputs_bank_and_fixed_e1_cache_restored": true,
+  "last_launched_dependency_pid": 17584,
+  "last_launched_surrogate_cache_pid": 17585,
+  "current_download_state": "unknown; connector unavailable",
+  "attack_launched": false,
+  "observed_connector_issue": "list_pages did not return on initial bounded call or one fresh bounded retry; both read-only orchestration cells terminated; no tool calls remain pending",
+  "chrome_running_locally": true,
+  "orchestration_review": "independent math/source/gate review passed",
+  "orchestration_files": {
+    "notebook_support.py": {
+      "sha256": "096ff1196895587ab0bc7bcfddbac4eb7fe4c603b5eef85b8a406f7cf17cf968",
+      "bytes": 15497,
+      "ast": "passed"
+    },
+    "pipeline.py": {
+      "sha256": "0cf55740d12fde8d08d9b1c0e3cc82c26ef6eac0f2186dc5bd5353f41f550f7e",
+      "bytes": 16210,
+      "ast": "passed"
+    },
+    "progress_display.py": {
+      "sha256": "d25170a6f9b06315e7884f0b325fc0bd227762d0c360e26d4963f8042a984f52",
+      "bytes": 3681,
+      "ast": "passed"
+    }
+  },
+  "scientific_code_changed": false,
+  "browser_preferences_changed": false
+}

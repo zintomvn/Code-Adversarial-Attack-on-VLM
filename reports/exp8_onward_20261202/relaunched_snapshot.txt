@@ -1,0 +1,155 @@
+uid=3_0 RootWebArea "notebook.py" url="https://sb-381b4810a0a52492-session.sb.molab.run/session/eyJub3RlYm9va19pZCI6Im5iX2kzbmNYZHMxZXZSVHpDQ1NqVlk3N2QiLCJvcmdfaWQiOiJvcmdfM0tvWTZ6d0g0dVVFVEdueDk5SmpFZlZVTVNrIiwidXNlcl9pZCI6InVzZXJfM0tvWTZlcUhaaEtMNW5UY3ZwSlJqUEJPbGttIiwic2FuZGJveF9pZCI6InNiLTM4MWI0ODEwYTBhNTI0OTIiLCJ0dW5uZWxfdXJsIjoiL3YxL3NhbmRib3hlcy9zYi0zODFiNDgxMGEwYTUyNDkyL3Byb3h5LyIsImF1dGhfdG9rZW4iOiJlODA1MjA2NWRhM2M2MGQ2ZGMwN2E5NDcxZmI5OTZhOTE1NGEwMTMxMmFhOTNmZjI0ODVjMzQxMDJjOWYzMDg2IiwiZXhwaXJlc19hdCI6MTc5NjIzNTcyOX3iQ-fFVDbhzHqmTs264dbVYoV65R-UVddi1XgCKWWTng"
+  uid=3_1 listbox "Sidebar panels" orientation="vertical"
+    uid=3_2 option description="Click to start dragging." selectable
+    uid=3_3 option description="Click to start dragging." selectable
+    uid=3_4 option description="Click to start dragging." selectable
+    uid=3_5 option description="Click to start dragging." selectable
+    uid=3_6 option description="Click to start dragging." selectable
+    uid=3_7 option description="Click to start dragging." selectable
+    uid=3_8 option description="Click to start dragging." selectable
+  uid=3_9 button
+  uid=3_10 button
+  uid=3_11 separator orientation="horizontal" value="10" valuemax="75" valuemin="10" valuetext=""
+  uid=3_12 StaticText "You are currently connected as a reader."
+  uid=3_13 button "Take over"
+  uid=3_14 generic
+    uid=3_15 generic live="polite" relevant="additions text"
+    uid=3_16 generic
+      uid=3_17 textbox autocomplete="list" multiline readonly value="def e8_progress(tick):
+    from pathlib import Path
+    from collections import deque
+    from datetime import datetime,timezone,timedelta
+    import json,html
+    root=Path("/marimo/osrt_exp8_onward_20261202")
+    arms=("E8_OSRT_actual_step_audit","E9_OSRT_feasible_step_projection","E10_OSRT_PCGrad_sign","E11_OSRT_half_step")
+    def read(p):
+        try:return json.loads(p.read_text())
+        except (OSError,ValueError):return {}
+    def last(p):
+        if not p.is_file():return {}
+        for line in reversed(deque(p.open(),maxlen=3)):
+            try:return json.loads(line)
+            except ValueError:pass
+        return {}
+    state=read(root/"pipeline_status.json")
+    persistence=read(root/"persistence_status.json")
+    decision=read(root/"pilot_decision.json")
+    rows=[]
+    for arm in arms:
+        folder=root/"production"/arm
+        completed=0;active={}"
+  uid=3_18 generic
+    uid=3_19 generic live="polite" relevant="additions text"
+    uid=3_20 generic
+      uid=3_21 textbox autocomplete="list" multiline readonly value=""""MoLab notebook definitions: explicit disk-backed pair archives and readable progress."""
+import marimo as e8_ui
+
+
+@e8_ui.persistent_cache(save_path="/marimo/__marimo__/cache/e8_pair_archive_store_v1")
+def e8_persist_pair(stage, arm, pair_id, receipt_sha256):
+    from pathlib import Path
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from io import BytesIO
+    import hashlib, json, re
+    root = Path("/marimo/osrt_exp8_onward_20261202")
+    allowed = ("E8_OSRT_actual_step_audit", "E9_OSRT_feasible_step_projection", "E10_OSRT_PCGrad_sign", "E11_OSRT_half_step")
+    is_smoke = bool(re.fullmatch(r"smoke_[0-9]{10,24}", stage))
+    if (stage != "production" and not is_smoke) or arm not in allowed or pair_id not in range(20):
+        raise ValueError("Unexpected checkpoint identity")
+    run = root / "attempts" / stage.removeprefix("smoke_") / "smoke" / arm if is_smoke else root / stage / arm"
+  uid=3_22 generic
+    uid=3_23 generic live="polite" relevant="additions text"
+    uid=3_24 generic
+      uid=3_25 textbox autocomplete="list" multiline readonly value="def e8_final_summary():
+    from pathlib import Path
+    from datetime import datetime,timezone
+    import json,hashlib
+    root=Path("/marimo/osrt_exp8_onward_20261202")
+    fixed=Path("/marimo/osrt_exp7_exp41_n20_20261202/fixed_e1_evaluation_cache")
+    def read(p): return json.loads(p.read_text())
+    out=dict(checked_utc=datetime.now(timezone.utc).isoformat(),pipeline=read(root/"pipeline_status.json"),persistence=read(root/"persistence_status.json"),pilot=read(root/"pilot_decision.json"),arms={})
+    for arm,n in (("E8_OSRT_actual_step_audit",2),("E11_OSRT_half_step",20)):
+        folder=root/"evaluation"/arm
+        data=dict(expected_pairs=n,summary=read(folder/"summary.json"),verifier=read(root/"production"/(arm+"_verification.json")),models={},score_rows=read(folder/"rows.json"))
+        for model in ("qwen3_vl","internvl","gpt5"):
+            f=folder/model
+            caps=read(f/"captions.json");scores=read(f/"scores.json");rows=read(f/"rows.json")
+            fc=read(fixed/model/"captions.json");fs=read(fixed/model/"scores.json")
+            base=[r for r in rows if r["config_id"]=="LocalOT_historical"]
+            refs={r["reference"] for r in rows}
+            bkeys={r["candidate"] for r in base}
+            bscore={r["score_key"] for r in base}
+            data["models"][model]=dict(caption_count=len(caps),score_count=len(scores),rows=len(rows),
+                fixed_baseline_import=read(f/"fixed_baseline_import.json"),reference_import=read(f/"reference_cache_import.json"),
+                references_exact=all(k in fc and caps[k]==fc[k] for k in refs),reference_keys=sorted(refs),
+                baseline_captions_exact=all(k in fc and caps[k]==fc[k] for k in bkeys),
+                baseline_scores_exact=all(k in fs and scores[k]==fs[k] for k in bscore),
+                baseline_caption_keys=sorted(bkeys),baseline_score_keys=sorted(bscore),
+                captions_sha256=hashlib.sha256((f/"captions.json").read_bytes()).hexdigest(),
+                scores_sha256=hashlib.sha256((f/"scores.json").read_bytes()).hexdigest())
+        out["arms"][arm]=data
+    (root/"final_results_check.json").write_text(json.dumps(out,indent=2))
+    return out
+e8_final_result=e8_final_summary()
+
+
+def e8_final_archive():
+    from pathlib import Path
+    from io import BytesIO
+    from zipfile import ZipFile,ZIP_DEFLATED
+    import json,hashlib,pickle
+    root=Path("/marimo/osrt_exp8_onward_20261202")
+    records=json.loads((root/"pair_exports.json").read_text())["records"]
+    checked=[]
+    for r in records:
+        if r["stage"]!="production": continue
+        p=Path(r["cache_pickle"])
+        if not p.resolve().is_relative_to(Path("/marimo/__marimo__/cache/e8_pair_archive_store_v1").resolve()):raise ValueError("Cache path escaped")
+        raw=p.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=r["cache_pickle_sha256"]:raise ValueError("Cache pickle checksum")
+        payload=pickle.loads(raw).meta["return"];blob=payload["zip"]
+        if hashlib.sha256(blob).hexdigest()!=r["zip_sha256"]:raise ValueError("Cache ZIP checksum")
+        with ZipFile(BytesIO(blob)) as z:
+            if z.testzip() is not None:raise ValueError("Cache CRC")
+            m=json.loads(z.read("MANIFEST.json"))
+            if any(hashlib.sha256(z.read(n)).hexdigest()!=h for n,h in m.items()):raise ValueError("Cache member checksum")
+        checked.append(dict(arm=r["arm"],pair=r["pair"],receipt_sha256=r["receipt_sha256"],zip_sha256=r["zip_sha256"],cache_pickle_sha256=r["cache_pickle_sha256"],restored=True))
+    if len(checked)!=22 or len({(r["arm"],r["pair"]) for r in checked})!=22:raise ValueError("Expected22 unique production checkpoints")
+    audit=dict(passed=True,restored_pairs=len(checked),checkpoints=checked)
+    (root/"final_persistence_readback.json").write_text(json.dumps(audit,indent=2))
+    paths=[]
+    for folder in ("production","evaluation","code","durability"):
+        paths += [p for p in (root/folder).rglob("*") if p.is_file() and "__pycache__" not in p.parts and p.suffix in (".png",".json",".jsonl",".log",".py",".md")]
+    for name in ("pipeline_status.json","persistence_status.json","pair_exports.json","pilot_decision.json","active_attempt.json","prepare_receipt.json","launch_receipt.json","final_results_check.json","final_persistence_readback.json","pipeline.py","notebook_support.py"):
+        p=root/name
+        if p.is_file():paths.append(p)
+    stream=BytesIO();manifest={}
+    with ZipFile(stream,"w",ZIP_DEFLATED) as z:
+        for p in sorted(set(paths)):
+            raw=p.read_bytes();name=p.relative_to(root).as_posix()
+            manifest[name]=hashlib.sha256(raw).hexdigest();z.writestr(name,raw)
+        z.writestr("MANIFEST.json",json.dumps(manifest,indent=2))
+    blob=stream.getvalue();path=root/"osrt_exp8_onward_results.zip";path.write_bytes(blob)
+    return dict(path=str(path),bytes=len(blob),sha256=hashlib.sha256(blob).hexdigest(),members=len(manifest),persistence=audit),blob"
+  uid=3_26 button "Config" expandable haspopup="menu"
+  uid=3_27 button "Config" expandable haspopup="dialog"
+  uid=3_28 button "Shutdown"
+  uid=3_29 button
+  uid=3_30 button
+  uid=3_31 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+  uid=3_32 listbox "Developer panel tabs" orientation="vertical"
+    uid=3_33 option "Errors" description="Click to start dragging." selectable value="Errors"
+    uid=3_34 option "Scratchpad" description="Click to start dragging." selectable value="Scratchpad"
+    uid=3_35 option "Tracing" description="Click to start dragging." selectable value="Tracing"
+    uid=3_36 option "Secrets" description="Click to start dragging." selectable value="Secrets"
+    uid=3_37 option "Logs" description="Click to start dragging." selectable value="Logs"
+    uid=3_38 option "Terminal" description="Click to start dragging." selectable value="Terminal"
+    uid=3_39 option "Snippets" description="Click to start dragging." selectable value="Snippets"
+  uid=3_40 button "Kernel"
+  uid=3_41 button
+  uid=3_42 contentinfo
+    uid=3_43 StaticText "0"
+    uid=3_44 StaticText "0"
+    uid=3_45 StaticText "kiosk mode"
+  uid=3_46 region "Notifications (F8)"
+    uid=3_47 list

@@ -1,0 +1,80 @@
+{
+  "checked_utc": "2026-12-02T18:58:52.903164+00:00",
+  "pipeline": {
+    "stage": "production",
+    "pid": 22046,
+    "checked_utc": "2026-12-02T18:55:59.236052+00:00",
+    "status": "running",
+    "arm": "E12_OSRT_target_calibrated_text",
+    "worker_pids": {
+      "E12_OSRT_target_calibrated_text": 25302
+    },
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300
+  },
+  "watcher_alive": true,
+  "persistence": {
+    "production_pairs_disk_verified": 2,
+    "errors": []
+  },
+  "pairs": [
+    {
+      "arm": "E12D_OSRT_calibration_audit",
+      "pair": 0,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.1663204034169515,
+      "losses": {
+        "G": -2.483383131027222,
+        "O": 0.005277558206580579
+      }
+    },
+    {
+      "arm": "E12D_OSRT_calibration_audit",
+      "pair": 1,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.20971850554148355,
+      "losses": {
+        "G": -2.3389768600463867,
+        "O": 0.07932861298322677
+      }
+    },
+    {
+      "arm": "E12_OSRT_target_calibrated_text",
+      "pair": 0,
+      "rows": 225,
+      "step": 225,
+      "distance": 0.17954578002293906,
+      "losses": {
+        "G": 0.2854010879993439,
+        "O": -0.004031896963715553
+      }
+    }
+  ],
+  "panel": [
+    "ColumnsVisualizeExploreExportarmstatecompletepairstepdistanceGOcutoffshadow_changedendpointE12Running0/2002260.176600.256570.010950.33333-300E12CQueued0/20-------300E13Queued0/20-------600E14Queued0/20-------600E12DComplete2/2-------3005 rows, 11 columnsNo selectionNo selection"
+  ],
+  "editors_visible": 0
+}

@@ -1,0 +1,401 @@
+{
+  "experiment": "exp19_step_momentum_20261211",
+  "verifier": "independent verifier (Haiku 5.5), did not write the code; no code edited, no agents spawned, no model or weight loaded, no network",
+  "date": "2026-12-11",
+  "verdict": "fail",
+  "verdict_reason": "1 blocking finding (F1: no heartbeat during prefetch, so the runner can relaunch a live run) and 2 result-affecting findings (F2: code can be replaced under a live run; F3: all gate metrics are measured by the optimising surrogates, against AGENTS.md). Everything else that was testable passed: 30/30 unit tests, the parity arm, the update rule, the inputs and the reference rows, and the runner's embedded bundle and code copies.",
+  "tests": {
+    "command": "python -m unittest discover -s src/exp/exp19_step_momentum/tests -p \"test_*.py\" -v",
+    "ran": 30,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "result": "OK"
+  },
+  "runner": {
+    "file": "outputs/exp19_step_momentum_20261211/h57_ops_cur_zz20261211T140155Z_exp19.py",
+    "sha256": "f73c2c7340658713558bb4c11e2a0b15ca0ae3edd3aa4b29cf53686f467fa2c8",
+    "bytes": 1274863,
+    "embedded_zip_sha256_constant": "84cd704fc5aa1bed46e514e247a73ca42d3931b966fe346d0569480825eef137",
+    "line_endings": "CRLF"
+  },
+  "bundle": {
+    "file": "outputs/exp19_step_momentum_20261211/exp19_bundle.zip",
+    "sha256": "84cd704fc5aa1bed46e514e247a73ca42d3931b966fe346d0569480825eef137",
+    "bytes": 930731,
+    "members": 20
+  },
+  "bundled_files": {
+    "BUNDLE_MANIFEST.json": {
+      "sha256": "e87c99b9ea0f8b261059964ca0ac9762d0ab6ad387df2bfc00469dd070e553c3",
+      "bytes": 2824
+    },
+    "code/COPIES_SHA256.json": {
+      "sha256": "9cd9cef2d464fa7c0fc51d24524b3b6cb481c1d35bd1d04c2360635b3800f3d8",
+      "bytes": 1078,
+      "source_path": "src/exp/exp19_step_momentum/COPIES_SHA256.json",
+      "identical_to_source": true
+    },
+    "code/analyze.py": {
+      "sha256": "9b928207daf1e7ba0d79396cef955347a9f02a1858a7eaad09a26d402b940bf4",
+      "bytes": 13798,
+      "source_path": "src/exp/exp19_step_momentum/analyze.py",
+      "source_sha256": "9b928207daf1e7ba0d79396cef955347a9f02a1858a7eaad09a26d402b940bf4",
+      "identical_to_source": true
+    },
+    "code/attack.py": {
+      "sha256": "1461a712d03f9036475279c169b009bf8222e8075a23d905ee17ccd03606a5be",
+      "bytes": 22962,
+      "source_path": "src/exp/exp19_step_momentum/attack.py",
+      "source_sha256": "1461a712d03f9036475279c169b009bf8222e8075a23d905ee17ccd03606a5be",
+      "identical_to_source": true
+    },
+    "code/core.py": {
+      "sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "bytes": 9359,
+      "source_path": "src/exp/exp19_step_momentum/core.py",
+      "source_sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "identical_to_source": true
+    },
+    "code/models.py": {
+      "sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "bytes": 5361,
+      "source_path": "src/exp/exp19_step_momentum/models.py",
+      "source_sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "identical_to_source": true
+    },
+    "code/supervisor.py": {
+      "sha256": "282a5c207aa43cd265173fa8f48b04a0ffed2a76ac269b26cc839185a4f42b27",
+      "bytes": 10256,
+      "source_path": "src/exp/exp19_step_momentum/supervisor.py",
+      "source_sha256": "282a5c207aa43cd265173fa8f48b04a0ffed2a76ac269b26cc839185a4f42b27",
+      "identical_to_source": true
+    },
+    "code/vendor/historical_ladder.py": {
+      "sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "bytes": 32472,
+      "source_path": "src/exp/exp19_step_momentum/vendor/historical_ladder.py",
+      "source_sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "identical_to_source": true
+    },
+    "code/vendor/ladder.py": {
+      "sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "bytes": 32472,
+      "source_path": "src/exp/exp19_step_momentum/vendor/ladder.py",
+      "source_sha256": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "identical_to_source": true
+    },
+    "inputs/images/source/0000.png": {
+      "sha256": "eab9b4e6d23bc4d909641aaf660e9c1268c647d8893b20d47607e62f5b90fac5",
+      "bytes": 92589,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/source/0000.png",
+      "identical_to_source": true
+    },
+    "inputs/images/source/0010.png": {
+      "sha256": "0d7ba546244c792d2608788237cac5b3926e36fe32bc782d0033e910bd2c7d3c",
+      "bytes": 78744,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/source/0010.png",
+      "identical_to_source": true
+    },
+    "inputs/images/source/0011.png": {
+      "sha256": "858edcf642180401ea12c81dc6658af1fdd2cefbe482e956499380f5446300f3",
+      "bytes": 83866,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/source/0011.png",
+      "identical_to_source": true
+    },
+    "inputs/images/source/0012.png": {
+      "sha256": "74af363a17ff130f6da80bf2a9f65647ded319632521b99272f1d871533421e6",
+      "bytes": 69541,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/source/0012.png",
+      "identical_to_source": true
+    },
+    "inputs/images/source/0018.png": {
+      "sha256": "0c0b210b8f39730e6b655e9ad52a4f0b877f01bdd4328225af25a470bf61c30d",
+      "bytes": 92227,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/source/0018.png",
+      "identical_to_source": true
+    },
+    "inputs/images/target/0000.png": {
+      "sha256": "e86fd4d8e9da573c378b527d3c4ba9b0d1583a2f9e5cec332706b122f16dc596",
+      "bytes": 83879,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/target/0000.png",
+      "identical_to_source": true
+    },
+    "inputs/images/target/0010.png": {
+      "sha256": "f8f93167c441d8fe073b22ca110fbea8e92bb6c07003025223448ca8a829ab3b",
+      "bytes": 94352,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/target/0010.png",
+      "identical_to_source": true
+    },
+    "inputs/images/target/0011.png": {
+      "sha256": "0c2aa4b6374b5a730c5912b52394cfa763c0d476ac1ea3eac51136bff576d04d",
+      "bytes": 110255,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/target/0011.png",
+      "identical_to_source": true
+    },
+    "inputs/images/target/0012.png": {
+      "sha256": "33b14a8b085f913882c5c9de6ae4b02f0c11d6b732f1238894c4ad813793da2d",
+      "bytes": 91553,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/target/0012.png",
+      "identical_to_source": true
+    },
+    "inputs/images/target/0018.png": {
+      "sha256": "efe0f20580fe12a86c1169a14c4de519dbe0bfd50a780a7cb96079f1289a6aa5",
+      "bytes": 84870,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/images/target/0018.png",
+      "identical_to_source": true
+    },
+    "inputs/inputs.json": {
+      "sha256": "4c4313987b88a04a671be1c4c3c2717d07abb48ae075587e29781ee182debc16",
+      "bytes": 10348,
+      "source_path": "outputs/exp19_step_momentum_20261211/inputs/inputs.json",
+      "identical_to_source": true
+    }
+  },
+  "source_files_sha256": {
+    "src/exp/exp19_step_momentum/attack.py": "1461a712d03f9036475279c169b009bf8222e8075a23d905ee17ccd03606a5be",
+    "src/exp/exp19_step_momentum/analyze.py": "9b928207daf1e7ba0d79396cef955347a9f02a1858a7eaad09a26d402b940bf4",
+    "src/exp/exp19_step_momentum/supervisor.py": "282a5c207aa43cd265173fa8f48b04a0ffed2a76ac269b26cc839185a4f42b27",
+    "src/exp/exp19_step_momentum/core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+    "src/exp/exp19_step_momentum/models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+    "src/exp/exp19_step_momentum/runner_template.py": "57f4afb664ab58e8d23fda89c3973f0ed1b980f4fa4182f92decfb861973c2cb",
+    "src/exp/exp19_step_momentum/build_bundle.py": "7761a58e1e34eea28befc24623512c63926bb6c191b5a8bdd2fb6992288f79f2",
+    "src/exp/exp19_step_momentum/vendor/historical_ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+    "src/exp/exp19_step_momentum/vendor/ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+    "src/exp/exp19_step_momentum/tests/test_exp19.py": "835a7080c524394d793afdb068d9929974fe518654748b5e2cd0cf100ddaf204",
+    "src/exp/exp19_step_momentum/COPIES_SHA256.json": "9cd9cef2d464fa7c0fc51d24524b3b6cb481c1d35bd1d04c2360635b3800f3d8"
+  },
+  "original_exp15_18_sha256": {
+    "src/exp/exp15_18_support_optimization/attack.py": "d13426823f74d792d8c970b50db80dfb7a39d2d4875f24bfd7138255f4a14497",
+    "src/exp/exp15_18_support_optimization/core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+    "src/exp/exp15_18_support_optimization/models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+    "src/exp/exp15_18_support_optimization/vendor/historical_ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+    "src/exp/exp15_18_support_optimization/vendor/ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+    "src/exp/exp15_18_support_optimization/support_ops.py": "22a3611e77dc6282dbc0307eb29cf44cc3448aecc3814dddc5f812c58d7d5f2b",
+    "src/exp/exp15_18_support_optimization/pixel_diagnostics.py": "2ce68876c0e37355657c39c0305b1726ef4aeb4ffc44389c68a7a9f724caf962"
+  },
+  "checks": [
+    {
+      "id": "tests_unittest",
+      "status": "pass",
+      "evidence": "python -m unittest discover -s src/exp/exp19_step_momentum/tests -p test_*.py -v (no -I): 'Ran 30 tests', result OK, 0 failures, 0 errors, 0 skipped. Output saved at C:/Users/Mario/AppData/Local/Temp/claude/s/561246201344/scratchpad/test_run1.txt."
+    },
+    {
+      "id": "parity_control_vs_original_E16",
+      "status": "pass",
+      "evidence": "test_exp19.py:71-85 load_original_attack() execs src/exp/exp15_18_support_optimization/attack.py itself (original attack_pair, original vendor, original support_ops/pixel_diagnostics); test_exp19.py:89-112 runs 5 steps of original E16 and attack.attack_pair(CONTROL) on identical fake encoders and asserts equal adv PNG sha256, equal per-step raw_losses G/O, equal fixed_distance_after and final D. Console shows the original path emitting config E16_OSRT_feasible_pixels. Line diff: crop seeds attack.py:198-199 = orig attack.py:139-140; photo gains attack.py:215-216 = orig 149-150; scales (E16 -> BASE_SCALES, support_ops.py:17) attack.py:225 = orig 161; full-photo forward before crop, histories attack.py:228-234 = orig 164-166,181-182; G/O losses attack.py:235-236 = orig 183-184; /5 averaging attack.py:239-241 = orig 187-189; total gradient attack.py:244 = orig 196; projection attack.py:104-107 (alpha=1,mu=0) = support_ops.projected_delta ARMS[1] (support_ops.py:22-25) = orig attack.py:200. Removed from the loop only: measure/diagnostics/crop_rectangle-for-box calls (no RNG, no state). Only real-CLIP parity (step-1 G/O and D=0.02) is MoLab-only."
+    },
+    {
+      "id": "copied_files_byte_identical",
+      "status": "pass",
+      "evidence": "sha256 core.py, models.py, vendor/historical_ladder.py, vendor/ladder.py equal to originals (a970375514..., ffb2418d..., 0aaae3f0..., 0aaae3f0...); COPIES_SHA256.json identical flags true. Note vendor/ladder.py and vendor/historical_ladder.py are the same file in the original repo too."
+    },
+    {
+      "id": "update_rule_design",
+      "status": "pass",
+      "evidence": "attack.py:88-108 e19_update. mu=0: direction=sign(g); mu>0: m=mu*m+g/mean(|g|) (clamp_min 1e-20), direction=sign(m); candidate=delta-alpha*direction; projection attack.py:105-107 = E16 feasible projection (eps 16 and 0<=source+delta<=255). ARM_SPECS attack.py:30-35 match DESIGN section 3. Hand example (scratch check_update.py): source=[100,0,255,128], g1=[2,-1,0.5,1], g2=[-0.5,-3,0,0]. Control alpha=1 mu=0: step1 delta=[-1,1,-1,-1], step2 delta=[0,2,-1,-1] (pixel 2 bounded by source 0 lower bound 0 not hit). alpha=2 mu=0.9: mean|g1|=1.125, m1=[1.7778,-0.8889,0.4444,0.8889], delta1=[-2,2,-2,-2]; mean|g2|=0.875, m2=0.9*m1+g2/0.875=[1.0286,-4.2286,0.4,0.8], delta2=[-4,4,-4,-4]. Pixel 4 has zero gradient at step 2 and keeps moving (-2) through momentum, as DESIGN section 3 requires. Step 1 of momentum arms has the same direction as sign(g1) (positive scaling), so step-1 behaviour matches the control. Test coverage: test_exp19.py:125-193 (sign rule, momentum formula, uncovered pixels with and without mu, alpha=2 bounds at domain edges, region masks)."
+    },
+    {
+      "id": "diagnostics_cannot_alter_trajectory",
+      "status": "pass",
+      "evidence": "test_exp19.py:196-210 checks torch and python RNG states unchanged after panel_values and sharpness; test_exp19.py:212-237 runs attack_pair with and without panel/sharpness and asserts identical adv sha256 and identical raw_losses and fixed_distance_after. Reading: panel_views uses crop_rectangle with seeds 10000+k (historical_ladder.py crop_rectangle uses a private random.Random, not the optimiser stream) attack.py:133-141; panel uses no histories and no SeededCrop state; sharpness uses private torch.Generator attack.py:166-167; step_seed/crop functions are pure."
+    },
+    {
+      "id": "metrics_definitions",
+      "status": "pass",
+      "evidence": "D = attack.py:251 mean over 3 models of 1-cos(fixed target, source+delta) after the update (E16 formula). panel attack.py:145-155 (panel_G=-mean over 5 views of sum_m cos, panel_O=mean over views of mean_m cos with orthogonal direction). path_efficiency_25 attack.py:265-269 and deques attack.py:204-205,253-254: numerically checked with fake encoders over 26 steps; value at step 25 equals independent recomputation mean|d25-d0| / mean(sum_{k=1..25}|d_k-d_{k-1}|) = 0.5616614809 (match). sign_flip attack.py:258-263 over pixels where both directions nonzero; cos_prev/cos_G_O attack.py:264,284. analyze.py:18 LATE=201..300; pair_metrics analyze.py:48-69; panel and path only at multiples of 10/25 as designed. rms/rms_corner16/frac_ge15 attack.py:290-294."
+    },
+    {
+      "id": "verdict_thresholds_design_s5",
+      "status": "pass",
+      "evidence": "analyze.py:21-26 constants match DESIGN section 5 (promote dD<=0.005, rms>=0.8 or path ratio>=1.25; reject mean dD>0.015 or >=4 pairs with dD>0.01). Reject checked first (analyze.py:133). Boundary feed (scratch check_verdict.py): 3 pairs worse by 0.011 -> UNCLEAR; 4 pairs worse -> REJECT; path ratio 1.25 exact -> PROMOTE; 1.24 -> UNCLEAR; rms +0.79 -> UNCLEAR; partial 3 pairs -> PROMOTE with provisional=True. Exact-threshold inputs flip because of float rounding, see finding F4."
+    },
+    {
+      "id": "inputs_hashes_and_reference",
+      "status": "pass",
+      "evidence": "scratch check_inputs.py: source zip sha 3e8cda85... and caption bank sha 37397f35... match; inputs.json schema exp19-inputs-v1; for pairs 0,10,11,12,18 and both roles: PNG sha256 == png_sha256, decoded RGB sha == rgb_sha256 == bank crop_rgb_sha256, caption sha == caption_sha256 == bank, zip member bytes equal to the PNG. All 10 rows ok. Reference: sha256 of each stored E16 trajectory.jsonl equals reference_trajectory_sha256; G/O/D at steps 1,2,3,50,100,200,300 equal the stored E16 rows exactly; config_id E16_OSRT_feasible_pixels."
+    },
+    {
+      "id": "runner_embedded_integrity",
+      "status": "pass",
+      "evidence": "scratch check_runner.py (static only, runner not executed): compile OK; embedded base64 decodes to 930731 bytes with sha 84cd704fc5aa1bed46e514e247a73ca42d3931b966fe346d0569480825eef137 = _e19_SHA256 constant = exp19_bundle.zip sha. All 20 bundle members: code/* byte-identical to source files; inputs/* byte-identical to outputs/exp19_step_momentum_20261211/inputs; BUNDLE_MANIFEST shas match. Rebuilding runner = runner_template.py + bundle (after CRLF normalisation) reproduces the production runner exactly. Runner file is CRLF (12644 CRLF, 0 bare LF). Runner sha256 f73c2c7340658713558bb4c11e2a0b15ca0ae3edd3aa4b29cf53686f467fa2c8."
+    },
+    {
+      "id": "runner_exec_and_names",
+      "status": "reviewed_not_run",
+      "evidence": "Top-level names all _e19_ prefixed (ast, runner file, 0 top-level names outside _e19_ except the autorun if-block). No __file__ in code (only in comment line 2). Function-local imports only (os, sys, json, shutil, zipfile, base64, hashlib, torch in _e19_cuda_ok, subprocess for launching the supervisor and analysis). Autorun guarded by E19_NO_AUTORUN (line 234). No network code (grep: no urllib, requests, http, snapshot_download). No pip call (only the word in comment line 2; other matches are base64 body). Not exec'd: the production runner must not be executed by this verifier; the synthetic-runner unit tests (test_exp19.py:394-512) cover exec with a temp root. marimo global-name rules and mo.download rendering are not verifiable offline (see F6)."
+    },
+    {
+      "id": "runner_refuses_outside_molab",
+      "status": "pass",
+      "evidence": "runner_template.py:76-79 guard (linux + /marimo); preflight refuses with E19_NOT_MOLAB at line 86-88 before any launch; tested in test_exp19.py:484-494 (no Popen). Caveat F7: _e19_unpack (line 214) runs before this guard and writes files first."
+    },
+    {
+      "id": "runner_no_relaunch_and_detached",
+      "status": "fail",
+      "evidence": "Detached launch: runner_template.py:180-182 start_new_session=True, stdin DEVNULL, log handle. Live check: runner_template.py:123-127 heartbeat < 180 s. Test test_exp19.py:445-463 covers a fresh heartbeat only. The supervisor writes heartbeat only at supervisor.py:165, 168 and inside _run_blocking (line 94) and the lane loop (line 206); prefetch (supervisor.py:169) is blocking with no heartbeat, so the runner treats the live run as dead after 180 s. See F1."
+    },
+    {
+      "id": "runner_name_sorts_after_earlier_runners",
+      "status": "not_run",
+      "evidence": "Name h57_ops_cur_zz20261211T140155Z_exp19.py follows SKILL.md section 5 form. No earlier Exp19-era runner name appears in notes/, reports/ or docs/ (Grep). /marimo was not inspected (MoLab only), so the strictly-later rule against the last uploaded runner there is not verified."
+    },
+    {
+      "id": "prefetch_and_load_resolve_same_cache",
+      "status": "reviewed_not_run",
+      "evidence": "supervisor.py:74-79 prefetch: snapshot_download(repo, revision, allow_patterns=list(files)) for the 3 pinned snapshots from vendor/ladder.py:80-98. models.py:24-29 load: snapshot_download(local_files_only=True, allow_patterns=same names), then from_pretrained on that snapshot dir. Same default cache (HF_HUB_CACHE): runner_template.py:177 exports the chosen cache to the supervisor and env is inherited by attack.py (supervisor.py:100-103). Cache folder probe name models--openai--clip-vit-base-patch16 matches huggingface_hub naming (REPO_ID_SEPARATOR '--'). Prefetch does not verify file sha256 (F8)."
+    },
+    {
+      "id": "supervisor_call_trace",
+      "status": "reviewed_not_run",
+      "evidence": "Traced every call in supervisor.main (supervisor.py:150-228) and attack.py main argv (supervisor.py:172-175, 186-188): argument names and types match attack.py:383-390 (--input-dir, --output-dir, --pairs, --steps, --lane, --device), analyze.load_run/parity/load_reference/read_jsonl signatures match analyze.py:72,98,90,29, analyze.run_analysis returns (summary, figure) as used at supervisor.py:127-129. Scratch synthetic-root run of smoke_checks, progress, supervisor.run_analysis, build_results_zip and Status.write succeeded (no models, no snapshot_download, main() not called). Real main needs CUDA and /marimo, so it was not executed."
+    },
+    {
+      "id": "heartbeat_during_prefetch_and_lanes",
+      "status": "fail",
+      "evidence": "supervisor.py:168-169 sets state running then calls prefetch without writes; smoke heartbeat exists in _run_blocking (supervisor.py:91-95), lane loop heartbeat at supervisor.py:194-209. See F1."
+    },
+    {
+      "id": "unpack_before_liveness",
+      "status": "fail",
+      "evidence": "runner_template.py:214 _e19_unpack runs before preflight (216) and the live check (218-219). Marker check returns early only when the bundle sha matches (lines 47-52); a different bundle is extracted over code/ and inputs/ (lines 53-65) even when a live run exists. See F2."
+    },
+    {
+      "id": "smoke_folder_isolation",
+      "status": "pass",
+      "evidence": "Smoke writes run/smoke (supervisor.py:171, 173-175); analyze.load_run reads only run/<arm>/<pair> for the four arms (analyze.py:72-87, arms are E19_* names). Synthetic run confirmed: smoke appears in exp19_results.zip but SUMMARY/summary.json contain only lane pairs. Smoke protocol in run/smoke/protocol.json is separate (attack.py:405-408)."
+    },
+    {
+      "id": "two_lanes_protocol_identical",
+      "status": "pass",
+      "evidence": "build_protocol attack.py:366-378 excludes pairs and arms (test ProtocolTests test_exp19.py:515-530 asserts lanes [0,11,18]/all arms and [10,12]/2 arms produce identical protocol and fingerprint; steps 3 differs). attack.py:405-408 rejects a different protocol.json. Lanes write disjoint run/<arm>/<pair> folders and separate attack_index_<lane>.json (attack.py:409, 445)."
+    },
+    {
+      "id": "resume_after_interruption",
+      "status": "partial",
+      "evidence": "resume_complete (attack.py:354-363) tested (test_exp19.py:254-267). Full main resume path (attack.py:427-445: skip complete pairs, rename interrupted trace attack.py:435-437, restart running receipts) reviewed by reading only; main cannot run locally (guard attack.py:397-398)."
+    },
+    {
+      "id": "no_judge_llm_heldout",
+      "status": "fail",
+      "evidence": "No judge, caption-generation or LLM API calls in exp19 code (grep). Only the three surrogate CLIPs are loaded (vendor/ladder.py:80-98: openai/clip-vit-base-patch16, clip-vit-base-patch32, laion/CLIP-ViT-g-14); no SigLIP/SO400M/CLIP-L (grep). Captions are text inputs to surrogate text encoders only (attack.py:209, 420-421), as in E16. But every reported measure (D, panel_total, sharpness, cos_G_O) is computed by the same surrogate models that optimise (attack.py:151-155, 251, 271, 317; analyze.py:55-63). AGENTS.md says the surrogate CLIPs optimise and held-out encoders measure, never the same model for both. See F3."
+    },
+    {
+      "id": "analysis_partial_and_missing",
+      "status": "pass",
+      "evidence": "test_exp19.py:359-391 and 368-383: partial runs report missing/unfinished (SUMMARY.md lines 'missing: E19_a1_m0 pair 0011', 'unfinished: E19_a1_m09 pair 0000 at step 120'), provisional verdicts, MISSING verdict, parity tolerance check."
+    },
+    {
+      "id": "weights_and_local_artifacts",
+      "status": "pass",
+      "evidence": "No *.bin/*.safetensors/*.pt/*.ckpt/*.onnx and no file over 50 MB in src/exp/exp19_step_momentum, outputs/exp19_step_momentum_20261211 or reports/exp19_step_momentum_20261211; no models-- cache folders in the repo. The user HF cache (C:/Users/Mario/.cache/huggingface/hub) holds only models--Qwen--Qwen3-VL-8B-Instruct at 11 MB, dated Nov 25, not created by Exp19 and not touched by this verification (not a weight download in this scope)."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "file": "src/exp/exp19_step_momentum/supervisor.py",
+      "line": "168-169 (prefetch) with heartbeat at 94-95 and 206-209; runner_template.py 123-127, 219-222, 228-230",
+      "description": "No heartbeat while prefetch() runs. status.write(state='running', phase='prefetch') sets heartbeat_unix once, then prefetch() blocks on snapshot_download of the three CLIP snapshots with no status.write and no heartbeat thread. The runner treats a heartbeat older than 180 s as dead (_e19_STALE_SECONDS=180, _e19_is_live) and relaunches. The runner also prints 'Run this cell again to see progress' (line 230), so the operator is likely to re-run the cell during a cold-cache download.",
+      "how_it_fails": "On a cold cache (the SKILL says /tmp caches are wiped) a download longer than 180 s makes the second run call _e19_start_supervisor (line 228). Two supervisors then share one run root: both prefetch, both run the smoke into run/smoke and then the lanes into run/<arm>/<pair>, which means concurrent writes to trajectory.jsonl and receipt.json and trace renames (attack.py:435-437). The same happens if the supervisor dies while lanes are still alive: the runner checks only the heartbeat, not lane PIDs. Not reproduced on MoLab; reasoned from the code and the timing rule. The spec's own 'heartbeat every 20 s' requirement is not met during prefetch."
+    },
+    {
+      "id": "F2",
+      "severity": "result-affecting",
+      "file": "src/exp/exp19_step_momentum/runner_template.py",
+      "line": "214 (_e19_unpack before 216 preflight and 218-219 live check); 47-65 unpack; supervisor.py:184-193 lanes start; attack.py:405-408 protocol check",
+      "description": "The runner extracts code/ and inputs/ before it checks for a live run. A runner uploaded with a different bundle sha overwrites the code of a run that is still live. If that happens between the smoke and the lane start, the lanes run the new attack.py, but run/protocol.json is written fresh by the lanes (attack.py:405-408 only compares with an existing protocol.json), so the mismatch is not detected.",
+      "how_it_fails": "Re-uploading a fixed runner (the SKILL's normal re-dispatch path) while a run is live changes the code under later pairs and arms without an error, so trajectories from two code versions end up in one run root. Identical bundle sha skips the extraction (lines 47-52), so this needs a changed bundle. Reviewed, not run."
+    },
+    {
+      "id": "F3",
+      "severity": "result-affecting",
+      "file": "src/exp/exp19_step_momentum/attack.py",
+      "line": "151-155 (panel_values), 251 (D), 271 (panel), 317 (sharpness); analyze.py 55-63 and verdict 118-141",
+      "description": "All reported metrics, including the PROMOTE/REJECT gate in DESIGN section 5, are measured with the three surrogate CLIPs that are also optimising (the models list is the same). AGENTS.md says the surrogate CLIPs optimise, held-out encoders measure, and the same model must not do both. D is also the optimiser's own objective (1 - cos to the fixed target), so the verdict tracks in-sample optimisation progress, not held-out transfer.",
+      "how_it_fails": "A PROMOTE on D, panel_total or sharpness shows the optimiser descends its own loss, which the E16 baseline already shows; it does not show that the perturbation transfers. Caption/judge evidence is deferred (the design says 'chấm caption sau'), so no held-out measurement exists before a promotion decision. Fix is a design decision (add a held-out measuring encoder for the gate), not a code fix; flagged for the user."
+    },
+    {
+      "id": "F4",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/analyze.py",
+      "line": "132-135 (bad count, reject/promote on raw floats)",
+      "description": "Threshold comparisons use raw float differences, so inputs exactly at a threshold flip. Observed with analyze.verdict: mean dD exactly 0.015 (0.515 vs 0.5) gives REJECT because the float difference is 0.015000000000000013; a pair diff exactly 0.01 counts as worse (0.010000000000000009) and five such pairs give REJECT; mean dD 0.005 with rms +0.8 gives UNCLEAR (0.0050000000000000044 > 0.005).",
+      "how_it_fails": "Only at exact ties, which continuous D values almost never hit. Fix: round diffs to about 1e-9 before comparing, or document the tie rule."
+    },
+    {
+      "id": "F5",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/supervisor.py",
+      "line": "219-225 (results block) and analyze.py 263 (summary.json write without mkdir)",
+      "description": "When prefetch or the smoke fails before run/ exists, the final run_analysis(root) raises FileNotFoundError (reproduced: analyze.run_analysis on a missing run root raises). The exception is caught at line 224, so build_results_zip (line 223) is skipped and no exp19_results.zip is written. Final state is still 'error' and errors[0] keeps the original message.",
+      "how_it_fails": "A failed first run leaves no results zip with logs and status; the operator must read logs from the MoLab disk."
+    },
+    {
+      "id": "F6",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/runner_template.py",
+      "line": "187-208 (_e19_show_results, mo.download at 204) and 234-235 (_e19_last = _e19_entry())",
+      "description": "The mo.download element is returned from a function called inside exec(). The cell's displayed value is the exec() return value (None), so the download button never renders. The spec asked for an mo.download button. The zip path is printed (line 200), so the file is still reachable.",
+      "how_it_fails": "The user cannot click to download the results; the export has to use the base64/Blob route in SKILL.md section 11. Reviewed, not run."
+    },
+    {
+      "id": "F7",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/runner_template.py",
+      "line": "214 (unpack) before 86-88 (MoLab guard)",
+      "description": "Unpacking runs before the MoLab guard. Outside MoLab, '/marimo' resolves to the current drive root (C:\\marimo\\... on Windows), so calling the entry point writes code and inputs there before it refuses. Nothing is launched (the test covers only a temp root).",
+      "how_it_fails": "Stray files on the local machine when the runner is run by mistake. Move the guard above the unpack."
+    },
+    {
+      "id": "F8",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/supervisor.py",
+      "line": "74-79 (prefetch)",
+      "description": "prefetch does not verify file sha256 after download. The historical loader does (vendor/historical_ladder.py:349-357 prepare_snapshots asserts each sha256). The pinned revision (commit hash) still fixes the content, so the risk is low.",
+      "how_it_fails": "A corrupt or mismatched file in the cache is loaded without a check, unlike the historical path."
+    },
+    {
+      "id": "F9",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/analyze.py",
+      "line": "118-141 (verdict) and 98-115 (parity)",
+      "description": "Spec asks for paired differences vs E19_a1_m0 for D, panel_total, G, O, cos_G_O, sign_flip, path efficiency, rms, rms_corner16, frac_ge15 and sharpness. Only D, rms and the path-efficiency ratio are paired (analyze.py:125-131). Also DESIGN section 5 says 'if the control parity fails, compare only within the same session', but verdict() ignores parity and the markdown only prints a note (analyze.py:218-222).",
+      "how_it_fails": "The table reports per-arm means but no paired effect sizes for the other metrics, and a PROMOTE can be issued with a failed control parity."
+    },
+    {
+      "id": "F10",
+      "severity": "minor",
+      "file": "reports/exp19_step_momentum_20261211/DESIGN_vi.md (and IMPLEMENTATION_SPEC.md)",
+      "line": "file level",
+      "description": "AGENTS.md requires each experiment plan to state the research objective and the reference/judge rule (clean target caption as scoring reference, judge gpt-4o-mini, LLaVA caption bank). The DESIGN states the objective but not the reference/judge plan; attack.py:5-7 and protocol research_objective mention only the objective and the reference role.",
+      "how_it_fails": "A later reader cannot see from the plan how scoring will be done; the judge plan is missing from the design record."
+    },
+    {
+      "id": "F11",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/supervisor.py",
+      "line": "116-120 (smoke_checks ok)",
+      "description": "The smoke gate requires only non-empty rows, finite losses and linf <= 16. It does not require exactly 3 rows per arm.",
+      "how_it_fails": "An arm that stopped after 1 step passes the gate and the lanes start."
+    },
+    {
+      "id": "F12",
+      "severity": "minor",
+      "file": "src/exp/exp19_step_momentum/runner_template.py",
+      "line": "file-level (CRLF); 170-174 status write",
+      "description": "The runner file has CRLF line endings (12644 CRLF, 0 bare LF) because it was written on Windows. The embedded sha is over the zip bytes, so the sha checks still pass and compile is fine, but any tool that counts lines differently will see a different file.",
+      "how_it_fails": "Cosmetic; no failure expected on MoLab. Note only."
+    }
+  ],
+  "not_verified": [
+    "Anything that needs MoLab: real CLIP loading and snapshot_download; HF cache resolution on the sandbox; CUDA memory and speed with two lanes on one GPU; 300-step runs; the 3-step smoke on real models.",
+    "Real parity of the control arm against the stored E16 trajectories (step-1 G/O within 1e-3, D within 0.02). Cross-environment differences are expected (SKILL.md section 11); the design allows within-session comparison only.",
+    "Runner behaviour inside a marimo cell: exec semantics, DISPATCH output, the runner file-name sort against the last runner in /marimo, mo.download rendering (F6), PYTHONSAFEPATH=1 (code adds its own directories to sys.path, reviewed only).",
+    "Heartbeat timing during a real prefetch (F1 is reasoned from the code, not measured) and the disk threshold (_e19_MIN_FREE_GB=5.0) against the real download size of the three snapshots.",
+    "Full supervisor.main and attack.py main (guards and load_surrogates) were not run, by rule. Resume after a real interruption (attack.py:427-445) is reviewed only. Only resume_complete and the helper functions were tested.",
+    "Real PNG outputs and receipts; the figure (matplotlib optional); analysis of a complete 300-step run.",
+    "The held-out measurement that AGENTS.md requires is absent by design; no held-out encoder was loaded or run here."
+  ]
+}

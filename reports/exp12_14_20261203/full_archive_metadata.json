@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-12-03T03:21:51.311047+00:00",
+  "pipeline": {
+    "stage": "complete",
+    "pid": 22046,
+    "checked_utc": "2026-12-03T02:12:43.512794+00:00",
+    "status": "complete",
+    "selected_arms": [
+      "E12_OSRT_target_calibrated_text",
+      "E12C_OSRT_image_attraction_control",
+      "E13_OSRT_half_step_600",
+      "E14_OSRT_unit_step_600"
+    ],
+    "finished_utc": "2026-12-03T02:12:43.512749+00:00"
+  },
+  "checkpoints_verified": 82,
+  "trajectory_rows": 36600,
+  "all_roundtrip_member_sha_verified": true,
+  "download": {
+    "bytes": 109108049,
+    "sha256": "cd3e1b86a3806c2ec9a30c2aec8cc1ce701bbdbd09334213930fd7d43c7e38d2",
+    "members": 807
+  }
+}

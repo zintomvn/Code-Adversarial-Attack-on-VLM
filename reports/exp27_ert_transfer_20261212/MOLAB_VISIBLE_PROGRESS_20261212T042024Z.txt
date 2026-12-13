@@ -1,0 +1,226 @@
+## Latest page snapshot
+uid=1_0 RootWebArea "Exp27 — ERT transfer — FOA40 — 20261212 - molab" url="https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b"
+  uid=1_1 banner
+    uid=1_2 link "molab home" url="[redacted]"
+      uid=1_3 StaticText "mo"
+      uid=1_4 StaticText "lab"
+    uid=1_5 button "Exp27 — ERT transfer — FOA40 — 20261212" description="Rename notebook"
+    uid=1_6 button "Notebook settings"
+    uid=1_7 button "Share" expandable haspopup="dialog"
+    uid=1_8 button "Duplicate" description="Duplicate notebook"
+    uid=1_9 button "More notebook actions" expandable haspopup="menu"
+    uid=1_10 link "Send feedback" url="[redacted]"
+    uid=1_11 button "Open user menu" expandable haspopup="dialog"
+  uid=1_12 main
+    uid=1_13 region "Notebook"
+      uid=1_14 button "View mode: Editor" expandable haspopup="menu"
+      uid=1_15 StaticText "Editing in your sandbox"
+      uid=1_16 StaticText "0 stars"
+      uid=1_17 StaticText "0 launches"
+      uid=1_18 StaticText "0 forks and downloads"
+      uid=1_19 button "Configure compute: 4 CPU, 32 GiB, RTX Pro 6000" description="Configure compute" expandable haspopup="dialog"
+      uid=1_20 Iframe "Exp27 — ERT transfer — FOA40 — 20261212" description="Exp27 — ERT transfer — FOA40 — 20261212"
+        uid=1_0 RootWebArea "notebook.py" url="[redacted]"
+          uid=1_21 log live="assertive" relevant="additions"
+          uid=1_22 log live="polite" relevant="additions"
+          uid=1_23 listbox "Sidebar panels" orientation="vertical"
+            uid=1_24 option description="Click to start dragging." selectable
+            uid=1_25 option description="Click to start dragging." selectable
+            uid=1_26 option description="Click to start dragging." selectable
+            uid=1_27 option description="Click to start dragging." selectable
+            uid=1_28 option description="Click to start dragging." selectable
+            uid=1_29 option description="Click to start dragging." selectable
+            uid=1_30 option description="Click to start dragging." selectable
+          uid=1_6 button
+          uid=1_31 StaticText "FILES"
+          uid=1_32 button
+          uid=1_33 button "REMOTE STORAGE" expandable
+          uid=1_34 button "FILES" expandable expanded
+          uid=1_35 region "FILES"
+            uid=1_36 button "Choose Files" value="h57_ops_cur_zz20261212T041238Z_exp27.py"
+            uid=1_37 button "Choose Files" value="No file chosen"
+            uid=1_38 button
+            uid=1_39 button
+            uid=1_40 button
+            uid=1_41 button "Upload files to marimo"
+            uid=1_42 button
+            uid=1_43 button
+            uid=1_44 button
+            uid=1_45 textbox "Search files and folders" description="Search names in all configured roots, up to 20 folders deep. Generated directories such as node_modules and .git are excluded."
+            uid=1_46 tree orientation="vertical"
+              uid=1_47 treeitem ".config" expandable level="1" selectable
+                uid=1_48 button "More options" expandable haspopup="menu"
+              uid=1_49 treeitem "__marimo__" expandable level="1" selectable
+                uid=1_50 button "More options" expandable haspopup="menu"
+              uid=1_51 treeitem "exp19_step_momentum_20261211" expandable level="1" selectable
+                uid=1_52 button "More options" expandable haspopup="menu"
+              uid=1_53 treeitem "exp26_cert_20261212" expandable level="1" selectable
+                uid=1_54 button "More options" expandable haspopup="menu"
+              uid=2_0 treeitem "exp27_ert_transfer_20261212" expandable level="1" selectable
+                uid=2_1 button "More options" expandable haspopup="menu"
+              uid=1_55 treeitem "h57_ops_cur_zz20261211T140155Z_exp19.py" level="1" selectable
+                uid=1_56 button "More options" expandable haspopup="menu"
+              uid=1_57 treeitem "h57_ops_cur_zz20261211T142525Z_exp19_status.py" level="1" selectable
+                uid=1_58 button "More options" expandable haspopup="menu"
+              uid=1_59 treeitem "h57_ops_cur_zz20261211T145000Z_exp19_dashboard.py" level="1" selectable
+                uid=1_60 button "More options" expandable haspopup="menu"
+              uid=1_61 treeitem "h57_ops_cur_zz20261211T145100Z_exp19_live.py" level="1" selectable
+                uid=1_62 button "More options" expandable haspopup="menu"
+              uid=1_63 treeitem "h57_ops_cur_zz20261211T160000Z_exp19_export.py" level="1" selectable
+                uid=1_64 button "More options" expandable haspopup="menu"
+              uid=1_65 treeitem "h57_ops_cur_zz20261211T175523Z_exp26_probe.py" level="1" selectable
+                uid=1_66 button "More options" expandable haspopup="menu"
+              uid=1_67 treeitem "h57_ops_cur_zz20261211T180005Z_exp26.py" level="1" selectable
+                uid=1_68 button "More options" expandable haspopup="menu"
+              uid=1_69 treeitem "h57_ops_cur_zz20261212T032400Z_exp26_final_audit.py" level="1" selectable
+                uid=1_70 button "More options" expandable haspopup="menu"
+              uid=1_71 treeitem "h57_ops_cur_zz20261212T032700Z_exp26_recovery_probe.py" level="1" selectable
+                uid=1_72 button "More options" expandable haspopup="menu"
+              uid=1_73 treeitem "h57_ops_cur_zz20261212T040151Z_exp27_probe.py" level="1" selectable
+                uid=1_74 button "More options" expandable haspopup="menu"
+              uid=1_75 treeitem "h57_ops_cur_zz20261212T040415Z_exp27_pins_export_probe.py" level="1" selectable
+                uid=1_76 button "More options" expandable haspopup="menu"
+              uid=1_77 treeitem "h57_ops_cur_zz20261212T040600Z_exp27_so400_pin_probe.py" level="1" selectable
+                uid=1_78 button "More options" expandable haspopup="menu"
+              uid=1_79 treeitem "h57_ops_cur_zz20261212T040730Z_exp27_so400_metadata_v2.py" level="1" selectable
+                uid=1_80 button "More options" expandable haspopup="menu"
+              uid=1_81 treeitem "h57_ops_cur_zz20261212T040800Z_exp27_confirm_so400m.py" level="1" selectable
+                uid=1_82 button "More options" expandable haspopup="menu"
+              uid=1_83 treeitem "h57_ops_cur_zz20261212T040850Z_exp27_prefetch.py" level="1" selectable
+                uid=1_84 button "More options" expandable haspopup="menu"
+              uid=1_85 treeitem "h57_ops_cur_zz20261212T041100Z_exp27_install_and_prefetch.py" level="1" selectable
+                uid=1_86 button "More options" expandable haspopup="menu"
+              uid=2_2 treeitem "h57_ops_cur_zz20261212T041238Z_exp27.py" level="1" selectable
+                uid=2_3 button "More options" expandable haspopup="menu"
+          uid=1_91 separator orientation="horizontal" value="30" valuemax="75" valuemin="10" valuetext=""
+          uid=4_0 button "Jump to running cell"
+          uid=1_92 generic
+            uid=1_93 generic
+              uid=1_17 button expandable haspopup="menu"
+              uid=1_94 button expandable haspopup="menu"
+              uid=1_95 button disableable disabled
+              uid=1_96 button
+              uid=1_97 button
+                uid=1_98 button expandable haspopup="dialog"
+                  uid=1_99 button
+              uid=1_100 generic live="polite" relevant="additions text"
+              uid=1_101 generic
+                uid=1_102 textbox autocomplete="list" focusable focused multiline value="from glob import glob
+exec(open(sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]).read())"
+              uid=4_1 StaticText "1m28s"
+              uid=1_104 button description="To pick up a draggable item, press the space bar. While dragging, use the arrow keys to move the item. Press space again to drop the item in its new position, or press escape to cancel." roledescription="sortable"
+              uid=1_106 button
+              uid=4_2 StaticText "Exp27 ERT transfer"
+              uid=4_3 StaticText " "
+              uid=4_4 StaticText "exp27_ert_transfer_20261212"
+              uid=4_5 StaticText " UTC 04:20:24 · phase "
+              uid=4_6 StaticText "lanes"
+              uid=4_7 StaticText " · state "
+              uid=4_8 StaticText "running"
+              uid=4_9 StaticText " · elapsed 0:01:20 · heartbeat 0s ago"
+              uid=6_0 StaticText "runs complete 0/120"
+              uid=6_1 StaticText " prefetch: CLIP-ViT-g-14-laion2B-s12B-b42K cached, clip-vit-base-patch16 cached, clip-vit-base-patch32 cached smoke: E27A_10 ok, E27B_10 ok, E27C_10 ok"
+              uid=4_11 StaticText "lane"
+              uid=4_12 StaticText "state"
+              uid=4_13 StaticText "arm"
+              uid=4_14 StaticText "pair"
+              uid=4_15 StaticText "step/300"
+              uid=4_16 StaticText "G"
+              uid=4_17 StaticText "O"
+              uid=4_18 StaticText "L_E"
+              uid=4_19 StaticText "L_R"
+              uid=4_20 StaticText "D"
+              uid=4_21 StaticText "cos(O,L)"
+              uid=4_22 StaticText "s/step"
+              uid=4_23 StaticText "current run remaining"
+              uid=4_24 StaticText "a"
+              uid=4_25 StaticText "running"
+              uid=4_26 StaticText "E27A_10V"
+              uid=4_27 StaticText "0020"
+              uid=4_28 StaticText "12/300"
+              uid=4_29 StaticText "-2.0125"
+              uid=4_30 StaticText "0.2216"
+              uid=4_31 StaticText "NA"
+              uid=4_32 StaticText "NA"
+              uid=4_33 StaticText "0.2453"
+              uid=4_34 StaticText "NA"
+              uid=4_35 StaticText "1.98"
+              uid=4_36 StaticText "0:09:30"
+              uid=4_37 StaticText "b"
+              uid=4_38 StaticText "running"
+              uid=4_39 StaticText "E27A_10V"
+              uid=4_40 StaticText "0021"
+              uid=4_41 StaticText "12/300"
+              uid=4_42 StaticText "-1.6155"
+              uid=4_43 StaticText "0.2438"
+              uid=4_44 StaticText "NA"
+              uid=4_45 StaticText "NA"
+              uid=4_46 StaticText "0.4010"
+              uid=4_47 StaticText "NA"
+              uid=4_48 StaticText "1.98"
+              uid=4_49 StaticText "0:09:29"
+              uid=4_50 StaticText "c"
+              uid=4_51 StaticText "running"
+              uid=4_52 StaticText "E27A_10V"
+              uid=4_53 StaticText "0022"
+              uid=4_54 StaticText "13/300"
+              uid=4_55 StaticText "-1.9644"
+              uid=4_56 StaticText "0.2420"
+              uid=4_57 StaticText "NA"
+              uid=4_58 StaticText "NA"
+              uid=4_59 StaticText "0.2711"
+              uid=4_60 StaticText "NA"
+              uid=4_61 StaticText "1.93"
+              uid=4_62 StaticText "0:09:14"
+              uid=6_2 StaticText "log tail:"
+              uid=6_3 StaticText "{"event": "step", "pair": 20, "arm": "E27A_10V", "step": 10, "D": 0.2938803434371948, "G": -1.8070275783538818, "O": 0.3081464469432831, "seconds": 19.939984568
+{"event": "step", "pair": 20, "arm": "E27A_10V", "step": 20, "D": 0.19281746943791708, "G": -2.285736322402954, "O": 0.11670468747615814, "seconds": 39.09117056
+{"event": "step", "pair": 21, "arm": "E27A_10V", "step": 10, "D": 0.43508410453796387, "G": -1.5415639877319336, "O": 0.29020750522613525, "seconds": 19.9043345
+{"event": "step", "pair": 21, "arm": "E27A_10V", "step": 20, "D": 0.2954300443331401, "G": -1.83493971824646, "O": 0.187530517578125, "seconds": 39.034117331999
+{"event": "step", "pair": 22, "arm": "E27A_10V", "step": 10, "D": 0.338840126991272, "G": -1.8277060985565186, "O": 0.2690593898296356, "seconds": 19.3827137970
+{"event": "step", "pair": 22, "arm": "E27A_10V", "step": 20, "D": 0.19249953826268515, "G": -2.211718797683716, "O": 0.18207061290740967, "seconds": 38.46153137
+"
+              uid=6_4 button "Copy to clipboard"
+              uid=1_114 button "Copy to clipboard"
+              uid=1_115 button "Toggle text wrapping"
+              uid=1_117 generic
+                uid=1_118 StaticText "DISPATCH exp27_ert_transfer_20261212 20261212T041238Z
+E27_PREFLIGHT_OK free_gb=9223372025.2
+UNPACKED /marimo/exp27_ert_transfer_20261212
+E27_LAUNCHED pid=11822 log=/marimo/exp27_ert_transfer_20261212/logs/supervisor_20261212T041238Z.log
+"
+          uid=1_119 button "PYTHON"
+          uid=1_120 button "MARKDOWN"
+          uid=1_121 button "SQL"
+          uid=1_122 status atomic live="assertive" relevant="additions text"
+          uid=1_123 button "Config" expandable haspopup="menu"
+          uid=1_124 button "Config" expandable haspopup="dialog"
+          uid=1_125 button "Shutdown"
+          uid=1_126 button
+          uid=1_127 button
+          uid=1_128 button
+          uid=1_129 button
+          uid=1_130 button
+          uid=1_131 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+          uid=1_132 listbox "Developer panel tabs" orientation="vertical"
+            uid=1_133 option "Errors" description="Click to start dragging." selectable value="Errors"
+            uid=1_134 option "Scratchpad" description="Click to start dragging." selectable value="Scratchpad"
+            uid=1_135 option "Tracing" description="Click to start dragging." selectable value="Tracing"
+            uid=1_136 option "Secrets" description="Click to start dragging." selectable value="Secrets"
+            uid=1_137 option "Logs" description="Click to start dragging." selectable value="Logs"
+            uid=1_138 option "Terminal" description="Click to start dragging." selectable value="Terminal"
+            uid=1_139 option "Snippets" description="Click to start dragging." selectable value="Snippets"
+          uid=1_140 button "Kernel"
+          uid=1_141 button
+          uid=1_142 contentinfo
+            uid=1_143 StaticText "0"
+            uid=1_144 StaticText "0"
+          uid=1_145 region "Notifications (F8)"
+            uid=1_146 list
+  uid=1_147 region "Notifications (F8)"
+    uid=1_148 list
+  uid=1_149 alert atomic live="assertive" relevant="additions text"
+    uid=1_150 StaticText "Exp27 — ERT transfer — FOA40 — 20261212 - molab"
+  uid=1_97 Iframe "data"
+    uid=1_0 RootWebArea url="[redacted]"
+

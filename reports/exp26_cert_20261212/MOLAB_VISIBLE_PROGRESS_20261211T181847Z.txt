@@ -1,0 +1,199 @@
+## Latest page snapshot
+uid=36_0 RootWebArea "Exp26 — CERT — FOA20 — 20261212 - molab" url="https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b"
+  uid=36_1 banner
+    uid=36_2 link "molab home" url="https://molab.marimo.io/notebooks"
+      uid=36_3 StaticText "mo"
+      uid=36_4 StaticText "lab"
+    uid=36_5 link "Your notebooks" url="https://molab.marimo.io/notebooks"
+      uid=36_6 StaticText "Your notebooks"
+    uid=36_7 StaticText "/"
+    uid=50_0 button "Exp26 — CERT — FOA20 — 20261212" description="Rename notebook"
+    uid=36_9 button "Notebook settings"
+    uid=36_10 button "Share" expandable haspopup="dialog"
+    uid=36_11 button "Duplicate" description="Duplicate notebook"
+    uid=36_12 link "Send feedback" url="https://form.jotform.com/261466920397062"
+    uid=36_13 button "Help" expandable haspopup="menu"
+    uid=36_14 button "Open organization switcher" expandable haspopup="dialog"
+    uid=36_15 button "Open user menu" expandable haspopup="dialog"
+  uid=36_16 main
+    uid=36_17 region "Notebook"
+      uid=36_18 button "View mode: Editor" expandable haspopup="menu"
+      uid=36_19 StaticText "Editing in your sandbox"
+      uid=36_20 StaticText "0 stars"
+      uid=36_21 StaticText "0 launches"
+      uid=36_22 StaticText "0 forks and downloads"
+      uid=36_23 button "Configure compute: 4 CPU, 32 GiB, RTX Pro 6000" description="Configure compute" expandable haspopup="dialog"
+      uid=36_24 Iframe "Exp26 — CERT — FOA20 — 20261212" description="Exp26 — CERT — FOA20 — 20261212"
+        uid=36_25 RootWebArea "notebook.py" url="[redacted sandbox URL]"
+          uid=36_26 listbox "Sidebar panels" orientation="vertical"
+            uid=36_27 option description="Click to start dragging." selectable
+            uid=36_28 option description="Click to start dragging." selectable
+            uid=36_29 option description="Click to start dragging." selectable
+            uid=36_30 option description="Click to start dragging." selectable
+            uid=36_31 option description="Click to start dragging." selectable
+            uid=36_32 option description="Click to start dragging." selectable
+            uid=36_33 option description="Click to start dragging." selectable
+          uid=36_34 button
+          uid=36_35 StaticText "FILES"
+          uid=36_36 button
+          uid=36_37 button "REMOTE STORAGE" expandable
+          uid=36_38 button "FILES" expandable expanded
+          uid=36_39 region "FILES"
+            uid=36_40 button "Choose Files" value="h57_ops_cur_zz20261211T180005Z_exp26.py"
+            uid=36_41 button "Choose Files" value="No file chosen"
+            uid=36_42 button
+            uid=36_43 button
+            uid=36_44 button
+            uid=36_45 button "Upload files to marimo"
+            uid=36_46 button
+            uid=36_47 button
+            uid=36_48 button
+            uid=36_49 textbox "Search files and folders" description="Search names in all configured roots, up to 20 folders deep. Generated directories such as node_modules and .git are excluded."
+            uid=36_50 tree orientation="vertical"
+              uid=36_51 treeitem ".config" expandable level="1" selectable
+                uid=36_52 button "More options" expandable haspopup="menu"
+              uid=36_53 treeitem "__marimo__" expandable level="1" selectable
+                uid=36_54 button "More options" expandable haspopup="menu"
+              uid=36_55 treeitem "exp19_step_momentum_20261211" expandable level="1" selectable
+                uid=36_56 button "More options" expandable haspopup="menu"
+              uid=36_57 treeitem "h57_ops_cur_zz20261211T140155Z_exp19.py" level="1" selectable
+                uid=36_58 button "More options" expandable haspopup="menu"
+              uid=36_59 treeitem "h57_ops_cur_zz20261211T142525Z_exp19_status.py" level="1" selectable
+                uid=36_60 button "More options" expandable haspopup="menu"
+              uid=39_0 treeitem "h57_ops_cur_zz20261211T145000Z_exp19_dashboard.py" level="1" selectable
+                uid=39_1 button "More options" expandable haspopup="menu"
+              uid=41_0 treeitem "h57_ops_cur_zz20261211T145100Z_exp19_live.py" level="1" selectable
+                uid=41_1 button "More options" expandable haspopup="menu"
+              uid=45_0 treeitem "h57_ops_cur_zz20261211T160000Z_exp19_export.py" level="1" selectable
+                uid=45_1 button "More options" expandable haspopup="menu"
+              uid=47_0 treeitem "h57_ops_cur_zz20261211T175523Z_exp26_probe.py" level="1" selectable
+                uid=47_1 button "More options" expandable haspopup="menu"
+              uid=51_0 treeitem "h57_ops_cur_zz20261211T180005Z_exp26.py" level="1" selectable
+                uid=51_1 button "More options" expandable haspopup="menu"
+              uid=36_61 treeitem "notebook.py" level="1" selectable
+                uid=36_62 button "More options" expandable haspopup="menu"
+              uid=36_63 treeitem "pyproject.toml" level="1" selectable
+                uid=36_64 button "More options" expandable haspopup="menu"
+          uid=36_65 separator orientation="horizontal" value="30" valuemax="75" valuemin="10" valuetext=""
+          uid=54_0 button "Jump to running cell"
+          uid=36_70 generic
+            uid=36_71 generic
+              uid=47_2 button expandable haspopup="menu"
+              uid=47_3 button expandable haspopup="menu"
+              uid=47_4 button disableable disabled
+              uid=47_5 button
+              uid=47_6 button
+                uid=47_7 button expandable haspopup="dialog"
+                  uid=47_8 button
+              uid=36_72 generic live="polite" relevant="additions text"
+              uid=36_73 generic
+                uid=36_74 textbox autocomplete="list" focusable focused multiline value="from glob import glob
+exec(open(sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]).read())"
+              uid=52_1 StaticText "16m45s"
+              uid=47_10 button description="To pick up a draggable item, press the space bar. While dragging, use the arrow keys to move the item. Press space again to drop the item in its new position, or press escape to cancel." roledescription="sortable"
+              uid=52_2 button
+              uid=52_3 StaticText "Exp26 CERT"
+              uid=52_4 StaticText " "
+              uid=52_5 StaticText "exp26_cert_20261212"
+              uid=52_6 StaticText " UTC 18:18:47 · phase "
+              uid=52_7 StaticText "lanes"
+              uid=52_8 StaticText " · state "
+              uid=52_9 StaticText "running"
+              uid=52_10 StaticText " · elapsed 0:16:40 · heartbeat 0s ago"
+              uid=54_1 StaticText "runs complete 4/80"
+              uid=54_2 StaticText " prefetch: CLIP-ViT-g-14-laion2B-s12B-b42K cached, clip-vit-base-patch16 cached, clip-vit-base-patch32 cached smoke: E26A_10 ok, E26B_10 ok, E26C_10 ok, E26D_10 ok"
+              uid=52_12 StaticText "lane"
+              uid=52_13 StaticText "state"
+              uid=52_14 StaticText "arm"
+              uid=52_15 StaticText "pair"
+              uid=52_16 StaticText "step/300"
+              uid=52_17 StaticText "G"
+              uid=52_18 StaticText "O"
+              uid=52_19 StaticText "L_E"
+              uid=52_20 StaticText "L_R"
+              uid=52_21 StaticText "D"
+              uid=52_22 StaticText "cos(O,L)"
+              uid=52_23 StaticText "s/step"
+              uid=52_24 StaticText "current run remaining"
+              uid=52_25 StaticText "a"
+              uid=52_26 StaticText "running"
+              uid=52_27 StaticText "E26C_10V_ERT"
+              uid=52_28 StaticText "0000"
+              uid=52_29 StaticText "49/300"
+              uid=52_30 StaticText "-2.4753"
+              uid=52_31 StaticText "0.0147"
+              uid=52_32 StaticText "0.5835"
+              uid=52_33 StaticText "0.2657"
+              uid=52_34 StaticText "0.1803"
+              uid=52_35 StaticText "0.0357"
+              uid=52_36 StaticText "1.62"
+              uid=52_37 StaticText "0:06:45"
+              uid=52_38 StaticText "b"
+              uid=52_39 StaticText "running"
+              uid=52_40 StaticText "E26C_10V_ERT"
+              uid=52_41 StaticText "0001"
+              uid=52_42 StaticText "49/300"
+              uid=52_43 StaticText "-2.2211"
+              uid=52_44 StaticText "0.1289"
+              uid=52_45 StaticText "0.6790"
+              uid=52_46 StaticText "0.3067"
+              uid=52_47 StaticText "0.2575"
+              uid=52_48 StaticText "0.1552"
+              uid=52_49 StaticText "1.62"
+              uid=52_50 StaticText "0:06:45"
+              uid=54_3 StaticText "log tail:"
+              uid=54_4 StaticText "{"event": "step", "pair": 0, "arm": "E26C_10V_ERT", "step": 40, "D": 0.18459137280782065, "G": -2.4562549591064453, "O": 0.014221584424376488, "seconds": 64.812
+{"event": "step", "pair": 0, "arm": "E26C_10V_ERT", "step": 50, "D": 0.1743487517038981, "G": -2.468346118927002, "O": 0.008391647599637508, "seconds": 81.38726
+{"event": "step", "pair": 1, "arm": "E26C_10V_ERT", "step": 40, "D": 0.27675435940424603, "G": -2.1478333473205566, "O": 0.15416279435157776, "seconds": 64.8200
+{"event": "step", "pair": 1, "arm": "E26C_10V_ERT", "step": 50, "D": 0.25711790720621747, "G": -2.2191669940948486, "O": 0.11689791083335876, "seconds": 81.2939
+"
+              uid=54_5 button "Copy to clipboard"
+              uid=45_17 button "Copy to clipboard"
+              uid=45_18 button "Toggle text wrapping"
+              uid=45_19 generic
+                uid=45_20 StaticText "DISPATCH exp26_cert_20261212 20261211T180005Z
+E26_PREFLIGHT_OK free_gb=9223372030.1
+UNPACKED /marimo/exp26_cert_20261212
+E26_LAUNCHED pid=35388 log=/marimo/exp26_cert_20261212/logs/supervisor_20261211T180005Z.log
+"
+          uid=36_80 button "PYTHON"
+          uid=36_81 button "MARKDOWN"
+          uid=36_82 button "SQL"
+          uid=36_83 status atomic live="assertive" relevant="additions text"
+          uid=36_84 button "Config" expandable haspopup="menu"
+          uid=36_85 button "Config" expandable haspopup="dialog"
+          uid=36_86 button "Shutdown"
+          uid=36_87 button
+          uid=36_88 button
+          uid=36_89 button
+          uid=36_90 button
+          uid=36_91 button
+          uid=36_92 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+          uid=36_93 listbox "Developer panel tabs" orientation="vertical"
+            uid=36_94 option "Errors" description="Click to start dragging." selectable value="Errors"
+            uid=36_95 option "Scratchpad" description="Click to start dragging." selectable value="Scratchpad"
+            uid=36_96 option "Tracing" description="Click to start dragging." selectable value="Tracing"
+            uid=36_97 option "Secrets" description="Click to start dragging." selectable value="Secrets"
+            uid=36_98 option "Logs" description="Click to start dragging." selectable value="Logs"
+            uid=36_99 option "Terminal" description="Click to start dragging." selectable value="Terminal"
+            uid=36_100 option "Snippets" description="Click to start dragging." selectable value="Snippets"
+          uid=36_101 button "Kernel"
+          uid=36_102 button
+          uid=36_103 contentinfo
+            uid=36_104 StaticText "0"
+            uid=36_105 StaticText "0"
+          uid=36_106 region "Notifications (F8)"
+            uid=54_6 generic
+            uid=36_107 list
+              uid=54_7 listitem level="1"
+                uid=54_8 StaticText "Reconnected"
+                uid=54_9 StaticText "You have reconnected to an existing session."
+                uid=54_10 button
+            uid=54_11 generic
+  uid=36_108 region "Notifications (F8)"
+    uid=36_109 list
+  uid=36_110 alert atomic live="assertive" relevant="additions text"
+    uid=50_1 StaticText "Exp26 — CERT — FOA20 — 20261212 - molab"
+  uid=36_111 Iframe "data"
+    uid=36_112 RootWebArea url="https://api.vector.co/pixel/phoenix/sync-container?duid=1ff35e2c0d33--01m36jp32gqqzee3kxtxbkeqaf&ds=did-006l&euns=1&s=CgA&version=v3.21.0&cd=.marimo.io&pv=db82820b-65dc-4337-a70e-f4d9e3bdeb94"
+

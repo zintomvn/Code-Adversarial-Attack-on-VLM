@@ -1,0 +1,10 @@
+{
+  "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp22_slcg_20261204\\exp22_all_results_complete.zip",
+  "bytes": 20998964,
+  "sha256": "b3afcea20815f3069279ca94d4d66c48ca1aaf2ba8da3c74fedda0f9305c0348",
+  "CRC_memberSHA": "PASS",
+  "members": 269,
+  "production_trajectory_rows": 6000,
+  "extracted": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp22_slcg_20261204\\raw_results",
+  "excludes": "model weights, optimizer checkpoint tensors, credentials"
+}

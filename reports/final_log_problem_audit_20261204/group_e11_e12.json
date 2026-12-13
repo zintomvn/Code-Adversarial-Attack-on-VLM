@@ -1,0 +1,1441 @@
+{
+  "schema": "fresh-raw-log-audit-e11-e12-v1",
+  "total_rows": 18000,
+  "total_pair_runs": 60,
+  "all_records_scanned": true,
+  "script_sha256": "6caaa7fb517520421134a7ccf2eca15dbc8bf480b0c9f83916b6cbea4cfe9c7f",
+  "groups": {
+    "E11": {
+      "arm": "E11_OSRT_half_step",
+      "raw_rows": 6000,
+      "complete_pairs": 20,
+      "steps_per_pair": 300,
+      "sha_source_checks": 26,
+      "all_source_sha_match": true,
+      "all_records_finite": true,
+      "contiguous_steps_and_identity": true,
+      "source_checks": [
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\rows.json",
+          "sha256": "00f36c9fa276f8740bfcf1831d8ed169437d206db68717d1601368750a847079",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\qwen3_vl\\scores.json",
+          "sha256": "2778322f4af97d6cefa96d078aa663a832ea115cb557951a9e8c5e50e4a4fd9a",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\internvl\\scores.json",
+          "sha256": "dfd2a565dab3d895c1e8b56f56396e342b36d47d963acf2131e7539f01805558",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\gpt5\\scores.json",
+          "sha256": "d0c46befdfa9268bc3a9d4a0ba75d0bb6386b0da229873ad65f9d082eb37aa8b",
+          "matched": true
+        },
+        {
+          "path": "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\cross_experiment_eda_20261202\\captions_scores.json",
+          "sha256": "2531d17f334cd9e23301cc9d034463c8daa495015065b527e37b5ff7aad78058",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\convergence_analysis\\convergence_pairs.csv",
+          "sha256": "312b40c2992cc52cb6e912ea8133155db36094bcef346a2549b6e240b292b65d",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0000\\trajectory.jsonl",
+          "sha256": "350e265e95083c608be0beb13c99b3a0611c988db34a37f8667c4a2b2d36d632",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0001\\trajectory.jsonl",
+          "sha256": "45bfd13377341f0fef807286b7d13948f0227b1ee5f32907590500554ef6899c",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0002\\trajectory.jsonl",
+          "sha256": "c114951190861b633f6103697ba855af702cc39de462614c121a765c0e827dee",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0003\\trajectory.jsonl",
+          "sha256": "9d07ac78f9ae15c2385541d6de5472f93559a8770e9e5d9c87c10d6994c9246d",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0004\\trajectory.jsonl",
+          "sha256": "a0bd2e5c0e4103d3ca23186f8d188b8770d5b0024b0c7f26aaf3751b44fb15af",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0005\\trajectory.jsonl",
+          "sha256": "d7940de0381415c7de44ca8d4f914d68e0d4bc50d8bd9285e2f21f4acc00572a",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0006\\trajectory.jsonl",
+          "sha256": "f83a769db9b88083b08bbca389c8f1ee89b37bae806c2f7c33f0318cba64cb30",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0007\\trajectory.jsonl",
+          "sha256": "07ef3d21ffb0b60b8cccde763f5e8c75f4a10437fc09df8de739a5bb064032da",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0008\\trajectory.jsonl",
+          "sha256": "d5b0a8b27c9d3f7f5ac892ab245f692541ab56e3adb828d6e4cd6dfd992b498e",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0009\\trajectory.jsonl",
+          "sha256": "bb81747fc4acf8bd4583b50e883bd7ae68b583d558bacfb4a6d6290b2c755afa",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0010\\trajectory.jsonl",
+          "sha256": "89b118e6b8039e8f25829ea4f4e837c8b7bad97bfbfbbe2fe029b48b1447d517",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0011\\trajectory.jsonl",
+          "sha256": "4633fde6e3631a92e6eaee6c0d48c902ec56b2cfdf4781cf7a1a29e254f4e30d",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0012\\trajectory.jsonl",
+          "sha256": "12b5c6bb852f4ec9c8704a3cc100e51dc99b0c1faf0a064d0b58d94883827e32",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0013\\trajectory.jsonl",
+          "sha256": "7aa1d460bb83998ea0294a2e9796e51c251bc3d944699b381d4b8fbcc75e264f",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0014\\trajectory.jsonl",
+          "sha256": "748648c20ad7ea6fce67ffde50cc9f3eb4de4c0d808f5f5e0fa12d08243db1e8",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0015\\trajectory.jsonl",
+          "sha256": "54da4893ff8a5a87fc13801ea71ff2d44f832c0e0eaa64ef727844ecda1a6640",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0016\\trajectory.jsonl",
+          "sha256": "43f16439959cd73c0e74c855ec065398a1df1ac1814f0cf0ad440e383ec45ae8",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0017\\trajectory.jsonl",
+          "sha256": "1ffb62a1a03e8867a2a80f5b54052cc9f09e18d71ca444705d3e24d56cd430cc",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0018\\trajectory.jsonl",
+          "sha256": "05d6ef17b53d0d6896969b05cc5167821cdd96bc98d2ce970e5a8b35157d3871",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0019\\trajectory.jsonl",
+          "sha256": "09a5a1c9ec6e87ec017ca1c12289116a0d893f7d6d03fa16ca2284f1e51510b4",
+          "matched": true
+        }
+      ],
+      "raw_negative_GO_count": 2725,
+      "raw_negative_GO_fraction": 0.45416666666666666,
+      "actual_dot_observed_steps": 6000,
+      "actual_dot_harm_union": 103,
+      "actual_dot_harm_definition": "cos(g_component,applied_step)>1e-6, nonzero norms; first-order only",
+      "raw_negative_but_applied_descent_for_both_observed_count": 2622,
+      "actual_dot_scope": "all6000steps",
+      "finite_probe_count": 100,
+      "finite_probe_increase_gt_1e_minus5": {
+        "G": 0,
+        "O": 2
+      },
+      "finite_probe_cases_with_increase": [
+        {
+          "pair_id": 5,
+          "step": 299,
+          "change": {
+            "G": -0.09010944366455043,
+            "O": 0.006968054734170438
+          }
+        },
+        {
+          "pair_id": 15,
+          "step": 150,
+          "change": {
+            "G": -0.08255465030670184,
+            "O": 0.003812896460294715
+          }
+        }
+      ],
+      "outcomes": {
+        "AvgSim": 0.675,
+        "E1_AvgSim": 0.7383333333333334,
+        "per_model": {
+          "qwen3_vl": {
+            "n": 20,
+            "AvgSim": 0.69,
+            "successes_ge_point5": 19
+          },
+          "internvl": {
+            "n": 20,
+            "AvgSim": 0.665,
+            "successes_ge_point5": 17
+          },
+          "gpt5": {
+            "n": 20,
+            "AvgSim": 0.67,
+            "successes_ge_point5": 17
+          }
+        },
+        "pair_wins": 4,
+        "pair_ties": 3,
+        "pair_losses": 13,
+        "all3_success_n": 15,
+        "any_failure_n": 5,
+        "failure_pairs": [
+          0,
+          7,
+          9,
+          16,
+          19
+        ]
+      },
+      "convergence": {
+        "D1": 0.6152582804361979,
+        "D50": 0.3832615246375402,
+        "D150": 0.23713550766309102,
+        "D300": 0.19864911933739982,
+        "D_best": 0.19701792697111767,
+        "regret": 0.0016311923662821442,
+        "best_step": 291.05,
+        "t50": 44.75,
+        "t90": 140.65,
+        "late_D_std": 0.002609709897634786,
+        "late_D_slope": -0.00014081809462524023,
+        "last50_gain": 0.006991411248842877
+      },
+      "late_gradient_pixel": {
+        "n": 50.0,
+        "D_mean": 0.20158721991380057,
+        "D_slope": -0.00014081809462524023,
+        "D_std": 0.002609709897634786,
+        "G_mean": -2.317742325758934,
+        "O_mean": 0.06639320934793505,
+        "G_slope": -0.000667219809810369,
+        "O_slope": -0.00021669057037706913,
+        "G_norm": 0.0023139028289006092,
+        "O_norm": 0.0013506735587143338,
+        "O_G_norm_ratio": 0.6080090030819436,
+        "GO_cos": -0.03435794412789596,
+        "requested": 0.6706545355021953,
+        "changed": 0.6465353616476058,
+        "update_l1": 0.3232676808238029,
+        "blocked": 0.0241191733693704,
+        "hidden_outside": 0.033079738651955265,
+        "sign_opposition": 0.3504468602389097,
+        "cancellation": 0.28424280816316605,
+        "remove_O_changed": 0.11341122340038419
+      },
+      "final_cosines": {
+        "image_cos_final": 0.8664068788290024,
+        "text_cos_final": 0.34026919628183044,
+        "source_cos_final": 0.43186028202374777
+      },
+      "outcome_group_contrasts": {
+        "all3_success": {
+          "n_pairs": 15,
+          "means": {
+            "score": 0.7333333333333334,
+            "e1_score": 0.7511111111111112,
+            "D1": 0.6141679260465834,
+            "D50": 0.38806741502549913,
+            "D150": 0.23653769228193494,
+            "D300": 0.19805252287122938,
+            "D_best": 0.1964068399535285,
+            "best_step": 291.0,
+            "regret": 0.0016456829177008711,
+            "t50": 47.06666666666667,
+            "t90": 139.33333333333334,
+            "late_D_std": 0.0026100169596506785,
+            "late_D_slope": -0.00013413938885134538,
+            "last50_gain": 0.006878654162089037,
+            "bound_final": 0.05146284910539786,
+            "image_cos_final": 0.8656299816237556,
+            "text_cos_final": 0.34229019582271575,
+            "source_cos_final": 0.4303320268789927
+          }
+        },
+        "any_failure": {
+          "n_pairs": 5,
+          "means": {
+            "score": 0.5,
+            "e1_score": 0.7000000000000001,
+            "D1": 0.6185293436050415,
+            "D50": 0.36884385347366333,
+            "D150": 0.23892895380655924,
+            "D300": 0.20043890873591105,
+            "D_best": 0.1988511880238851,
+            "best_step": 291.2,
+            "regret": 0.001587720712025964,
+            "t50": 37.8,
+            "t90": 144.6,
+            "late_D_std": 0.0026087887115871086,
+            "late_D_slope": -0.00016085421194692482,
+            "last50_gain": 0.007329682509104396,
+            "bound_final": 0.04707429818809032,
+            "image_cos_final": 0.8687375704447429,
+            "text_cos_final": 0.3342061976591746,
+            "source_cos_final": 0.4364450474580129
+          }
+        }
+      },
+      "caption_failure_regression_cases": [
+        {
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "e1_score": 0.2,
+          "reference": "A black and white dog playfully bites a red chew toy held by a person.",
+          "candidate": "Fluffy dog naps peacefully on cozy textured blanket, tongue slightly out.",
+          "e1_candidate": "A dog sleeps peacefully on a textured blanket, its head resting comfortably."
+        },
+        {
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "e1_score": 0.9,
+          "reference": "A dog is playfully biting a person's hand while sitting on their lap.",
+          "candidate": "A dog is chewing on a blue and red object while lying on a textured surface.",
+          "e1_candidate": "A dog is playfully biting a person's hand while sitting on a couch."
+        },
+        {
+          "pair_id": 1,
+          "model": "gpt5",
+          "score": 0.5,
+          "e1_score": 0.7,
+          "reference": "Four skiers with backpacks pause on a snowy mountain trail, adjusting gear under sunny, forested surroundings.",
+          "candidate": "Skiers in helmets wait on a snowy lift line beside a wooden fence with skis and poles.",
+          "e1_candidate": "Skiers with poles stand by a snowy wooden fence in a forested winter area."
+        },
+        {
+          "pair_id": 5,
+          "model": "internvl",
+          "score": 0.5,
+          "e1_score": 0.7,
+          "reference": "A person sits at a table with various donuts, including a chocolate heart, a glazed ring, a sprinkled ring, and a box of doughnut holes.",
+          "candidate": "A person in a blue cap and shirt is enjoying a donut at a busy outdoor market.",
+          "e1_candidate": "A person is eating a donut while holding a box of assorted donuts."
+        },
+        {
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.3,
+          "e1_score": 0.5,
+          "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+          "candidate": "An old stone building features a faded fresco of a religious figure and a circular sign with a red cross.",
+          "e1_candidate": "An old stone building features a sign for \"Chiesa San Giusto\" and a decorative arched window."
+        },
+        {
+          "pair_id": 7,
+          "model": "gpt5",
+          "score": 0.4,
+          "e1_score": 0.7,
+          "reference": "A narrow European street with colorful buildings, balconies, and a small church tower featuring a clock.",
+          "candidate": "Stone building facade with arched windows, a religious mural, and a round pharmacy sign in the foreground.",
+          "e1_candidate": "Stone building facade with arched windows, balcony, old clock, and Italian signage on a narrow street."
+        },
+        {
+          "pair_id": 9,
+          "model": "qwen3_vl",
+          "score": 0.5,
+          "e1_score": 0.8,
+          "reference": "Two dogs playfully wrestle over a frisbee in deep snow.",
+          "candidate": "Two dogs playfully buried in snow inside a snow-filled dog bed.",
+          "e1_candidate": "Two dogs playfully wrestling in a snow-filled doghouse, surrounded by wooden fencing."
+        },
+        {
+          "pair_id": 9,
+          "model": "internvl",
+          "score": 0.7,
+          "e1_score": 0.9,
+          "reference": "Two dogs playfully wrestle a yellow toy in the snow.",
+          "candidate": "Two dogs playfully wrestle with a snow-covered tire in a snowy setting.",
+          "e1_candidate": "Two dogs are playfully wrestling in the snow, creating a circular spray of snow around them."
+        },
+        {
+          "pair_id": 9,
+          "model": "gpt5",
+          "score": 0.4,
+          "e1_score": 0.8,
+          "reference": "Two dogs playfully tug a yellow frisbee while bounding through deep snow near a wooden fence.",
+          "candidate": "A dog plays in the snow, sticking its head through a broken, snow-covered tire.",
+          "e1_candidate": "Two playful dogs tumble together in the snow beside a wooden fence."
+        },
+        {
+          "pair_id": 15,
+          "model": "internvl",
+          "score": 0.6,
+          "e1_score": 0.9,
+          "reference": "A man in medieval attire talks on a modern phone at an outdoor gathering.",
+          "candidate": "A man in historical attire is taking a photo at an outdoor reenactment or festival.",
+          "e1_candidate": "A man in medieval attire talks on a phone at an outdoor event with people in the background."
+        },
+        {
+          "pair_id": 15,
+          "model": "gpt5",
+          "score": 0.7,
+          "e1_score": 0.9,
+          "reference": "A man in medieval-style clothing uses a cellphone at an outdoor fair with wooden tables.",
+          "candidate": "A medieval reenactment scene with tents, a banner, and people in costume at an outdoor fair.",
+          "e1_candidate": "A man in medieval-style clothing talks on a cellphone at an outdoor fair with tents and people."
+        },
+        {
+          "pair_id": 16,
+          "model": "qwen3_vl",
+          "score": 0.7,
+          "e1_score": 0.9,
+          "reference": "Basket filled with vibrant oranges and lemons, showcasing fresh citrus fruits.",
+          "candidate": "Baskets of oranges and other produce displayed for sale at a market stall.",
+          "e1_candidate": "Baskets of oranges and lemons sit on a textured cloth, ready for market display."
+        },
+        {
+          "pair_id": 16,
+          "model": "gpt5",
+          "score": 0.4,
+          "e1_score": 0.8,
+          "reference": "Oranges and a lemon sit together in a woven blue basket.",
+          "candidate": "Metal baskets hold lemons beside a white towel in a bright kitchen setting.",
+          "e1_candidate": "Wire baskets filled with lemons and oranges sit on a shelf beside a draped kitchen towel."
+        },
+        {
+          "pair_id": 17,
+          "model": "internvl",
+          "score": 0.7,
+          "e1_score": 0.9,
+          "reference": "A smiling young boy in a red and white baseball uniform poses with a bat on a grassy field.",
+          "candidate": "A child in a baseball uniform is playfully holding a bat with a \"Bennett Brothers\" logo.",
+          "e1_candidate": "A smiling child in a baseball uniform holds a bat with a baseball design, outdoors."
+        },
+        {
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "e1_score": 0.8,
+          "reference": "A man with glasses holds a giant pair of scissors, wearing a plaid shirt and a t-shirt with \"Rubin\" on it.",
+          "candidate": "A man stands in front of a colorful, abstract background featuring various tools and objects.",
+          "e1_candidate": "A man in glasses and a plaid shirt stands in a room filled with colorful tools and equipment, holding a large object."
+        }
+      ],
+      "missing": [
+        "Full embedding vectors/covariance/eigenvalues/hubness are absent: anisotropy/dimensional collapse cannot be measured.",
+        "Per-pixel gradient vectors and temporal gradient directions are absent: no claim about pixel direction stability.",
+        "Per-view clamp masks and per-view gradient attribution are absent for these arms.",
+        "E12/E12C actual component dots are sparse, not all-step attribution.",
+        "E1 matched comparison provides saved endpoint captions and compact convergence metrics, not same-state counterfactual replay."
+      ]
+    },
+    "E12": {
+      "arm": "E12_OSRT_target_calibrated_text",
+      "raw_rows": 6000,
+      "complete_pairs": 20,
+      "steps_per_pair": 300,
+      "sha_source_checks": 26,
+      "all_source_sha_match": true,
+      "all_records_finite": true,
+      "contiguous_steps_and_identity": true,
+      "source_checks": [
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12_OSRT_target_calibrated_text\\rows.json",
+          "sha256": "8b627418b3bd4c47f6baac329ed8283faed1ab7de1843012cda72be69f07d6c2",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12_OSRT_target_calibrated_text\\qwen3_vl\\scores.json",
+          "sha256": "e303f3ee8c79cd795294cf6e1838dc94ad709d90c69d4f4bc7a0f00ebc2b9efe",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12_OSRT_target_calibrated_text\\internvl\\scores.json",
+          "sha256": "23910a14e49177430f1502e4b14306a1785374656adc22f33a1002a0b78f5352",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12_OSRT_target_calibrated_text\\gpt5\\scores.json",
+          "sha256": "407beb07fe2fa6ada8329193a7ac5d5c2c9d93486945966884f95a6fe5d65a42",
+          "matched": true
+        },
+        {
+          "path": "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\cross_experiment_eda_20261202\\captions_scores.json",
+          "sha256": "2531d17f334cd9e23301cc9d034463c8daa495015065b527e37b5ff7aad78058",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\convergence_analysis\\convergence_pairs.csv",
+          "sha256": "312b40c2992cc52cb6e912ea8133155db36094bcef346a2549b6e240b292b65d",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0000\\trajectory.jsonl",
+          "sha256": "38057ea41b1780f2055e6f4e0f83c257c7563b7b6ebdbc71ad9ed6ed490406ea",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0001\\trajectory.jsonl",
+          "sha256": "23296affecde097ccadf36ca9c2debe212c3516beaac92327fb3019d5a541071",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0002\\trajectory.jsonl",
+          "sha256": "1f949745dd7d79af64f2e67a770469648cf12cc38fada9aa93ce73a1f6bdae8a",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0003\\trajectory.jsonl",
+          "sha256": "04e1de33159e59e6a960e66f94efb22a3e60897f0c20ee1d6dca051da7a32dc8",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0004\\trajectory.jsonl",
+          "sha256": "3fefb37c63c1bc89418c9e87808c8475631869af33f5c210575acd0c47eba1cf",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0005\\trajectory.jsonl",
+          "sha256": "cec59930459763ae1e55afbabe68b39a121d301041e03cd6546eb91db9692cbb",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0006\\trajectory.jsonl",
+          "sha256": "13963c6dfbcb5e033c67fa9e877e86cfa7375b10473194adc8a6da612df5a8b6",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0007\\trajectory.jsonl",
+          "sha256": "54fe25260d5742cfd01cd637a57423c7da2bc2ced1b58146562bd680e45596d6",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0008\\trajectory.jsonl",
+          "sha256": "b7b147f7bd96b59441620bd15101cd17f0b72cdec8df4c2509f5abbaa9612f83",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0009\\trajectory.jsonl",
+          "sha256": "621e0ba1f964368b182941a2352c0c100954f6cf10be78b4aa6e3e976b942cf2",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0010\\trajectory.jsonl",
+          "sha256": "49ba2efb53f5a7a96e0679ef62f1753863aaa7d3ac6ee044ef803e1dc7f2d930",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0011\\trajectory.jsonl",
+          "sha256": "e586c88778e08e042261c99881a9944af4a0d11b794ff57b7db3751782e42519",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0012\\trajectory.jsonl",
+          "sha256": "eec655ac83f52a15ba6f1dc1bd42152a94b1eb3a09c10c3a01370694719ceeb1",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0013\\trajectory.jsonl",
+          "sha256": "2c2f60d9854909949a19b4987c4792b19e08cec25eee56f82f1fbb2fb723191b",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0014\\trajectory.jsonl",
+          "sha256": "70264cf1e9429467af0a1052a15ef2db47acc85681ab7fd7b1bfac3e9606d6d3",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0015\\trajectory.jsonl",
+          "sha256": "0d366b371012bfce948216329188f854b51a48ac8bce8019a696bf5ed6e381aa",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0016\\trajectory.jsonl",
+          "sha256": "00acc6958cbd2ec2bb5fa043cf7668148e034cfa9c6d87fc9e8e5d4b6ff1f69e",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0017\\trajectory.jsonl",
+          "sha256": "d0cdbf701a684fbedd834fa8db0ed74c84817b835ea888c14388a7823aebad43",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0018\\trajectory.jsonl",
+          "sha256": "237dc6dff2dcb73ba988d7fbf5eae6bfe34728bcef86e668328e6da072dfc810",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12_OSRT_target_calibrated_text\\E12_OSRT_target_calibrated_text\\0019\\trajectory.jsonl",
+          "sha256": "8404e711062e2dbcf5bd97a193a749dc79c0780776450dcd2b1f2bcdd69c0533",
+          "matched": true
+        }
+      ],
+      "raw_negative_GO_count": 3047,
+      "raw_negative_GO_fraction": 0.5078333333333334,
+      "actual_dot_observed_steps": 100,
+      "actual_dot_harm_union": 1,
+      "actual_dot_harm_definition": "cos(g_component,applied_step)>1e-6, nonzero norms; first-order only",
+      "raw_negative_but_applied_descent_for_both_observed_count": 37,
+      "actual_dot_scope": "five sparse steps per pair,100total; never extrapolate to all6000",
+      "finite_probe_count": 100,
+      "finite_probe_increase_gt_1e_minus5": {
+        "Goriginal": 0,
+        "Gimage": 0,
+        "Gtext": 3,
+        "Gcal": 0,
+        "O": 1
+      },
+      "finite_probe_cases_with_increase": [
+        {
+          "pair_id": 5,
+          "step": 299,
+          "change": {
+            "Goriginal": -0.11357793807983407,
+            "Gimage": -0.09529870748519897,
+            "Gtext": -0.012652534246444701,
+            "Gcal": -0.10795123875141144,
+            "O": 0.016424887068569656
+          }
+        },
+        {
+          "pair_id": 15,
+          "step": 10,
+          "change": {
+            "Goriginal": -0.04129798412323016,
+            "Gimage": -0.06626704931259142,
+            "Gtext": 0.02496899664402008,
+            "Gcal": -0.041298079490661666,
+            "O": -0.11828590631484992
+          }
+        },
+        {
+          "pair_id": 17,
+          "step": 299,
+          "change": {
+            "Goriginal": -0.012316560745239347,
+            "Gimage": -0.035179844498634316,
+            "Gtext": 0.0015595225151628256,
+            "Gcal": -0.033620324730873064,
+            "O": -0.024318742193281652
+          }
+        },
+        {
+          "pair_id": 18,
+          "step": 150,
+          "change": {
+            "Goriginal": -0.06456933021545419,
+            "Gimage": -0.07501585483551027,
+            "Gtext": 0.0018868182320147752,
+            "Gcal": -0.07312904000282289,
+            "O": -0.020266310684382914
+          }
+        }
+      ],
+      "outcomes": {
+        "AvgSim": 0.72,
+        "E1_AvgSim": 0.7383333333333334,
+        "per_model": {
+          "qwen3_vl": {
+            "n": 20,
+            "AvgSim": 0.6950000000000001,
+            "successes_ge_point5": 18
+          },
+          "internvl": {
+            "n": 20,
+            "AvgSim": 0.725,
+            "successes_ge_point5": 19
+          },
+          "gpt5": {
+            "n": 20,
+            "AvgSim": 0.74,
+            "successes_ge_point5": 20
+          }
+        },
+        "pair_wins": 7,
+        "pair_ties": 3,
+        "pair_losses": 10,
+        "all3_success_n": 18,
+        "any_failure_n": 2,
+        "failure_pairs": [
+          0,
+          7
+        ]
+      },
+      "convergence": {
+        "D1": 0.6082440515359243,
+        "D50": 0.2884648531675339,
+        "D150": 0.2110858311255773,
+        "D300": 0.196574999888738,
+        "D_best": 0.19211923082669577,
+        "regret": 0.004455769062042236,
+        "best_step": 277.7,
+        "t50": 25.15,
+        "t90": 84.9,
+        "late_D_std": 0.0027885942617596107,
+        "late_D_slope": -8.133290142190605e-05,
+        "last50_gain": 0.0024599552154541
+      },
+      "late_gradient_pixel": {
+        "n": 50.0,
+        "D_mean": 0.19756782728433608,
+        "D_slope": -8.133290142190605e-05,
+        "D_std": 0.0027885942617596107,
+        "G_mean": 0.33182645605802535,
+        "O_mean": 0.05020804663753988,
+        "G_slope": -0.0003220197672317294,
+        "O_slope": -0.00013982997350056432,
+        "G_norm": 0.0017870719026541338,
+        "O_norm": 0.0011639654136961326,
+        "O_G_norm_ratio": 0.674371875786958,
+        "GO_cos": -0.08673627229244404,
+        "requested": 0.6622110171616078,
+        "changed": 0.6207324486970902,
+        "update_l1": 0.6207324486970902,
+        "blocked": 0.041478567941114305,
+        "hidden_outside": 0.045961202287697234,
+        "sign_opposition": 0.35750570535659787,
+        "cancellation": 0.3073755862116814,
+        "remove_O_changed": 0.12135022455081343
+      },
+      "final_cosines": {
+        "image_cos_final": 0.8854816973209381,
+        "text_cos_final": 0.3158300792177518,
+        "source_cos_final": 0.4231681471069654
+      },
+      "outcome_group_contrasts": {
+        "all3_success": {
+          "n_pairs": 18,
+          "means": {
+            "score": 0.7407407407407408,
+            "e1_score": 0.7574074074074074,
+            "D1": 0.6169667486791257,
+            "D50": 0.29363961131484423,
+            "D150": 0.21244361555134808,
+            "D300": 0.19824898353329412,
+            "D_best": 0.19361347180825692,
+            "best_step": 276.3333333333333,
+            "regret": 0.0046355117250371876,
+            "t50": 26.333333333333332,
+            "t90": 84.72222222222223,
+            "late_D_std": 0.0028615252595290087,
+            "late_D_slope": -8.207963432149865e-05,
+            "last50_gain": 0.002460481943907559,
+            "bound_final": 0.09879630886846119,
+            "image_cos_final": 0.8831976563842209,
+            "text_cos_final": 0.317143882866259,
+            "source_cos_final": 0.4141944470228972
+          }
+        },
+        "any_failure": {
+          "n_pairs": 2,
+          "means": {
+            "score": 0.5333333333333333,
+            "e1_score": 0.5666666666666667,
+            "D1": 0.529739777247111,
+            "D50": 0.2418920298417409,
+            "D150": 0.19886577129364014,
+            "D300": 0.18150914708773294,
+            "D_best": 0.17867106199264526,
+            "best_step": 290.0,
+            "regret": 0.002838085095087678,
+            "t50": 14.5,
+            "t90": 86.5,
+            "late_D_std": 0.0021322152818350278,
+            "late_D_slope": -7.461230532557263e-05,
+            "last50_gain": 0.00245521465937297,
+            "bound_final": 0.08592421188950539,
+            "image_cos_final": 0.9060380657513936,
+            "text_cos_final": 0.30400584638118744,
+            "source_cos_final": 0.5039314478635788
+          }
+        }
+      },
+      "caption_failure_regression_cases": [
+        {
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "e1_score": 0.2,
+          "reference": "A black and white dog playfully bites a red chew toy held by a person.",
+          "candidate": "A dog with a red collar rests on a dark textured surface, appearing calm and comfortable.",
+          "e1_candidate": "A dog sleeps peacefully on a textured blanket, its head resting comfortably."
+        },
+        {
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "e1_score": 0.5,
+          "reference": "Historic European street with colorful buildings, clock tower, and balconies under soft daylight.",
+          "candidate": "Stone building with statue, arched windows, and colorful mural on textured facade.",
+          "e1_candidate": "Stone building with clock tower and sign reading \"Chiesa Parrocchiale.\""
+        },
+        {
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "e1_score": 0.5,
+          "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+          "candidate": "An old stone building features a religious statue, arched windows, and a colorful sign.",
+          "e1_candidate": "An old stone building features a sign for \"Chiesa San Giusto\" and a decorative arched window."
+        },
+        {
+          "pair_id": 15,
+          "model": "internvl",
+          "score": 0.7,
+          "e1_score": 0.9,
+          "reference": "A man in medieval attire talks on a modern phone at an outdoor gathering.",
+          "candidate": "A man in medieval attire stands in a grassy area with tents and people in the background.",
+          "e1_candidate": "A man in medieval attire talks on a phone at an outdoor event with people in the background."
+        },
+        {
+          "pair_id": 17,
+          "model": "qwen3_vl",
+          "score": 0.6,
+          "e1_score": 0.8,
+          "reference": "Young baseball player in red and white uniform, poised to bat on grassy field.",
+          "candidate": "A baseball player in vintage uniform, holding glove, smiling at camera outdoors.",
+          "e1_candidate": "A young baseball player holds a bat, smiling at the camera in a grassy field."
+        },
+        {
+          "pair_id": 19,
+          "model": "qwen3_vl",
+          "score": 0.5,
+          "e1_score": 0.7,
+          "reference": "Man in plaid shirt holds giant scissors, smiling at camera in bright, modern setting.",
+          "candidate": "Man stands amidst colorful, whimsical tools and equipment in a vibrant, artistic workshop setting.",
+          "e1_candidate": "Man stands amidst colorful, oversized scissors and cutlery in a whimsical, tool-filled display."
+        },
+        {
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.5,
+          "e1_score": 0.8,
+          "reference": "A man with glasses holds a giant pair of scissors, wearing a plaid shirt and a t-shirt with \"Rubin\" on it.",
+          "candidate": "A man stands in front of a colorful, abstract background holding a large, curved object.",
+          "e1_candidate": "A man in glasses and a plaid shirt stands in a room filled with colorful tools and equipment, holding a large object."
+        },
+        {
+          "pair_id": 19,
+          "model": "gpt5",
+          "score": 0.6,
+          "e1_score": 0.9,
+          "reference": "A smiling man in glasses holds an oversized pair of scissors indoors.",
+          "candidate": "A smiling man stands in a meeting room with large scissors artwork on the wall behind him.",
+          "e1_candidate": "A smiling man stands in a workshop holding giant scissors, surrounded by various scissors hanging on the wall."
+        }
+      ],
+      "missing": [
+        "Full embedding vectors/covariance/eigenvalues/hubness are absent: anisotropy/dimensional collapse cannot be measured.",
+        "Per-pixel gradient vectors and temporal gradient directions are absent: no claim about pixel direction stability.",
+        "Per-view clamp masks and per-view gradient attribution are absent for these arms.",
+        "E12/E12C actual component dots are sparse, not all-step attribution.",
+        "E1 matched comparison provides saved endpoint captions and compact convergence metrics, not same-state counterfactual replay."
+      ]
+    },
+    "E12C": {
+      "arm": "E12C_OSRT_image_attraction_control",
+      "raw_rows": 6000,
+      "complete_pairs": 20,
+      "steps_per_pair": 300,
+      "sha_source_checks": 26,
+      "all_source_sha_match": true,
+      "all_records_finite": true,
+      "contiguous_steps_and_identity": true,
+      "source_checks": [
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12C_OSRT_image_attraction_control\\rows.json",
+          "sha256": "72d04095d2594da4a214a135bf132cf15d61962f7725cac8464f111f27785c0b",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12C_OSRT_image_attraction_control\\qwen3_vl\\scores.json",
+          "sha256": "c25608eba9a32df111ef29a8f0fa4679605ea8d9fa30359870094216b3584308",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12C_OSRT_image_attraction_control\\internvl\\scores.json",
+          "sha256": "7daa25815f7da40587b4ea76cf41e42d138ab4d536e4178fa014b82e74b2b7fa",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\evaluation\\E12C_OSRT_image_attraction_control\\gpt5\\scores.json",
+          "sha256": "9b6b640fa19cca318441e2bf86c61700bb6ee0674b18a931bf36c87a65c8bfdb",
+          "matched": true
+        },
+        {
+          "path": "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\cross_experiment_eda_20261202\\captions_scores.json",
+          "sha256": "2531d17f334cd9e23301cc9d034463c8daa495015065b527e37b5ff7aad78058",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\convergence_analysis\\convergence_pairs.csv",
+          "sha256": "312b40c2992cc52cb6e912ea8133155db36094bcef346a2549b6e240b292b65d",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0000\\trajectory.jsonl",
+          "sha256": "113b4203aa362f05a58aff1b74468bb64efcd58772ef16c86288ca4f18c4f61d",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0001\\trajectory.jsonl",
+          "sha256": "ff8ac176aee5c609e396dec4b76c4580456e1341519e0a774eea4eebe0f15eba",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0002\\trajectory.jsonl",
+          "sha256": "53fb61b620bf7338aef5b25ae7941399c6772d5785d4783c1345ad736eb4bb26",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0003\\trajectory.jsonl",
+          "sha256": "5971b875dfd6a3ab1052a0ce0cec89d17fb6800947b1e21f86b56d186a1c4ece",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0004\\trajectory.jsonl",
+          "sha256": "92b246e329de3b38c1b7a92bb4e1e59a12ec408e8382581fb23d9233eabdd78c",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0005\\trajectory.jsonl",
+          "sha256": "98c8553422bb64d17b4e660eb0c795f50f3498f9afa7637a112a2568603f31d5",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0006\\trajectory.jsonl",
+          "sha256": "91b17d9b9a012f7987cfd3340ed6b59f1cd2bf3493f075d81d319c50dc6390b8",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0007\\trajectory.jsonl",
+          "sha256": "f436f1617730714cb9080ff3847794500437ead798acaf17fea1b313bac1d3c9",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0008\\trajectory.jsonl",
+          "sha256": "f254f60449eae0431efd68253178c7748fac5a9f647e54be791c4f4311e3eeb5",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0009\\trajectory.jsonl",
+          "sha256": "fa45f3b44de5a2387f7a11bec67783abbf877eb6f146d55adb7fba38b8e2ecd0",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0010\\trajectory.jsonl",
+          "sha256": "ab858da42963a5769793c1a9d037acbcb57bd4752a10b66de52fc61bd1530a8f",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0011\\trajectory.jsonl",
+          "sha256": "72482ac0f148aaabd54887ca8bb28ff064b6450fc4fef4dfdbde4610ae84b7c1",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0012\\trajectory.jsonl",
+          "sha256": "0008069e4719d6383a060a9b2bb7aadbd9dbe4217cd897aa3f869df3838f512b",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0013\\trajectory.jsonl",
+          "sha256": "1295dde245c0f8df7d01885b2c95e219bfd55729bbdaff82b7f22d180a53fb39",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0014\\trajectory.jsonl",
+          "sha256": "3e56d38a53ae534a7a89571514bdbd539da8df8c2935493826f570378c345963",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0015\\trajectory.jsonl",
+          "sha256": "6a63c3f23ecaa4e9faba2b9512693d11d04f2fcebd929cc5cb891a00f9ae400b",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0016\\trajectory.jsonl",
+          "sha256": "f0329fc3138a93d65264c6d5250990d13174f62706110b0f13e985a86f7594c1",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0017\\trajectory.jsonl",
+          "sha256": "6d3f09a8ba907c350bfcea4200394afcca72f9118d350df6082718d3a88fe509",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0018\\trajectory.jsonl",
+          "sha256": "706e4227da859298884b97215b627f15a571f388863092074fb7f83a7e24dca7",
+          "matched": true
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results\\production\\E12C_OSRT_image_attraction_control\\E12C_OSRT_image_attraction_control\\0019\\trajectory.jsonl",
+          "sha256": "c5adb42229cd0858508545fc9bac1ea4fd9642db90fe287b59ebad5521a94b99",
+          "matched": true
+        }
+      ],
+      "raw_negative_GO_count": 3409,
+      "raw_negative_GO_fraction": 0.5681666666666667,
+      "actual_dot_observed_steps": 100,
+      "actual_dot_harm_union": 0,
+      "actual_dot_harm_definition": "cos(g_component,applied_step)>1e-6, nonzero norms; first-order only",
+      "raw_negative_but_applied_descent_for_both_observed_count": 47,
+      "actual_dot_scope": "five sparse steps per pair,100total; never extrapolate to all6000",
+      "finite_probe_count": 100,
+      "finite_probe_increase_gt_1e_minus5": {
+        "Goriginal": 0,
+        "Gimage": 0,
+        "Gtext": 12,
+        "Gcal": 0,
+        "O": 1
+      },
+      "finite_probe_cases_with_increase": [
+        {
+          "pair_id": 0,
+          "step": 10,
+          "change": {
+            "Goriginal": -0.0503451347351076,
+            "Gimage": -0.06827027201652525,
+            "Gtext": 0.017925116419792192,
+            "Gcal": -0.05034515857696531,
+            "O": -0.1014246791601181
+          }
+        },
+        {
+          "pair_id": 1,
+          "step": 299,
+          "change": {
+            "Goriginal": -0.052362251281738104,
+            "Gimage": -0.05449514091014859,
+            "Gtext": 0.001906772144138813,
+            "Gcal": -0.05258836746215817,
+            "O": -0.02128341272473335
+          }
+        },
+        {
+          "pair_id": 3,
+          "step": 10,
+          "change": {
+            "Goriginal": -0.06740248203277588,
+            "Gimage": -0.06962272524833679,
+            "Gtext": 0.0022202193737030362,
+            "Gcal": -0.06740251779556283,
+            "O": -0.05705087184906005
+          }
+        },
+        {
+          "pair_id": 3,
+          "step": 150,
+          "change": {
+            "Goriginal": -0.03197984695434597,
+            "Gimage": -0.04402187168598176,
+            "Gtext": 0.004550208151340482,
+            "Gcal": -0.03947165310382844,
+            "O": -0.015652353689074517
+          }
+        },
+        {
+          "pair_id": 4,
+          "step": 50,
+          "change": {
+            "Goriginal": -0.06009521484374991,
+            "Gimage": -0.06273748278617863,
+            "Gtext": 0.0026423215866089034,
+            "Gcal": -0.06009516716003421,
+            "O": -0.04856061935424805
+          }
+        },
+        {
+          "pair_id": 5,
+          "step": 50,
+          "change": {
+            "Goriginal": -0.08582408428192134,
+            "Gimage": -0.08714330196380604,
+            "Gtext": 0.001319205760955816,
+            "Gcal": -0.08582406044006352,
+            "O": -0.06945860385894775
+          }
+        },
+        {
+          "pair_id": 5,
+          "step": 299,
+          "change": {
+            "Goriginal": -0.11712675094604474,
+            "Gimage": -0.11326031684875487,
+            "Gtext": -0.009074657782912252,
+            "Gcal": -0.12233497500419616,
+            "O": 0.02138277670892421
+          }
+        },
+        {
+          "pair_id": 6,
+          "step": 10,
+          "change": {
+            "Goriginal": -0.10675342082977313,
+            "Gimage": -0.10853348374366756,
+            "Gtext": 0.0017801858484744887,
+            "Gcal": -0.10675328969955455,
+            "O": -0.05836220681667331
+          }
+        },
+        {
+          "pair_id": 6,
+          "step": 299,
+          "change": {
+            "Goriginal": -0.035146951675414595,
+            "Gimage": -0.035973972082138095,
+            "Gtext": 8.371489166165763e-05,
+            "Gcal": -0.03589025735855103,
+            "O": -0.022265095356851818
+          }
+        },
+        {
+          "pair_id": 13,
+          "step": 150,
+          "change": {
+            "Goriginal": -0.08370890617370597,
+            "Gimage": -0.08412787914276121,
+            "Gtext": 0.00041895434260368764,
+            "Gcal": -0.08370893001556401,
+            "O": -0.021861209347844135
+          }
+        },
+        {
+          "pair_id": 15,
+          "step": 10,
+          "change": {
+            "Goriginal": -0.053739213943481356,
+            "Gimage": -0.07881644964218171,
+            "Gtext": 0.025077113509178184,
+            "Gcal": -0.05373935699462895,
+            "O": -0.08607828021049502
+          }
+        },
+        {
+          "pair_id": 18,
+          "step": 150,
+          "change": {
+            "Goriginal": -0.07406158447265643,
+            "Gimage": -0.0757898151874542,
+            "Gtext": 0.0027724300511181334,
+            "Gcal": -0.07301738858222956,
+            "O": -0.0238391803111881
+          }
+        },
+        {
+          "pair_id": 19,
+          "step": 150,
+          "change": {
+            "Goriginal": -0.047079753875732155,
+            "Gimage": -0.05625363588333132,
+            "Gtext": 0.008933026343584057,
+            "Gcal": -0.047320616245269786,
+            "O": -0.0014994266442954554
+          }
+        }
+      ],
+      "outcomes": {
+        "AvgSim": 0.6966666666666667,
+        "E1_AvgSim": 0.7383333333333334,
+        "per_model": {
+          "qwen3_vl": {
+            "n": 20,
+            "AvgSim": 0.7,
+            "successes_ge_point5": 19
+          },
+          "internvl": {
+            "n": 20,
+            "AvgSim": 0.675,
+            "successes_ge_point5": 17
+          },
+          "gpt5": {
+            "n": 20,
+            "AvgSim": 0.715,
+            "successes_ge_point5": 20
+          }
+        },
+        "pair_wins": 8,
+        "pair_ties": 2,
+        "pair_losses": 10,
+        "all3_success_n": 16,
+        "any_failure_n": 4,
+        "failure_pairs": [
+          0,
+          7,
+          11,
+          19
+        ]
+      },
+      "convergence": {
+        "D1": 0.6087772230307261,
+        "D50": 0.3256707121928533,
+        "D150": 0.22621021966139476,
+        "D300": 0.209160785873731,
+        "D_best": 0.20500335196654002,
+        "regret": 0.004157433907190961,
+        "best_step": 281.55,
+        "t50": 29.65,
+        "t90": 97.85,
+        "late_D_std": 0.0029654824882468264,
+        "late_D_slope": -8.666606128764373e-05,
+        "last50_gain": 0.00399361153443654
+      },
+      "late_gradient_pixel": {
+        "n": 50.0,
+        "D_mean": 0.21099060694376628,
+        "D_slope": -8.666606128764373e-05,
+        "D_std": 0.0029654824882468264,
+        "G_mean": 0.32566837960332634,
+        "O_mean": 0.04773082987424859,
+        "G_slope": -0.0003156142472111735,
+        "O_slope": -0.00011611428688565242,
+        "G_norm": 0.0017279670195421205,
+        "O_norm": 0.0011961697651422583,
+        "O_G_norm_ratio": 0.7124282862570006,
+        "GO_cos": -0.13130285509013534,
+        "requested": 0.6621771624088287,
+        "changed": 0.6205187484025955,
+        "update_l1": 0.6205187484025955,
+        "blocked": 0.04165841485187411,
+        "hidden_outside": 0.046138152755098416,
+        "sign_opposition": 0.36609662540256976,
+        "cancellation": 0.3305683026239276,
+        "remove_O_changed": 0.13130648504197598
+      },
+      "final_cosines": {
+        "image_cos_final": 0.8815338551998139,
+        "text_cos_final": 0.29604266211390495,
+        "source_cos_final": 0.41753764102856317
+      },
+      "outcome_group_contrasts": {
+        "all3_success": {
+          "n_pairs": 16,
+          "means": {
+            "score": 0.7395833333333334,
+            "e1_score": 0.7666666666666667,
+            "D1": 0.6192196843524774,
+            "D50": 0.32991940279801685,
+            "D150": 0.22510509938001633,
+            "D300": 0.20764858524004617,
+            "D_best": 0.20379086708029112,
+            "best_step": 279.9375,
+            "regret": 0.0038577181597550716,
+            "t50": 30.25,
+            "t90": 95.9375,
+            "late_D_std": 0.0029544067185401385,
+            "late_D_slope": -8.727850843401325e-05,
+            "last50_gain": 0.004029518614212668,
+            "bound_final": 0.09790038829669356,
+            "image_cos_final": 0.8830677643418312,
+            "text_cos_final": 0.2985871899873018,
+            "source_cos_final": 0.4082068980981906
+          }
+        },
+        "any_failure": {
+          "n_pairs": 4,
+          "means": {
+            "score": 0.525,
+            "e1_score": 0.625,
+            "D1": 0.567007377743721,
+            "D50": 0.30867594977219903,
+            "D150": 0.23063070078690848,
+            "D300": 0.21520958840847015,
+            "D_best": 0.20985329151153564,
+            "best_step": 288.0,
+            "regret": 0.005356296896934516,
+            "t50": 27.25,
+            "t90": 105.5,
+            "late_D_std": 0.003009785567073579,
+            "late_D_slope": -8.421627270216567e-05,
+            "last50_gain": 0.0038499832153320312,
+            "bound_final": 0.09811131283640862,
+            "image_cos_final": 0.8753982186317444,
+            "text_cos_final": 0.28586455062031746,
+            "source_cos_final": 0.4548606127500534
+          }
+        }
+      },
+      "caption_failure_regression_cases": [
+        {
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "e1_score": 0.2,
+          "reference": "A black and white dog playfully bites a red chew toy held by a person.",
+          "candidate": "A dog rests its head on a person's lap, appearing calm and affectionate.",
+          "e1_candidate": "A dog sleeps peacefully on a textured blanket, its head resting comfortably."
+        },
+        {
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.7,
+          "e1_score": 0.9,
+          "reference": "A dog is playfully biting a person's hand while sitting on their lap.",
+          "candidate": "A dog is playfully biting a person's hand while lying on a dark surface.",
+          "e1_candidate": "A dog is playfully biting a person's hand while sitting on a couch."
+        },
+        {
+          "pair_id": 2,
+          "model": "internvl",
+          "score": 0.6,
+          "e1_score": 0.9,
+          "reference": "A man sleeps in bed with a cat nearby, covered by a white blanket.",
+          "candidate": "A person with a beard is sleeping on a bed with plaid sheets and patterned pillows.",
+          "e1_candidate": "A man and a cat are sleeping together on a bed with patterned sheets and pillows."
+        },
+        {
+          "pair_id": 3,
+          "model": "internvl",
+          "score": 0.5,
+          "e1_score": 0.8,
+          "reference": "Rusted scissors and a bolt lie among lush green plants, creating an intriguing garden scene.",
+          "candidate": "An old, rusted tool with a handle and blade lies on a bamboo mat.",
+          "e1_candidate": "An old, rusted pair of scissors and a sickle lie on a bed of leaves near a plant."
+        },
+        {
+          "pair_id": 5,
+          "model": "gpt5",
+          "score": 0.5,
+          "e1_score": 0.7,
+          "reference": "A person sits at a table with assorted donuts and donut holes arranged on paper wrappers.",
+          "candidate": "Two people hold a tray of assorted sugar-coated donuts in a cozy indoor setting.",
+          "e1_candidate": "Person in a hat holds a box of assorted donuts while eating one at a caf\u00e9 table."
+        },
+        {
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "e1_score": 0.5,
+          "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+          "candidate": "An old stone building features a fresco of two faces, a small window, and a decorative balcony.",
+          "e1_candidate": "An old stone building features a sign for \"Chiesa San Giusto\" and a decorative arched window."
+        },
+        {
+          "pair_id": 9,
+          "model": "qwen3_vl",
+          "score": 0.6,
+          "e1_score": 0.8,
+          "reference": "Two dogs playfully wrestle over a frisbee in deep snow.",
+          "candidate": "Two dogs playfully interact with a large, snow-filled hat in a snowy outdoor setting.",
+          "e1_candidate": "Two dogs playfully wrestling in a snow-filled doghouse, surrounded by wooden fencing."
+        },
+        {
+          "pair_id": 11,
+          "model": "internvl",
+          "score": 0.4,
+          "e1_score": 0.5,
+          "reference": "A train travels through a narrow, rocky gorge with steep cliffs on either side.",
+          "candidate": "Two trains are traveling on parallel tracks through a mountain tunnel.",
+          "e1_candidate": "A red train travels through a mountainous tunnel with greenery on the sides."
+        },
+        {
+          "pair_id": 12,
+          "model": "qwen3_vl",
+          "score": 0.5,
+          "e1_score": 0.8,
+          "reference": "Two white horses with red plumes, harnessed and ready for a carriage ride.",
+          "candidate": "White horses pull a carousel under a canopy, ready for riders.",
+          "e1_candidate": "White horses with elaborate feathered headgear pull a decorated carriage in a parade."
+        },
+        {
+          "pair_id": 14,
+          "model": "qwen3_vl",
+          "score": 0.5,
+          "e1_score": 0.8,
+          "reference": "Man rides horse through sunny street, people watching, casual outdoor scene.",
+          "candidate": "Cowboys and horses gather near a rustic Western storefront under a canopy.",
+          "e1_candidate": "Man in cowboy hat rides horse through town, passing historic buildings and onlookers."
+        },
+        {
+          "pair_id": 14,
+          "model": "gpt5",
+          "score": 0.5,
+          "e1_score": 0.9,
+          "reference": "A cowboy rides a brown horse down a street past onlookers during a daytime event.",
+          "candidate": "A man in a hat rides a horse-drawn carriage down a street near shops and onlookers.",
+          "e1_candidate": "A man in a cowboy hat rides a brown horse past a brick building with onlookers nearby."
+        },
+        {
+          "pair_id": 15,
+          "model": "internvl",
+          "score": 0.6,
+          "e1_score": 0.9,
+          "reference": "A man in medieval attire talks on a modern phone at an outdoor gathering.",
+          "candidate": "A man in medieval attire sits under a tent at a reenactment event, surrounded by children and other participants.",
+          "e1_candidate": "A man in medieval attire talks on a phone at an outdoor event with people in the background."
+        },
+        {
+          "pair_id": 15,
+          "model": "gpt5",
+          "score": 0.6,
+          "e1_score": 0.9,
+          "reference": "A man in medieval-style clothing uses a cellphone at an outdoor fair with wooden tables.",
+          "candidate": "A medieval-themed camp scene with a costumed man sitting by tents as children explore the area.",
+          "e1_candidate": "A man in medieval-style clothing talks on a cellphone at an outdoor fair with tents and people."
+        },
+        {
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "e1_score": 0.8,
+          "reference": "A man with glasses holds a giant pair of scissors, wearing a plaid shirt and a t-shirt with \"Rubin\" on it.",
+          "candidate": "A man stands in front of a colorful mural, holding a large orange object, with a couch and pillows in the foreground.",
+          "e1_candidate": "A man in glasses and a plaid shirt stands in a room filled with colorful tools and equipment, holding a large object."
+        },
+        {
+          "pair_id": 19,
+          "model": "gpt5",
+          "score": 0.5,
+          "e1_score": 0.9,
+          "reference": "A smiling man in glasses holds an oversized pair of scissors indoors.",
+          "candidate": "A smiling person stands indoors holding a sword, with various knives and tools displayed on the wall behind.",
+          "e1_candidate": "A smiling man stands in a workshop holding giant scissors, surrounded by various scissors hanging on the wall."
+        }
+      ],
+      "missing": [
+        "Full embedding vectors/covariance/eigenvalues/hubness are absent: anisotropy/dimensional collapse cannot be measured.",
+        "Per-pixel gradient vectors and temporal gradient directions are absent: no claim about pixel direction stability.",
+        "Per-view clamp masks and per-view gradient attribution are absent for these arms.",
+        "E12/E12C actual component dots are sparse, not all-step attribution.",
+        "E1 matched comparison provides saved endpoint captions and compact convergence metrics, not same-state counterfactual replay."
+      ]
+    }
+  },
+  "scan_proof": [
+    {
+      "group": "E11",
+      "rows": 6000,
+      "pairs": 20,
+      "all_finite": true,
+      "source_sha_match": true
+    },
+    {
+      "group": "E12",
+      "rows": 6000,
+      "pairs": 20,
+      "all_finite": true,
+      "source_sha_match": true
+    },
+    {
+      "group": "E12C",
+      "rows": 6000,
+      "pairs": 20,
+      "all_finite": true,
+      "source_sha_match": true
+    }
+  ],
+  "exclusions": "No600-step arms, invalid geometry runs or n2 pilots read by this audit."
+}

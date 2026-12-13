@@ -1,0 +1,893 @@
+uid=1_0 RootWebArea "notebook.py" url="https://sb-3dd4e3ce2f1fb817-session.sb.molab.run/session/eyJub3RlYm9va19pZCI6Im5iX2kzbmNYZHMxZXZSVHpDQ1NqVlk3N2QiLCJvcmdfaWQiOiJvcmdfM0tvWTZ6d0g0dVVFVEdueDk5SmpFZlZVTVNrIiwidXNlcl9pZCI6InVzZXJfM0tvWTZlcUhaaEtMNW5UY3ZwSlJqUEJPbGttIiwic2FuZGJveF9pZCI6InNiLTNkZDRlM2NlMmYxZmI4MTciLCJ0dW5uZWxfdXJsIjoiL3YxL3NhbmRib3hlcy9zYi0zZGQ0ZTNjZTJmMWZiODE3L3Byb3h5LyIsImF1dGhfdG9rZW4iOiJjMDZiZDQyYzk3YzA4NzgxMGY0ZjFiZWIyOGZhMjllMDE4ODJmNWM3YmE0MDA2MzA5NTI3NTJlYzg1NGQ0NDY5IiwiZXhwaXJlc19hdCI6MTc5NjIyODEwN30dCbDCJaxIS2gfXmSb2eS7P5gGFtNxuLvaePIBPIAtiA"
+  uid=1_1 listbox "Sidebar panels" orientation="vertical"
+    uid=1_2 option description="Click to start dragging." selectable
+    uid=1_3 option description="Click to start dragging." selectable
+    uid=1_4 option description="Click to start dragging." selectable
+    uid=1_5 option description="Click to start dragging." selectable
+    uid=1_6 option description="Click to start dragging." selectable
+    uid=1_7 option description="Click to start dragging." selectable
+    uid=1_8 option description="Click to start dragging." selectable
+  uid=1_9 button
+  uid=1_10 StaticText "FILES"
+  uid=1_11 button
+  uid=1_12 button "REMOTE STORAGE" expandable
+  uid=1_13 button "FILES" expandable expanded
+  uid=1_14 region "FILES"
+    uid=1_15 button "Choose Files" value="No file chosen"
+    uid=1_16 button "Choose Files" value="No file chosen"
+    uid=1_17 button
+    uid=1_18 button
+    uid=1_19 button
+    uid=1_20 button "Upload files to marimo"
+    uid=1_21 button
+    uid=1_22 button
+    uid=1_23 button
+    uid=1_24 textbox "Search files and folders" description="Search names in all configured roots, up to 20 folders deep. Generated directories such as node_modules and .git are excluded."
+    uid=1_25 tree orientation="vertical"
+      uid=1_26 treeitem ".config" expandable level="1" selectable
+        uid=1_27 button "More options" expandable haspopup="menu"
+      uid=1_28 treeitem "__marimo__" expandable level="1" selectable
+        uid=1_29 button "More options" expandable haspopup="menu"
+      uid=1_30 treeitem "exp3_recovered_export" expandable level="1" selectable
+        uid=1_31 button "More options" expandable haspopup="menu"
+      uid=1_32 treeitem "OSRT-V2-Attack" expandable level="1" selectable
+        uid=1_33 button "More options" expandable haspopup="menu"
+      uid=1_34 treeitem "osrt_exp4_random_adv_crop_n2_20261202" expandable level="1" selectable
+        uid=1_35 button "More options" expandable haspopup="menu"
+      uid=1_36 treeitem "osrt_exp7_exp41_n20_20261202" expandable level="1" selectable
+        uid=1_37 button "More options" expandable haspopup="menu"
+      uid=1_38 treeitem "osrt_exp8_onward_20261202" expandable level="1" selectable
+        uid=1_39 button "More options" expandable haspopup="menu"
+      uid=1_40 treeitem ".env" level="1" selectable
+        uid=1_41 button "More options" expandable haspopup="menu"
+      uid=1_42 treeitem ".env_1" level="1" selectable
+        uid=1_43 button "More options" expandable haspopup="menu"
+      uid=1_44 treeitem "dev100_clean_inputs.zip" level="1" selectable
+        uid=1_45 button "More options" expandable haspopup="menu"
+      uid=1_46 treeitem "dev100_clean_inputs_1.zip" level="1" selectable
+        uid=1_47 button "More options" expandable haspopup="menu"
+      uid=1_48 treeitem "eda_h57_llava_dev100_caption_bank.json" level="1" selectable
+        uid=1_49 button "More options" expandable haspopup="menu"
+      uid=1_50 treeitem "eda_h57_llava_dev100_caption_bank_1.json" level="1" selectable
+        uid=1_51 button "More options" expandable haspopup="menu"
+      uid=1_52 treeitem "fixed_e1_evaluation_cache.zip" level="1" selectable
+        uid=1_53 button "More options" expandable haspopup="menu"
+      uid=1_54 treeitem "fixed_e1_evaluation_cache_1.zip" level="1" selectable
+        uid=1_55 button "More options" expandable haspopup="menu"
+      uid=1_56 treeitem "notebook.py" level="1" selectable
+        uid=1_57 button "More options" expandable haspopup="menu"
+      uid=1_58 treeitem "osrt_exp4_random_crop_code.zip" level="1" selectable
+        uid=1_59 button "More options" expandable haspopup="menu"
+      uid=1_60 treeitem "osrt_exp4_random_crop_code_1.zip" level="1" selectable
+        uid=1_61 button "More options" expandable haspopup="menu"
+      uid=1_62 treeitem "osrt_exp7_exp41_code.zip" level="1" selectable
+        uid=1_63 button "More options" expandable haspopup="menu"
+      uid=1_64 treeitem "osrt_exp7_exp41_code_1.zip" level="1" selectable
+        uid=1_65 button "More options" expandable haspopup="menu"
+      uid=1_66 treeitem "osrt_exp8_pixel_code.zip" level="1" selectable
+        uid=1_67 button "More options" expandable haspopup="menu"
+      uid=1_68 treeitem "pyproject.toml" level="1" selectable
+        uid=1_69 button "More options" expandable haspopup="menu"
+      uid=1_70 treeitem "S2PA_OSRT10_released_local_ot_vs_a_n50_results.zip" level="1" selectable
+        uid=1_71 button "More options" expandable haspopup="menu"
+  uid=1_72 separator orientation="horizontal" value="30" valuemax="75" valuemin="10" valuetext=""
+  uid=1_73 StaticText "You are currently connected as a reader."
+  uid=1_74 button "Take over"
+  uid=1_75 generic
+    uid=1_76 generic live="polite" relevant="additions text"
+    uid=1_77 generic
+      uid=1_78 textbox autocomplete="list" multiline readonly value="def e8_progress(tick):
+    from pathlib import Path
+    from collections import deque
+    from datetime import datetime,timezone,timedelta
+    import json,html
+    root=Path("/marimo/osrt_exp8_onward_20261202")
+    arms=("E8_OSRT_actual_step_audit","E9_OSRT_feasible_step_projection","E10_OSRT_PCGrad_sign","E11_OSRT_half_step")
+    def read(p):
+        try:return json.loads(p.read_text())
+        except (OSError,ValueError):return {}
+    def last(p):
+        if not p.is_file():return {}
+        for line in reversed(deque(p.open(),maxlen=3)):
+            try:return json.loads(line)
+            except ValueError:pass
+        return {}
+    state=read(root/"pipeline_status.json")
+    persistence=read(root/"persistence_status.json")
+    decision=read(root/"pilot_decision.json")
+    rows=[]
+    for arm in arms:
+        folder=root/"production"/arm
+        completed=0;active={}"
+    uid=1_79 heading "E8–E11: actual pixel-step optimization" level="1"
+    uid=1_80 StaticText "Updated 2026-12-02 22:45:48 UTC+7 · refresh 10s"
+    uid=1_81 StaticText "Stage: "
+    uid=1_82 StaticText "complete"
+    uid=1_83 StaticText " · PID 19750"
+    uid=1_84 StaticText "Planned production samples: "
+    uid=1_85 StaticText "22"
+    uid=1_86 StaticText " (E8 pilot + selected arms)."
+    uid=1_87 StaticText "Completed checkpoints restored: "
+    uid=1_88 StaticText "22"
+    uid=1_89 StaticText " · errors: 0"
+    uid=1_90 StaticText "Pilot union-harm fraction: 0.008333333333333333 · gate: False"
+    uid=1_91 StaticText "E8–E11 progress"
+    uid=1_92 button
+    uid=1_93 combobox expandable haspopup="menu" value="10s"
+      uid=1_94 option "off" selectable value="off"
+      uid=1_95 option "10s" selectable selected value="10s"
+      uid=1_96 option "30s" selectable value="30s"
+      uid=1_97 option "60s" selectable value="60s"
+    uid=1_98 textbox "Search..."
+    uid=1_99 button "Columns" expandable haspopup="dialog"
+    uid=1_100 button "Visualize"
+    uid=1_101 button "Explore"
+    uid=1_102 button "Export" expandable haspopup="dialog"
+    uid=1_103 StaticText "arm"
+    uid=1_104 button "Sort column ascending"
+    uid=1_105 button "Column options" expandable haspopup="menu"
+    uid=1_106 StaticText "state"
+    uid=1_107 button "Sort column ascending"
+    uid=1_108 button "Column options" expandable haspopup="menu"
+    uid=1_109 StaticText "complete"
+    uid=1_110 button "Sort column ascending"
+    uid=1_111 button "Column options" expandable haspopup="menu"
+    uid=1_112 StaticText "pair"
+    uid=1_113 button "Sort column ascending"
+    uid=1_114 button "Column options" expandable haspopup="menu"
+    uid=1_115 StaticText "step"
+    uid=1_116 button "Sort column ascending"
+    uid=1_117 button "Column options" expandable haspopup="menu"
+    uid=1_118 StaticText "distance"
+    uid=1_119 button "Sort column ascending"
+    uid=1_120 button "Column options" expandable haspopup="menu"
+    uid=1_121 StaticText "G"
+    uid=1_122 button "Sort column ascending"
+    uid=1_123 button "Column options" expandable haspopup="menu"
+    uid=1_124 StaticText "O"
+    uid=1_125 button "Sort column ascending"
+    uid=1_126 button "Column options" expandable haspopup="menu"
+    uid=1_127 StaticText "step_dot_G"
+    uid=1_128 button "Sort column ascending"
+    uid=1_129 button "Column options" expandable haspopup="menu"
+    uid=1_130 StaticText "step_dot_O"
+    uid=1_131 button "Sort column ascending"
+    uid=1_132 button "Column options" expandable haspopup="menu"
+    uid=1_133 cell "E8"
+      uid=1_134 StaticText "E8"
+    uid=1_135 cell "Complete"
+      uid=1_136 StaticText "Complete"
+    uid=1_137 cell "2/2"
+      uid=1_138 StaticText "2/2"
+    uid=1_139 cell "-"
+      uid=1_140 StaticText "-"
+    uid=1_141 cell "-"
+      uid=1_142 StaticText "-"
+    uid=1_143 cell "-"
+      uid=1_144 StaticText "-"
+    uid=1_145 cell "-"
+      uid=1_146 StaticText "-"
+    uid=1_147 cell "-"
+      uid=1_148 StaticText "-"
+    uid=1_149 cell "-"
+      uid=1_150 StaticText "-"
+    uid=1_151 cell "-"
+      uid=1_152 StaticText "-"
+    uid=1_153 cell "E9"
+      uid=1_154 StaticText "E9"
+    uid=1_155 cell "Skipped by pilot gate"
+      uid=1_156 StaticText "Skipped by pilot gate"
+    uid=1_157 cell "-"
+      uid=1_158 StaticText "-"
+    uid=1_159 cell "-"
+      uid=1_160 StaticText "-"
+    uid=1_161 cell "-"
+      uid=1_162 StaticText "-"
+    uid=1_163 cell "-"
+      uid=1_164 StaticText "-"
+    uid=1_165 cell "-"
+      uid=1_166 StaticText "-"
+    uid=1_167 cell "-"
+      uid=1_168 StaticText "-"
+    uid=1_169 cell "-"
+      uid=1_170 StaticText "-"
+    uid=1_171 cell "-"
+      uid=1_172 StaticText "-"
+    uid=1_173 cell "E10"
+      uid=1_174 StaticText "E10"
+    uid=1_175 cell "Skipped by pilot gate"
+      uid=1_176 StaticText "Skipped by pilot gate"
+    uid=1_177 cell "-"
+      uid=1_178 StaticText "-"
+    uid=1_179 cell "-"
+      uid=1_180 StaticText "-"
+    uid=1_181 cell "-"
+      uid=1_182 StaticText "-"
+    uid=1_183 cell "-"
+      uid=1_184 StaticText "-"
+    uid=1_185 cell "-"
+      uid=1_186 StaticText "-"
+    uid=1_187 cell "-"
+      uid=1_188 StaticText "-"
+    uid=1_189 cell "-"
+      uid=1_190 StaticText "-"
+    uid=1_191 cell "-"
+      uid=1_192 StaticText "-"
+    uid=1_193 cell "E11"
+      uid=1_194 StaticText "E11"
+    uid=1_195 cell "Complete"
+      uid=1_196 StaticText "Complete"
+    uid=1_197 cell "20/20"
+      uid=1_198 StaticText "20/20"
+    uid=1_199 cell "-"
+      uid=1_200 StaticText "-"
+    uid=1_201 cell "-"
+      uid=1_202 StaticText "-"
+    uid=1_203 cell "-"
+      uid=1_204 StaticText "-"
+    uid=1_205 cell "-"
+      uid=1_206 StaticText "-"
+    uid=1_207 cell "-"
+      uid=1_208 StaticText "-"
+    uid=1_209 cell "-"
+      uid=1_210 StaticText "-"
+    uid=1_211 cell "-"
+      uid=1_212 StaticText "-"
+    uid=1_213 StaticText "4 rows, 10 columns"
+    uid=1_214 StaticText "No selection"
+    uid=1_215 heading "Latest attack / evaluation logs" level="3"
+    uid=1_216 StaticText "E11_OSRT_half_step.log
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+
+E8_OSRT_actual_step_audit.log
+Loading weights:  72%|███████▏  | 564/781 [00:02<00:00, 742.26it/s]
+Loading weights: 100%|██████████| 781/781 [00:02<00:00, 312.65it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+GPU 0: model ready in 3.09 s
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+
+E11_OSRT_half_step.log
+{"event": "step", "pair": 19, "config": "E11_OSRT_half_step", "step": 270, "distance": 0.2522711753845215, "seconds": 188.92463195299933}
+{"event": "step", "pair": 19, "config": "E11_OSRT_half_step", "step": 280, "distance": 0.24902238448460898, "seconds": 195.8611459390013}
+{"event": "step", "pair": 19, "config": "E11_OSRT_half_step", "step": 290, "distance": 0.2473558783531189, "seconds": 202.81503281700134}
+{"event": "step", "pair": 19, "config": "E11_OSRT_half_step", "step": 300, "distance": 0.24791582425435385, "seconds": 209.8733981990008}
+{"event": "pair_complete", "pair": 19, "config": "E11_OSRT_half_step", "steps": 300, "elapsed_seconds": 209.87454851300572, "adv_sha256": "9986d087d303f42387d302755193e3efa2493715b1f9eaf62fc45958f43ee39a", "linf_pixel": 16.0, "final_distance": 0.24791582425435385}
+
+"
+    uid=1_217 button "Pilot and persistence details" expandable
+  uid=1_218 generic
+    uid=1_219 generic live="polite" relevant="additions text"
+    uid=1_220 generic
+      uid=1_221 textbox autocomplete="list" multiline readonly value=""""MoLab notebook definitions: explicit disk-backed pair archives and readable progress."""
+import marimo as e8_ui
+
+
+@e8_ui.persistent_cache(save_path="/marimo/__marimo__/cache/e8_pair_archive_store_v1")
+def e8_persist_pair(stage, arm, pair_id, receipt_sha256):
+    from pathlib import Path
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from io import BytesIO
+    import hashlib, json, re
+    root = Path("/marimo/osrt_exp8_onward_20261202")
+    allowed = ("E8_OSRT_actual_step_audit", "E9_OSRT_feasible_step_projection", "E10_OSRT_PCGrad_sign", "E11_OSRT_half_step")
+    is_smoke = bool(re.fullmatch(r"smoke_[0-9]{10,24}", stage))
+    if (stage != "production" and not is_smoke) or arm not in allowed or pair_id not in range(20):
+        raise ValueError("Unexpected checkpoint identity")
+    run = root / "attempts" / stage.removeprefix("smoke_") / "smoke" / arm if is_smoke else root / stage / arm"
+  uid=1_222 generic
+    uid=1_223 generic live="polite" relevant="additions text"
+    uid=1_224 generic
+      uid=1_225 textbox autocomplete="list" multiline readonly value="def e8_export_progress():
+    from pathlib import Path
+    from datetime import datetime,timezone,timedelta
+    from zipfile import ZipFile,ZIP_DEFLATED
+    from io import BytesIO
+    import json,hashlib,subprocess
+    root=Path("/marimo/osrt_exp8_onward_20261202")
+    def read(p):
+        try:return json.loads(p.read_text())
+        except (OSError,ValueError):return {}
+    result=dict(checked=datetime.now(timezone(timedelta(hours=7))).isoformat(),
+        pipeline=read(root/"pipeline_status.json"),persistence=read(root/"persistence_status.json"),
+        pilot=read(root/"pilot_decision.json"),production=[],verifiers={},
+        gpu=subprocess.run(["nvidia-smi","--query-gpu=memory.used,utilization.gpu","--format=csv,noheader"],capture_output=True,text=True).stdout.strip())
+    files=set()
+    for p in (root/"production").glob("*/*/*/trajectory.jsonl"):
+        rows=[json.loads(l) for l in p.read_text().splitlines() if l.strip()]
+        receipt=read(p.parent/"receipt.json")
+        result["production"].append(dict(arm=receipt.get("config_id"),pair=receipt.get("pair_id"),
+            status=receipt.get("status"),rows=len(rows),first=rows[0],last=rows[-1],
+            shadow_probes=[dict(pair=r["pair_id"],step=r["step"],diagnostics=r.get("shadow_E9")) for r in rows if r.get("shadow_E9")],
+            finite_probes=[dict(pair=r["pair_id"],step=r["step"],actual_step=r["actual_step_diagnostics"],probe=r["finite_step_probe"]) for r in rows if r.get("finite_step_probe")]))
+        files.update(q for q in p.parent.rglob("*") if q.is_file() and q.suffix in (".png",".json",".jsonl"))
+    for p in (root/"production").rglob("*"):
+        if p.is_file() and p.name in ("protocol.json","attack_index.json") or p.is_file() and "clean" in p.parts and p.suffix==".png":files.add(p)
+    for p in (root/"production").glob("*_verification.json"):
+        result["verifiers"][p.name]=read(p);files.add(p)
+    for name in ("pilot_decision.json","pilot_review_release.json","pipeline_status.json","persistence_status.json","pair_exports.json","prepare_receipt.json","launch_receipt.json"):
+        p=root/name
+        if p.is_file():files.add(p)
+    files.add(root/"code/BUNDLE_SHA256.json")
+    snap=root/"progress_check.json";snap.write_text(json.dumps(result,indent=2));files.add(snap)
+    stream=BytesIO();manifest={}
+    with ZipFile(stream,"w",ZIP_DEFLATED) as z:
+        for p in sorted(files):
+            raw=p.read_bytes();name=p.relative_to(root).as_posix()
+            manifest[name]=hashlib.sha256(raw).hexdigest();z.writestr(name,raw)
+        z.writestr("MANIFEST.json",json.dumps(manifest,indent=2))
+    blob=stream.getvalue();output=root/"e8_pilot_progress.zip";output.write_bytes(blob)
+    compact={k:v for k,v in result.items() if k!="production"}
+    compact["production"]=[{k:v for k,v in r.items() if k not in ("first","last","shadow_probes","finite_probes")} | dict(step=r["last"]["step"],distance=r["last"]["fixed_distance_after"]) for r in result["production"]]
+    compact["download"]=dict(bytes=len(blob),sha256=hashlib.sha256(blob).hexdigest(),path=str(output),members=len(manifest))
+    return compact,blob
+e8_export_result,e8_export_blob=e8_export_progress()
+e8_ui.vstack([e8_ui.download(e8_export_blob,filename="e8_pilot_progress.zip",label="Download E8 pilot logs and checkpoint"),
+    e8_ui.Html("<pre style='max-height:500px;overflow:auto'>"+__import__("html").escape(__import__("json").dumps(e8_export_result,indent=2))+"</pre>")])
+
+"
+    uid=1_226 link "Download E8 pilot logs and checkpoint" url="https://sb-3dd4e3ce2f1fb817.sb.molab.run/@file/1723204-17371-DZrM3A9a.zip"
+      uid=1_227 StaticText "Download E8 pilot logs and checkpoint"
+    uid=1_228 StaticText "{
+  "checked": "2026-12-02T20:31:50.549834+07:00",
+  "pipeline": {
+    "stage": "production",
+    "pid": 19750,
+    "checked_utc": "2026-12-02T13:31:25.891730+00:00",
+    "status": "running",
+    "arm": "E11_OSRT_half_step",
+    "worker_pids": {
+      "E11_OSRT_half_step": 21464
+    },
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300
+  },
+  "persistence": {
+    "checked_utc": "2026-12-02T13:31:40.811664+00:00",
+    "smoke_pairs_disk_verified": 8,
+    "production_pairs_disk_verified": 2,
+    "expected_production_pairs": 22,
+    "evaluation_snapshots": 0,
+    "errors": []
+  },
+  "pilot": {
+    "passed": false,
+    "harmed_steps": 5,
+    "total_steps": 600,
+    "union_harm_fraction": 0.008333333333333333,
+    "qualifying_same_view_probes": [],
+    "thresholds": {
+      "harm_cosine_gt": 1e-06,
+      "union_fraction_ge": 0.05,
+      "finite_increase_gt": 1e-05
+    },
+    "pilot_trace_sha256": {
+      "0": "bbadced5f286b2c06efd8b8323d434fcd10809bb3f374000c79eba885bd2dc84",
+      "1": "1097d836e91ed7dafbdfd1cb9455885aea667fcfdf214a5c4297139afe1dc43b"
+    },
+    "code_manifest_sha256": "faa8ff611d458ce308c518ba8bbf8d90a8d2b7509d5e27a40eb3fe34b5b47029",
+    "shadow_E9": [
+      {
+        "pair": 0,
+        "step": 1,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.7513469533961818,
+              "cosine": -0.4133136068118361,
+              "unit_normal_dot": -142.9861991989016
+            },
+            "O": {
+              "dot": -0.33055131060056653,
+              "cosine": -0.371897529415205,
+              "unit_normal_dot": -128.65827145814416
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.7513469533961818,
+              "cosine": -0.4133136068118361,
+              "unit_normal_dot": -142.9861991989016
+            },
+            "O": {
+              "dot": -0.33055131060056653,
+              "cosine": -0.371897529415205,
+              "unit_normal_dot": -128.65827145814416
+            }
+          },
+          "actual_step_l1": 0.7950813174247742,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.02710860099978163
+        }
+      },
+      {
+        "pair": 0,
+        "step": 10,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.5674002443781125,
+              "cosine": -0.289837337307598,
+              "unit_normal_dot": -85.82171164261187
+            },
+            "O": {
+              "dot": -0.24024595107253033,
+              "cosine": -0.3655535280794672,
+              "unit_normal_dot": -108.24150459083396
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.5674002443781125,
+              "cosine": -0.289837337307598,
+              "unit_normal_dot": -85.82171164261187
+            },
+            "O": {
+              "dot": -0.24024595107253033,
+              "cosine": -0.3655535280794672,
+              "unit_normal_dot": -108.24150459083396
+            }
+          },
+          "actual_step_l1": 0.5824630260467529,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0015312310024455655
+        }
+      },
+      {
+        "pair": 0,
+        "step": 50,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.23381918381727296,
+              "cosine": -0.46509089823270305,
+              "unit_normal_dot": -136.52141046875803
+            },
+            "O": {
+              "dot": -0.062285205785841846,
+              "cosine": -0.23132065385508113,
+              "unit_normal_dot": -67.90118244595321
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.23381918381727296,
+              "cosine": -0.46509089823270305,
+              "unit_normal_dot": -136.52141046875803
+            },
+            "O": {
+              "dot": -0.062285205785841846,
+              "cosine": -0.23132065385508113,
+              "unit_normal_dot": -67.90118244595321
+            }
+          },
+          "actual_step_l1": 0.5724117755889893,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0015075810006237589
+        }
+      },
+      {
+        "pair": 0,
+        "step": 150,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.18783807952666187,
+              "cosine": -0.41406526207827365,
+              "unit_normal_dot": -118.93191268110964
+            },
+            "O": {
+              "dot": -0.05127920607580916,
+              "cosine": -0.15646530438488437,
+              "unit_normal_dot": -44.941509522739366
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.18783807952666187,
+              "cosine": -0.41406526207827365,
+              "unit_normal_dot": -118.93191268110964
+            },
+            "O": {
+              "dot": -0.05127920607580916,
+              "cosine": -0.15646530438488437,
+              "unit_normal_dot": -44.941509522739366
+            }
+          },
+          "actual_step_l1": 0.548077404499054,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0014205549996404443
+        }
+      },
+      {
+        "pair": 0,
+        "step": 299,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 7,
+          "converged": true,
+          "exact_baseline_fast_path": false,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.18975203540855268,
+              "cosine": -0.1980122358074735,
+              "unit_normal_dot": -48.59939964495461
+            },
+            "O": {
+              "dot": 0.01618112917573722,
+              "cosine": 0.021977284911996017,
+              "unit_normal_dot": 5.394024506584624
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.16861062055991285,
+              "cosine": -0.17644915217912135,
+              "unit_normal_dot": -43.184648403543086
+            },
+            "O": {
+              "dot": -8.244126410185404e-11,
+              "cosine": -1.1228944119427845e-10,
+              "unit_normal_dot": -2.7482025147293566e-08
+            }
+          },
+          "actual_step_l1": 0.39902350306510925,
+          "baseline_difference_l1": 0.0012883624294772744,
+          "baseline_difference_fraction": 0.17589418590068817,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0036625439970521256
+        }
+      },
+      {
+        "pair": 1,
+        "step": 1,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.44301331709025327,
+              "cosine": -0.3754701633509313,
+              "unit_normal_dot": -124.18473442197578
+            },
+            "O": {
+              "dot": -0.049740013763027724,
+              "cosine": -0.16714628530563666,
+              "unit_normal_dot": -55.282733693275745
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.44301331709025327,
+              "cosine": -0.3754701633509313,
+              "unit_normal_dot": -124.18473442197578
+            },
+            "O": {
+              "dot": -0.049740013763027724,
+              "cosine": -0.16714628530563666,
+              "unit_normal_dot": -55.282733693275745
+            }
+          },
+          "actual_step_l1": 0.7267219424247742,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0014392240009328816
+        }
+      },
+      {
+        "pair": 1,
+        "step": 10,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.36479432542656465,
+              "cosine": -0.4449594051809395,
+              "unit_normal_dot": -145.07450878384395
+            },
+            "O": {
+              "dot": -0.11362732632060502,
+              "cosine": -0.2620826145882091,
+              "unit_normal_dot": -85.44938286383396
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.36479432542656465,
+              "cosine": -0.4449594051809395,
+              "unit_normal_dot": -145.07450878384395
+            },
+            "O": {
+              "dot": -0.11362732632060502,
+              "cosine": -0.2620826145882091,
+              "unit_normal_dot": -85.44938286383396
+            }
+          },
+          "actual_step_l1": 0.7061941623687744,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0014719920000061393
+        }
+      },
+      {
+        "pair": 1,
+        "step": 50,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.27966770312927913,
+              "cosine": -0.44048091748354856,
+              "unit_normal_dot": -121.2467232585381
+            },
+            "O": {
+              "dot": -0.09172965556881474,
+              "cosine": -0.33107970919997587,
+              "unit_normal_dot": -91.13296010010698
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.27966770312927913,
+              "cosine": -0.44048091748354856,
+              "unit_normal_dot": -121.2467232585381
+            },
+            "O": {
+              "dot": -0.09172965556881474,
+              "cosine": -0.33107970919997587,
+              "unit_normal_dot": -91.13296010010698
+            }
+          },
+          "actual_step_l1": 0.5033482313156128,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0014409809991775546
+        }
+      },
+      {
+        "pair": 1,
+        "step": 150,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.25470722385723477,
+              "cosine": -0.47598860021064865,
+              "unit_normal_dot": -156.77665652081467
+            },
+            "O": {
+              "dot": -0.07155623428252811,
+              "cosine": -0.3536025807786586,
+              "unit_normal_dot": -116.46629840940712
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.25470722385723477,
+              "cosine": -0.47598860021064865,
+              "unit_normal_dot": -156.77665652081467
+            },
+            "O": {
+              "dot": -0.07155623428252811,
+              "cosine": -0.3536025807786586,
+              "unit_normal_dot": -116.46629840940712
+            }
+          },
+          "actual_step_l1": 0.7206964492797852,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.001454348999686772
+        }
+      },
+      {
+        "pair": 1,
+        "step": 299,
+        "diagnostics": {
+          "arm": "E9_OSRT_feasible_step_projection",
+          "iterations": 0,
+          "converged": true,
+          "exact_baseline_fast_path": true,
+          "fallback_zero": false,
+          "normalized_halfspace_tolerance": 1e-07,
+          "baseline": {
+            "G": {
+              "dot": -0.2008872647651534,
+              "cosine": -0.41094613754230197,
+              "unit_normal_dot": -140.86164231273995
+            },
+            "O": {
+              "dot": -0.07614544768073173,
+              "cosine": -0.26159760635188345,
+              "unit_normal_dot": -89.66885216682388
+            }
+          },
+          "applied": {
+            "G": {
+              "dot": -0.2008872647651534,
+              "cosine": -0.41094613754230197,
+              "unit_normal_dot": -140.86164231273995
+            },
+            "O": {
+              "dot": -0.07614544768073173,
+              "cosine": -0.26159760635188345,
+              "unit_normal_dot": -89.66885216682388
+            }
+          },
+          "actual_step_l1": 0.7805457711219788,
+          "baseline_difference_l1": 0.0,
+          "baseline_difference_fraction": 0.0,
+          "applied_max_positive_unit_normal_dot": 0.0,
+          "seconds": 0.0014645900009782054
+        }
+      }
+    ],
+    "expected_production_pairs": 22,
+    "selected_arms": [
+      "E11_OSRT_half_step"
+    ],
+    "checked_utc": "2026-12-02T13:31:25.882106+00:00"
+  },
+  "verifiers": {
+    "E8_OSRT_actual_step_audit_verification.json": {
+      "status": "passed",
+      "passed": true,
+      "completed": [
+        {
+          "pair_id": 0,
+          "steps": 300,
+          "png_linf_pixel": 16
+        },
+        {
+          "pair_id": 1,
+          "steps": 300,
+          "png_linf_pixel": 16
+        }
+      ],
+      "fingerprint": "50d6bd7f2b314d239b99a0de7551b0978130e38ffb3ee64b496572fe55a89916"
+    }
+  },
+  "gpu": "8729 MiB, 93 %",
+  "production": [
+    {
+      "arm": "E8_OSRT_actual_step_audit",
+      "pair": 0,
+      "status": "complete",
+      "rows": 300,
+      "step": 300,
+      "distance": 0.1663204034169515
+    },
+    {
+      "arm": "E8_OSRT_actual_step_audit",
+      "pair": 1,
+      "status": "complete",
+      "rows": 300,
+      "step": 300,
+      "distance": 0.20971850554148355
+    },
+    {
+      "arm": "E11_OSRT_half_step",
+      "pair": 0,
+      "status": "running",
+      "rows": 19,
+      "step": 19,
+      "distance": 0.29846348365147907
+    }
+  ],
+  "download": {
+    "bytes": 1723204,
+    "sha256": "37d3b63c499152ef9c402c408abd3377933adc48103ed98a31f787b72029cdd2",
+    "path": "/marimo/osrt_exp8_onward_20261202/e8_pilot_progress.zip",
+    "members": 26
+  }
+}"
+  uid=1_229 StaticText "E8–E11: actual pixel-step optimization"
+  uid=1_230 StaticText "Latest attack / evaluation logs"
+  uid=1_231 complementary "marimo-lens"
+    uid=1_232 button "Move Lens" description="Drag or use arrow keys to move. Shift moves faster. Home resets position."
+    uid=1_233 button "Select a target" description="Select a target (Option/Alt+L)" keyshortcuts="Alt+L"
+    uid=1_234 button "Collapse Lens" description="Collapse Lens"
+  uid=1_235 status atomic live="polite" relevant="additions text"
+  uid=1_236 status atomic live="polite" relevant="additions text"
+  uid=1_237 button "Config" expandable haspopup="menu"
+  uid=1_238 button "Config" expandable haspopup="dialog"
+  uid=1_239 button "Shutdown"
+  uid=1_240 button
+  uid=1_241 button
+  uid=1_242 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+  uid=1_243 listbox "Developer panel tabs" orientation="vertical"
+    uid=1_244 option "Errors" description="Click to start dragging." selectable value="Errors"
+    uid=1_245 option "Scratchpad" description="Click to start dragging." selectable value="Scratchpad"
+    uid=1_246 option "Tracing" description="Click to start dragging." selectable value="Tracing"
+    uid=1_247 option "Secrets" description="Click to start dragging." selectable value="Secrets"
+    uid=1_248 option "Logs" description="Click to start dragging." selectable value="Logs"
+    uid=1_249 option "Terminal" description="Click to start dragging." selectable value="Terminal"
+    uid=1_250 option "Snippets" description="Click to start dragging." selectable value="Snippets"
+  uid=1_251 button "Kernel"
+  uid=1_252 button
+  uid=1_253 contentinfo
+    uid=1_254 StaticText "0"
+    uid=1_255 StaticText "0"
+    uid=1_256 StaticText "kiosk mode"
+  uid=1_257 region "Notifications (F8)"
+    uid=1_258 list

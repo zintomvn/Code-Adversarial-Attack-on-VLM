@@ -1,0 +1,70 @@
+{
+  "checked_at_utc": "2026-12-12T04:05:04.370290+00:00",
+  "pins": [
+    {
+      "repo": "openai/clip-vit-base-patch16",
+      "requested_revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+      "resolved_revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+      "prefix_ok": true,
+      "bin_weights": true,
+      "safetensors_weights": false
+    },
+    {
+      "repo": "openai/clip-vit-base-patch32",
+      "requested_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "resolved_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "prefix_ok": true,
+      "bin_weights": true,
+      "safetensors_weights": false
+    },
+    {
+      "repo": "laion/CLIP-ViT-g-14-laion2B-s12B-b42K",
+      "requested_revision": "4b0305adc6802b2632e11cbe6606a9bdd43d35c9",
+      "resolved_revision": "4b0305adc6802b2632e11cbe6606a9bdd43d35c9",
+      "prefix_ok": true,
+      "bin_weights": true,
+      "safetensors_weights": true
+    },
+    {
+      "repo": "openai/clip-vit-large-patch14-336",
+      "requested_revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+      "resolved_revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+      "prefix_ok": true,
+      "bin_weights": true,
+      "safetensors_weights": false
+    },
+    {
+      "repo": "google/siglip2-base-patch16-224",
+      "requested_revision": "75de2d55",
+      "resolved_revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+      "prefix_ok": true,
+      "bin_weights": false,
+      "safetensors_weights": true
+    },
+    {
+      "repo": "google/siglip-so400m-patch14-384",
+      "requested_revision": "dd658faa",
+      "error": "RevisionNotFoundError"
+    },
+    {
+      "repo": "Qwen/Qwen3-VL-8B-Instruct",
+      "requested_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "resolved_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "prefix_ok": true,
+      "bin_weights": false,
+      "safetensors_weights": true
+    },
+    {
+      "repo": "OpenGVLab/InternVL3-8B-hf",
+      "requested_revision": "259a3b64a14623c0ec91a045cb43f7c5af5fa6af",
+      "resolved_revision": "259a3b64a14623c0ec91a045cb43f7c5af5fa6af",
+      "prefix_ok": true,
+      "bin_weights": false,
+      "safetensors_weights": true
+    }
+  ],
+  "data_uri_test": {
+    "bytes": 224,
+    "sha256": "ec337363fd79db7a1b42d94ac3e8297f7ff47d4075a41293f5a7dcc90c210b1e"
+  }
+}

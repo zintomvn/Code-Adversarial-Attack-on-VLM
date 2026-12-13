@@ -1,0 +1,11 @@
+{
+  "analyze_new_runs.py": "5b11ec7f213adfa9dbabeb7375fac66eb87f8bdcaf70a4dacd16855de86ac61e",
+  "caption_audit.py": "59d4656a6a8dedf32e9e14507d3bc480d283ea01ab1e4d9fc1cbb49bddfe4111",
+  "caption_comparison.json": "957cd36ce25e129ffc45a8156e67a47bd578719a7e7726aad7d1ed2624ae0b39",
+  "CAPTION_FINDINGS.md": "871deaab6795a0fb71f8cfdef58fc1e39c4057c938e856a40371c1e38bcca9c4",
+  "EDA_FINDINGS.md": "0d0b503cf6e7f876c00da66dafe4a6e371fd050e5f62b0ee92271d64ce37a115",
+  "new_run_metrics.json": "63432bd7762c0ce4ff08e44d75accd57880b765206d05c92b424eb3dc0417d2b",
+  "render_report.py": "df7cde9078cc205fe6e731858a4f9b605216aa77c9e08eec0fe0e69b4a1ac580",
+  "REPORT_vi.html": "59d1a095cbf39759a68cf6045b4af551bf428466f82ce9ea585c6323c07678ba",
+  "REPORT_vi.md": "60e1a07c09b0cef2c2d2d90e7520c4ca69115917575f241489ffb5fd6157a8b1"
+}

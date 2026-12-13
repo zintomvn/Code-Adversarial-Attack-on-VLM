@@ -1,0 +1,14 @@
+{
+  "artifact_utils.py": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+  "attack.py": "e14c503bda810114290702a09f73a00b3eff2d5f29004679c7f5306c0b65f8ad",
+  "build_bundle.py": "b2191589a3e25d273569978b77c40fac679fbb7c83318eef39dee63cd8bd5e00",
+  "core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+  "evaluation.py": "b0c2b780b0f0c2c1e415d81f10cc61589a196c5be3bacfd529e3ab9d6d010e7d",
+  "models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+  "README.md": "6c22a253d0cb21a884c1a633f8d3a11b40de83387756cbf28f9f779d031ca8c4",
+  "verify_run.py": "ddd7829d382668d2c96e4aff37a4443963b66acb9459f9fdd4bc05cd7a689d67",
+  "tests/test_attack.py": "9ee9d117a3cfc4e6883cbfb6aaa4958d9ab3563e8ad998e3e1d4aff738bcf024",
+  "vendor/eval_protocol_v32.py": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+  "vendor/historical_ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+  "vendor/ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62"
+}

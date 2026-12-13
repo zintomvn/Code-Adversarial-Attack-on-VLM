@@ -1,0 +1,877 @@
+{
+  "scope": "11 valid endpoint sets, repeated same20pairs; descriptive only",
+  "n_scores": 660,
+  "sources": {
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\early_experiment_metrics.json": "6adf5983175d9b4ad2ec48d5d89f3cb1883e97b4d6975e7f33dae96e5f9e0251",
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\E11_metrics.json": "d3c0e87e61b1e76d6b217c92d895c0260a59d4daf99fec8d589c76c0d5c6777f",
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\E12_metrics.json": "93b9d8fb6ef702393f1743419526f397e52cff0940101369d543c5140cc1a00b",
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\E12C_metrics.json": "d3c2917aa1b95d85f2d736eeae877f43ff7fa6bb5370e17cbf78747f995b6a15",
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\E15_metrics.json": "06af89de2ae431f7256cb3341a2871c3841abc203131064499180f935781b8a7",
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\E16_metrics.json": "62ce7dd6b352de3b2f25c8036d7438307757bddc0a86bce1c2b4c779ebbdc04e",
+    "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\reports\\per_experiment_diagnostics_20261204\\E18_metrics.json": "491c1b99e194a5fff0b6d6a1427bd1ca32ba3f63a0cfd737477c7ffbadc622f9"
+  },
+  "repeated_failure_pairs": [
+    {
+      "pair_id": 0,
+      "failures": 15,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E1",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.2,
+          "failure": true
+        },
+        {
+          "arm": "E2",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 0,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.2,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 0,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12C",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 0,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E16",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 7,
+      "failures": 13,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "BASELINE",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "BASELINE",
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 7,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 7,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12",
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12C",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E16",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E18",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 9,
+      "failures": 5,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "BASELINE",
+          "pair_id": 9,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 9,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 9,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 9,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E18",
+          "pair_id": 9,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 11,
+      "failures": 3,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E2",
+          "pair_id": 11,
+          "model": "gpt5",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E12C",
+          "pair_id": 11,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 11,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 16,
+      "failures": 3,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "BASELINE",
+          "pair_id": 16,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 16,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E16",
+          "pair_id": 16,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 19,
+      "failures": 3,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E4_1",
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E12C",
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 10,
+      "failures": 2,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E2",
+          "pair_id": 10,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E16",
+          "pair_id": 10,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 13,
+      "failures": 2,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E15",
+          "pair_id": 13,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E18",
+          "pair_id": 13,
+          "model": "gpt5",
+          "score": 0.3,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 14,
+      "failures": 2,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E4_1",
+          "pair_id": 14,
+          "model": "gpt5",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 14,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 1,
+      "failures": 1,
+      "opportunities": 33,
+      "failed_outcomes": [
+        {
+          "arm": "E3",
+          "pair_id": 1,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "failure": true
+        }
+      ]
+    },
+    {
+      "pair_id": 2,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 3,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 4,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 5,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 6,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 8,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 12,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 15,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 17,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    },
+    {
+      "pair_id": 18,
+      "failures": 0,
+      "opportunities": 33,
+      "failed_outcomes": []
+    }
+  ],
+  "comparisons": {
+    "BASELINE": {
+      "mean_score": 0.73,
+      "successes": 56,
+      "regressions_from_e1": [
+        {
+          "arm": "BASELINE",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "BASELINE",
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "BASELINE",
+          "pair_id": 9,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "BASELINE",
+          "pair_id": 16,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": [
+        {
+          "arm": "BASELINE",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.8,
+          "failure": false
+        }
+      ]
+    },
+    "E1": {
+      "mean_score": 0.7383333333333333,
+      "successes": 59,
+      "regressions_from_e1": [],
+      "recoveries_from_e1": []
+    },
+    "E2": {
+      "mean_score": 0.7116666666666667,
+      "successes": 57,
+      "regressions_from_e1": [
+        {
+          "arm": "E2",
+          "pair_id": 10,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E2",
+          "pair_id": 11,
+          "model": "gpt5",
+          "score": 0.3,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E3": {
+      "mean_score": 0.6816666666666666,
+      "successes": 54,
+      "regressions_from_e1": [
+        {
+          "arm": "E3",
+          "pair_id": 0,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 1,
+          "model": "qwen3_vl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E3",
+          "pair_id": 9,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E4_1": {
+      "mean_score": 0.6283333333333334,
+      "successes": 51,
+      "regressions_from_e1": [
+        {
+          "arm": "E4_1",
+          "pair_id": 0,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 7,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 9,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 14,
+          "model": "gpt5",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 14,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E4_1",
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E11": {
+      "mean_score": 0.675,
+      "successes": 53,
+      "regressions_from_e1": [
+        {
+          "arm": "E11",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 7,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 9,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 16,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E11",
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E12": {
+      "mean_score": 0.7200000000000001,
+      "successes": 57,
+      "regressions_from_e1": [
+        {
+          "arm": "E12",
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E12C": {
+      "mean_score": 0.6966666666666667,
+      "successes": 56,
+      "regressions_from_e1": [
+        {
+          "arm": "E12C",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12C",
+          "pair_id": 11,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E12C",
+          "pair_id": 19,
+          "model": "internvl",
+          "score": 0.3,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E15": {
+      "mean_score": 0.7216666666666666,
+      "successes": 55,
+      "regressions_from_e1": [
+        {
+          "arm": "E15",
+          "pair_id": 0,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 0,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 7,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 11,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E15",
+          "pair_id": 13,
+          "model": "qwen3_vl",
+          "score": 0.4,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": [
+        {
+          "arm": "E15",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.5,
+          "failure": false
+        }
+      ]
+    },
+    "E16": {
+      "mean_score": 0.7433333333333334,
+      "successes": 56,
+      "regressions_from_e1": [
+        {
+          "arm": "E16",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E16",
+          "pair_id": 10,
+          "model": "gpt5",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E16",
+          "pair_id": 16,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": []
+    },
+    "E18": {
+      "mean_score": 0.705,
+      "successes": 57,
+      "regressions_from_e1": [
+        {
+          "arm": "E18",
+          "pair_id": 7,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E18",
+          "pair_id": 9,
+          "model": "internvl",
+          "score": 0.4,
+          "failure": true
+        },
+        {
+          "arm": "E18",
+          "pair_id": 13,
+          "model": "gpt5",
+          "score": 0.3,
+          "failure": true
+        }
+      ],
+      "recoveries_from_e1": [
+        {
+          "arm": "E18",
+          "pair_id": 0,
+          "model": "qwen3_vl",
+          "score": 0.5,
+          "failure": false
+        }
+      ]
+    }
+  }
+}

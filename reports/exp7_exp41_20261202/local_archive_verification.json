@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "zip_sha256": "981793f19e8bf504cf6f1d30522cf5212310660f57e3719a20f562304fedb40c",
+  "bytes": 30730977,
+  "members": 369,
+  "production_trajectories": 40,
+  "total_trajectory_rows": 12000,
+  "crc_passed": true,
+  "all_member_sha_passed": true,
+  "no_weights": true,
+  "exact_e1_reference_checks": {
+    "E7_OSRT_full_frame_gradient/qwen3_vl": true,
+    "E41_OSRT_crop_multi_resolution/qwen3_vl": true,
+    "E7_OSRT_full_frame_gradient/internvl": true,
+    "E41_OSRT_crop_multi_resolution/internvl": true,
+    "E7_OSRT_full_frame_gradient/gpt5": true,
+    "E41_OSRT_crop_multi_resolution/gpt5": true
+  }
+}

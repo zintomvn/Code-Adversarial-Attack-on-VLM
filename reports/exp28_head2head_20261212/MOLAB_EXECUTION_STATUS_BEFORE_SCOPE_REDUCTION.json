@@ -1,0 +1,48 @@
+{
+  "experiment": "exp28_head2head_20261212",
+  "checked_at_utc": "2026-12-12T19:15:49.865660+00:00",
+  "status": "running",
+  "phase": "prefetch",
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "runner": {
+    "filename": "h57_ops_cur_zz20261212T191232Z_exp28.py",
+    "embedded_tag": "20261212T173414Z",
+    "sha256": "51c80ebce4705f79fd21b2701d7439c3901831f3907ce980b79154b5bc141da0",
+    "bytes_identical_to_verified_runner": true,
+    "source_filename": "h57_ops_cur_zz20261212T173414Z_exp28.py",
+    "supervisor_pid": 27840,
+    "launch_observed_utc": "2026-12-12T19:14:34Z",
+    "fresh_live_check": "verified runner checks current process/status before unpack; no existing live Exp28 run was attached"
+  },
+  "approved_base_install": {
+    "status": "pass",
+    "receipt": "MOLAB_BASE_INSTALL_RECEIPT.json",
+    "stack_unchanged": true,
+    "packages": {
+      "omegaconf": "2.3.0",
+      "hydra-core": "1.3.2",
+      "antlr4-python3-runtime": "4.9.3"
+    }
+  },
+  "visible_logs": {
+    "verified": true,
+    "refresh_seconds": 20,
+    "stage": "prefetch",
+    "total_attack_runs": 200,
+    "counts": "ERT0/100; PRAF0/100; MPC bundled pending",
+    "evidence": ".playwright-mcp/exp28_running_snapshot.txt"
+  },
+  "production_started": false,
+  "smoke_passed": false,
+  "prefetch": {
+    "utc": "2026-12-12T19:15:14Z",
+    "cached": [
+      "clip-vit-base-patch16",
+      "clip-vit-base-patch32",
+      "CLIP-ViT-g-14-laion2B-s12B-b42K"
+    ],
+    "downloading": [
+      "CLIP-ViT-G-14-laion2B-s12B-b42K"
+    ]
+  }
+}

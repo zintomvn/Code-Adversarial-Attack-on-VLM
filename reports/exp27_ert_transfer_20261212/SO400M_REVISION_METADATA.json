@@ -1,0 +1,44 @@
+{
+  "checked_at_utc": "2026-12-12T04:08:31.940841+00:00",
+  "repo": "google/siglip-so400m-patch14-384",
+  "requested_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+  "resolved_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+  "metadata": {
+    "config.json": {
+      "model_type": "siglip",
+      "architectures": [
+        "SiglipModel"
+      ],
+      "vision_config": {
+        "model_type": "siglip_vision_model",
+        "image_size": 384,
+        "patch_size": 14,
+        "hidden_size": 1152,
+        "num_hidden_layers": 27
+      }
+    },
+    "preprocessor_config.json": {
+      "do_normalize": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_processor_type": "SiglipImageProcessor",
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "processor_class": "SiglipProcessor",
+      "resample": 3,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "height": 384,
+        "width": 384
+      }
+    }
+  }
+}

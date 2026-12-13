@@ -1,0 +1,327 @@
+{
+  "source_sha256": "62ce7dd6b352de3b2f25c8036d7438307757bddc0a86bce1c2b4c779ebbdc04e",
+  "n_pairs": 20,
+  "n_scores": 60,
+  "verified_raw_rows": 6000,
+  "bootstrap": "10000 pair-cluster resamples, seed20261204; percentile intervals; exploratory/unadjusted",
+  "cosine_definition": "1 - fixed_distance_after(step300); mean of three surrogate ADV-to-fixed-fused-target cosines, not image-only cosine",
+  "mean_score": {
+    "pearson": {
+      "value": 0.09062838790534153,
+      "ci95": [
+        -0.21774845255011338,
+        0.43712152634919
+      ],
+      "valid_bootstrap": 10000,
+      "total_bootstrap": 10000,
+      "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+    },
+    "spearman": {
+      "value": 0.14765173794162403,
+      "ci95": [
+        -0.297334329595964,
+        0.5364554721407369
+      ],
+      "valid_bootstrap": 10000,
+      "total_bootstrap": 10000,
+      "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+    }
+  },
+  "models": {
+    "qwen3_vl": {
+      "score": {
+        "pearson": {
+          "value": 0.052579068754112335,
+          "ci95": [
+            -0.42536046716432935,
+            0.5672828448356159
+          ],
+          "valid_bootstrap": 10000,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        },
+        "spearman": {
+          "value": -0.03387228952720211,
+          "ci95": [
+            -0.5137078449771991,
+            0.4648448292532393
+          ],
+          "valid_bootstrap": 10000,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        }
+      },
+      "success_ge_0.5": {
+        "pearson": {
+          "value": -0.11245638185523642,
+          "ci95": null,
+          "valid_bootstrap": 6372,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        },
+        "spearman": {
+          "value": -0.1392500690033995,
+          "ci95": null,
+          "valid_bootstrap": 6372,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        }
+      }
+    },
+    "internvl": {
+      "score": {
+        "pearson": {
+          "value": 0.11833713398391585,
+          "ci95": [
+            -0.12000087328954419,
+            0.530477191394297
+          ],
+          "valid_bootstrap": 10000,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        },
+        "spearman": {
+          "value": 0.30423471635480553,
+          "ci95": [
+            -0.07220380677977416,
+            0.6079821229105032
+          ],
+          "valid_bootstrap": 10000,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        }
+      },
+      "success_ge_0.5": {
+        "pearson": {
+          "value": -0.10997231158787486,
+          "ci95": null,
+          "valid_bootstrap": 8763,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        },
+        "spearman": {
+          "value": -0.086710996952412,
+          "ci95": null,
+          "valid_bootstrap": 8763,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        }
+      }
+    },
+    "gpt5": {
+      "score": {
+        "pearson": {
+          "value": 0.017628508686997484,
+          "ci95": [
+            -0.2596861569281789,
+            0.33399368642672456
+          ],
+          "valid_bootstrap": 10000,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        },
+        "spearman": {
+          "value": 0.1222341979632765,
+          "ci95": [
+            -0.3147525983438515,
+            0.5616312947978791
+          ],
+          "valid_bootstrap": 10000,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        }
+      },
+      "success_ge_0.5": {
+        "pearson": {
+          "value": 0.03810240869737446,
+          "ci95": null,
+          "valid_bootstrap": 6405,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        },
+        "spearman": {
+          "value": 0.1392500690033995,
+          "ci95": null,
+          "valid_bootstrap": 6405,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "0.3": {
+      "successes": 60,
+      "correlation": null
+    },
+    "0.5": {
+      "successes": 56,
+      "correlation": {
+        "pearson": {
+          "value": -0.12299191557163817,
+          "ci95": null,
+          "valid_bootstrap": 9888,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        },
+        "spearman": {
+          "value": -0.065033247714309,
+          "ci95": null,
+          "valid_bootstrap": 9888,
+          "total_bootstrap": 10000,
+          "inference_caution": "Sparse binary outcome (<5 minority pairs); CI withheld. Constant-outcome bootstrap samples cannot define correlation."
+        }
+      }
+    },
+    "0.7": {
+      "successes": 49,
+      "correlation": {
+        "pearson": {
+          "value": 0.0448241191333343,
+          "ci95": [
+            -0.2732672385557863,
+            0.3960039253993097
+          ],
+          "valid_bootstrap": 9996,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        },
+        "spearman": {
+          "value": 0.13930674544492633,
+          "ci95": [
+            -0.30352830773085115,
+            0.5302100819822823
+          ],
+          "valid_bootstrap": 9996,
+          "total_bootstrap": 10000,
+          "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "cosine_last50_mean": {
+      "pearson": {
+        "value": 0.09522321163147555,
+        "ci95": [
+          -0.2216960064797061,
+          0.4332559478069544
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      },
+      "spearman": {
+        "value": 0.1666790237588436,
+        "ci95": [
+          -0.2713825775453159,
+          0.526898935136729
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      }
+    },
+    "cosine_best_observed": {
+      "pearson": {
+        "value": 0.10397400421867595,
+        "ci95": [
+          -0.21406783668116564,
+          0.4424972711644713
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      },
+      "spearman": {
+        "value": 0.17961757811455292,
+        "ci95": [
+          -0.2749162426819296,
+          0.5590456376836745
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      }
+    },
+    "cosine_gain_step1_to300": {
+      "pearson": {
+        "value": 0.20930567662765015,
+        "ci95": [
+          -0.22467925483678797,
+          0.583478594814457
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      },
+      "spearman": {
+        "value": 0.12177462923020538,
+        "ci95": [
+          -0.3563377680603268,
+          0.6016635360146335
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      }
+    },
+    "D_last50_std": {
+      "pearson": {
+        "value": -0.03446256516708359,
+        "ci95": [
+          -0.406453406372715,
+          0.31637938024286966
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      },
+      "spearman": {
+        "value": -0.12938554355709322,
+        "ci95": [
+          -0.5852770362482699,
+          0.3682621938742952
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      }
+    },
+    "D_endpoint_regret": {
+      "pearson": {
+        "value": 0.10863861330053809,
+        "ci95": [
+          -0.281607909562011,
+          0.4974275232512551
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      },
+      "spearman": {
+        "value": 0.006849822894199053,
+        "ci95": [
+          -0.454345764704447,
+          0.5243867359165413
+        ],
+        "valid_bootstrap": 10000,
+        "total_bootstrap": 10000,
+        "inference_caution": "Exploratory percentile interval; no multiplicity adjustment."
+      }
+    }
+  },
+  "leave_one_pair_out_pearson_range": [
+    -0.0012046266015341433,
+    0.19101530453984664
+  ],
+  "failure_group_cosine_means": {
+    "any_failure": 0.8184159944454829,
+    "all_three_success": 0.8112150244414806
+  },
+  "jitter": {
+    "mean_last50_D_std": 0.0029839414970396438,
+    "mean_endpoint_regret": 0.0047448972860972116
+  },
+  "descriptive_pooled_success_auc": 0.45982142857142855
+}

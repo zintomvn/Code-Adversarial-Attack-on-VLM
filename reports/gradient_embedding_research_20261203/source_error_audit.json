@@ -1,0 +1,1169 @@
+{
+  "scope": "Existing source and locally exported artifacts only; no model/notebook execution",
+  "raw_archive_sha256": "cd3e1b86a3806c2ec9a30c2aec8cc1ce701bbdbd09334213930fd7d43c7e38d2",
+  "sources": {
+    "src/exp/exp1_osrt_no_ot/attack.py": "e14c503bda810114290702a09f73a00b3eff2d5f29004679c7f5306c0b65f8ad",
+    "src/exp/exp1_osrt_no_ot/models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+    "src/exp/exp1_osrt_no_ot/vendor/historical_ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+    "src/exp/exp12_calibrated_alignment/attack.py": "71bca14382b6a78f54992387ffbacbfe596c3c191a02a976cd4db5136b90083f",
+    "src/exp/exp12_calibrated_alignment/models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+    "src/exp/exp12_calibrated_alignment/core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+    "src/exp/exp12_calibrated_alignment/calibrated_loss.py": "bf36f1e18977f38d2a4aa8b1bf776f31de5971048ae6ec310c4d5e9f2f29318e",
+    "src/exp/exp12_calibrated_alignment/pixel_diagnostics.py": "30e5a94529f2145f947f9a8105edb0b7d7582b5c603f1d7e7fdecb6e44c83349",
+    "src/exp/exp12_calibrated_alignment/vendor/historical_ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+    "src/exp/exp12_calibrated_alignment/vendor/eval_protocol_v32.py": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+    "src/exp/exp12_calibrated_alignment/evaluation.py": "8e4291250fccf5a4721335b0c3973f2fc987ef9c65c5375d30a2ef726855d3e5"
+  },
+  "log_files": {
+    "evaluation/E12_OSRT_target_calibrated_text.log": {
+      "sha256": "793f822325990ecfb0884b61117ab6e85efff9daf8172edf3208cc956f3fe177",
+      "counts": {
+        "legacy_processor_kwargs": 20,
+        "bnb_slow_kernel": 1,
+        "untied_checkpoint_weights": 1,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": [
+        {
+          "line": 32,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 33,
+          "kinds": [
+            "bnb_slow_kernel"
+          ],
+          "text": "/tmp/uv-venv/lib/python3.13/site-packages/bitsandbytes/backends/cuda/ops.py:957: UserWarning: inner dimension (4304) is not aligned for fast kernel with blocksize=64, falling back to slower implementation."
+        },
+        {
+          "line": 35,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 36,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 37,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 38,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 39,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 40,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 41,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 42,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 43,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 70,
+          "kinds": [
+            "untied_checkpoint_weights"
+          ],
+          "text": "[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning."
+        },
+        {
+          "line": 72,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 73,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 74,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 75,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 76,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 77,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 78,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 79,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 80,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 81,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        }
+      ]
+    },
+    "evaluation/E12C_OSRT_image_attraction_control.log": {
+      "sha256": "70693ff1e352acc42c81a743dd9c4ca77fa4d7449d7aa7cda6219fe00d9ca263",
+      "counts": {
+        "legacy_processor_kwargs": 20,
+        "bnb_slow_kernel": 1,
+        "untied_checkpoint_weights": 1,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": [
+        {
+          "line": 31,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 32,
+          "kinds": [
+            "bnb_slow_kernel"
+          ],
+          "text": "/tmp/uv-venv/lib/python3.13/site-packages/bitsandbytes/backends/cuda/ops.py:957: UserWarning: inner dimension (4304) is not aligned for fast kernel with blocksize=64, falling back to slower implementation."
+        },
+        {
+          "line": 34,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 35,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 36,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 37,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 38,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 39,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 40,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 41,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 42,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 69,
+          "kinds": [
+            "untied_checkpoint_weights"
+          ],
+          "text": "[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning."
+        },
+        {
+          "line": 71,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 72,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 73,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 74,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 75,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 76,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 77,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 78,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 79,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 80,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        }
+      ]
+    },
+    "evaluation/E12D_OSRT_calibration_audit.log": {
+      "sha256": "0e7d3595cc85580ef395bdade8ee1ab3b2fef142d0f7d50a4e57a72dd8d8bf4e",
+      "counts": {
+        "legacy_processor_kwargs": 2,
+        "bnb_slow_kernel": 1,
+        "untied_checkpoint_weights": 1,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": [
+        {
+          "line": 31,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 32,
+          "kinds": [
+            "bnb_slow_kernel"
+          ],
+          "text": "/tmp/uv-venv/lib/python3.13/site-packages/bitsandbytes/backends/cuda/ops.py:957: UserWarning: inner dimension (4304) is not aligned for fast kernel with blocksize=64, falling back to slower implementation."
+        },
+        {
+          "line": 59,
+          "kinds": [
+            "untied_checkpoint_weights"
+          ],
+          "text": "[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning."
+        },
+        {
+          "line": 61,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        }
+      ]
+    },
+    "evaluation/E13_OSRT_half_step_600.log": {
+      "sha256": "a63b7380d5499ab9da79b8f2c952b131581fccd33cd84dd7ce2be3de3babfcd0",
+      "counts": {
+        "legacy_processor_kwargs": 20,
+        "bnb_slow_kernel": 1,
+        "untied_checkpoint_weights": 1,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": [
+        {
+          "line": 31,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 32,
+          "kinds": [
+            "bnb_slow_kernel"
+          ],
+          "text": "/tmp/uv-venv/lib/python3.13/site-packages/bitsandbytes/backends/cuda/ops.py:957: UserWarning: inner dimension (4304) is not aligned for fast kernel with blocksize=64, falling back to slower implementation."
+        },
+        {
+          "line": 34,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 35,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 36,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 37,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 38,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 39,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 40,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 41,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 42,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 69,
+          "kinds": [
+            "untied_checkpoint_weights"
+          ],
+          "text": "[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning."
+        },
+        {
+          "line": 71,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 72,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 73,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 74,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 75,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 76,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 77,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 78,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 79,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 80,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        }
+      ]
+    },
+    "evaluation/E14_OSRT_unit_step_600.log": {
+      "sha256": "2dbfe6dfdd2001b20724ba0e13f7b15ed38f1ae900a556dff57a562f8c3b5e90",
+      "counts": {
+        "legacy_processor_kwargs": 20,
+        "bnb_slow_kernel": 1,
+        "untied_checkpoint_weights": 1,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": [
+        {
+          "line": 32,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 33,
+          "kinds": [
+            "bnb_slow_kernel"
+          ],
+          "text": "/tmp/uv-venv/lib/python3.13/site-packages/bitsandbytes/backends/cuda/ops.py:957: UserWarning: inner dimension (4304) is not aligned for fast kernel with blocksize=64, falling back to slower implementation."
+        },
+        {
+          "line": 35,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 36,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 37,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 38,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 39,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 40,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 41,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 42,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 43,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 70,
+          "kinds": [
+            "untied_checkpoint_weights"
+          ],
+          "text": "[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning."
+        },
+        {
+          "line": 72,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 73,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 74,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 75,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 76,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 77,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 78,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 79,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 80,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        },
+        {
+          "line": 81,
+          "kinds": [
+            "legacy_processor_kwargs"
+          ],
+          "text": "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+        }
+      ]
+    },
+    "pipeline.log": {
+      "sha256": "ddbbd42d9fc3aecbd7fb7da1b3b299da9eefc5aac7ba0419dc627713e1f9292b",
+      "counts": {
+        "legacy_processor_kwargs": 0,
+        "bnb_slow_kernel": 0,
+        "untied_checkpoint_weights": 0,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": []
+    },
+    "production/E12_OSRT_target_calibrated_text.log": {
+      "sha256": "78e7dfc0fb0ceed743b228ca343461f4cca367121b91bc99fbdf829e83ffbd86",
+      "counts": {
+        "legacy_processor_kwargs": 0,
+        "bnb_slow_kernel": 0,
+        "untied_checkpoint_weights": 0,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": []
+    },
+    "production/E12C_OSRT_image_attraction_control.log": {
+      "sha256": "26877e1828ef130492a133b60078ee8a3e0797c1bc710bc4ce8141353da94655",
+      "counts": {
+        "legacy_processor_kwargs": 0,
+        "bnb_slow_kernel": 0,
+        "untied_checkpoint_weights": 0,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": []
+    },
+    "production/E12D_OSRT_calibration_audit.log": {
+      "sha256": "c590ccaef3d1d3a51f2aef317a815914e6a4601f26a9d1ab29f07310bd94f5bb",
+      "counts": {
+        "legacy_processor_kwargs": 0,
+        "bnb_slow_kernel": 0,
+        "untied_checkpoint_weights": 0,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": []
+    },
+    "production/E13_OSRT_half_step_600.log": {
+      "sha256": "0e714f27882b7f8fb7fd1fbd0694cadfc1a44f57e09fbcde2169e3368f57c895",
+      "counts": {
+        "legacy_processor_kwargs": 0,
+        "bnb_slow_kernel": 0,
+        "untied_checkpoint_weights": 0,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": []
+    },
+    "production/E14_OSRT_unit_step_600.log": {
+      "sha256": "737634f4bfbddaf8adb50b8a3c5e732bd479a0db48decc0bfb01257ed0ee803b",
+      "counts": {
+        "legacy_processor_kwargs": 0,
+        "bnb_slow_kernel": 0,
+        "untied_checkpoint_weights": 0,
+        "traceback": 0,
+        "fatal_exception": 0,
+        "cuda_oom": 0,
+        "ignored_argument_warning": 0
+      },
+      "matches": []
+    }
+  },
+  "trajectories": {
+    "E12_OSRT_target_calibrated_text": {
+      "pairs": 20,
+      "rows": 6000,
+      "nonfinite_numeric_values": 0,
+      "different_adv_boxes_within_a_step": 0,
+      "different_target_boxes_within_a_step": 0,
+      "source_box_mismatch_e1_seed": 0,
+      "target_box_mismatch_e1_seed": 0,
+      "final_preupdate_latent_image_out_of_range_mean": 0.04699258492037188,
+      "final_preupdate_latent_image_out_of_range_max": 0.2055896520614624
+    },
+    "E12C_OSRT_image_attraction_control": {
+      "pairs": 20,
+      "rows": 6000,
+      "nonfinite_numeric_values": 0,
+      "different_adv_boxes_within_a_step": 0,
+      "different_target_boxes_within_a_step": 0,
+      "source_box_mismatch_e1_seed": 0,
+      "target_box_mismatch_e1_seed": 0,
+      "final_preupdate_latent_image_out_of_range_mean": 0.04719321231241338,
+      "final_preupdate_latent_image_out_of_range_max": 0.20681865513324738
+    },
+    "E12D_OSRT_calibration_audit": {
+      "pairs": 2,
+      "rows": 600,
+      "nonfinite_numeric_values": 0,
+      "different_adv_boxes_within_a_step": 0,
+      "different_target_boxes_within_a_step": 0,
+      "source_box_mismatch_e1_seed": 0,
+      "target_box_mismatch_e1_seed": 0,
+      "final_preupdate_latent_image_out_of_range_mean": 0.12188429571688175,
+      "final_preupdate_latent_image_out_of_range_max": 0.20948925614356995
+    },
+    "E13_OSRT_half_step_600": {
+      "pairs": 20,
+      "rows": 12000,
+      "nonfinite_numeric_values": 0,
+      "different_adv_boxes_within_a_step": 0,
+      "different_target_boxes_within_a_step": 0,
+      "source_box_mismatch_e1_seed": 0,
+      "target_box_mismatch_e1_seed": 0,
+      "final_preupdate_latent_image_out_of_range_mean": 0.04146006017108448,
+      "final_preupdate_latent_image_out_of_range_max": 0.18037176132202148
+    },
+    "E14_OSRT_unit_step_600": {
+      "pairs": 20,
+      "rows": 12000,
+      "nonfinite_numeric_values": 0,
+      "different_adv_boxes_within_a_step": 0,
+      "different_target_boxes_within_a_step": 0,
+      "source_box_mismatch_e1_seed": 0,
+      "target_box_mismatch_e1_seed": 0,
+      "final_preupdate_latent_image_out_of_range_mean": 0.05428458375972696,
+      "final_preupdate_latent_image_out_of_range_max": 0.24600738286972046
+    }
+  },
+  "events": {
+    "evaluation/E12_OSRT_target_calibrated_text/gpt5/events.jsonl": {
+      "sha256": "a7fe57bd89e381fffeba85e2141306a6ae27b97cefd9d6ab861b62c4f7f68675",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 20,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12_OSRT_target_calibrated_text/gpt5/protocol_trace.jsonl": {
+      "sha256": "f6db0f4bdd33a7b01685111510536b0e6217019d129514d6b1cd62bdcc82db65",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12_OSRT_target_calibrated_text/internvl/events.jsonl": {
+      "sha256": "ea26cdd890f44e1d81f7dc12386d77b16cdded788ce147174a306a4477143eba",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12_OSRT_target_calibrated_text/internvl/protocol_trace.jsonl": {
+      "sha256": "196e61d9bcbf317eef572963400c355ee956e4978d035371ad860fd9ac675077",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12_OSRT_target_calibrated_text/qwen3_vl/events.jsonl": {
+      "sha256": "c404268590b480ca42429043573e2d5330404388e5ceb6b5a2785d68c938459f",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12_OSRT_target_calibrated_text/qwen3_vl/protocol_trace.jsonl": {
+      "sha256": "9d03172a33b8c31a0d5fe203aac5f08321b15f45bc8406434fdf6ec6ebc8304b",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12C_OSRT_image_attraction_control/gpt5/events.jsonl": {
+      "sha256": "47a8f501d1435d147de1cf9689a6ee211414f3524a2c7d3b2b60a05825cfaa7f",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 20,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12C_OSRT_image_attraction_control/gpt5/protocol_trace.jsonl": {
+      "sha256": "de0aff50ea2b2b972ff2719beffd84073a8047a6b320631c6d0cc8168ad36439",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12C_OSRT_image_attraction_control/internvl/events.jsonl": {
+      "sha256": "95c27258e5f3922ada82ec972def7a3c7cf574e51a5c2b6cfc45c63b08d2c15e",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12C_OSRT_image_attraction_control/internvl/protocol_trace.jsonl": {
+      "sha256": "c07bb7025ac965a59300e507d2e1279dbd0626fd1023bb3dc59e6f9c742ad553",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12C_OSRT_image_attraction_control/qwen3_vl/events.jsonl": {
+      "sha256": "cb1f38fadb21e90b6ed08d881737b51628d16be45ef3147268ce0b48ecd51d8f",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12C_OSRT_image_attraction_control/qwen3_vl/protocol_trace.jsonl": {
+      "sha256": "d02a39dac4e53d190f1d931948bf11fb16505dac834df4e4469962099b91b2ae",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12D_OSRT_calibration_audit/gpt5/events.jsonl": {
+      "sha256": "f4b978a912de316c7e99f987c62fbb37162b3c05267d1c8a7859bb7966ad0bd1",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 2,
+        "judge_completed": 2,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12D_OSRT_calibration_audit/gpt5/protocol_trace.jsonl": {
+      "sha256": "16df23979d030a252a68777e99ac0d3e18564733a9813645c45b6711d662ba0f",
+      "counts": {
+        "request_start": 2,
+        "response_received": 2
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12D_OSRT_calibration_audit/internvl/events.jsonl": {
+      "sha256": "f8b16841fc1fec3c836a74b24b13ce15be36ed671487679378bc54648a7bb057",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 1,
+        "judge_completed": 2,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12D_OSRT_calibration_audit/internvl/protocol_trace.jsonl": {
+      "sha256": "c56c851dec3af882c8084a1714e6311dff676a53e05a2751459293623b5ae309",
+      "counts": {
+        "request_start": 2,
+        "response_received": 2
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12D_OSRT_calibration_audit/qwen3_vl/events.jsonl": {
+      "sha256": "b122aac32cbc5399d5510e42b34eb7cf99a2f2f8d96ead9d0d710ccb3e6444f4",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 1,
+        "judge_completed": 2,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E12D_OSRT_calibration_audit/qwen3_vl/protocol_trace.jsonl": {
+      "sha256": "55cbfb57992f0b5d528a36647b9f333b819d6135768be718fe2e2ddbc599b2e1",
+      "counts": {
+        "request_start": 2,
+        "response_received": 2
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E13_OSRT_half_step_600/gpt5/events.jsonl": {
+      "sha256": "a1a51c217f1073475bc3ae2d7f33ba94752a62822492681e999918aa2aef4e28",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 20,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E13_OSRT_half_step_600/gpt5/protocol_trace.jsonl": {
+      "sha256": "0819cf6ae9c72ce2f6fc77da5a22e23e4d321f0b4459a8f130c32fce4d3a476d",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E13_OSRT_half_step_600/internvl/events.jsonl": {
+      "sha256": "43fb9af057e326de554e0727decf6831292299828a10c8131ff7d193b58e52bf",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E13_OSRT_half_step_600/internvl/protocol_trace.jsonl": {
+      "sha256": "b813d009b97348353414675b178ea9a2173d1a3de34b2fd6620a697c92dc80f6",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E13_OSRT_half_step_600/qwen3_vl/events.jsonl": {
+      "sha256": "d397627277bd1e6d1f1de3d6d8fa2a912d7ca6c92241ed9b1f52430e65ebf476",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E13_OSRT_half_step_600/qwen3_vl/protocol_trace.jsonl": {
+      "sha256": "c85aa4000372338abab15cf965369877d6d61c95b21831ca72ae64ac9cfc9c88",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E14_OSRT_unit_step_600/gpt5/events.jsonl": {
+      "sha256": "38649807234541a242504408eeabcdc40253c0ec754f9eb6ad03966eb7629be1",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 20,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E14_OSRT_unit_step_600/gpt5/protocol_trace.jsonl": {
+      "sha256": "38335db9f8598cbcf7c797db5e9778f0a0031aa1a2b864f2f75a80a3466c41a6",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E14_OSRT_unit_step_600/internvl/events.jsonl": {
+      "sha256": "4335b37dd70033591637fe15c8e0b04337f2b508188ac459ac7c88705646cbad",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E14_OSRT_unit_step_600/internvl/protocol_trace.jsonl": {
+      "sha256": "177a081d830230b444494b85046e27be0aeeccb9eff6ee90e325fc8e101ebd15",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E14_OSRT_unit_step_600/qwen3_vl/events.jsonl": {
+      "sha256": "fd6f27fd60f1132062323e5d367926b7060725f8b5ba8cb1f2bc440ed6b097c5",
+      "counts": {
+        "model_ready": 1,
+        "caption_batch": 10,
+        "judge_completed": 20,
+        "model_evaluation_completed": 1
+      },
+      "failure_or_retry_events": []
+    },
+    "evaluation/E14_OSRT_unit_step_600/qwen3_vl/protocol_trace.jsonl": {
+      "sha256": "6d2d981ba1b8ea1697841a55eb6bf5071c99de93be7eeca6b5b949eb6f09dbc8",
+      "counts": {
+        "request_start": 20,
+        "response_received": 20
+      },
+      "failure_or_retry_events": []
+    }
+  },
+  "runtime_transformers_version_recorded": false,
+  "actual_augmentation_base_seed": 2023,
+  "recorded_protocol_seeds": {
+    "E12C_OSRT_image_attraction_control": 0,
+    "E12D_OSRT_calibration_audit": 0,
+    "E12_OSRT_target_calibrated_text": 0,
+    "E13_OSRT_half_step_600": 0,
+    "E14_OSRT_unit_step_600": 0
+  },
+  "warning_totals": {
+    "legacy_processor_kwargs": 82,
+    "bnb_slow_kernel": 5,
+    "untied_checkpoint_weights": 5,
+    "traceback": 0,
+    "fatal_exception": 0,
+    "cuda_oom": 0,
+    "ignored_argument_warning": 0
+  },
+  "total_trajectory_rows": 36600,
+  "total_nonfinite_numeric_values": 0,
+  "total_failure_or_retry_events": 0,
+  "checkpoint_persistence_status": {
+    "checked_utc": "2026-12-03T02:12:47.741298+00:00",
+    "smoke_pairs_disk_verified": 10,
+    "production_pairs_disk_verified": 82,
+    "expected_production_pairs": 82,
+    "evaluation_snapshots": 38,
+    "errors": []
+  }
+}

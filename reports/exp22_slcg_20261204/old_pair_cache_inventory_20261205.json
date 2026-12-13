@@ -1,0 +1,2702 @@
+[
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_-F2JAfIY15vAOnJ_W7_w-KzsWNgXLKd3gHD7ABS0Ozk.pickle",
+    "pickle_sha256": "6ce4e920b4e654a7df95048823a1a3e5114e39c2ba28b958474a055ca9b2912c",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 0
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "c84077a50047a48454b78ab3d1eb95b2899182cfc91b8d1b05e60afee0b00db7"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "34f820a50a0df3c9d8bd33f25dc3ccf4d4a8c90cd51a5e8b0e3ef2f15e017238"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 589609,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 589609,
+        "sha256": "34f820a50a0df3c9d8bd33f25dc3ccf4d4a8c90cd51a5e8b0e3ef2f15e017238",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0000/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0000/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0000/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0000.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0000.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_2qPThZ4MJapduhetGZrIda7U3bpOx6cyVZ8NUsp3-cw.pickle",
+    "pickle_sha256": "68ff83f3fd577e04c05d6e69b5d135347feb1e9c23c1d2c66b0edbfaa39ec6b0",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 11
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "6b9a33473c7a535fbf75937237d14a3cec712d0f2ed9a97c58b277695451546b"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "6a96a00aee7192ca53649f510122b6de0fea73217ce1efbe44195d9a7ddc6531"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 610903,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 610903,
+        "sha256": "6a96a00aee7192ca53649f510122b6de0fea73217ce1efbe44195d9a7ddc6531",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0011/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0011/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0011/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0011.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0011.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_3NUawiMRnFO5lcPUFj1xWd2siF34x6F5eNUBWeFUBR0.pickle",
+    "pickle_sha256": "9abdcc6a80f8f18f395e2f4e3ea7cd4228139d8ffa7527774ef86bf6c685e881",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 10
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "463b6dd583bef81dade06d0f2ce947406826d168e33e0e85dcd50cc045121c42"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "b35af929bb9f14d696dc509216cc6bc4d8b114b8f3e7eb866476c8cd8c4b95cf"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 592706,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 592706,
+        "sha256": "b35af929bb9f14d696dc509216cc6bc4d8b114b8f3e7eb866476c8cd8c4b95cf",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0010/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0010/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0010/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0010.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0010.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_43KaOmVSZoH6ZYqfo5TuD7fbbuEcq60URyXaZg7Vuu0.pickle",
+    "pickle_sha256": "69d8b2422ee5026621d53a20e4381969a40db33f9097686b9fb1b3eb1350b484",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 8
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "5a8cf0a571dff13a9a920f9d42f313613a0fb7800e24665fe8ed9a31999daf8b"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "8dd46d589f6d694330c628f5fa6eb93727f98d52df6c44dc0adeef69a45f8248"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 610773,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 610773,
+        "sha256": "8dd46d589f6d694330c628f5fa6eb93727f98d52df6c44dc0adeef69a45f8248",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0008/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0008/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0008/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0008.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0008.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_KKf43UEK7ncQCj4IqN7-tNPlRauN1TBw79d5s9gik78.pickle",
+    "pickle_sha256": "4e19605c1a79cc8e1b40cf0455429c260c3f726da1b8f802483311c029e5c563",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 19
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "56cdbdd25b6fface4cb9acfd3e7e76798f005db3ac844e273398979cc4813017"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "3e5226ba8063a092e8e71d17a3e2bc0bbbcb6cf6864ce3a355187f9a61ea4964"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 589253,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 589253,
+        "sha256": "3e5226ba8063a092e8e71d17a3e2bc0bbbcb6cf6864ce3a355187f9a61ea4964",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0019/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0019/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0019/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0019.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0019.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_LxlYVC0fSfXDIUmpAH5SBl8cNdHR2jQVOSHpS3zq2Ts.pickle",
+    "pickle_sha256": "a580d936d52d93850e4b70d6501fd67506be5b9c27421519823d49e59e9f7aa7",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 15
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "8209bef938009a937d6643f954b8ca4b3d48d5782ff57f8bbd60d7aa9be34e7c"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "165e3b75013fad1e56fcb122497f422d51137360842bbcb273ec6ffb7761816d"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 580224,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 580224,
+        "sha256": "165e3b75013fad1e56fcb122497f422d51137360842bbcb273ec6ffb7761816d",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0015/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0015/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0015/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0015.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0015.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_NuiJBarY2yqkAVJKSUwWyuKLPI2ARvO5hJhtQdkhNR0.pickle",
+    "pickle_sha256": "e9a5d556d0c641656fd3d9f497d583e4f74f8882e2e3c8e9291560333830dac2",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 18
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "9ce79fb8f926179dd77db820430bd4e802710a1d818ff928385b0bf79939b321"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "f9b1379193d98d42cd9cef439cd43eb093333c351e3d658a7edb2a531c8d8610"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 595155,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 595155,
+        "sha256": "f9b1379193d98d42cd9cef439cd43eb093333c351e3d658a7edb2a531c8d8610",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0018/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0018/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0018/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0018.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0018.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_SlAJ__IxdVf6evbKixWwaaTtGuZEmoMytzktgtaKUzk.pickle",
+    "pickle_sha256": "8b4dd1b69db7c797ca352790ba4b2a023b25174f4bb87d7316467f5a32b586ef",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 12
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "4b57f15ab846fb52d4201534a4e0df327b58beb0c859ee7bac9c9eaa42560b8c"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "437ecfee78b812ab84ccc426d1d642907c9c427a8fc3e1798f6f275399c0b482"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 574854,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 574854,
+        "sha256": "437ecfee78b812ab84ccc426d1d642907c9c427a8fc3e1798f6f275399c0b482",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0012/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0012/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0012/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0012.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0012.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_USbH897samJbcVPUT5HOfroooTr4GOJIGfE8yVv_fKQ.pickle",
+    "pickle_sha256": "b6cb2bdae8ebf2f41680ccbc4718d801cbe93927c3b1501ff9f84927191128f7",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 6
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "73cb42e2a1e43e76c73022805a1744839badd82ae93ac64a6ef7afef79f6d1b1"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "c75ae0f78399bc1f13a51990a6f948f73b74dbf986f7c68adb9f516acbb10bbd"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 625250,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 625250,
+        "sha256": "c75ae0f78399bc1f13a51990a6f948f73b74dbf986f7c68adb9f516acbb10bbd",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0006/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0006/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0006/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0006.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0006.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_VIKKqIaxSQVtDNDJAlcs0dLIqnVxNojAXJ7io02EjOQ.pickle",
+    "pickle_sha256": "a470703408776eb7d858498022600b5f920f0d17ae76fd8546cd3fc29947b0a0",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 17
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "05560397821a9a399517df3b051e46c32513ce94b98d938e2300ed7bc18b778c"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "34dab0c5d5ff79314689e4a5d28b8c88b771720cd559991b1b15d4a64bb21f4e"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 568854,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 568854,
+        "sha256": "34dab0c5d5ff79314689e4a5d28b8c88b771720cd559991b1b15d4a64bb21f4e",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0017/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0017/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0017/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0017.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0017.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_WeffQDCb7WyROGoDKkHxHFSYUXz71PoLOhOp_PSRk9M.pickle",
+    "pickle_sha256": "32e4950b583bc81a162124ff5bc138b104653479e8a6b2511e3aad095934a0ce",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 4
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "e3fbdff09b833ed93dc715e0670cf4733e327676aa622bc78aa59971b22c6b27"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "882c47f03ab365b5bcc5b94a63c6a74e3379f42c4515a9655fc0e9715158adff"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 597032,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 597032,
+        "sha256": "882c47f03ab365b5bcc5b94a63c6a74e3379f42c4515a9655fc0e9715158adff",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0004/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0004/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0004/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0004.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0004.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_YyBOPOCOucdQhuPEX5TDUPtNgTTeXzmXZJoWlb3mmi0.pickle",
+    "pickle_sha256": "df7d2f1e247f86b4c2a22d3c55698e38adda5bc93f1341c6daeb8ae11c96a108",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 16
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "ad92061a768b9cbda68023d85bbe854e6bef3ac83ab3cfab82ac519fead2a3b7"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "f6549fe7298611f99f0684ba1a3d849902b3924568952a8305a34aaa3e461aff"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 572585,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 572585,
+        "sha256": "f6549fe7298611f99f0684ba1a3d849902b3924568952a8305a34aaa3e461aff",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0016/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0016/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0016/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0016.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0016.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_ZAqSZnPgZrVNiSjzSnPXWUzxwh8hlhIlq7l5BhQV5N4.pickle",
+    "pickle_sha256": "6c1c3fbd58f303cf6591de1d58a0d8e14d0b2cbf7964d7cab480f3fe3dafef0f",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 7
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "2d3137a34489856055bc93dc93de48a83951054d6b3103080024f1fbf8b1654a"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "fe87b3be24bbcf7abfc1cdcec597813d452123fd1fdf97eee2916680b042bba7"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 593589,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 593589,
+        "sha256": "fe87b3be24bbcf7abfc1cdcec597813d452123fd1fdf97eee2916680b042bba7",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0007/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0007/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0007/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0007.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0007.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_bWodSedbkt8mWnFGBvQUZ4qoAcUkhM8FuyFTBi9kRXg.pickle",
+    "pickle_sha256": "a82a0382315ec8a830d900c5df9616a6bfa7b8adc74303faeffa069024a2479f",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 14
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "63a607a13b6d846537eab2291eb74fc1af91d5f5ac6d512381e1a879868d5c49"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "3b2343a298a416fbae64a1a6b07a150a325cfc27d53f8960c44305b41c17662e"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 599526,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 599526,
+        "sha256": "3b2343a298a416fbae64a1a6b07a150a325cfc27d53f8960c44305b41c17662e",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0014/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0014/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0014/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0014.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0014.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_jDZ-ZlzGKwDifDfvL3CQy5mM0-La6ee6n8h50lbTWzM.pickle",
+    "pickle_sha256": "75c5bcee291019d588d5b3e91440696cf7cd203967b68ffa19f1695c5823f11c",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 2
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "0a84f43ccdb73d61402490d327735a30c6dd13a01539f1451e48b32e89071ce9"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "b5926868858d4c882da2a1e3e01ef3125206278eafa46967518cbe91c5f8c89d"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 606240,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 606240,
+        "sha256": "b5926868858d4c882da2a1e3e01ef3125206278eafa46967518cbe91c5f8c89d",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0002/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0002/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0002/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0002.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0002.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_l67YxPByuD0hnd7uTdgk2vTCte2C-7J9kUvwyN62IJA.pickle",
+    "pickle_sha256": "43905c5f376bd06b5cad52314ecd9cf6a7bdb1d00c39571a8f94ade2f9dcb1d2",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 9
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "ac04e11bac65da0d6674275d2ebce3439c70f72b3ea3971ce0f4c1a5eb9aa0e8"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "024b62caa044744c0aa61a1dc450100c39dd84f8f3f12b90492bf916a15a9442"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 568054,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 568054,
+        "sha256": "024b62caa044744c0aa61a1dc450100c39dd84f8f3f12b90492bf916a15a9442",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0009/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0009/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0009/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0009.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0009.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_sP2TcEHUt-2kLc_6n4bIPsNE-1rxMU8ImN0r3t0hWmE.pickle",
+    "pickle_sha256": "0cc417782e32b531093dbbc87d3424426cac6ac7d2271d700c4489b78b18c87d",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 3
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "6a274ccd52e16c723c1a20b14698cd062d8e5923aba6c1d15255e656c11328b2"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "39f9da8a13178ab834c01e97982868d0b5987854cc14deed16b1a20a200b23c4"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 630472,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 630472,
+        "sha256": "39f9da8a13178ab834c01e97982868d0b5987854cc14deed16b1a20a200b23c4",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0003/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0003/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0003/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0003.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0003.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_tXLvrlMqUW33HxhgTH5zdjfPWJ2kGd8Z18ZmtRz9i-A.pickle",
+    "pickle_sha256": "bd8e48ccd382b9c4ab531d4115a57eabb11547b13bea4f61ef5d36167a51845f",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 5
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "5125168ad85b3a7c581403c75dba7fb956411cd955f2b1ee51e259783016d2f2"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "2b59edb9041076264426ffb76f208ea10b3a1e30d9a4eb22721362776316ead4"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 596866,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 596866,
+        "sha256": "2b59edb9041076264426ffb76f208ea10b3a1e30d9a4eb22721362776316ead4",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0005/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0005/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0005/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0005.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0005.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_uoivBfYiBe3C45ZFXp5AJoEd-LfQbNHHNTF6lY-6PhM.pickle",
+    "pickle_sha256": "9c99b0b6e8a99ceecea9bd5ade818f54e5754c8e1aadb2072f36ef4d1e881436",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 13
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "6555dad110f1fccc861e774d62222931f484a43a96235c51406bcb8df09e8a7b"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "0cea6230557e18b28c6c7a2e6373ed47f7117a506de704aaf299a668420d348e"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 582001,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 582001,
+        "sha256": "0cea6230557e18b28c6c7a2e6373ed47f7117a506de704aaf299a668420d348e",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0013/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0013/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0013/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0013.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0013.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_v1",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_xDwegiIakNk3PN2OnTNIVpl5n-H_dDqq0opzhWB6TOA.pickle",
+    "pickle_sha256": "756d01a2c8a58b018bfdf247370a6e58e0ed3424851eea7de8c250a548afd380",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 49,
+        "value": "/marimo/osrt_ablation_20261201/production_worker0"
+      },
+      "arm": {
+        "type": "str",
+        "len": 13,
+        "value": "E1_OSRT_no_OT"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 1
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "382be0653ef93543bed5082926a886f389aa0e7383d7c6da1e52a43d35c752a0"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "eddfd5c8a349be290bf7e7783bee83cd3959b5317efff7ecb0af9897482d863c"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 635745,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 7,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 635745,
+        "sha256": "eddfd5c8a349be290bf7e7783bee83cd3959b5317efff7ecb0af9897482d863c",
+        "members": [
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0001/adv.png",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0001/receipt.json",
+          "osrt_ablation_20261201/production_worker0/E1_OSRT_no_OT/0001/trajectory.jsonl",
+          "osrt_ablation_20261201/production_worker0/attack_index.json",
+          "osrt_ablation_20261201/production_worker0/clean/source/0001.png",
+          "osrt_ablation_20261201/production_worker0/clean/target/0001.png",
+          "osrt_ablation_20261201/production_worker0/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_-zKOeEqE0rQr6f4CE-9jmC-iMdHu0ZdvC8Ipip1YvmA.pickle",
+    "pickle_sha256": "83c0e4dd27be4f131a61259f46e928d07146a5b35834ca8f54ea41b519719763",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 17
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "f7fc835ab6ab5cb6cab1ee3ece48b77e36543abc4ca030f469c30f6d6bb1b392"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "40f22323a712879bda4174ee10b3c4c636ecf8ca2545a262e119e8f2c32e52a8"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6332439,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6332439,
+        "sha256": "40f22323a712879bda4174ee10b3c4c636ecf8ca2545a262e119e8f2c32e52a8",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0017/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0017/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0017/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0017/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0017.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0017.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_5mz3DqIku1rzSdAFLrwlnT-x_fbJaZ7V0HKnbqZ0ul4.pickle",
+    "pickle_sha256": "1d584f43e91b0a4969def9890401601bc85b92409c6e6e611e5b00fa793972ad",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 14
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "97eec0ee27f5883ff4185644ee5a2095706e4659e73fb3ccf4c042fcd2156147"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "e3b85ebb49eedbcd0b16ce1ed4a05900093a50ba71450306c14e59a39c607df1"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 7097564,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 7097564,
+        "sha256": "e3b85ebb49eedbcd0b16ce1ed4a05900093a50ba71450306c14e59a39c607df1",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0014/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0014/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0014/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0014/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0014.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0014.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_6XAMNzp77_dVrEkLXCLmSMKqg0PL24Miu_akb0Vu630.pickle",
+    "pickle_sha256": "609041e676528a7fcf244b49c13ce1db5f9686ad16e34c10fe5503f9ca527745",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 6
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "f8d2791e7d64b2850b54758abc77e0997381ad2a027b42e247e85c2cababf2c8"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "8ada07e7254d21859b67b234472d705d136651036dbb6e86924e41eb57695f21"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6873550,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6873550,
+        "sha256": "8ada07e7254d21859b67b234472d705d136651036dbb6e86924e41eb57695f21",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0006/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0006/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0006/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0006/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0006.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0006.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_9Z6OKPNF2N6OOs1Wnnu41U2c6YLUF_NxZZZP_VdMocU.pickle",
+    "pickle_sha256": "8cc9fd6ffbdc989f089c6ee1e7292ab1c67980ab3cbd5cfd8642f01a9e919a83",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 9
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "4a53a2c93ca35743a4823282c2e91a336ae52624a44730a5a89c726b91307837"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "d598ce7e7bd7329fcc31c8f474d406d82424f4b0faada683cdd87d1a9096ee5f"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 7270484,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 7270484,
+        "sha256": "d598ce7e7bd7329fcc31c8f474d406d82424f4b0faada683cdd87d1a9096ee5f",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0009/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0009/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0009/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0009/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0009.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0009.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_GDVUPlUWucvLj5Sm2F_Zcluk50gy79ovm7kXwl00-YA.pickle",
+    "pickle_sha256": "10a454f7b87e48d4d34c1858d1ead59fbc3d2b3aed308a9f0d4d3bc6da191f69",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 3
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "c1c4bc89ff29d93d523774cbee6c5783293b33bf348b874573b74702e5efb574"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "55b0679fe9262137bfcaa54b7ad9bdff02233efe8619bbed44b996c97afc0522"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6828615,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6828615,
+        "sha256": "55b0679fe9262137bfcaa54b7ad9bdff02233efe8619bbed44b996c97afc0522",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0003/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0003/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0003/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0003/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0003.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0003.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_JoC4_kDOftrsRGV-PtsKLLlWy2twKQcLsovuo0-XnH0.pickle",
+    "pickle_sha256": "60e29776293fb94d225b57adf3f9e6aea9047ac357c3448bef3ce85922d51ff6",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 19
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "3316b8aae672afad53ab6f9ce956a29711c9d8b8bbd17dc6de59229a5f4f276a"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "3250b6ceaf6ba68db37a31bafa44fe77c3b5feb1b50b65ce0b8a3ac60037c44f"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6733204,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6733204,
+        "sha256": "3250b6ceaf6ba68db37a31bafa44fe77c3b5feb1b50b65ce0b8a3ac60037c44f",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0019/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0019/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0019/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0019/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0019.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0019.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_QNsAkbLGWaaSbolvGb4wiYC5c8NzBWsKzZCx2U8lOGA.pickle",
+    "pickle_sha256": "5639cad815525ccf67b649f5d20033c874abe71b1efe9ece4cf2b9054ca1e05c",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 10
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "d0bc3a3882b9be7f6825c2bfff9502641903206b9a657a746cf8922e398fb369"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "8abf5cb42a9771e368b92ea0fe16b591c6fb2f05dc72f525402be280639a77af"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6243117,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6243117,
+        "sha256": "8abf5cb42a9771e368b92ea0fe16b591c6fb2f05dc72f525402be280639a77af",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0010/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0010/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0010/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0010/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0010.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0010.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_WvSNpk-QSnk2iSsn_T-DIKyjNxwx_aEKwZN-0LJdd8Q.pickle",
+    "pickle_sha256": "fc7fc4e3ea90eb7a6955375e4960c1c062094e61e2375bebd2137c650d8eb08b",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 2
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "180bbb4f9e19ea040dc813e3d4c1a77ffba8dedc49f9a87ae10bb5830418aa60"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "d3841fc554b34ccc134e2d727de35549e5f67e58f075514f0ca8fbb1a18738aa"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6275987,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6275987,
+        "sha256": "d3841fc554b34ccc134e2d727de35549e5f67e58f075514f0ca8fbb1a18738aa",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0002/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0002/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0002/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0002/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0002.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0002.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_dKqgqYuOjLSGidgZ3y6iMO-gSEYraldz-5_p_0ZFIW4.pickle",
+    "pickle_sha256": "200399c7a9db9599f702df7b8ea05aa84c0c90880a3ef63a3b24c03ea3f17298",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 12
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "465aeaa79ee23bb58547a097e3f53f70b2f55bf7225336621f373a894b8f9d23"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "9dccfcb72eafda3c176902f12284f850e66ed81e7e73217bc5d88b37dd28996e"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6288030,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6288030,
+        "sha256": "9dccfcb72eafda3c176902f12284f850e66ed81e7e73217bc5d88b37dd28996e",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0012/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0012/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0012/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0012/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0012.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0012.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_dPvkGEtFiAMu7Him66AJUYiqh3f3HjrNRFdlIY7yEA8.pickle",
+    "pickle_sha256": "5384de506815574d3fe9deefe3cef771b43810bffc3f6e12ddce82840360d7b6",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 7
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "121e26054de8dcd1c8c5f34e1573486474f24af67022fb30cabb69f1d7bd25f9"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "05fafa969f06da9c7aa204ca171510f391084dd8e98ffe1c5fb34fa35075a660"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 5664909,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 5664909,
+        "sha256": "05fafa969f06da9c7aa204ca171510f391084dd8e98ffe1c5fb34fa35075a660",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0007/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0007/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0007/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0007/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0007.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0007.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_grYsoSKDLipDT4e_7WnebmXIIf5Ygc8JGpi4yhFZVkc.pickle",
+    "pickle_sha256": "f6ac8b3be6a833256fd22d6a2963f876b600b93faf7cab9021052b2925c30154",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 18
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "f289940c24081250e4a43dddbda022d9603ea0d0b54683ed6fb9cc8e076a2039"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "472434a33f6510c02f5429984a66575ca42112905bb6396549f4461122ff5321"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6851234,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6851234,
+        "sha256": "472434a33f6510c02f5429984a66575ca42112905bb6396549f4461122ff5321",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0018/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0018/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0018/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0018/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0018.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0018.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_r6-alLrshEwcjBvV2ZCFfwcXZT7MVSLCqUFZd0IdnDQ.pickle",
+    "pickle_sha256": "23a4514451606d8515c42dab0afc87a51988cdcfad7a6c766fa72740e45134e7",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 0
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "abed62488e5daf09aa696cc70e35e248c6a9766506ab035df4b82c918b050dbd"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "9f572a75f6090b0ec7f90e15b5c20d62ebf566aa7778722b4665511f1d078ba8"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6152288,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6152288,
+        "sha256": "9f572a75f6090b0ec7f90e15b5c20d62ebf566aa7778722b4665511f1d078ba8",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0000/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0000/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0000/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0000/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0000.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0000.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_rWA9LfChTRWkP4POAjjiQyZ8wa3PGu_WFxTuePikqIo.pickle",
+    "pickle_sha256": "19e43ff07331a953600df6f0f1d512a8c9450cb045a319536146bb90d7502058",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 4
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "cc27f253cd25f4b3795ef5a4805596bd0c4d2d8eff18eb4d1b4fabcb605bf027"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "f6622c87d83cd6fa6db6b68e15805107f11d9ec1a9b19dfcf1f6bc9a8d7e408a"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6452410,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6452410,
+        "sha256": "f6622c87d83cd6fa6db6b68e15805107f11d9ec1a9b19dfcf1f6bc9a8d7e408a",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0004/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0004/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0004/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0004/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0004.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0004.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_sg_IeKOwV3srTVjgHPDDzPCAwDSTft9RzHvjP9SnpN8.pickle",
+    "pickle_sha256": "adb99530f461643ecc0d8fa51bef1ae1470bcdf2d4e9704e15cfad5bc0b531e6",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 13
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "a7ef9ba808623cb524c21ef7c6ddd9dc4d330b87229396a8c50deb1b21f09dd7"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "ebcb54f3abc92e4c7f3927f4a3101e95abe968a457b8fcc7739d0c8016ec5dd8"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6125046,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6125046,
+        "sha256": "ebcb54f3abc92e4c7f3927f4a3101e95abe968a457b8fcc7739d0c8016ec5dd8",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0013/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0013/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0013/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0013/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0013.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0013.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_svMxzdMsvLoVEorPWF-dB_GU6fui2IeyRbs5G6_tBa0.pickle",
+    "pickle_sha256": "2a87ef1d39806f2ff23367ba7d2d4dee2567eb8c14c6cd8f19dc184a140c574c",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 8
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "bbf181baca459b6f937a37876a041c1191f17a956de18cf833e460c4c12ea10c"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "b2bab62c341e1bdbd30af9ff450921433f49bcb2f441e2ac8c47f8c22ae08a60"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 7154551,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 7154551,
+        "sha256": "b2bab62c341e1bdbd30af9ff450921433f49bcb2f441e2ac8c47f8c22ae08a60",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0008/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0008/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0008/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0008/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0008.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0008.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_tzZYtg1ExtnaHWKLfIexq0dx6cKK6I2zMRzWlX3ZVVw.pickle",
+    "pickle_sha256": "33934eb84465ee284defadaf338694c0f2e4c00ea08bd7b21daf237c0930a53e",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 5
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "ffc59f223aa7f7510735d4f98cdebd8253cc1eb8131c8979b69a2253e7c18567"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "4ed22a010fb4d43b5e2c5ed021ae72367fedce570291777cd46a4a19bd9815eb"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6920055,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6920055,
+        "sha256": "4ed22a010fb4d43b5e2c5ed021ae72367fedce570291777cd46a4a19bd9815eb",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0005/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0005/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0005/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0005/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0005.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0005.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_us_EVZ2RC-OBTKCdKE-nD0IkI3F2AWD-f5TXqSHpXGk.pickle",
+    "pickle_sha256": "43bd410432f1940c0da656e83d6ff25409ccf02da649f85206ca6300be065cd5",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 15
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "fe6d2af4fb42b4abee92d0f12273b80dc203b02e320344798d1ac918799c1c90"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "6469fc33bd39720e34c7d50038cf4e65b46b1b8fb61a4c21d916362dd6d5ad27"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 7034620,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 7034620,
+        "sha256": "6469fc33bd39720e34c7d50038cf4e65b46b1b8fb61a4c21d916362dd6d5ad27",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0015/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0015/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0015/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0015/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0015.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0015.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_v0JquuXFDiHFlumwFTdWuqrk6Qy0xLM0JyehOfT0aK4.pickle",
+    "pickle_sha256": "e0ffcaa144705e471ef1356c0deaf9213a1a26eb8076afe682a8c11660026a03",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 11
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "e7a3bc2447a7793fae1bb59afc26ea0ecd003cf30ed0d4985c6f446825446626"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "14ee1f6a9cccf19def34d9bb8ff42f241a7c9d1e0b3cbb88332075af1c0d5e36"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6984221,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6984221,
+        "sha256": "14ee1f6a9cccf19def34d9bb8ff42f241a7c9d1e0b3cbb88332075af1c0d5e36",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0011/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0011/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0011/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0011/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0011.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0011.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_ziu-WctWW1IXNSa0ysRj2jZYY1oC0HK5CtVsMlfNwSo.pickle",
+    "pickle_sha256": "5fa53effe7393d27fabb3687110b1e3b73c68fb061eba5a05171ee3502071cb1",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 1
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "7f155f7cfccb13b015465b50831d78d93fb747c2c45e3e5bcc80491ab94636af"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "1539d653e01c1fd810db6967bb36ed39677d1fc02863c070b5b90e0345a0495e"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 7340241,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 7340241,
+        "sha256": "1539d653e01c1fd810db6967bb36ed39677d1fc02863c070b5b90e0345a0495e",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0001/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0001/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0001/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0001/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0001.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0001.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  },
+  {
+    "store": "ablation_persist_pair_e2_v2",
+    "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2/D_zpWcLbsjVcerEFf9UjCLDPJ4AC4HFyxDmwQBn1H3K60.pickle",
+    "pickle_sha256": "a4458c0748b8f5a915c070f67df88e75bfd7423a084d49ada95e4d1b34c7c237",
+    "object_type": "Cache",
+    "return_type": "dict",
+    "fields": {
+      "schema": {
+        "type": "str",
+        "len": 31,
+        "value": "osrt-ablation-completed-pair-v1"
+      },
+      "run_root": {
+        "type": "str",
+        "len": 46,
+        "value": "/marimo/osrt_ablation_20261201/exp2/production"
+      },
+      "arm": {
+        "type": "str",
+        "len": 21,
+        "value": "E2_OSRT_visual_anchor"
+      },
+      "pair_id": {
+        "type": "int",
+        "len": null,
+        "value": 16
+      },
+      "receipt_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "8abbaf167eecbc6242f66465caf7c1f7ea42a96a4986cb46a01d18a609495083"
+      },
+      "zip_sha256": {
+        "type": "str",
+        "len": 64,
+        "value": "3333b90da26c60e884239666951da0af4669f7181741de461dfbb3471eaa1507"
+      },
+      "zip": {
+        "type": "bytes",
+        "len": 6807834,
+        "value": null
+      },
+      "files": {
+        "type": "dict",
+        "len": 8,
+        "value": null
+      }
+    },
+    "archives": [
+      {
+        "key": "zip",
+        "bytes": 6807834,
+        "sha256": "3333b90da26c60e884239666951da0af4669f7181741de461dfbb3471eaa1507",
+        "members": [
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0016/adv.png",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0016/fact_audit.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0016/receipt.json",
+          "osrt_ablation_20261201/exp2/production/E2_OSRT_visual_anchor/0016/trajectory.jsonl",
+          "osrt_ablation_20261201/exp2/production/attack_index.json",
+          "osrt_ablation_20261201/exp2/production/clean/source/0016.png",
+          "osrt_ablation_20261201/exp2/production/clean/target/0016.png",
+          "osrt_ablation_20261201/exp2/production/protocol.json",
+          "MANIFEST.json"
+        ],
+        "CRC_ok": true
+      }
+    ]
+  }
+]

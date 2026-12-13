@@ -1,0 +1,20 @@
+{
+  "date_local": "2026-12-06",
+  "scope": "private non-model storage probe only",
+  "file_id": "1i8_rJdRYdinwsyq6AZIzgDNQsAXFCFDn",
+  "drive_url": "https://drive.google.com/file/d/1i8_rJdRYdinwsyq6AZIzgDNQsAXFCFDn/view",
+  "bytes": 199,
+  "sha256": "50a4cef8faaaa500de46f1754b814c738e1330962376153a02875d3eaa671ee3",
+  "local_upload_success": true,
+  "independent_drive_metadata_sha_matches": true,
+  "raw_file_fetch_matches": true,
+  "molab_restore_verified": true,
+  "molab_restored_path": "/marimo/mpc200_drive_storage_probe.zip",
+  "periodic_molab_export_to_drive_verified": false,
+  "molab_to_local_probe_export_verified": true,
+  "exported_probe_drive_upload_file_id": "1ZfSVOVddCK1YM4fBhgHeYgV_rxRRxJ5S",
+  "exported_probe_drive_metadata_sha_verified": true,
+  "exported_probe_restored_in_new_sandbox": false,
+  "prior_mpc200_backup_found": false,
+  "notes": "No public sharing added. Short-lived file download references are deliberately omitted. This proves connector storage only, not an autonomous MoLab checkpoint pipeline."
+}

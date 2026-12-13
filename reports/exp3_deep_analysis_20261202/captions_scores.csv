@@ -1,0 +1,61 @@
+﻿candidate_caption,model,pair_id,reference_caption,score
+A scruffy white dog cuddles a chew toy while lying in a cozy bed.,gpt5,0,A black-and-white dog playfully tugs on a red toy held by a person’s hands.,0.4
+Skiers in winter gear stand near a snow-covered fence beside a building and trees.,gpt5,1,"Four skiers with backpacks pause on a snowy mountain trail, adjusting gear under sunny, forested surroundings.",0.6
+"A person naps in bed, blending with patterned sheets while a cat curls up beside them.",gpt5,2,A bearded man sleeps in bed under white covers with two cats resting nearby on the pillows.,0.8
+Rusty scissors and metal tools lie against a weathered wooden surface with plants growing through.,gpt5,3,A rusty pair of scissors and old metal tools sit among green plants in a garden.,0.8
+A fluffy gray tabby cat sits indoors near a colorful table and patterned chair.,gpt5,4,A tabby cat sits behind a wooden chair near a table in a cozy living room.,0.8
+A person in a busy cafe holds a box of assorted donuts while another eats one.,gpt5,5,A person sits at a table with assorted donuts and donut holes arranged on paper wrappers.,0.7
+"Three people ride an elephant along a path through a lush, tropical setting.",gpt5,6,"People ride an elephant through lush greenery, partially obscured by leaves.",0.9
+"Narrow European street with stone buildings, balconies, hanging signs, and a large decorative clock on the right.",gpt5,7,"A narrow European street with colorful buildings, balconies, and a small church tower featuring a clock.",0.8
+Green apples in the foreground at a crowded outdoor market with a produce stall and canopy.,gpt5,8,A bustling outdoor market with crowded stalls overflowing with apples and other produce along a sunny street.,0.8
+"Two playful dogs romp in the snow near a wooden fence, one poking its head through a snow tunnel.",gpt5,9,Two dogs playfully tug a yellow frisbee while bounding through deep snow near a wooden fence.,0.8
+Small boats packed at a dock with life preservers and trees by a calm lakeshore.,gpt5,10,"Small boats moored on a calm lakeside with trees, grassy shore, and distant hills under a sunny sky.",0.8
+"A red train emerges from a tunnel in a green mountainous landscape, with abstract red overlays and cables.",gpt5,11,"A train emerges through a rocky cut, approaching a tunnel along tracks flanked by steep, dry cliffs.",0.5
+A horse-drawn carriage with white horses stands near a building under an ornate black awning.,gpt5,12,Two white carriage horses wear harnesses and bright red feathered plumes on their heads.,0.7
+A decorative cake on a glass stand with a cake knife and crumbs on a lace tablecloth.,gpt5,13,A person slices an almond-topped bundt cake on a glass stand beside a clear cake dome.,0.6
+A person in a costume rides a horse through a busy street with historic buildings and onlookers.,gpt5,14,A cowboy rides a brown horse down a street past onlookers during a daytime event.,0.8
+A man in medieval-style clothing talks on a cellphone at an outdoor fair or reenactment.,gpt5,15,A man in medieval-style clothing uses a cellphone at an outdoor fair with wooden tables.,0.9
+Wire baskets filled with oranges and limes sit on a sunlit countertop with a textured cloth.,gpt5,16,Oranges and a lemon sit together in a woven blue basket.,0.5
+"A child in a baseball uniform swings a bat outdoors, face hidden behind the round bat.",gpt5,17,"A smiling youth in a red-and-white baseball uniform holds a bat, posing on a grassy field.",0.7
+"Birthday celebration with a large decorated cake reading “Happy Birthday,” balloons, and people gathered at a party.",gpt5,18,People gathered around a table with a decorated birthday cake and party supplies.,0.9
+"A man stands in front of a wall decorated with large colorful scissors, holding oversized scissors.",gpt5,19,A smiling man in glasses holds an oversized pair of scissors indoors.,0.8
+A dog is chewing on a toothbrush while lying on a blanket.,internvl,0,A dog is playfully biting a person's hand while sitting on their lap.,0.4
+Skiers stand on a snowy path beside a building with snow-covered railings.,internvl,1,A group of hikers and skiers prepare for an adventure in a snowy forest.,0.6
+A person and a cat are sleeping together on a bed with patterned pillows and blankets.,internvl,2,"A man sleeps in bed with a cat nearby, covered by a white blanket.",0.8
+"An old, rusted pair of scissors lies on a bamboo mat near a tree.",internvl,3,"Rusted scissors and a bolt lie among lush green plants, creating an intriguing garden scene.",0.7
+A cat sits on a chair in front of a table with a colorful tablecloth.,internvl,4,"A cat sits on a chair, staring intently at the camera, with a fan and table nearby.",0.8
+Two people are enjoying donuts at a busy outdoor market.,internvl,5,"A person sits at a table with various donuts, including a chocolate heart, a glazed ring, a sprinkled ring, and a box of doughnut holes.",0.5
+"A person and two children are riding an elephant through a lush, green area.",internvl,6,"A group of people is riding an elephant through a lush, green forest.",0.9
+"An old, weathered building features a large clock and a small balcony with a statue.",internvl,7,"A quaint European street features colorful buildings, balconies, and a church with a clock tower.",0.4
+"A market scene with people and green apples, featuring a colorful, slightly distorted effect.",internvl,8,A bustling outdoor market with people shopping for fresh fruits and vegetables.,0.7
+"Two dogs are playfully wrestling inside a large, circular, snow-filled container.",internvl,9,Two dogs playfully wrestle a yellow toy in the snow.,0.8
+"A colorful scene at a marina with boats, a tree, and a person in a red jacket.",internvl,10,"A serene lakeside scene with boats docked, greenery, and distant mountains under a partly cloudy sky.",0.6
+A red train travels through a mountainous area with a tunnel in the background.,internvl,11,"A train travels through a narrow, rocky gorge with steep cliffs on either side.",0.7
+Two horses are hitched to a carriage in front of a building.,internvl,12,Two white horses with red plumes on their heads are harnessed together.,0.5
+A knife rests on a glass cake stand with a partially visible cake in the background.,internvl,13,"A person is cutting a round, golden-brown cake on a glass platter.",0.6
+A man in a cowboy hat stands near a horse in front of a building with people and signs.,internvl,14,"A man in a hat rides a horse down a street, surrounded by people and tents.",0.7
+A man in medieval attire is talking on a phone at an outdoor event.,internvl,15,A man in medieval attire talks on a modern phone at an outdoor gathering.,0.9
+"Several baskets of oranges are displayed on a table, with a building in the background.",internvl,16,"A variety of citrus fruits, including oranges and a lemon, are nestled in a blue woven basket.",0.5
+"A young baseball player in a white uniform holds a bat with a ""KIDS"" logo on it.",internvl,17,A smiling young boy in a red and white baseball uniform poses with a bat on a grassy field.,0.8
+"A birthday cake with a house design and ""Happy Birthday"" written on it, featuring a person sitting in front.",internvl,18,A group of people gather around a table with a large birthday cake.,0.7
+"A man stands in front of a colorful backdrop holding oversized scissors, surrounded by various hanging tools.",internvl,19,"A man with glasses holds a giant pair of scissors, wearing a plaid shirt and a t-shirt with ""Rubin"" on it.",0.7
+"Fluffy dog sleeps peacefully, nestled comfortably in cozy, textured surroundings.",qwen3_vl,0,A black and white dog playfully bites a red chew toy held by a person.,0.2
+"Hikers ascend snowy staircase in mountain village, surrounded by rustic wooden structures.",qwen3_vl,1,"Group of skiers pausing on snowy slope, adjusting gear and preparing for descent.",0.3
+"A person sleeps peacefully in a cozy, patterned bed with soft pillows and blankets.",qwen3_vl,2,"Man sleeps in bed, surrounded by pillows and cats, peaceful and undisturbed.",0.8
+"Rusty surgical tools lie abandoned near tree roots, hinting at forgotten medical history.",qwen3_vl,3,"Rusty scissors and bolts rest among green foliage, showing signs of decay and abandonment.",0.7
+"A tabby cat sits calmly on a chair, surrounded by colorful, slightly blurred household items.",qwen3_vl,4,"Gray tabby cat lounges on wooden chair, gazing intently at viewer with yellow eyes.",0.7
+"People enjoy donuts at a crowded, casual outdoor gathering.",qwen3_vl,5,Person seated at table with assorted donuts and pastries.,0.5
+People ride elephants through lush green jungle terrain on a wooden path.,qwen3_vl,6,People ride an elephant through lush green jungle foliage.,0.8
+A historic stone building with a clock tower and arched windows under a clear sky.,qwen3_vl,7,"Historic European street with colorful buildings, clock tower, and balconies under soft daylight.",0.7
+Green apples piled high at a vibrant outdoor market stall under a canopy.,qwen3_vl,8,Vibrant outdoor market bustles with shoppers browsing colorful fresh produce under sunny skies.,0.8
+"A dog playfully emerges from a snow-filled, branded dog bed in a wooden-fenced yard.",qwen3_vl,9,Two dogs playfully wrestle over a frisbee in deep snow.,0.4
+"Boats docked in a marina, with red sails and masts visible against water.",qwen3_vl,10,"Boats docked along a tranquil lakeside, surrounded by greenery and distant hills under a partly cloudy sky.",0.6
+"A red train navigates a steep, winding mountain track through lush greenery.",qwen3_vl,11,"A train navigates a narrow, rocky mountain pass with steep cliffs on either side.",0.7
+"Horses pulling carriage in historic setting, with ornate details and festive atmosphere.",qwen3_vl,12,"Two white horses with red plumes, harnessed and ready for a carriage ride.",0.7
+A clear glass cake stand with a decorative cake and serving utensil.,qwen3_vl,13,"A hand slices a golden-brown bundt cake on a glass stand, ready to serve.",0.7
+"A man rides a horse through a rustic town street, passing onlookers and historic buildings.",qwen3_vl,14,"Man rides horse through sunny street, people watching, casual outdoor scene.",0.8
+"Medieval reenactor in armor stands near tent, holding shield and staff, with blurred foreground.",qwen3_vl,15,"A man in medieval costume talks on a phone, standing near a tent with children nearby.",0.7
+"Stacked crates of oranges in a market, with textured, painterly background.",qwen3_vl,16,"Basket filled with vibrant oranges and lemons, showcasing fresh citrus fruits.",0.7
+"A baseball player in uniform holds bat, ready to swing during game.",qwen3_vl,17,"Young baseball player in red and white uniform, poised to bat on grassy field.",0.9
+"A whimsical, pixelated birthday scene with a cake, house, and people celebrating outdoors.",qwen3_vl,18,People gather around a birthday cake at a festive indoor celebration.,0.7
+"Man stands proudly in front of colorful, oversized tool-themed mural, holding a large saw.",qwen3_vl,19,"Man in plaid shirt holds giant scissors, smiling at camera in bright, modern setting.",0.6

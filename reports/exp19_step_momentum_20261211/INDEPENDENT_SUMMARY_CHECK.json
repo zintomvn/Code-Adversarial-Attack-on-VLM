@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "method": "Recompute from exported per-pair metrics; no model execution",
+  "results": {
+    "E19_a2_m0": {
+      "mean_delta_D": 0.005897291501363122,
+      "mean_delta_rms": 0.4208822250366211,
+      "path_ratio": 0.9043639776819247,
+      "verdict": "UNCLEAR"
+    },
+    "E19_a1_m09": {
+      "mean_delta_D": 0.01558032830556234,
+      "mean_delta_rms": 2.192285346984863,
+      "path_ratio": 2.867713843494754,
+      "verdict": "REJECT"
+    },
+    "E19_a2_m09": {
+      "mean_delta_D": 0.024613420168558758,
+      "mean_delta_rms": 2.9920557022094725,
+      "path_ratio": 2.480443875972684,
+      "verdict": "REJECT"
+    }
+  }
+}

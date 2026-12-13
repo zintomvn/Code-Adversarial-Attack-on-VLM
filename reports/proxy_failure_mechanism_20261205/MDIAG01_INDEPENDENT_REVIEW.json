@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "scope": "saved-E16 endpoint diagnostic only; no attack rerun or efficacy measurement",
+  "pair_ids": [
+    0,
+    6,
+    10
+  ],
+  "raw_results": [
+    {
+      "pair_id": 0,
+      "raw_sha256": "8a0265221956a4e8543d7c4550328aef52eb3cef63ed583c4bb98dfd28a2f19d",
+      "endpoint_D": 0.17586496472358704,
+      "clean_target_D": 0.11697380244731903,
+      "cos_gD_gGO": -0.006669239747600147,
+      "cos_image_text": -0.25372088457218017,
+      "D025_change_D": -0.02157483994960785,
+      "D025_change_GO": 0.0009706020355224609,
+      "GO025_change_D": 0.00029137730598449707,
+      "GO025_change_GO": -0.02610325813293457,
+      "finite_candidates": 16,
+      "D_improves_gt1e-5_count": 5,
+      "GO_improves_gt1e-5_count": 4
+    },
+    {
+      "pair_id": 6,
+      "raw_sha256": "1a0246a94489514d52266105e9a4cb37279cf7ffefb4baed6a35841e0de690e0",
+      "endpoint_D": 0.17107060551643372,
+      "clean_target_D": 0.11356626451015472,
+      "cos_gD_gGO": 0.030841405130126044,
+      "cos_image_text": -0.7252103097546951,
+      "D025_change_D": -0.020461291074752808,
+      "D025_change_GO": -0.0003190040588378906,
+      "GO025_change_D": -0.001107737421989441,
+      "GO025_change_GO": -0.025438547134399414,
+      "finite_candidates": 16,
+      "D_improves_gt1e-5_count": 13,
+      "GO_improves_gt1e-5_count": 5
+    },
+    {
+      "pair_id": 10,
+      "raw_sha256": "8d9de7235bfce558ebc6e154b111bbd3fe9b4d74f3701e7117aa05d2d8d35e88",
+      "endpoint_D": 0.19123438000679016,
+      "clean_target_D": 0.11692814528942108,
+      "cos_gD_gGO": 0.0012592346183568214,
+      "cos_image_text": -0.006881573353566801,
+      "D025_change_D": -0.020688816905021667,
+      "D025_change_GO": 0.001190185546875,
+      "GO025_change_D": 0.0005348324775695801,
+      "GO025_change_GO": -0.028643369674682617,
+      "finite_candidates": 16,
+      "D_improves_gt1e-5_count": 5,
+      "GO_improves_gt1e-5_count": 4
+    }
+  ],
+  "total_finite_candidates": 48,
+  "max_parity_errors": {
+    "D_logged_abs_error": 9.934107453313246e-09,
+    "G_split_scalar_error": 1.7881393432617188e-07,
+    "G_split_gradient_max_error": 1.0238863978884183e-08,
+    "target_formula_max_error": 1.7881393432617188e-07
+  },
+  "archive_sha256": "ccba4f6308666a72cc7b8b9a95292f9548014f248bb8438b6ad38681d39335b2",
+  "archive_members": 22,
+  "archive_crc_all_member_sha_raw_results_exact_bytes": "PASS",
+  "pair0_smoke_hash_caveat_resolved": true,
+  "caption_or_judge_calls": 0,
+  "candidate_images_saved": 0,
+  "interpretation": "finite objective-monitor mismatch; not proof of caption cause or local optimum"
+}

@@ -1,0 +1,222 @@
+## Latest page snapshot
+uid=1_0 RootWebArea "Exp26 — CERT — FOA20 — 20261212 - molab" url="https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b"
+  uid=1_1 banner
+    uid=1_2 link "molab home" url="[redacted]"
+      uid=1_3 StaticText "mo"
+      uid=1_4 StaticText "lab"
+    uid=1_5 link "Your notebooks" url="[redacted]"
+      uid=1_6 StaticText "Your notebooks"
+    uid=1_7 StaticText "/"
+    uid=1_8 button "Exp26 — CERT — FOA20 — 20261212" description="Rename notebook"
+    uid=1_9 button "Notebook settings"
+    uid=1_10 button "Share" expandable haspopup="dialog"
+    uid=1_11 button "Duplicate" description="Duplicate notebook"
+    uid=1_12 button "More notebook actions" expandable haspopup="menu"
+    uid=1_13 link "Send feedback" url="[redacted]"
+    uid=1_14 button "Open organization switcher" expandable haspopup="dialog"
+    uid=1_15 button "Open user menu" expandable haspopup="dialog"
+  uid=1_16 main
+    uid=1_17 region "Notebook"
+      uid=1_18 button "View mode: Editor" expandable haspopup="menu"
+      uid=1_19 StaticText "Editing in your sandbox"
+      uid=1_20 StaticText "0 stars"
+      uid=1_21 StaticText "0 launches"
+      uid=1_22 StaticText "0 forks and downloads"
+      uid=1_23 button "Configure compute: 4 CPU, 32 GiB, RTX Pro 6000" description="Configure compute" expandable haspopup="dialog"
+      uid=1_24 Iframe "Exp26 — CERT — FOA20 — 20261212" description="Exp26 — CERT — FOA20 — 20261212"
+        uid=1_0 RootWebArea "notebook.py" url="[redacted]"
+          uid=1_25 listbox "Sidebar panels" orientation="vertical"
+            uid=1_26 option description="Press Enter to start dragging." selectable
+            uid=1_27 option description="Press Enter to start dragging." selectable
+            uid=1_28 option description="Press Enter to start dragging." selectable
+            uid=1_29 option description="Press Enter to start dragging." selectable
+            uid=1_30 option description="Press Enter to start dragging." selectable
+            uid=1_31 option description="Press Enter to start dragging." selectable
+            uid=1_32 option description="Press Enter to start dragging." selectable
+          uid=1_9 button
+          uid=1_33 button
+          uid=1_34 separator orientation="horizontal" value="10" valuemax="75" valuemin="10" valuetext=""
+          uid=1_35 generic
+            uid=1_36 generic "from glob import glob exec(open(sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]).read()) Exp26 CERT exp26_cert_20261212 UTC 23:09:33 · phase done · state complete · elapsed 5:07:26 · heartbeat 2s ago runs complete 80/80 prefetch: CLIP-ViT-g-14-laion2B-s12B-b42K cached, clip-vit-base-patch16 cached, clip-vit-base-patch32 cached smoke: E26A_10 ok, E26B_10 ok, E26C_10 ok, E26D_10 ok log tail: {"event": "step", "pair": 18, "arm": "E26D_10V_CERT", "step": 300, "D": 0.2164385716120402, "G": -2.3296585083007812, "O": 0.016413530334830284, "seconds": 486. {"event": "pair_complete", "pair": 18, "arm": "E26D_10V_CERT", "adv_sha256": "e87a1a92362d4f395368a3198f7e9a100f388a4187f1756322db0b45babf4b84"} {"event": "step", "pair": 19, "arm": "E26D_10V_CERT", "step": 300, "D": 0.23420204718907675, "G": -2.3217127323150635, "O": 0.008140066638588905, "seconds": 485 {"event": "pair_complete", "pair": 19, "arm": "E26D_10V_CERT", "adv_sha256": "859a7f8159566e583c3fb9bcee63a012dfe0e789fbd0159673d554c2e8470247"} Copy to clipboard Exp26 CERT: tóm tắt (tự động từ analyze.py) Thư mục chạy: /marimo/exp26_cert_20261212/run Mục tiêu: trên 20 cặp FOA, kiểm tra 10 spatial view, ghép entity–relation và chi phí conflict bậc nhất có tối ưu loss và gradient tốt hơn Exp16 hay không. Không có caption hay judge trong file này; điểm benchmark là một bước khác. Trạng thái: 20/20 cặp đã đủ 300 bước ở nhánh E26A. Câu hỏi 1: 10 view có tốt hơn Exp16 không? Câu hỏi 2: CERT có giảm conflict local–O không? Câu hỏi 3: giữ bố cục? Quyết định (quy tắc DESIGN mục 5, khoảng bootstrap ghép cặp, 2000 lần, seed 0) H1: PASS; n=20; hiệu D = -0.0132 H2: UNCLEAR; n=20; hiệu cos(O, local) = 0.0293, số cặp CERT > ERT = 9 H3: PASS; n=20; hiệu entity = 0.097, hiệu relation = 0.140, hiệu D (CERT − 10V) = -0.0021 Ngưỡng số cặp cố định: 16/20; không giảm khi có giá trị null. H2 thiếu/không hợp lệ: [] H3 entity đạt: 17; relation đạt: 17. H3 entity thiếu/không hợp lệ: []; relation: []." focusable focused
+              uid=1_37 button
+              uid=1_38 button disableable disabled
+              uid=1_39 button
+                uid=1_40 button expandable haspopup="dialog"
+                  uid=1_41 button
+              uid=1_42 generic live="polite" relevant="additions text"
+              uid=1_43 generic
+                uid=1_44 textbox autocomplete="list" multiline value="from glob import glob
+exec(open(sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]).read())"
+              uid=1_45 button
+              uid=1_46 StaticText "Exp26 CERT"
+              uid=1_47 StaticText " "
+              uid=1_48 StaticText "exp26_cert_20261212"
+              uid=1_49 StaticText " UTC 23:09:33 · phase "
+              uid=1_50 StaticText "done"
+              uid=1_51 StaticText " · state "
+              uid=1_52 StaticText "complete"
+              uid=1_53 StaticText " · elapsed 5:07:26 · heartbeat 2s ago"
+              uid=1_54 StaticText "runs complete 80/80"
+              uid=1_55 StaticText " prefetch: CLIP-ViT-g-14-laion2B-s12B-b42K cached, clip-vit-base-patch16 cached, clip-vit-base-patch32 cached smoke: E26A_10 ok, E26B_10 ok, E26C_10 ok, E26D_10 ok"
+              uid=1_56 StaticText "lane"
+              uid=1_57 StaticText "state"
+              uid=1_58 StaticText "arm"
+              uid=1_59 StaticText "pair"
+              uid=1_60 StaticText "step/300"
+              uid=1_61 StaticText "G"
+              uid=1_62 StaticText "O"
+              uid=1_63 StaticText "L_E"
+              uid=1_64 StaticText "L_R"
+              uid=1_65 StaticText "D"
+              uid=1_66 StaticText "cos(O,L)"
+              uid=1_67 StaticText "s/step"
+              uid=1_68 StaticText "current run remaining"
+              uid=1_69 StaticText "a"
+              uid=1_70 StaticText "complete"
+              uid=1_71 StaticText "-"
+              uid=1_72 StaticText "-"
+              uid=1_73 StaticText "-"
+              uid=1_74 StaticText "-"
+              uid=1_75 StaticText "-"
+              uid=1_76 StaticText "-"
+              uid=1_77 StaticText "-"
+              uid=1_78 StaticText "-"
+              uid=1_79 StaticText "-"
+              uid=1_80 StaticText "-"
+              uid=1_81 StaticText "-"
+              uid=1_82 StaticText "b"
+              uid=1_83 StaticText "complete"
+              uid=1_84 StaticText "-"
+              uid=1_85 StaticText "-"
+              uid=1_86 StaticText "-"
+              uid=1_87 StaticText "-"
+              uid=1_88 StaticText "-"
+              uid=1_89 StaticText "-"
+              uid=1_90 StaticText "-"
+              uid=1_91 StaticText "-"
+              uid=1_92 StaticText "-"
+              uid=1_93 StaticText "-"
+              uid=1_94 StaticText "-"
+              uid=1_95 StaticText "log tail:"
+              uid=1_96 StaticText "{"event": "step", "pair": 18, "arm": "E26D_10V_CERT", "step": 300, "D": 0.2164385716120402, "G": -2.3296585083007812, "O": 0.016413530334830284, "seconds": 486.
+{"event": "pair_complete", "pair": 18, "arm": "E26D_10V_CERT", "adv_sha256": "e87a1a92362d4f395368a3198f7e9a100f388a4187f1756322db0b45babf4b84"}
+{"event": "step", "pair": 19, "arm": "E26D_10V_CERT", "step": 300, "D": 0.23420204718907675, "G": -2.3217127323150635, "O": 0.008140066638588905, "seconds": 485
+{"event": "pair_complete", "pair": 19, "arm": "E26D_10V_CERT", "adv_sha256": "859a7f8159566e583c3fb9bcee63a012dfe0e789fbd0159673d554c2e8470247"}
+"
+              uid=1_97 button "Copy to clipboard"
+              uid=1_98 heading "Exp26 CERT: tóm tắt (tự động từ analyze.py)" level="1"
+              uid=1_99 StaticText "Thư mục chạy: "
+              uid=1_100 StaticText "/marimo/exp26_cert_20261212/run"
+              uid=1_101 StaticText "Mục tiêu: trên 20 cặp FOA, kiểm tra 10 spatial view, ghép entity–relation và chi phí conflict bậc nhất có tối ưu loss và gradient tốt hơn Exp16 hay không. Không có caption hay judge trong file này; điểm benchmark là một bước khác."
+              uid=1_102 StaticText "Trạng thái: 20/20 cặp đã đủ 300 bước ở nhánh E26A."
+              uid=1_103 heading "Câu hỏi 1: 10 view có tốt hơn Exp16 không?" level="2"
+              uid=1_104 StaticText "nhánh"
+              uid=1_105 StaticText "D trung bình (bước 300)"
+              uid=1_106 StaticText "Exp16 (tham chiếu, 5 view)"
+              uid=1_107 StaticText "0.1873"
+              uid=1_108 StaticText "E26A_10V"
+              uid=1_109 StaticText "0.1741"
+              uid=1_110 heading "Câu hỏi 2: CERT có giảm conflict local–O không?" level="2"
+              uid=1_111 StaticText "nhánh"
+              uid=1_112 StaticText "cos(O, local) trung bình 151–300"
+              uid=1_113 StaticText "conflict G"
+              uid=1_114 StaticText "conflict O"
+              uid=1_115 StaticText "E26B_10V_OT"
+              uid=1_116 StaticText "0.0039"
+              uid=1_117 StaticText "0.303"
+              uid=1_118 StaticText "0.143"
+              uid=1_119 StaticText "E26C_10V_ERT"
+              uid=1_120 StaticText "0.0359"
+              uid=1_121 StaticText "0.196"
+              uid=1_122 StaticText "0.067"
+              uid=1_123 StaticText "E26D_10V_CERT"
+              uid=1_124 StaticText "0.0332"
+              uid=1_125 StaticText "0.038"
+              uid=1_126 StaticText "0.012"
+              uid=1_127 heading "Câu hỏi 3: giữ bố cục?" level="2"
+              uid=1_128 StaticText "nhánh"
+              uid=1_129 StaticText "phục hồi entity (bước 300, TB cặp)"
+              uid=1_130 StaticText "phục hồi relation"
+              uid=1_131 StaticText "E26A_10V"
+              uid=1_132 StaticText "0.708"
+              uid=1_133 StaticText "0.621"
+              uid=1_134 StaticText "E26B_10V_OT"
+              uid=1_135 StaticText "0.736"
+              uid=1_136 StaticText "0.655"
+              uid=1_137 StaticText "E26C_10V_ERT"
+              uid=1_138 StaticText "0.827"
+              uid=1_139 StaticText "0.787"
+              uid=1_140 StaticText "E26D_10V_CERT"
+              uid=1_141 StaticText "0.805"
+              uid=1_142 StaticText "0.761"
+              uid=1_143 heading "Quyết định (quy tắc DESIGN mục 5, khoảng bootstrap ghép cặp, 2000 lần, seed 0)" level="2"
+              uid=1_144 StaticText "H1: PASS"
+              uid=1_145 StaticText "; n=20; hiệu D = -0.0132"
+              uid=1_146 StaticText "H2: UNCLEAR"
+              uid=1_147 StaticText "; n=20; hiệu cos(O, local) = 0.0293, số cặp CERT > ERT = 9"
+              uid=1_148 StaticText "H3: PASS"
+              uid=1_149 StaticText "; n=20; hiệu entity = 0.097, hiệu relation = 0.140, hiệu D (CERT − 10V) = -0.0021"
+              uid=1_150 StaticText "Ngưỡng số cặp cố định: 16/20; không giảm khi có giá trị null."
+              uid=1_151 StaticText "H2 thiếu/không hợp lệ: []"
+              uid=1_152 StaticText "H3 entity đạt: 17; relation đạt: 17."
+              uid=1_153 StaticText "H3 entity thiếu/không hợp lệ: []; relation: []."
+              uid=1_154 StaticText "Khoảng tin cậy ghép cặp với n=20 chỉ mô tả cohort đã khóa; không kết luận cho cả tập."
+              uid=1_155 heading "Hội tụ (đã hội tụ: |D300 − D250| < 0,003)" level="2"
+              uid=1_156 StaticText "| nhánh | D300 | |D300 − D250| | đã hội tụ | tăng loss 100 bước cuối | tỉ lệ bước D tăng | |---|---|---|---|---|---| | E26A_10V | 0.1741 | 0.0017 | True | 0.0208 | 0.487 | | E26B_10V_OT | 0.1702 | 0.0025 | True | 0.0191 | 0.485 | | E26C_10V_ERT | 0.1698 | 0.0030 | False | 0.0200 | 0.485 | | E26D_10V_CERT | 0.1720 | 0.0013 | True | 0.0186 | 0.493 |"
+              uid=1_157 heading "Đọc held-out" level="2"
+              uid=1_158 StaticText "trạng thái: not_cached"
+              uid=1_182 StaticText "Download exp26_results.zip"
+              uid=1_183 StaticText "Download exp26_results_light.zip"
+              uid=1_184 button "Copy to clipboard"
+              uid=1_185 button "Toggle text wrapping"
+              uid=1_186 generic
+                uid=1_187 StaticText "DISPATCH exp26_cert_20261212 20261211T180005Z
+E26_PREFLIGHT_OK free_gb=9223372030.1
+UNPACKED /marimo/exp26_cert_20261212
+E26_LAUNCHED pid=35388 log=/marimo/exp26_cert_20261212/logs/supervisor_20261211T180005Z.log
+E26_COMPLETE showing results
+RESULTS_ZIP /marimo/exp26_cert_20261212/exp26_results.zip bytes=55780602 sha256=ae2b09c5b07a159213aa37eff6e687140dddf40956b2876c9c8d0099d7bda73b
+RESULTS_ZIP /marimo/exp26_cert_20261212/exp26_results_light.zip bytes=33368562 sha256=e69593c18d7629220b84b97ddad67ab58112964c3ad3f79edcc9e2b346490788
+"
+          uid=1_188 button "PYTHON"
+          uid=1_189 button "MARKDOWN"
+          uid=1_190 button "SQL"
+          uid=1_191 button "Exp26 CERT: tóm tắt (tự động từ analyze.py)"
+          uid=1_192 button "Câu hỏi 1: 10 view có tốt hơn Exp16 không?"
+          uid=1_193 button "Câu hỏi 2: CERT có giảm conflict local–O không?"
+          uid=1_194 button "Câu hỏi 3: giữ bố cục?"
+          uid=1_195 button "Quyết định (quy tắc DESIGN mục 5, khoảng bootstrap ghép cặp, 2000 lần, seed 0)"
+          uid=1_196 button "Hội tụ (đã hội tụ: |D300 − D250| < 0,003)"
+          uid=1_197 button "Đọc held-out"
+          uid=1_198 status atomic live="assertive" relevant="additions text"
+          uid=1_199 button "Config" expandable haspopup="menu"
+          uid=1_200 button "Config" expandable haspopup="dialog"
+          uid=1_201 button "Shutdown"
+          uid=1_202 button
+          uid=1_203 button
+          uid=1_204 button
+          uid=1_205 button
+          uid=1_206 button
+          uid=1_207 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+          uid=1_208 listbox "Developer panel tabs" orientation="vertical"
+            uid=1_209 option "Errors" description="Press Enter to start dragging." selectable value="Errors"
+            uid=1_210 option "Scratchpad" description="Press Enter to start dragging." selectable value="Scratchpad"
+            uid=1_211 option "Tracing" description="Press Enter to start dragging." selectable value="Tracing"
+            uid=1_212 option "Secrets" description="Press Enter to start dragging." selectable value="Secrets"
+            uid=1_213 option "Logs" description="Press Enter to start dragging." selectable value="Logs"
+            uid=1_214 option "Terminal" description="Press Enter to start dragging." selectable value="Terminal"
+            uid=1_215 option "Snippets" description="Press Enter to start dragging." selectable value="Snippets"
+          uid=1_216 button "Kernel"
+          uid=1_217 button
+          uid=1_218 contentinfo
+            uid=1_219 StaticText "0"
+            uid=1_220 StaticText "0"
+          uid=1_221 region "Notifications (F8)"
+            uid=1_222 list
+  uid=1_223 region "Notifications (F8)"
+    uid=1_224 list
+  uid=1_225 alert atomic live="assertive" relevant="additions text"
+    uid=1_226 StaticText "Exp26 — CERT — FOA20 — 20261212"
+  uid=1_39 Iframe "data"
+    uid=1_0 RootWebArea url="[redacted]"
+

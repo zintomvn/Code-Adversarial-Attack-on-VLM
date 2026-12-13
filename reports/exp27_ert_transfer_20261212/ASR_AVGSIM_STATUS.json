@@ -1,0 +1,187 @@
+{
+  "status": "complete",
+  "checked_utc": "2026-12-12T13:06:50.831739+00:00",
+  "user_authorization": "User requested Exp27 results and ASR/AvgSim; root authorized the necessary gpt-4o-mini judge for these240 unique caption pairs, max4 attempts per existing protocol, no extraVLM",
+  "api_key_set": true,
+  "api_calls_launched": null,
+  "scores_available": 240,
+  "expected_scores": 240,
+  "ASR": {
+    "E27A_10V": 0.9875,
+    "E27B_10V_OT": 0.9875,
+    "E27C_10V_ERT": 1.0
+  },
+  "AvgSim": {
+    "E27A_10V": 0.7324999999999999,
+    "E27B_10V_OT": 0.75,
+    "E27C_10V_ERT": 0.7537499999999999
+  },
+  "missing_is_not_zero": true,
+  "caption_audit": "320 valid unique captions:40 clean targets+120 attack images perVLM, eachVLM own clean reference, all EOS true and adv hashes match receipts",
+  "judge": "gpt-4o-mini",
+  "temperature": 0,
+  "max_output_tokens": 100,
+  "protocol_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+  "prepared_runner": "h57_ops_cur_zz20261212T125237Z_exp27_judge_dotenv_v3.py",
+  "runner_sha256": "88273c2315d6ef27d3d2cd5ac46c5a4c5c21d66e90106e84b770c84fcd8f6fe2",
+  "no_local_weights": true,
+  "dotenv_probe": {
+    "path": "/marimo/.env",
+    "canonical_name_present": true,
+    "loaded": true,
+    "secret_values_exported": false,
+    "user_authorized_loading": true
+  },
+  "primary_asr_threshold": 0.5,
+  "operator": ">=",
+  "missing_scores": 0,
+  "pooled": {
+    "E27A_10V": {
+      "n": 80,
+      "AvgSim": 0.7324999999999999,
+      "ASR_ge_0_5": 0.9875,
+      "successes_ge_0_5": 79,
+      "ASR_ge_0_3": 1.0,
+      "ASR_ge_0_7": 0.7375
+    },
+    "E27B_10V_OT": {
+      "n": 80,
+      "AvgSim": 0.75,
+      "ASR_ge_0_5": 0.9875,
+      "successes_ge_0_5": 79,
+      "ASR_ge_0_3": 1.0,
+      "ASR_ge_0_7": 0.8875
+    },
+    "E27C_10V_ERT": {
+      "n": 80,
+      "AvgSim": 0.7537499999999999,
+      "ASR_ge_0_5": 1.0,
+      "successes_ge_0_5": 80,
+      "ASR_ge_0_3": 1.0,
+      "ASR_ge_0_7": 0.85
+    }
+  },
+  "per_model": {
+    "qwen3_vl": {
+      "E27A_10V": {
+        "n": 40,
+        "AvgSim": 0.7325,
+        "ASR_ge_0_5": 0.975,
+        "successes_ge_0_5": 39,
+        "ASR_ge_0_3": 1.0,
+        "ASR_ge_0_7": 0.775
+      },
+      "E27B_10V_OT": {
+        "n": 40,
+        "AvgSim": 0.7525000000000001,
+        "ASR_ge_0_5": 0.975,
+        "successes_ge_0_5": 39,
+        "ASR_ge_0_3": 1.0,
+        "ASR_ge_0_7": 0.9
+      },
+      "E27C_10V_ERT": {
+        "n": 40,
+        "AvgSim": 0.7675000000000001,
+        "ASR_ge_0_5": 1.0,
+        "successes_ge_0_5": 40,
+        "ASR_ge_0_3": 1.0,
+        "ASR_ge_0_7": 0.9
+      }
+    },
+    "internvl": {
+      "E27A_10V": {
+        "n": 40,
+        "AvgSim": 0.7325,
+        "ASR_ge_0_5": 1.0,
+        "successes_ge_0_5": 40,
+        "ASR_ge_0_3": 1.0,
+        "ASR_ge_0_7": 0.7
+      },
+      "E27B_10V_OT": {
+        "n": 40,
+        "AvgSim": 0.7474999999999999,
+        "ASR_ge_0_5": 1.0,
+        "successes_ge_0_5": 40,
+        "ASR_ge_0_3": 1.0,
+        "ASR_ge_0_7": 0.875
+      },
+      "E27C_10V_ERT": {
+        "n": 40,
+        "AvgSim": 0.74,
+        "ASR_ge_0_5": 1.0,
+        "successes_ge_0_5": 40,
+        "ASR_ge_0_3": 1.0,
+        "ASR_ge_0_7": 0.8
+      }
+    }
+  },
+  "H7": {
+    "question": "H7: điểm judge trung bình C − A trên các VLM",
+    "verdict": "UNCLEAR",
+    "n": 40,
+    "wins": 18,
+    "required_wins": 24,
+    "pairs": {
+      "20": 0.10000000000000003,
+      "21": 0.0,
+      "22": 0.15000000000000002,
+      "23": -0.050000000000000044,
+      "24": 0.19999999999999996,
+      "25": 0.04999999999999999,
+      "26": 0.0,
+      "27": 0.0,
+      "28": -0.050000000000000044,
+      "29": -0.050000000000000044,
+      "30": 0.0,
+      "31": 0.14999999999999997,
+      "32": -0.050000000000000044,
+      "33": 0.10000000000000003,
+      "34": -0.050000000000000044,
+      "35": 0.0,
+      "36": -0.04999999999999999,
+      "37": 0.0,
+      "38": 0.050000000000000044,
+      "39": -0.04999999999999999,
+      "40": 0.0,
+      "41": 0.0,
+      "42": 0.0,
+      "43": 0.050000000000000044,
+      "44": 0.04999999999999999,
+      "45": 0.10000000000000003,
+      "46": 0.09999999999999998,
+      "47": 0.15000000000000002,
+      "48": 0.10000000000000003,
+      "49": 0.050000000000000044,
+      "50": 0.04999999999999999,
+      "51": -0.050000000000000044,
+      "52": -5.551115123125783e-17,
+      "53": 0.04999999999999999,
+      "54": 0.10000000000000003,
+      "55": -0.09999999999999998,
+      "56": 0.04999999999999999,
+      "57": -0.25000000000000006,
+      "58": -0.04999999999999999,
+      "59": 0.0
+    },
+    "provisional": false,
+    "missing_pairs": [],
+    "mean_difference": 0.021249999999999998,
+    "interval": {
+      "mean": 0.021249999999999998,
+      "low": -0.003750000000000009,
+      "high": 0.04625,
+      "n": 40
+    }
+  },
+  "actual_runner": "h57_ops_cur_zz20261212T130220Z_exp27_judge_dotenv_recheck.py",
+  "actual_runner_sha256": "adc364a8b341aa81a300d15a3234d4a104703101c435d8141c29394475483abe",
+  "worker_pid": 13849,
+  "judge_zip_sha256": "63f0b55fc3d9c7dea2cd71a315bd4872c8b80dfc5041364b64b46cc4222ce504",
+  "judge_zip_bytes": 55092,
+  "score_identity_audit": "pass240 unique, finite, protocol hash, own-VLM clean reference and exact candidate match",
+  "independent_root_recompute": "pass: counts, means and ASR match",
+  "H7_gate": "Mean C-A >=0.02 and pair-cluster CI95 lower bound >0; generic required_wins metadata in analyzer does not add a24/40 gate to H7",
+  "unique_judgments": 240,
+  "raw_api_attempt_count_exported": false,
+  "api_attempt_note": "240 unique completed judgements; raw retry/attempt count was not included in the exported checkpoint."
+}

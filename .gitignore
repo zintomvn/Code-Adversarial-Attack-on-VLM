@@ -54,3 +54,7 @@ api_keys.yaml
 .venv/
 .pytest_cache/
 .idea/
+# Local browser-automation snapshots and large archives
+.playwright-mcp/
+reports/*.zip
+skills/*.zip

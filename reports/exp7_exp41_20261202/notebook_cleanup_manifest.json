@@ -1,0 +1,42 @@
+{
+  "checked_utc": "2026-12-02T08:21:45.185Z",
+  "original_cells": 17,
+  "remaining_cells": 2,
+  "removed_ids": [
+    "Hbol",
+    "MJUe",
+    "vblA",
+    "bkHC",
+    "lEQa",
+    "PKri",
+    "Xref",
+    "SFPL",
+    "BYtC",
+    "RGSE",
+    "vfMm",
+    "dmKZ",
+    "GdlS",
+    "UryU",
+    "eGcb"
+  ],
+  "remaining_order": [
+    "PNpf",
+    "nHjz"
+  ],
+  "support_sha256": "19784f9362eefca2ae661c758e2e8c412a44f80969084e3c11fbbffec926d003",
+  "archive_sha256": {
+    "canonical_after.png": "ae88400db1cd0680ed8108d3e4a1bc2206f3977c2d7cd99a79a27a9eeb040891",
+    "cells_after.json": "4f8e4ace4f4d2230b519b8ce7122f0ba0f0e9c1c5177f716a3d33833cf310863",
+    "cells_before.json": "5d67625ef17af3f20b0a44e51de78053189d1de91739b45770fe4c68177fd9f9",
+    "cleanup_report.md": "c34a739211fcdd1b3e8b9705c043497389d3b5840cf16df50ab46f8ecfb5c76c"
+  },
+  "canonical_visible_screenshot_verified": true,
+  "refresh_evidence": [
+    "2026-12-02 15:20:29 UTC+7: pair0006step17",
+    "2026-12-02 15:20:49 UTC+7: pair0006step46",
+    "2026-12-02 15:21:19 UTC+7: pair0006step89"
+  ],
+  "pipeline_pid": 43846,
+  "worker_pid": 44446,
+  "current_progress": "E7 completed6/20; pair0006step89/300; E41queued0/20; checkpoints6/40; errors0"
+}

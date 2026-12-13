@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "zip": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\osrt_exp8_onward_results.zip",
+  "raw_results": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results",
+  "bytes": 19049772,
+  "sha256": "f0bd0cf10bb9f262d974762a84cb835d1d01494d655e8dd0d0d2c8b354277902",
+  "members": 245,
+  "crc_all_member_sha": true,
+  "trajectory_rows": {
+    "E8_OSRT_actual_step_audit": 600,
+    "E11_OSRT_half_step": 6000
+  },
+  "unique_completed_pairs": 22,
+  "actual_durable_checkpoint_readback": 22,
+  "no_model_weights_or_env_files": true
+}

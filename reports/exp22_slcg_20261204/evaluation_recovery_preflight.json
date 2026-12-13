@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "checked_utc": "2026-12-04T11:05:53.072385+00:00",
+  "evaluator_sha256": "f2456068767264646d7debb4deedb0c5e62f71800414d86750d2f796fc8cb33f",
+  "adapter_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+  "attack_index_sha256": "d5cd168ac2928eac36c236a2bdd5521e0326718177269797efb3efb0847a17e1",
+  "models": {
+    "qwen3_vl": {
+      "exact_target_refs": {
+        "path": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache/qwen3_vl/captions.json",
+        "sha256": "7a1d3df0e0bdeb579547c52beb83bd53febc09910d1a3e5043fbca97f838a6a9",
+        "reused": 20,
+        "available_matching_references": 20
+      },
+      "baseline_import": {
+        "captions": 40,
+        "scores": 20,
+        "source": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache",
+        "policy": "strict exact keys/identity; no regeneration"
+      },
+      "new_captions_needed": 20
+    },
+    "internvl": {
+      "exact_target_refs": {
+        "path": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache/internvl/captions.json",
+        "sha256": "426871996c8fe79ecad159ccc4f756cd7b1210684c19ccf74e476024b2a6aa6a",
+        "reused": 20,
+        "available_matching_references": 20
+      },
+      "baseline_import": {
+        "captions": 40,
+        "scores": 20,
+        "source": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache",
+        "policy": "strict exact keys/identity; no regeneration"
+      },
+      "new_captions_needed": 20
+    },
+    "gpt5": {
+      "exact_target_refs": {
+        "path": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache/gpt5/captions.json",
+        "sha256": "3a5a3489f75d821d6f3e7cb5fc85f4304508c44e55dec0125f952229b1e4db88",
+        "reused": 20,
+        "available_matching_references": 20
+      },
+      "baseline_import": {
+        "captions": 40,
+        "scores": 20,
+        "source": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache",
+        "policy": "strict exact keys/identity; no regeneration"
+      },
+      "new_captions_needed": 20
+    }
+  },
+  "attack_rerun": false,
+  "original_frozen_source_modified": false
+}

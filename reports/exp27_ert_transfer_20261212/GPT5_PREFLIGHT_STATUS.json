@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-12T13:15:25.878007+00:00",
+  "model": "gpt-5-2025-08-07",
+  "key_set": true,
+  "images_ok": 160,
+  "expected_images": 160,
+  "metadata_available": true,
+  "logical_caption_preflight_calls": 1,
+  "state": "caption_preflight_failed",
+  "resolved_model_id": "gpt-5-2025-08-07",
+  "caption_available": false,
+  "caption_error": {
+    "error_type": "NotFoundError",
+    "http_status": 404,
+    "request_id": "req_c95fd9cc8a114337b71a38a0217a4d35"
+  },
+  "user_authorized_caption_model": "GPT-5",
+  "bulk_caption_calls_started": 0,
+  "gpt5_judgments_started": 0,
+  "previous_2vlm_results_preserved": true,
+  "action": "Stopped after the single requested-model caption preflight failed; no model substitution."
+}

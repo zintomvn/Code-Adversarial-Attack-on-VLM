@@ -1,0 +1,26 @@
+{
+  "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp15_18_20261203\\E15_completed_pairs_recovered.zip",
+  "sha256": "2b90ece9386eda0dac5cab73b887948740c0a785e8cafde4f7ba473cd39ade64",
+  "bytes": 13738147,
+  "completed_pairs": 16,
+  "pair_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "rows": 4800,
+  "all_nested_crc_and_member_sha_passed": true
+}

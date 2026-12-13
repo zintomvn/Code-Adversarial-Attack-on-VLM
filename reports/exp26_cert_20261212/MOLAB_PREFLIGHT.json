@@ -1,0 +1,44 @@
+{
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "notebook_title": "Exp19 — step momentum — FOA5 — 20261211 (completed, sandbox reused)",
+  "workspace": "Lung Thị Linh Le's Workspace",
+  "probe": {
+    "checked_at_utc": "2026-12-11T17:56:05.666338+00:00",
+    "dependencies": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "5.20.1",
+      "huggingface_hub": "2.2.0",
+      "numpy": "2.4.6",
+      "PIL": "13.0.0",
+      "matplotlib": "3.11.2"
+    },
+    "exp26_roots": [
+      {
+        "root": "/marimo/h57_ops_cur_zz20261211T175523Z_exp26_probe.py"
+      }
+    ],
+    "processes": [],
+    "hf_caches": [
+      {
+        "path": "/marimo/exp19_step_momentum_20261211/hf_cache",
+        "clip_repos": [
+          "models--openai--clip-vit-base-patch16",
+          "models--openai--clip-vit-base-patch32",
+          "models--laion--CLIP-ViT-g-14-laion2B-s12B-b42K"
+        ]
+      }
+    ],
+    "cuda_available": true,
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_total_gb": 101.98,
+    "exp19_status": "complete",
+    "exp19_archive_preserved": true
+  },
+  "launch_authorized": true,
+  "long_run_launched": false,
+  "verification_gate": "Waiting for independent PASS of final 20-pair bundle and mandatory GPU smoke",
+  "planned_cohort": "FOA IDs0..19; all4arms300steps;80runs; even/odd balancedlanes",
+  "no_judge_or_caption_calls": true,
+  "no_local_weights": true
+}

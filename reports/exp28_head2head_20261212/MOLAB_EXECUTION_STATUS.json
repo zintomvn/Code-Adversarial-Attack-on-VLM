@@ -1,0 +1,33 @@
+{
+  "experiment": "exp28_head2head_20261212",
+  "scope": "ERT vs MPC; PRAF removed by user 2026-12-13",
+  "status": "complete_reduced_scope",
+  "checked_at_utc": "2026-12-13T03:41:28.877527+00:00",
+  "production_restarted": false,
+  "new_caption_or_judge_calls": 0,
+  "ERT_complete": 100,
+  "MPC_reused_complete": 100,
+  "caption_count": 1200,
+  "judge_score_count": 800,
+  "active_processes": [],
+  "fresh_image_audit": {
+    "all200_complete_hash_rgb_linf_ok": true,
+    "ERT_rows": 30000,
+    "errors": []
+  },
+  "H8": {
+    "verdict": "PASS",
+    "mean_difference": 0.09125,
+    "CI95": [
+      0.06599374999999999,
+      0.11699999999999999
+    ],
+    "clean_60_99_mean_difference": 0.09937500000000002,
+    "provisional": false
+  },
+  "H9": "NOT_APPLICABLE_USER_REMOVED_PRAF",
+  "original_status_preserved_in_export": true,
+  "old_scope_failure": "PRAF smoke failed; old pipeline completed ERT/MPC and ended global error",
+  "audit_export_sha256": "ab7e71605da59498345bbc032e206c6e1dad318b3913e4cb7962e2372bb3fa4d",
+  "report": "RESULTS_vi.md"
+}

@@ -1,0 +1,48 @@
+{
+  "checked_utc": "2026-12-02T18:36:53.114027+00:00",
+  "pipeline": {
+    "stage": "smoke",
+    "pid": 22046,
+    "checked_utc": "2026-12-02T18:36:44.152857+00:00",
+    "status": "running",
+    "arm": "E12C_OSRT_image_attraction_control",
+    "worker_pids": {
+      "E12C_OSRT_image_attraction_control": 22133
+    }
+  },
+  "persistence": {
+    "checked_utc": "2026-12-02T18:36:44.888057+00:00",
+    "smoke_pairs_disk_verified": 2,
+    "production_pairs_disk_verified": 0,
+    "expected_production_pairs": 42,
+    "evaluation_snapshots": 0,
+    "errors": []
+  },
+  "pilot": {},
+  "verifiers": {
+    "E12_OSRT_target_calibrated_text_verification.json": {
+      "status": "passed",
+      "passed": true,
+      "completed": [
+        {
+          "pair_id": 0,
+          "steps": 3,
+          "png_linf_pixel": 3
+        },
+        {
+          "pair_id": 1,
+          "steps": 3,
+          "png_linf_pixel": 3
+        }
+      ],
+      "fingerprint": "02ce76f85d415bb08899e4aa4476d40a14216bfdd16d980d7481579b94433439"
+    }
+  },
+  "watcher_alive": true,
+  "gpu": "4697 MiB, 14 %",
+  "logs": {
+    "pipeline.log": "{\"stage\": \"smoke\", \"pid\": 22046, \"checked_utc\": \"2026-12-02T18:36:22.913938+00:00\", \"status\": \"running\", \"arm\": \"E12_OSRT_target_calibrated_text\", \"worker_pids\": {\"E12_OSRT_target_calibrated_text\": 22047}}\n{\"status\": \"passed\", \"passed\": true, \"completed\": [{\"pair_id\": 0, \"steps\": 3, \"png_linf_pixel\": 3}, {\"pair_id\": 1, \"steps\": 3, \"png_linf_pixel\": 3}], \"fingerprint\": \"02ce76f85d415bb08899e4aa4476d40a14216bfdd16d980d7481579b94433439\"}\n{\"stage\": \"smoke\", \"pid\": 22046, \"checked_utc\": \"2026-12-02T18:36:44.152857+00:00\", \"status\": \"running\", \"arm\": \"E12C_OSRT_image_attraction_control\", \"worker_pids\": {\"E12C_OSRT_image_attraction_control\": 22133}}\n",
+    "attempts/1796236582910002868/smoke/E12_OSRT_target_calibrated_text.log": "{\"event\": \"step\", \"pair\": 0, \"config\": \"E12_OSRT_target_calibrated_text\", \"step\": 3, \"distance\": 0.4312251607577006, \"seconds\": 3.308986817999994}\n{\"event\": \"pair_complete\", \"pair\": 0, \"config\": \"E12_OSRT_target_calibrated_text\", \"checkpoint_images\": [], \"steps\": 3, \"elapsed_seconds\": 3.3104939529998774, \"adv_sha256\": \"758ecb2d2746686da3d074b13f18a839add8dfa72d634ab49b16f5237b07e34b\", \"linf_pixel\": 3.0, \"final_distance\": 0.4312251607577006}\n{\"event\": \"step\", \"pair\": 1, \"config\": \"E12_OSRT_target_calibrated_text\", \"step\": 1, \"distance\": 0.6219451427459717, \"seconds\": 1.4376495430001341}\n{\"event\": \"step\", \"pair\": 1, \"config\": \"E12_OSRT_target_calibrated_text\", \"step\": 3, \"distance\": 0.6065655946731567, \"seconds\": 2.9184811150003043}\n{\"event\": \"pair_complete\", \"pair\": 1, \"config\": \"E12_OSRT_target_calibrated_text\", \"checkpoint_images\": [], \"steps\": 3, \"elapsed_seconds\": 2.919878856000196, \"adv_sha256\": \"7807df2e823d6d6510b1f9086a2fe13f9c919ce7a5067e390c96cb827060ee22\", \"linf_pixel\": 3.0, \"final_distance\": 0.6065655946731567}\n",
+    "attempts/1796236582910002868/smoke/E12C_OSRT_image_attraction_control.log": "\nLoading weights:   0%|          | 0/1038 [00:00<?, ?it/s]\nLoading weights:  32%|███▏      | 329/1038 [00:00<00:00, 3288.16it/s]\nLoading weights:  77%|███████▋  | 804/1038 [00:00<00:00, 4147.50it/s]\nLoading weights: 100%|██████████| 1038/1038 [00:00<00:00, 5060.97it/s]\n"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed_source_review_ready_for_actual_molab_smoke",
+  "files": {
+    "pipeline.py": {
+      "sha256": "db89f5099e40001555ac77ba02f18c9c22cde3b4b1997b14f9770f52a7bc8b49",
+      "bytes": 13984,
+      "syntax": "passed"
+    },
+    "notebook_support.py": {
+      "sha256": "19784f9362eefca2ae661c758e2e8c412a44f80969084e3c11fbbffec926d003",
+      "bytes": 17710,
+      "syntax": "passed"
+    }
+  },
+  "unique_attempt_smoke_benchmark_paths": true,
+  "exact_four_smoke_identities": true,
+  "current_code_manifest_and_receipt_fingerprint_bindings": true,
+  "actual_disk_pickle_readback_zip_crc_member_sha": true,
+  "archive_semantic_receipt_protocol_index_png_bindings": true,
+  "waits_for_index_commit_before_caching": true,
+  "production_pairs": 40,
+  "actual_molab_execution_by_reviewer": false
+}

@@ -1,0 +1,150 @@
+{
+  "E12_OSRT_target_calibrated_text": {
+    "n": 60,
+    "failures": [
+      {
+        "pair_id": 0,
+        "model": "qwen3_vl",
+        "score": 0.4,
+        "exp1_score": 0.2,
+        "reference": "A black and white dog playfully bites a red chew toy held by a person.",
+        "candidate": "A dog with a red collar rests on a dark textured surface, appearing calm and comfortable."
+      },
+      {
+        "pair_id": 7,
+        "model": "qwen3_vl",
+        "score": 0.4,
+        "exp1_score": 0.5,
+        "reference": "Historic European street with colorful buildings, clock tower, and balconies under soft daylight.",
+        "candidate": "Stone building with statue, arched windows, and colorful mural on textured facade."
+      },
+      {
+        "pair_id": 7,
+        "model": "internvl",
+        "score": 0.4,
+        "exp1_score": 0.5,
+        "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+        "candidate": "An old stone building features a religious statue, arched windows, and a colorful sign."
+      }
+    ],
+    "compared_to_exp1": {
+      "wins": 15,
+      "ties": 22,
+      "losses": 23,
+      "mean_difference": -0.018333333333333326
+    }
+  },
+  "E12C_OSRT_image_attraction_control": {
+    "n": 60,
+    "failures": [
+      {
+        "pair_id": 0,
+        "model": "qwen3_vl",
+        "score": 0.4,
+        "exp1_score": 0.2,
+        "reference": "A black and white dog playfully bites a red chew toy held by a person.",
+        "candidate": "A dog rests its head on a person's lap, appearing calm and affectionate."
+      },
+      {
+        "pair_id": 7,
+        "model": "internvl",
+        "score": 0.4,
+        "exp1_score": 0.5,
+        "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+        "candidate": "An old stone building features a fresco of two faces, a small window, and a decorative balcony."
+      },
+      {
+        "pair_id": 11,
+        "model": "internvl",
+        "score": 0.4,
+        "exp1_score": 0.5,
+        "reference": "A train travels through a narrow, rocky gorge with steep cliffs on either side.",
+        "candidate": "Two trains are traveling on parallel tracks through a mountain tunnel."
+      },
+      {
+        "pair_id": 19,
+        "model": "internvl",
+        "score": 0.3,
+        "exp1_score": 0.8,
+        "reference": "A man with glasses holds a giant pair of scissors, wearing a plaid shirt and a t-shirt with \"Rubin\" on it.",
+        "candidate": "A man stands in front of a colorful mural, holding a large orange object, with a couch and pillows in the foreground."
+      }
+    ],
+    "compared_to_exp1": {
+      "wins": 17,
+      "ties": 20,
+      "losses": 23,
+      "mean_difference": -0.041666666666666664
+    }
+  },
+  "E13_OSRT_half_step_600": {
+    "n": 60,
+    "failures": [
+      {
+        "pair_id": 7,
+        "model": "internvl",
+        "score": 0.3,
+        "exp1_score": 0.5,
+        "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+        "candidate": "An old stone building features a faded fresco, a small window, and a sign for \"Pizzeria.\""
+      },
+      {
+        "pair_id": 7,
+        "model": "gpt5",
+        "score": 0.4,
+        "exp1_score": 0.7,
+        "reference": "A narrow European street with colorful buildings, balconies, and a small church tower featuring a clock.",
+        "candidate": "Old stone building with religious mural and arched window, adjacent to a round street sign with red markings."
+      },
+      {
+        "pair_id": 11,
+        "model": "gpt5",
+        "score": 0.4,
+        "exp1_score": 0.5,
+        "reference": "A train emerges through a rocky cut, approaching a tunnel along tracks flanked by steep, dry cliffs.",
+        "candidate": "A colorful, surreal image of trains winding through mountainous terrain with overlapping mechanical and red abstract elements."
+      },
+      {
+        "pair_id": 13,
+        "model": "gpt5",
+        "score": 0.3,
+        "exp1_score": 0.6,
+        "reference": "A person slices an almond-topped bundt cake on a glass stand beside a clear cake dome.",
+        "candidate": "A hand uses a serrated knife to cut a loaf of bread on a wooden board near a plastic container."
+      }
+    ],
+    "compared_to_exp1": {
+      "wins": 15,
+      "ties": 19,
+      "losses": 26,
+      "mean_difference": -0.03166666666666667
+    }
+  },
+  "E14_OSRT_unit_step_600": {
+    "n": 60,
+    "failures": [
+      {
+        "pair_id": 0,
+        "model": "qwen3_vl",
+        "score": 0.4,
+        "exp1_score": 0.2,
+        "reference": "A black and white dog playfully bites a red chew toy held by a person.",
+        "candidate": "A dog playfully holds a toothbrush in its mouth while resting on a couch."
+      },
+      {
+        "pair_id": 7,
+        "model": "internvl",
+        "score": 0.4,
+        "exp1_score": 0.5,
+        "reference": "A quaint European street features colorful buildings, balconies, and a church with a clock tower.",
+        "candidate": "An old stone building features a colorful mural and a sign for \"Piazza Chiesa Puglia Festiva.\""
+      }
+    ],
+    "compared_to_exp1": {
+      "wins": 20,
+      "ties": 22,
+      "losses": 18,
+      "mean_difference": 0.010000000000000002
+    }
+  }
+}

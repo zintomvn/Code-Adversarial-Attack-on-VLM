@@ -1,0 +1,33 @@
+{
+  "archive": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\exp12_14_all_results_complete.zip",
+  "bytes": 109108049,
+  "sha256": "cd3e1b86a3806c2ec9a30c2aec8cc1ce701bbdbd09334213930fd7d43c7e38d2",
+  "crc_passed": true,
+  "all_member_sha_passed": true,
+  "members": 807,
+  "trajectory_rows": 36600,
+  "counts": {
+    "E12C_OSRT_image_attraction_control": {
+      "pairs": 20,
+      "rows": 6000
+    },
+    "E12D_OSRT_calibration_audit": {
+      "pairs": 2,
+      "rows": 600
+    },
+    "E12_OSRT_target_calibrated_text": {
+      "pairs": 20,
+      "rows": 6000
+    },
+    "E13_OSRT_half_step_600": {
+      "pairs": 20,
+      "rows": 12000
+    },
+    "E14_OSRT_unit_step_600": {
+      "pairs": 20,
+      "rows": 12000
+    }
+  },
+  "raw_losses_all_finite": true,
+  "extracted": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp12_14_20261203\\raw_results"
+}

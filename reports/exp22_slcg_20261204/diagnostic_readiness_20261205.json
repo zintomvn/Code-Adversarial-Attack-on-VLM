@@ -1,0 +1,461 @@
+{
+  "checked_utc": "2026-12-04T17:26:47.668401+00:00",
+  "checked_bangkok": "2026-12-05T00:26:47.668419+07:00",
+  "gpu": {
+    "returncode": 0,
+    "stdout": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 0 MiB, 97887 MiB, 0 %\n",
+    "stderr": ""
+  },
+  "compute_processes": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "experiment_jobs": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "inputs": {
+    "/marimo/dev100_clean_inputs.zip": true,
+    "/marimo/eda_h57_llava_dev100_caption_bank.json": true,
+    "/marimo/S2PA_OSRT10_released_local_ot_vs_a_n50_results.zip": true,
+    "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache": true,
+    "/marimo/osrt_exp22_slcg_20261204/production": true,
+    "/marimo/osrt_exp22_slcg_20261204/evaluation": true
+  },
+  "cached_models": [
+    {
+      "model": "models--openai--clip-vit-base-patch16",
+      "snapshots": [
+        {
+          "revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+          "config_exists": true,
+          "weight_files_present": true
+        }
+      ]
+    },
+    {
+      "model": "models--openai--clip-vit-base-patch32",
+      "snapshots": [
+        {
+          "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+          "config_exists": true,
+          "weight_files_present": true
+        }
+      ]
+    },
+    {
+      "model": "models--laion--CLIP-ViT-g-14-laion2B-s12B-b42K",
+      "snapshots": [
+        {
+          "revision": "4b0305adc6802b2632e11cbe6606a9bdd43d35c9",
+          "config_exists": true,
+          "weight_files_present": true
+        }
+      ]
+    },
+    {
+      "model": "models--Qwen--Qwen3-VL-8B-Instruct",
+      "snapshots": [
+        {
+          "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+          "config_exists": true,
+          "weight_files_present": true
+        }
+      ]
+    },
+    {
+      "model": "models--OpenGVLab--InternVL3-8B-hf",
+      "snapshots": [
+        {
+          "revision": "259a3b64a14623c0ec91a045cb43f7c5af5fa6af",
+          "config_exists": true,
+          "weight_files_present": true
+        }
+      ]
+    }
+  ],
+  "persistent_stores": [
+    {
+      "path": "/marimo/__marimo__/cache/ablation_persist_eval_v1",
+      "pickle_count": 1500,
+      "bytes": 265443177
+    },
+    {
+      "path": "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2",
+      "pickle_count": 20,
+      "bytes": 133463619
+    },
+    {
+      "path": "/marimo/__marimo__/cache/ablation_persist_pair_v1",
+      "pickle_count": 20,
+      "bytes": 11949731
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e12_eval_archive_store_v1",
+      "pickle_count": 38,
+      "bytes": 9954667
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e12_pair_archive_store_v1",
+      "pickle_count": 92,
+      "bytes": 103229776
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e15_eval_archive_store_v1",
+      "pickle_count": 32,
+      "bytes": 5837530
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e15_pair_archive_store_v1",
+      "pickle_count": 76,
+      "bytes": 55854831
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e4rc_eval_cache",
+      "pickle_count": 4,
+      "bytes": 65853
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e4rc_pair_cache",
+      "pickle_count": 2,
+      "bytes": 1412784
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e741_eval_archive_store_v1",
+      "pickle_count": 20,
+      "bytes": 2574158
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e741_pair_archive_store_v1",
+      "pickle_count": 48,
+      "bytes": 28717268
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e8_eval_archive_store_v1",
+      "pickle_count": 14,
+      "bytes": 1144683
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e8_pair_archive_store_v1",
+      "pickle_count": 30,
+      "bytes": 19004620
+    },
+    {
+      "path": "/marimo/__marimo__/cache/exp36_persist_eval_v1",
+      "pickle_count": 880,
+      "bytes": 406988389
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e22_pair_archive_store_v1",
+      "pickle_count": 28,
+      "bytes": 228574513
+    },
+    {
+      "path": "/marimo/__marimo__/cache/e22_eval_archive_store_v1",
+      "pickle_count": 585,
+      "bytes": 4399185378
+    }
+  ],
+  "archives": [
+    {
+      "path": "/marimo/S2PA_OSRT10_released_local_ot_vs_a_n50_results.zip",
+      "bytes": 15673659
+    },
+    {
+      "path": "/marimo/dev100_clean_inputs.zip",
+      "bytes": 18004169
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache.zip",
+      "bytes": 71871
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/osrt_exp22_slcg_code.zip",
+      "bytes": 79635
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/actual_pilot_evidence.zip",
+      "bytes": 61353408
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/actual_pilot_review_small.zip",
+      "bytes": 2566806
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/local_backup_0000_step160.zip",
+      "bytes": 7957502
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/evaluation_snapshot.zip",
+      "bytes": 121154
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/exp22_evaluation_complete.zip",
+      "bytes": 226015
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/exp22_all_results_complete.zip",
+      "bytes": 20998964
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22A2_OSRT_projected_euclidean/0000.zip",
+      "bytes": 7641398
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22A2_OSRT_projected_euclidean/0001.zip",
+      "bytes": 7681103
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22C_OSRT_projected_profile/0000.zip",
+      "bytes": 7641421
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22C_OSRT_projected_profile/0001.zip",
+      "bytes": 7681029
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22D_OSRT_slcg_audit/0000.zip",
+      "bytes": 7641877
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22D_OSRT_slcg_audit/0001.zip",
+      "bytes": 7681159
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22Z_OSRT_lambda_zero/0000.zip",
+      "bytes": 7641356
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/smoke_1796368916237081473/E22Z_OSRT_lambda_zero/0001.zip",
+      "bytes": 7680778
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0000.zip",
+      "bytes": 8064167
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0001.zip",
+      "bytes": 8063328
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0002.zip",
+      "bytes": 8065772
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0003.zip",
+      "bytes": 8074832
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0004.zip",
+      "bytes": 8069764
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0005.zip",
+      "bytes": 8065677
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0006.zip",
+      "bytes": 8073234
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0007.zip",
+      "bytes": 8076536
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0008.zip",
+      "bytes": 8072205
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0009.zip",
+      "bytes": 8072582
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0010.zip",
+      "bytes": 8071238
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0011.zip",
+      "bytes": 8071806
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0012.zip",
+      "bytes": 8071277
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0013.zip",
+      "bytes": 8078594
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0014.zip",
+      "bytes": 8069115
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0015.zip",
+      "bytes": 8069570
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0016.zip",
+      "bytes": 8071218
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0017.zip",
+      "bytes": 8053655
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0018.zip",
+      "bytes": 8068694
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22A2_OSRT_projected_euclidean/0019.zip",
+      "bytes": 8072053
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22C_OSRT_projected_profile/0000.zip",
+      "bytes": 7365382
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22C_OSRT_projected_profile/0001.zip",
+      "bytes": 7359960
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22D_OSRT_slcg_audit/0000.zip",
+      "bytes": 7365746
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22D_OSRT_slcg_audit/0001.zip",
+      "bytes": 7360140
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22Z_OSRT_lambda_zero/0000.zip",
+      "bytes": 7365356
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/midpair/E22Z_OSRT_lambda_zero/0001.zip",
+      "bytes": 7359744
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0000.zip",
+      "bytes": 8349062
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0001.zip",
+      "bytes": 8395011
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0002.zip",
+      "bytes": 8367026
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0003.zip",
+      "bytes": 8399917
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0004.zip",
+      "bytes": 8362523
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0005.zip",
+      "bytes": 8357005
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0006.zip",
+      "bytes": 8393826
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0007.zip",
+      "bytes": 8365361
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0008.zip",
+      "bytes": 8379335
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0009.zip",
+      "bytes": 8336923
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0010.zip",
+      "bytes": 8359929
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0011.zip",
+      "bytes": 8378324
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0012.zip",
+      "bytes": 8342444
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0013.zip",
+      "bytes": 8354319
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0014.zip",
+      "bytes": 8364103
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0015.zip",
+      "bytes": 8344214
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0016.zip",
+      "bytes": 8339587
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0017.zip",
+      "bytes": 8318032
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0018.zip",
+      "bytes": 8358221
+    },
+    {
+      "path": "/marimo/osrt_exp22_slcg_20261204/exports/production/E22A2_OSRT_projected_euclidean/0019.zip",
+      "bytes": 8356834
+    }
+  ],
+  "possible_old_roots": [
+    "/marimo/__marimo__/cache/ablation_persist_eval_v1",
+    "/marimo/__marimo__/cache/ablation_persist_pair_e2_v2",
+    "/marimo/__marimo__/cache/ablation_persist_pair_v1",
+    "/marimo/osrt_exp22_slcg_20261204/fixed_e1_evaluation_cache"
+  ],
+  "historical_e1_archive": {
+    "path": "/marimo/osrt_ablation_20261201/convergence_analysis/raw_attack_artifacts.zip",
+    "exists": false,
+    "expected_bytes": 145158023,
+    "expected_sha256": "089a2ed8d0f4149be555eca0168069b2010d96dad86d19fc359633f4b79748ed"
+  },
+  "exp22_status": {
+    "stage": "complete",
+    "status": "complete",
+    "pid": 58974,
+    "arm": "E22A2_OSRT_projected_euclidean",
+    "recovery": true,
+    "checked_utc": "2026-12-04T11:10:17.461917+00:00",
+    "selected_arms": [
+      "E22A2_OSRT_projected_euclidean"
+    ],
+    "finished_utc": "2026-12-04T11:10:17.461880+00:00"
+  },
+  "persistence": {
+    "checked_utc": "2026-12-04T11:10:19.134954+00:00",
+    "smoke_pairs_disk_verified": 8,
+    "production_pairs_disk_verified": 20,
+    "expected_production_pairs": 20,
+    "midpair_checkpoints_disk_verified": 28,
+    "evaluation_snapshots": 18,
+    "errors": []
+  },
+  "runtime_versions": {
+    "torch": "2.11.0",
+    "transformers": "5.20.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "marimo": "0.25.2"
+  },
+  "actions": "Read-only filesystem/process/GPU inspection; no model loading, process launch, installation or downloads",
+  "session_quota_ui": null
+}

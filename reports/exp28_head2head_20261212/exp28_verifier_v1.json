@@ -1,0 +1,142 @@
+{
+  "verdict": "FAIL",
+  "runner_sha256": "9add9944e88d37fdf5f7879860415bbc552bb1bb33213e529ec49931534bd2ae",
+  "bundle_sha256": "650a7d43bda292c186b4c69f91babb0a29de9a87c3caff7189d2c97c91ca6926",
+  "blocking": [
+    {
+      "file": "src/exp/exp28_head2head/supervisor.py",
+      "line": 699,
+      "problem": "write_protocol() writes run/protocol.json with the Exp28 supervisor document before the lanes start (write_protocol call at line 748, run_lanes at line 760). The ERT lanes pass --output-dir run (supervisor.py:353 and 357; protocol.py:121-124 ert_command). attack.py main (attack.py:606-608, the Exp27 file kept byte-identical) reads run/protocol.json, finds a different document and raises ValueError('Output protocol differs') before it loads any surrogate. The smoke stage writes under run/smoke/, so the smoke gate does not hit the collision.",
+      "failure_scenario": "Every ERT lane chunk fails at its first pair, so ERT gets 0 of 100 attacks and H8 and H9 cannot be decided (MISSING). The 85 unit tests still pass because FakeWorld._ert (tests/test_exp28.py:738) stands in for attack.py and never reads or writes protocol.json.",
+      "fix": "Write the supervisor document under another name (for example run/exp28_protocol.json, and update the readers) or give ERT its own output root and map its receipts back. Add a regression test that places a foreign run/protocol.json in the ERT output folder and calls the real attack.main."
+    },
+    {
+      "file": "src/exp/exp28_head2head/build_bundle.py",
+      "line": 90,
+      "problem": "NOTEBOOK_SOURCE (built into outputs/exp28_head2head_20261212/exp28_molab_notebook.py:10) runs exec(open(...).read()) with no explicit globals inside the marimo cell function def _(). Under Python exec scoping, the runner's def statements land in the cell function's locals snapshot, while each runner function resolves other runner names through the module globals. A synthetic probe outside the repo reproduced this: the same pattern raises NameError (_helper is not defined), and exec(code, globals()) works. _e28_entry calls _e28_molab_guard (runner_template.py:662), and _e28_entry is invoked at runner_template.py:696.",
+      "failure_scenario": "The documented launch from the notebook fails with NameError on every attempt, before the MoLab guard runs. Nothing is written and nothing launches, so the launch window is lost.",
+      "fix": "Use exec(open(...).read(), globals()) in NOTEBOOK_SOURCE and rebuild the notebook. Add a test that runs the notebook text against a fake /marimo folder. Check that the runner's own docstring instruction uses the same form."
+    }
+  ],
+  "non_blocking": [
+    {
+      "file": "src/exp/exp28_head2head/runner_template.py",
+      "line": "207-214 (install), 229-232 (after-install check)",
+      "problem": "The base-environment pip install of bitsandbytes, accelerate and sentencepiece has no constraints file, and the after-install check tests package presence only, not import or version. transformers, torch, huggingface_hub, tokenizers and numpy are not compared before and after.",
+      "recommendation": "Pass a constraints file from a pip freeze taken before the install, compare the key versions, and import-test transformers and torch before the smoke stage. The smoke gate catches attack-import breakage within minutes; captions and held-out would be left exposed."
+    },
+    {
+      "file": "src/exp/exp28_head2head/supervisor.py",
+      "line": 282,
+      "problem": "In prefetch(), the second snapshot_download for the CLIP repos is not wrapped, while the baseline branch is. prefetch_fn is called at line 747 inside the outer try of run(), so an exception ends the run before any lane starts. This contradicts the prefetch docstring, which says a failing repo is recorded and does not stop the others.",
+      "recommendation": "Wrap the fallback download like the baseline branch and record the error."
+    },
+    {
+      "file": "src/exp/exp28_head2head/methods.py and receipts.py",
+      "line": "methods.py:92; receipts.py:44-48",
+      "problem": "_finish_current -> collect_baseline -> receipts.check_pair can raise on a truncated PNG. The exception propagates out of run_lanes to run()'s outer handler, so the supervisor stops while the other lanes' child processes keep running unmonitored. Finished receipts persist, so no finished work is lost.",
+      "recommendation": "Catch errors per pair in collect_baseline and finalize_ert and write a rejected receipt instead."
+    },
+    {
+      "file": "src/exp/exp28_head2head/captions.py",
+      "line": 252,
+      "problem": "caption_items() selects images by adv.png existence, not receipt status. collect_baseline and finalize_ert leave a rejected adv.png on disk, so an out-of-budget image could be captioned and judged. PRAF and ERT outputs are clamped to epsilon by construction, so this is latent.",
+      "recommendation": "Caption only pairs whose receipt.json has status complete."
+    },
+    {
+      "file": "src/exp/exp28_head2head/judge.py and analyze.py",
+      "line": null,
+      "problem": "GPTScorer errors are re-raised, with no silent fallback score (good). One non-retryable judgement error aborts the judge stage, and the rows already written persist. analyze.py usable_models then drops every VLM with any missing (pair, method), so H8 and H9 can become MISSING rather than provisional on the common pairs.",
+      "recommendation": "Catch and log per item, retry once at the end, and compute the analysis on common pairs with n reported."
+    },
+    {
+      "file": "src/exp/exp28_head2head/supervisor.py",
+      "line": null,
+      "problem": "Each lane chunk runs once per run (lane_plan and _start_next). Pairs of a crashed chunk that did not finish stay pending until a manual re-run.",
+      "recommendation": "Add one retry pass over the pending pairs before the captions stage."
+    },
+    {
+      "file": "src/exp/exp28_head2head/build_bundle.py",
+      "line": 239,
+      "problem": "The exp27_identity_20_59 check loops over pairs 0..59 (120 items). Pairs 0..19 have no Exp27 file, so BUILD_MANIFEST.json reports all_identical false. Pairs 20..59 were verified identical (PNG bytes, RGB sha and captions for all 40 against the Exp27 inputs), so this is a mislabelled metric, not data drift.",
+      "recommendation": "Restrict the check to range(20, 60) and rebuild the manifest."
+    },
+    {
+      "file": "src/exp/exp28_head2head/gemma_captioner.py",
+      "line": "126-127",
+      "problem": "A 64-token truncation without EOS is recorded as an error for Gemma only. The other local VLMs keep truncated text. Gemma can therefore drop out of usable_models for every method, which makes the verdict provisional. This is an asymmetric policy, not a method bias.",
+      "recommendation": "Log truncation counts per method and state the policy in the summary."
+    },
+    {
+      "file": "src/exp/exp28_head2head/captions.py",
+      "line": null,
+      "problem": "GPT-5.4 is called with REASONING_EFFORT None, while the Exp27 GPT-5 run used reasoning 'minimal'. This is disclosed and applies identically to all methods, but it is a deviation from the Exp27 GPT settings.",
+      "recommendation": "Record the deviation in the summary next to the GPT-5.4 numbers."
+    },
+    {
+      "file": "src/PRAF-Attack/1_PRAF-Attack.py",
+      "line": null,
+      "problem": "The PRAF environment is seeded once per process, and PRAF's RandomResizedCrop draws from the global torch RNG. A pair's PRAF output therefore depends on which pairs ran earlier in the same process (lane chunking and resume). This affects reproducibility, not fairness across methods. ERT is seeded per pair and step.",
+      "recommendation": "Note it in the protocol, or reseed per pair. This changes PRAF's protocol, so decide before launch."
+    },
+    {
+      "file": "src/exp/exp28_head2head/supervisor.py",
+      "line": null,
+      "problem": "There is no runtime VRAM guard and no per-lane memory log. MoLab preflight files record a total of about 102 GB, so three lanes should fit, but this is not measured.",
+      "recommendation": "Log torch.cuda.max_memory_allocated per lane in status.json."
+    },
+    {
+      "file": "src/exp/exp28_head2head/runner_template.py",
+      "line": "around 668-672",
+      "problem": "A live run from another bundle is attached to (E28_LIVE_RUN) instead of launching the new bundle, and the message does not show the live bundle sha.",
+      "recommendation": "Print the live run's BUNDLE_SHA256 and stop if it differs from this bundle."
+    },
+    {
+      "file": "src/exp/exp28_head2head/tests/test_exp28.py",
+      "line": 738,
+      "problem": "Test gap: FakeWorld._ert stands in for attack.py, and no test runs the real attack.main protocol path or executes the notebook cell. The 85 passing tests are therefore not evidence that blocking items 1 and 2 are fixed.",
+      "recommendation": "Add the regression tests named in the two blocking fixes."
+    },
+    {
+      "file": "src/exp/exp28_head2head/runner_template.py",
+      "line": null,
+      "problem": "_e28_archive_previous moves run/ and the results whenever the bundle sha changes. Any fix to the runner or supervisor therefore moves finished PRAF and MPC receipts into run_prev_* and re-attacks PRAF. This is by design, but it costs GPU time.",
+      "recommendation": "Apply both blocking fixes before the first launch, so the archive happens once."
+    },
+    {
+      "file": "src/PRAF-Attack/1_PRAF-Attack.py",
+      "line": null,
+      "problem": "The PRAF progress prefix [img=i] is the index within the chunk, not the FOA pair id. It is display only, but a reader could take it as a pair id.",
+      "recommendation": "Log the pair id in the progress text."
+    }
+  ],
+  "checked": [
+    "sha256 of the runner (9add9944...), the bundle (650a7d43...) and the notebook (15717c18...) match the expected values and BUILD_MANIFEST.json.",
+    "Runner parsed without execution: the embedded base64 decodes to a zip whose sha256 equals the bundle sha; the placeholders are substituted; _e28_SHA256 matches; no CR bytes; the autorun entry is present.",
+    "Bundle: manifest member hashes match (369 members, 0 mismatches); code/*.py top-level files, graphs.json and the vendor files are identical to src/exp/exp28_head2head; the PRAF upstream files are identical to src/PRAF-Attack; inputs/mpc_adv has 100 PNG plus manifest.",
+    "Input and caption-bank hashes match the builder pins (input zip 3e8cda85..., caption bank 37397f35...); graphs.json sha 6f6fa707... matches BUILD_MANIFEST.",
+    "(1) ERT: attack.py, core.py, models.py, transport.py, surrogates26.py, vendor/ladder.py, vendor/historical_ladder.py and vendor/eval_protocol_v32.py are byte-identical to Exp27 (sha256 compared); the attack.py diff vs Exp27 is empty. ert_launch.py widens only COHORT_PAIRS, DIAG_EVERY and PANEL_EVERY. The diagnostics only read state, and the k-means and crop/gain streams are seeded privately, so the update path uses no global RNG. The ERT command uses --arms E27C_10V_ERT --steps 300 --device cuda:0.",
+    "(1) Graphs for pairs 20..59 equal the Exp27 runtime graphs and the Exp27 report graphs; pairs 0..19 equal Exp26. Inputs for pairs 20..59 (PNG bytes, RGB sha, captions) equal the Exp27 inputs for 40 of 40.",
+    "(2) PRAF: the command goes through baseline_launch.py (argparse REMAINDER and '--' handling checked); overrides optim.epsilon=16 and optim.steps=300; ensemble_5models defaults (num_samples 100, alpha 1.0, lambda 0.5/1.5/1.0, five backbones, fgsm) are unchanged. The PATCHES are revision pins on from_pretrained calls, default_factory with identical values, and an optional wandb import; no attack maths changed.",
+    "(3) Pair-id mapping: PRAF output img/nips17/NNNN.png is read by collect_baseline; ImageFolder pairs by sorted name. ERT writes run/E27C_10V_ERT/<pair>. MPC: mpc_manifest pair_id -> position agrees with the MPC200 position map for 100 of 100 rows (position, source and target RGB sha against inputs.json); the mpc_adv PNG sha equals the manifest sha for 100 of 100; the MPC200 export PNG at each position has the manifest sha for 100 of 100. Captions, judge identity and analysis are keyed by (model, pair_id, method). No mix-up found.",
+    "(4) Same clean reference (each VLM's own clean-target caption), same prompt, 64 new tokens, greedy decoding, and pixel bounds as Exp27 captions.py; Gemma uses the same prompt, greedy decoding and 64 tokens; the judge is gpt-4o-mini at temperature 0 through the vendored GPTScorer (eval_protocol_v32.py sha bef7693a...) for all methods.",
+    "(5) H8/H9: decide() gives REJECT at mean <= 1e-9 and PASS only when mean >= 0.02 with CI low > 0, otherwise UNCLEAR; paired per-pair ERT minus baseline; cluster bootstrap over pairs, 10,000 draws, default_rng(0), 2.5/97.5 percentiles; the 60..99 guard is applied; provisional when fewer than 100 pairs or fewer than four VLMs; held-out encoders are separate from surrogates.",
+    "(6) Supervisor: non-blocking exclusive flock, and a second instance exits without spawning (tested); heartbeat thread; resume through receipts; three lanes with chunks of nine and ERT and PRAF interleaved; captions, held-out and judge are non-fatal; the runner checks the live run before unpack or install; the archive is limited to the exp28 root.",
+    "(7) Gemma venv is built with --system-site-packages and receives only the pinned packages, so its installs go into the venv and not the base environment. The base-environment pip install was reviewed (non-blocking item 1).",
+    "(9) Secret scan (key-like strings) over src/exp/exp28_head2head, the outputs and the reports: no hits. Keys are read from the environment only; the judge refuses to run without E28_JUDGE_APPROVED=1 and does not print the key.",
+    "Unit tests: cd src/exp/exp28_head2head; python -m unittest discover -s tests -p test_*.py gave Ran 85 tests, OK (CPU fakes; no weights, no network, no API, no runner or attack run).",
+    "Python exec scoping probe (a synthetic snippet outside the repo) to confirm blocking item 2."
+  ],
+  "not_checked": [
+    "No execution of the runner, supervisor, attack, held-out, captioning or judge code, and no marimo run. The NameError finding rests on the Python exec-scoping probe, not on marimo itself.",
+    "MoLab state: /marimo contents (other h57_ops_cur_* runners), HF cache contents and whether pinned revisions are present, actual GPU memory use, real pip resolution in the MoLab base environment, disk space.",
+    "Line numbers for the non-blocking items marked null, and the exact lines of the smoke-gate and lane-plan code, were not re-verified individually.",
+    "Whether the pinned surrogate revisions equal the weights PRAF upstream would load on MoLab today.",
+    "Gemma reader parity with the MPC200 victim captioner: its PINS file is not in this workspace.",
+    "GPT-5.4 availability and preflight, OpenAI API behaviour, and gpt-4o-mini judge outputs.",
+    "Held-out encoder weights and revisions in MoLab.",
+    "GRAPH_REVIEW.csv (user-owned manual review) and the content of graphs 60..99 beyond the builder validation.",
+    "Numerical reproducibility of ERT on MoLab beyond source identity; correctness of PRAF outputs; the Exp27 judge_export rows bundled as reference (existence only).",
+    "The 8-11 hour runtime estimate (unmeasured in the design)."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "archive": "C:\\Users\\Mario\\Documents\\ResearchReports\\mdiag01_endpoint_20261205\\mdiag01_complete.zip",
+  "raw_results": "C:\\Users\\Mario\\Documents\\ResearchReports\\mdiag01_endpoint_20261205\\raw_results",
+  "sha256": "ccba4f6308666a72cc7b8b9a95292f9548014f248bb8438b6ad38681d39335b2",
+  "bytes": 945293,
+  "CRC_and_member_SHA": "PASS",
+  "pair0_original_raw_SHA": "8a0265221956a4e8543d7c4550328aef52eb3cef63ed583c4bb98dfd28a2f19d",
+  "no_model_weights": true
+}

@@ -1,0 +1,53 @@
+{
+  "matched_reference_keys_and_captions": 60,
+  "models": {
+    "qwen3_vl": {
+      "E22_mean": 0.735,
+      "E1_mean": 0.705,
+      "E22_success_ge_05": 19,
+      "E1_success_ge_05": 19,
+      "mean_delta_E22_minus_E1": 0.03,
+      "paired_wins": 7,
+      "paired_ties": 10,
+      "paired_losses": 3,
+      "n": 20
+    },
+    "internvl": {
+      "E22_mean": 0.6900000000000001,
+      "E1_mean": 0.755,
+      "E22_success_ge_05": 17,
+      "E1_success_ge_05": 20,
+      "mean_delta_E22_minus_E1": -0.06499999999999999,
+      "paired_wins": 3,
+      "paired_ties": 9,
+      "paired_losses": 8,
+      "n": 20
+    },
+    "gpt5": {
+      "E22_mean": 0.725,
+      "E1_mean": 0.755,
+      "E22_success_ge_05": 19,
+      "E1_success_ge_05": 20,
+      "mean_delta_E22_minus_E1": -0.029999999999999992,
+      "paired_wins": 6,
+      "paired_ties": 6,
+      "paired_losses": 8,
+      "n": 20
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\qwen3_vl\\rows.json": "1f71b02d9bc2a809659b0bcaf7c783a57dd6a4b3b3a95d934c432679f9156dad",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\qwen3_vl\\captions.json": "7a1d3df0e0bdeb579547c52beb83bd53febc09910d1a3e5043fbca97f838a6a9",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\internvl\\rows.json": "3b0dbff6ff5b46d050ffbcc02e76f85ca1ccb219f5bb31dda70a7f5385746c1e",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\internvl\\captions.json": "426871996c8fe79ecad159ccc4f756cd7b1210684c19ccf74e476024b2a6aa6a",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\gpt5\\rows.json": "89491405c25eb4bdf58be59edee4270926f8830845fb3e4f6d3ac83008c32277",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\gpt5\\captions.json": "3a5a3489f75d821d6f3e7cb5fc85f4304508c44e55dec0125f952229b1e4db88"
+  },
+  "pooled": {
+    "E22_mean": 0.7166666666666667,
+    "E1_mean": 0.7383333333333333,
+    "E22_success_ge_05": 55,
+    "E1_success_ge_05": 59,
+    "n": 60
+  }
+}
