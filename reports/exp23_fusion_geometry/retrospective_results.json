@@ -1,0 +1,1214 @@
+{
+  "execution": "local CPU, retrospective",
+  "trace_rows": 12000,
+  "trace": {
+    "Exp1": {
+      "25": [
+        {
+          "pair_id": 0,
+          "samples": 25,
+          "polar_span_deg": 0.41041660981883155,
+          "path_lower_bound_deg": 2.256133225203442,
+          "path_upper_bound_deg": 1631.126152260146,
+          "radius_lower_deg": 0.20520830490941577,
+          "diameter_upper_deg": 68.36930035239136
+        },
+        {
+          "pair_id": 1,
+          "samples": 25,
+          "polar_span_deg": 0.2889099593478974,
+          "path_lower_bound_deg": 1.557435745040891,
+          "path_upper_bound_deg": 1813.2187700133902,
+          "radius_lower_deg": 0.1444549796739487,
+          "diameter_upper_deg": 75.78905455246607
+        },
+        {
+          "pair_id": 2,
+          "samples": 25,
+          "polar_span_deg": 1.939213466633241,
+          "path_lower_bound_deg": 5.470152729584385,
+          "path_upper_bound_deg": 1662.191558878496,
+          "radius_lower_deg": 0.9696067333166205,
+          "diameter_upper_deg": 71.71043474530138
+        },
+        {
+          "pair_id": 3,
+          "samples": 25,
+          "polar_span_deg": 0.6059016685425433,
+          "path_lower_bound_deg": 3.2148297343387,
+          "path_upper_bound_deg": 1628.3448945644614,
+          "radius_lower_deg": 0.3029508342712717,
+          "diameter_upper_deg": 68.32198466717847
+        },
+        {
+          "pair_id": 4,
+          "samples": 25,
+          "polar_span_deg": 0.6691934793439778,
+          "path_lower_bound_deg": 2.7174854442181378,
+          "path_upper_bound_deg": 1461.8203472337805,
+          "radius_lower_deg": 0.3345967396719889,
+          "diameter_upper_deg": 61.526409900424746
+        },
+        {
+          "pair_id": 5,
+          "samples": 25,
+          "polar_span_deg": 0.8569147426473549,
+          "path_lower_bound_deg": 2.2924483208323565,
+          "path_upper_bound_deg": 1813.6618231194007,
+          "radius_lower_deg": 0.42845737132367745,
+          "diameter_upper_deg": 76.35649987905569
+        },
+        {
+          "pair_id": 6,
+          "samples": 25,
+          "polar_span_deg": 1.2663331271297125,
+          "path_lower_bound_deg": 6.154315243393562,
+          "path_upper_bound_deg": 1619.443652587253,
+          "radius_lower_deg": 0.6331665635648562,
+          "diameter_upper_deg": 68.72545118471017
+        },
+        {
+          "pair_id": 7,
+          "samples": 25,
+          "polar_span_deg": 0.3923095016896454,
+          "path_lower_bound_deg": 2.069085909710182,
+          "path_upper_bound_deg": 1665.1449572030133,
+          "radius_lower_deg": 0.1961547508448227,
+          "diameter_upper_deg": 69.6956669296994
+        },
+        {
+          "pair_id": 8,
+          "samples": 25,
+          "polar_span_deg": 1.103693042383874,
+          "path_lower_bound_deg": 3.7566994618393252,
+          "path_upper_bound_deg": 1699.6875534953056,
+          "radius_lower_deg": 0.551846521191937,
+          "diameter_upper_deg": 71.70327558174418
+        },
+        {
+          "pair_id": 9,
+          "samples": 25,
+          "polar_span_deg": 0.35434150642442575,
+          "path_lower_bound_deg": 1.4150766624216757,
+          "path_upper_bound_deg": 1669.8241450808139,
+          "radius_lower_deg": 0.17717075321221287,
+          "diameter_upper_deg": 69.82423269402165
+        },
+        {
+          "pair_id": 10,
+          "samples": 25,
+          "polar_span_deg": 0.9453466467494707,
+          "path_lower_bound_deg": 4.08104070154468,
+          "path_upper_bound_deg": 1773.3497802091647,
+          "radius_lower_deg": 0.47267332337473533,
+          "diameter_upper_deg": 74.75813046748524
+        },
+        {
+          "pair_id": 11,
+          "samples": 25,
+          "polar_span_deg": 0.27376832903374293,
+          "path_lower_bound_deg": 1.6822588120701951,
+          "path_upper_bound_deg": 1716.2417201759201,
+          "radius_lower_deg": 0.13688416451687146,
+          "diameter_upper_deg": 71.7734345583531
+        },
+        {
+          "pair_id": 12,
+          "samples": 25,
+          "polar_span_deg": 0.9756117189464604,
+          "path_lower_bound_deg": 3.9110512353630966,
+          "path_upper_bound_deg": 1600.168905732442,
+          "radius_lower_deg": 0.4878058594732302,
+          "diameter_upper_deg": 67.53112587992277
+        },
+        {
+          "pair_id": 13,
+          "samples": 25,
+          "polar_span_deg": 0.9428717423926258,
+          "path_lower_bound_deg": 4.820913462047457,
+          "path_upper_bound_deg": 1808.0850471109306,
+          "radius_lower_deg": 0.4714358711963129,
+          "diameter_upper_deg": 76.36394129513482
+        },
+        {
+          "pair_id": 14,
+          "samples": 25,
+          "polar_span_deg": 1.021864473535814,
+          "path_lower_bound_deg": 2.3595739971061462,
+          "path_upper_bound_deg": 1786.3000591592581,
+          "radius_lower_deg": 0.510932236767907,
+          "diameter_upper_deg": 75.51714688344613
+        },
+        {
+          "pair_id": 15,
+          "samples": 25,
+          "polar_span_deg": 0.8159544054186227,
+          "path_lower_bound_deg": 6.838035332371895,
+          "path_upper_bound_deg": 1659.6317241420074,
+          "radius_lower_deg": 0.40797720270931137,
+          "diameter_upper_deg": 69.74311770088819
+        },
+        {
+          "pair_id": 16,
+          "samples": 25,
+          "polar_span_deg": 0.6953829532544731,
+          "path_lower_bound_deg": 3.802280352142546,
+          "path_upper_bound_deg": 1667.8459611589967,
+          "radius_lower_deg": 0.34769147662723654,
+          "diameter_upper_deg": 70.23683098326683
+        },
+        {
+          "pair_id": 17,
+          "samples": 25,
+          "polar_span_deg": 1.0688767067618343,
+          "path_lower_bound_deg": 5.824684858352413,
+          "path_upper_bound_deg": 1685.0740952663,
+          "radius_lower_deg": 0.5344383533809172,
+          "diameter_upper_deg": 71.2404524327923
+        },
+        {
+          "pair_id": 18,
+          "samples": 25,
+          "polar_span_deg": 0.9579395801827459,
+          "path_lower_bound_deg": 3.241593417899267,
+          "path_upper_bound_deg": 1941.5952624663985,
+          "radius_lower_deg": 0.47896979009137297,
+          "diameter_upper_deg": 81.77535539197903
+        },
+        {
+          "pair_id": 19,
+          "samples": 25,
+          "polar_span_deg": 0.7912386213394242,
+          "path_lower_bound_deg": 5.007317760786897,
+          "path_upper_bound_deg": 1954.0220374290604,
+          "radius_lower_deg": 0.3956193106697121,
+          "diameter_upper_deg": 82.15652234964827
+        }
+      ],
+      "50": [
+        {
+          "pair_id": 0,
+          "samples": 50,
+          "polar_span_deg": 0.44120625095531096,
+          "path_lower_bound_deg": 5.052809358026529,
+          "path_upper_bound_deg": 3332.3076232585513,
+          "radius_lower_deg": 0.22060312547765548,
+          "diameter_upper_deg": 68.42815729012389
+        },
+        {
+          "pair_id": 1,
+          "samples": 50,
+          "polar_span_deg": 1.1142161715068681,
+          "path_lower_bound_deg": 3.6018188766487,
+          "path_upper_bound_deg": 3723.1138525539873,
+          "radius_lower_deg": 0.5571080857534341,
+          "diameter_upper_deg": 77.3758343893254
+        },
+        {
+          "pair_id": 2,
+          "samples": 50,
+          "polar_span_deg": 2.124295914583847,
+          "path_lower_bound_deg": 12.287117852519316,
+          "path_upper_bound_deg": 3424.9121345552994,
+          "radius_lower_deg": 1.0621479572919235,
+          "diameter_upper_deg": 71.92967169349096
+        },
+        {
+          "pair_id": 3,
+          "samples": 50,
+          "polar_span_deg": 0.7393513762061303,
+          "path_lower_bound_deg": 5.690563972620751,
+          "path_upper_bound_deg": 3317.199960566425,
+          "radius_lower_deg": 0.36967568810306517,
+          "diameter_upper_deg": 68.32198466717847
+        },
+        {
+          "pair_id": 4,
+          "samples": 50,
+          "polar_span_deg": 0.6691934793439778,
+          "path_lower_bound_deg": 4.877141693982313,
+          "path_upper_bound_deg": 2986.5975541228436,
+          "radius_lower_deg": 0.3345967396719889,
+          "diameter_upper_deg": 61.526409900424746
+        },
+        {
+          "pair_id": 5,
+          "samples": 50,
+          "polar_span_deg": 0.86193253494001,
+          "path_lower_bound_deg": 6.32607979122114,
+          "path_upper_bound_deg": 3706.1310900890735,
+          "radius_lower_deg": 0.430966267470005,
+          "diameter_upper_deg": 76.35649987905569
+        },
+        {
+          "pair_id": 6,
+          "samples": 50,
+          "polar_span_deg": 1.2663331271297125,
+          "path_lower_bound_deg": 11.466474715215327,
+          "path_upper_bound_deg": 3310.7819676166337,
+          "radius_lower_deg": 0.6331665635648562,
+          "diameter_upper_deg": 68.95171888861685
+        },
+        {
+          "pair_id": 7,
+          "samples": 50,
+          "polar_span_deg": 0.8547496770417027,
+          "path_lower_bound_deg": 3.850144689818265,
+          "path_upper_bound_deg": 3412.028980447917,
+          "radius_lower_deg": 0.42737483852085134,
+          "diameter_upper_deg": 70.54496332043558
+        },
+        {
+          "pair_id": 8,
+          "samples": 50,
+          "polar_span_deg": 1.1807620310149005,
+          "path_lower_bound_deg": 7.1477983019142,
+          "path_upper_bound_deg": 3468.703409350053,
+          "radius_lower_deg": 0.5903810155074503,
+          "diameter_upper_deg": 71.94785103640778
+        },
+        {
+          "pair_id": 9,
+          "samples": 50,
+          "polar_span_deg": 0.5069358132800801,
+          "path_lower_bound_deg": 3.448596651648465,
+          "path_upper_bound_deg": 3417.210575719496,
+          "radius_lower_deg": 0.25346790664004004,
+          "diameter_upper_deg": 70.1893089164098
+        },
+        {
+          "pair_id": 10,
+          "samples": 50,
+          "polar_span_deg": 1.5133259779010686,
+          "path_lower_bound_deg": 10.4412666452587,
+          "path_upper_bound_deg": 3643.4101264468595,
+          "radius_lower_deg": 0.7566629889505343,
+          "diameter_upper_deg": 75.85032883374535
+        },
+        {
+          "pair_id": 11,
+          "samples": 50,
+          "polar_span_deg": 0.5655782401483904,
+          "path_lower_bound_deg": 3.530288214223738,
+          "path_upper_bound_deg": 3503.5575609206103,
+          "radius_lower_deg": 0.2827891200741952,
+          "diameter_upper_deg": 72.03431296335873
+        },
+        {
+          "pair_id": 12,
+          "samples": 50,
+          "polar_span_deg": 1.3654065176526728,
+          "path_lower_bound_deg": 7.548232902494753,
+          "path_upper_bound_deg": 3292.3674586475618,
+          "radius_lower_deg": 0.6827032588263364,
+          "diameter_upper_deg": 68.31556001980928
+        },
+        {
+          "pair_id": 13,
+          "samples": 50,
+          "polar_span_deg": 1.2889681896574743,
+          "path_lower_bound_deg": 11.1286108515947,
+          "path_upper_bound_deg": 3702.7257604640017,
+          "radius_lower_deg": 0.6444840948287371,
+          "diameter_upper_deg": 77.0920441004836
+        },
+        {
+          "pair_id": 14,
+          "samples": 50,
+          "polar_span_deg": 1.0358296340762507,
+          "path_lower_bound_deg": 3.4109023794824296,
+          "path_upper_bound_deg": 3666.4381312247556,
+          "radius_lower_deg": 0.5179148170381254,
+          "diameter_upper_deg": 75.64750185141106
+        },
+        {
+          "pair_id": 15,
+          "samples": 50,
+          "polar_span_deg": 0.8159544054186227,
+          "path_lower_bound_deg": 10.295472442290595,
+          "path_upper_bound_deg": 3384.5504185227405,
+          "radius_lower_deg": 0.40797720270931137,
+          "diameter_upper_deg": 69.74852777673453
+        },
+        {
+          "pair_id": 16,
+          "samples": 50,
+          "polar_span_deg": 0.7055149014240953,
+          "path_lower_bound_deg": 5.983119199640299,
+          "path_upper_bound_deg": 3414.200195480691,
+          "radius_lower_deg": 0.35275745071204767,
+          "diameter_upper_deg": 70.29759952176371
+        },
+        {
+          "pair_id": 17,
+          "samples": 50,
+          "polar_span_deg": 1.6108732660115308,
+          "path_lower_bound_deg": 11.817782245767106,
+          "path_upper_bound_deg": 3471.9375787467025,
+          "radius_lower_deg": 0.8054366330057654,
+          "diameter_upper_deg": 72.3648508350552
+        },
+        {
+          "pair_id": 18,
+          "samples": 50,
+          "polar_span_deg": 0.9579395801827459,
+          "path_lower_bound_deg": 5.952541990837545,
+          "path_upper_bound_deg": 3964.7219593887708,
+          "radius_lower_deg": 0.47896979009137297,
+          "diameter_upper_deg": 81.77535539197903
+        },
+        {
+          "pair_id": 19,
+          "samples": 50,
+          "polar_span_deg": 1.2422397883314957,
+          "path_lower_bound_deg": 8.926824338722334,
+          "path_upper_bound_deg": 4013.8251900129508,
+          "radius_lower_deg": 0.6211198941657479,
+          "diameter_upper_deg": 83.08327630584584
+        }
+      ],
+      "100": [
+        {
+          "pair_id": 0,
+          "samples": 100,
+          "polar_span_deg": 0.8919949255467117,
+          "path_lower_bound_deg": 11.198449654803504,
+          "path_upper_bound_deg": 6713.643887896646,
+          "radius_lower_deg": 0.44599746277335583,
+          "diameter_upper_deg": 68.53072792580252
+        },
+        {
+          "pair_id": 1,
+          "samples": 100,
+          "polar_span_deg": 1.5731897693377093,
+          "path_lower_bound_deg": 7.346865759565006,
+          "path_upper_bound_deg": 7601.237113095939,
+          "radius_lower_deg": 0.7865948846688546,
+          "diameter_upper_deg": 78.21919331257592
+        },
+        {
+          "pair_id": 2,
+          "samples": 100,
+          "polar_span_deg": 3.09120971019712,
+          "path_lower_bound_deg": 24.881016738443506,
+          "path_upper_bound_deg": 6939.409253157063,
+          "radius_lower_deg": 1.54560485509856,
+          "diameter_upper_deg": 73.99614933357174
+        },
+        {
+          "pair_id": 3,
+          "samples": 100,
+          "polar_span_deg": 0.869888171767208,
+          "path_lower_bound_deg": 11.855567106011947,
+          "path_upper_bound_deg": 6691.407488866021,
+          "radius_lower_deg": 0.434944085883604,
+          "diameter_upper_deg": 68.47546514912975
+        },
+        {
+          "pair_id": 4,
+          "samples": 100,
+          "polar_span_deg": 1.489914890436843,
+          "path_lower_bound_deg": 11.785813909485224,
+          "path_upper_bound_deg": 6081.637179427451,
+          "radius_lower_deg": 0.7449574452184216,
+          "diameter_upper_deg": 63.03926722802935
+        },
+        {
+          "pair_id": 5,
+          "samples": 100,
+          "polar_span_deg": 1.7106626630190718,
+          "path_lower_bound_deg": 12.094433164392044,
+          "path_upper_bound_deg": 7558.782151579231,
+          "radius_lower_deg": 0.8553313315095359,
+          "diameter_upper_deg": 78.09778989448324
+        },
+        {
+          "pair_id": 6,
+          "samples": 100,
+          "polar_span_deg": 1.833739085104618,
+          "path_lower_bound_deg": 26.261737206490807,
+          "path_upper_bound_deg": 6717.016320204889,
+          "radius_lower_deg": 0.916869542552309,
+          "diameter_upper_deg": 70.06032813986899
+        },
+        {
+          "pair_id": 7,
+          "samples": 100,
+          "polar_span_deg": 1.2511567534708803,
+          "path_lower_bound_deg": 9.108329895106039,
+          "path_upper_bound_deg": 6942.8654356395355,
+          "radius_lower_deg": 0.6255783767354401,
+          "diameter_upper_deg": 71.37825529469313
+        },
+        {
+          "pair_id": 8,
+          "samples": 100,
+          "polar_span_deg": 2.433278313916027,
+          "path_lower_bound_deg": 14.76696668323192,
+          "path_upper_bound_deg": 7105.914785747074,
+          "radius_lower_deg": 1.2166391569580135,
+          "diameter_upper_deg": 74.49665197428514
+        },
+        {
+          "pair_id": 9,
+          "samples": 100,
+          "polar_span_deg": 1.3792631888191451,
+          "path_lower_bound_deg": 7.387678959187966,
+          "path_upper_bound_deg": 6947.315288115306,
+          "radius_lower_deg": 0.6896315944095726,
+          "diameter_upper_deg": 71.79905385150053
+        },
+        {
+          "pair_id": 10,
+          "samples": 100,
+          "polar_span_deg": 1.9706670961235773,
+          "path_lower_bound_deg": 20.664708314863034,
+          "path_upper_bound_deg": 7450.519772912477,
+          "radius_lower_deg": 0.9853335480617886,
+          "diameter_upper_deg": 76.9406681789174
+        },
+        {
+          "pair_id": 11,
+          "samples": 100,
+          "polar_span_deg": 1.2390949817685595,
+          "path_lower_bound_deg": 8.252542446682277,
+          "path_upper_bound_deg": 7120.670766803439,
+          "radius_lower_deg": 0.6195474908842797,
+          "diameter_upper_deg": 73.40540501015847
+        },
+        {
+          "pair_id": 12,
+          "samples": 100,
+          "polar_span_deg": 2.0647767850748764,
+          "path_lower_bound_deg": 14.126010732571345,
+          "path_upper_bound_deg": 6739.797812443957,
+          "radius_lower_deg": 1.0323883925374382,
+          "diameter_upper_deg": 69.81088245164258
+        },
+        {
+          "pair_id": 13,
+          "samples": 100,
+          "polar_span_deg": 1.3445228966330305,
+          "path_lower_bound_deg": 19.910135538900903,
+          "path_upper_bound_deg": 7515.41338574615,
+          "radius_lower_deg": 0.6722614483165152,
+          "diameter_upper_deg": 77.23096718168756
+        },
+        {
+          "pair_id": 14,
+          "samples": 100,
+          "polar_span_deg": 1.3384846239797952,
+          "path_lower_bound_deg": 6.32823466223595,
+          "path_upper_bound_deg": 7447.757553304755,
+          "radius_lower_deg": 0.6692423119898976,
+          "diameter_upper_deg": 76.22088488642936
+        },
+        {
+          "pair_id": 15,
+          "samples": 100,
+          "polar_span_deg": 1.5802065406914139,
+          "path_lower_bound_deg": 20.747406962299465,
+          "path_upper_bound_deg": 6879.096433789755,
+          "radius_lower_deg": 0.7901032703457069,
+          "diameter_upper_deg": 71.22587265752614
+        },
+        {
+          "pair_id": 16,
+          "samples": 100,
+          "polar_span_deg": 1.387078888460941,
+          "path_lower_bound_deg": 11.804136283986779,
+          "path_upper_bound_deg": 6939.831245222274,
+          "radius_lower_deg": 0.6935394442304705,
+          "diameter_upper_deg": 71.6211249292994
+        },
+        {
+          "pair_id": 17,
+          "samples": 100,
+          "polar_span_deg": 2.0100303885677775,
+          "path_lower_bound_deg": 28.14155051572031,
+          "path_upper_bound_deg": 7013.217091111077,
+          "radius_lower_deg": 1.0050151942838887,
+          "diameter_upper_deg": 72.76531724720752
+        },
+        {
+          "pair_id": 18,
+          "samples": 100,
+          "polar_span_deg": 2.2668728810300394,
+          "path_lower_bound_deg": 13.298135651331918,
+          "path_upper_bound_deg": 8118.834313702704,
+          "radius_lower_deg": 1.1334364405150197,
+          "diameter_upper_deg": 84.39404849901152
+        },
+        {
+          "pair_id": 19,
+          "samples": 100,
+          "polar_span_deg": 2.1529813187473437,
+          "path_lower_bound_deg": 16.27616220367822,
+          "path_upper_bound_deg": 8158.034560613465,
+          "radius_lower_deg": 1.0764906593736718,
+          "diameter_upper_deg": 84.96612728550451
+        }
+      ]
+    },
+    "Exp16": {
+      "25": [
+        {
+          "pair_id": 0,
+          "samples": 25,
+          "polar_span_deg": 0.7097705926758096,
+          "path_lower_bound_deg": 3.4103754302308573,
+          "path_upper_bound_deg": 1657.8731798407646,
+          "radius_lower_deg": 0.3548852963379048,
+          "diameter_upper_deg": 69.85122414989357
+        },
+        {
+          "pair_id": 1,
+          "samples": 25,
+          "polar_span_deg": 0.8669011538648732,
+          "path_lower_bound_deg": 2.130860465552317,
+          "path_upper_bound_deg": 1837.1268249952677,
+          "radius_lower_deg": 0.4334505769324366,
+          "diameter_upper_deg": 77.43481792773647
+        },
+        {
+          "pair_id": 2,
+          "samples": 25,
+          "polar_span_deg": 1.6358906297105662,
+          "path_lower_bound_deg": 5.733282873298009,
+          "path_upper_bound_deg": 1662.0924679547443,
+          "radius_lower_deg": 0.8179453148552831,
+          "diameter_upper_deg": 71.24842084335077
+        },
+        {
+          "pair_id": 3,
+          "samples": 25,
+          "polar_span_deg": 0.5169638578132876,
+          "path_lower_bound_deg": 2.965607823160056,
+          "path_upper_bound_deg": 1608.923158424599,
+          "radius_lower_deg": 0.2584819289066438,
+          "diameter_upper_deg": 67.58228575113131
+        },
+        {
+          "pair_id": 4,
+          "samples": 25,
+          "polar_span_deg": 0.7547481027608143,
+          "path_lower_bound_deg": 3.2126163062348567,
+          "path_upper_bound_deg": 1494.1685586123267,
+          "radius_lower_deg": 0.37737405138040714,
+          "diameter_upper_deg": 62.96586468292844
+        },
+        {
+          "pair_id": 5,
+          "samples": 25,
+          "polar_span_deg": 0.5761207168119284,
+          "path_lower_bound_deg": 2.3318515966198703,
+          "path_upper_bound_deg": 1770.3524450088378,
+          "radius_lower_deg": 0.2880603584059642,
+          "diameter_upper_deg": 74.29652747561244
+        },
+        {
+          "pair_id": 6,
+          "samples": 25,
+          "polar_span_deg": 1.4752073297504396,
+          "path_lower_bound_deg": 6.068566549267793,
+          "path_upper_bound_deg": 1616.3667924508127,
+          "radius_lower_deg": 0.7376036648752198,
+          "diameter_upper_deg": 68.6414135465927
+        },
+        {
+          "pair_id": 7,
+          "samples": 25,
+          "polar_span_deg": 0.711716302157761,
+          "path_lower_bound_deg": 2.451323007719317,
+          "path_upper_bound_deg": 1645.9320294168765,
+          "radius_lower_deg": 0.3558581510788805,
+          "diameter_upper_deg": 69.46173972790194
+        },
+        {
+          "pair_id": 8,
+          "samples": 25,
+          "polar_span_deg": 0.6811893301807572,
+          "path_lower_bound_deg": 2.3620860531696906,
+          "path_upper_bound_deg": 1733.9450348581893,
+          "radius_lower_deg": 0.3405946650903786,
+          "diameter_upper_deg": 72.69498227424401
+        },
+        {
+          "pair_id": 9,
+          "samples": 25,
+          "polar_span_deg": 0.6112094411460944,
+          "path_lower_bound_deg": 2.2302237668461586,
+          "path_upper_bound_deg": 1642.4110603502336,
+          "radius_lower_deg": 0.3056047205730472,
+          "diameter_upper_deg": 68.99386107680847
+        },
+        {
+          "pair_id": 10,
+          "samples": 25,
+          "polar_span_deg": 0.9662995631902049,
+          "path_lower_bound_deg": 3.137683217253276,
+          "path_upper_bound_deg": 1738.9206316386694,
+          "radius_lower_deg": 0.48314978159510247,
+          "diameter_upper_deg": 73.23088744071396
+        },
+        {
+          "pair_id": 11,
+          "samples": 25,
+          "polar_span_deg": 0.49968286323670696,
+          "path_lower_bound_deg": 2.6640235357651463,
+          "path_upper_bound_deg": 1715.1665479832286,
+          "radius_lower_deg": 0.24984143161835348,
+          "diameter_upper_deg": 72.0209170565424
+        },
+        {
+          "pair_id": 12,
+          "samples": 25,
+          "polar_span_deg": 0.6460222721991684,
+          "path_lower_bound_deg": 3.96201069121863,
+          "path_upper_bound_deg": 1580.4283078834535,
+          "radius_lower_deg": 0.3230111360995842,
+          "diameter_upper_deg": 66.43832408237807
+        },
+        {
+          "pair_id": 13,
+          "samples": 25,
+          "polar_span_deg": 0.996415931090489,
+          "path_lower_bound_deg": 4.362821332974519,
+          "path_upper_bound_deg": 1734.1287832688533,
+          "radius_lower_deg": 0.4982079655452445,
+          "diameter_upper_deg": 73.23461688571088
+        },
+        {
+          "pair_id": 14,
+          "samples": 25,
+          "polar_span_deg": 0.49272368917178966,
+          "path_lower_bound_deg": 1.6418516002956878,
+          "path_upper_bound_deg": 1760.2786229594626,
+          "radius_lower_deg": 0.24636184458589483,
+          "diameter_upper_deg": 73.82114086991885
+        },
+        {
+          "pair_id": 15,
+          "samples": 25,
+          "polar_span_deg": 0.8756925960445798,
+          "path_lower_bound_deg": 5.098747111889153,
+          "path_upper_bound_deg": 1737.8107814746022,
+          "radius_lower_deg": 0.4378462980222899,
+          "diameter_upper_deg": 73.32152136611163
+        },
+        {
+          "pair_id": 16,
+          "samples": 25,
+          "polar_span_deg": 0.7696809068989765,
+          "path_lower_bound_deg": 3.724237620754046,
+          "path_upper_bound_deg": 1673.0830706338925,
+          "radius_lower_deg": 0.38484045344948825,
+          "diameter_upper_deg": 70.45485098341649
+        },
+        {
+          "pair_id": 17,
+          "samples": 25,
+          "polar_span_deg": 1.5475934227721808,
+          "path_lower_bound_deg": 6.487440128910727,
+          "path_upper_bound_deg": 1631.5724507241898,
+          "radius_lower_deg": 0.7737967113860904,
+          "diameter_upper_deg": 69.58535433403881
+        },
+        {
+          "pair_id": 18,
+          "samples": 25,
+          "polar_span_deg": 1.0416328283705454,
+          "path_lower_bound_deg": 3.238778023643576,
+          "path_upper_bound_deg": 1939.1540242624249,
+          "radius_lower_deg": 0.5208164141852727,
+          "diameter_upper_deg": 81.83122968780627
+        },
+        {
+          "pair_id": 19,
+          "samples": 25,
+          "polar_span_deg": 0.5646378151092577,
+          "path_lower_bound_deg": 2.9832542504896153,
+          "path_upper_bound_deg": 1939.9678318545239,
+          "radius_lower_deg": 0.28231890755462885,
+          "diameter_upper_deg": 81.34990110947157
+        }
+      ],
+      "50": [
+        {
+          "pair_id": 0,
+          "samples": 50,
+          "polar_span_deg": 1.35757087478963,
+          "path_lower_bound_deg": 7.9048309881589915,
+          "path_upper_bound_deg": 3407.2933756286734,
+          "radius_lower_deg": 0.678785437394815,
+          "diameter_upper_deg": 71.00867213513624
+        },
+        {
+          "pair_id": 1,
+          "samples": 50,
+          "polar_span_deg": 1.5125983013466069,
+          "path_lower_bound_deg": 5.016004100843666,
+          "path_upper_bound_deg": 3774.0257354461337,
+          "radius_lower_deg": 0.7562991506733034,
+          "diameter_upper_deg": 78.61802763933115
+        },
+        {
+          "pair_id": 2,
+          "samples": 50,
+          "polar_span_deg": 1.7312955544222959,
+          "path_lower_bound_deg": 13.598934605146312,
+          "path_upper_bound_deg": 3404.276162462892,
+          "radius_lower_deg": 0.8656477772111479,
+          "diameter_upper_deg": 71.44740633109637
+        },
+        {
+          "pair_id": 3,
+          "samples": 50,
+          "polar_span_deg": 1.05135961493,
+          "path_lower_bound_deg": 5.812198094324174,
+          "path_upper_bound_deg": 3267.7472679629523,
+          "radius_lower_deg": 0.525679807465,
+          "diameter_upper_deg": 67.58228575113131
+        },
+        {
+          "pair_id": 4,
+          "samples": 50,
+          "polar_span_deg": 0.9724835798708789,
+          "path_lower_bound_deg": 6.536005401033794,
+          "path_upper_bound_deg": 3065.7355618985644,
+          "radius_lower_deg": 0.48624178993543943,
+          "diameter_upper_deg": 63.48337996434214
+        },
+        {
+          "pair_id": 5,
+          "samples": 50,
+          "polar_span_deg": 0.9543251508959543,
+          "path_lower_bound_deg": 5.394346578113456,
+          "path_upper_bound_deg": 3620.816248594246,
+          "radius_lower_deg": 0.47716257544797713,
+          "diameter_upper_deg": 74.81916995519936
+        },
+        {
+          "pair_id": 6,
+          "samples": 50,
+          "polar_span_deg": 2.1309702833668425,
+          "path_lower_bound_deg": 14.34328941801882,
+          "path_upper_bound_deg": 3326.168528937351,
+          "radius_lower_deg": 1.0654851416834212,
+          "diameter_upper_deg": 70.00651855578568
+        },
+        {
+          "pair_id": 7,
+          "samples": 50,
+          "polar_span_deg": 1.0183789987667282,
+          "path_lower_bound_deg": 5.724069739674086,
+          "path_upper_bound_deg": 3378.5529207287686,
+          "radius_lower_deg": 0.5091894993833641,
+          "diameter_upper_deg": 70.10945425758302
+        },
+        {
+          "pair_id": 8,
+          "samples": 50,
+          "polar_span_deg": 0.7818451163828186,
+          "path_lower_bound_deg": 5.617887309051682,
+          "path_upper_bound_deg": 3537.6009560513867,
+          "radius_lower_deg": 0.3909225581914093,
+          "diameter_upper_deg": 72.83514108809493
+        },
+        {
+          "pair_id": 9,
+          "samples": 50,
+          "polar_span_deg": 0.6112094411460944,
+          "path_lower_bound_deg": 4.389685584716133,
+          "path_upper_bound_deg": 3359.110343217735,
+          "radius_lower_deg": 0.3056047205730472,
+          "diameter_upper_deg": 69.04748229855392
+        },
+        {
+          "pair_id": 10,
+          "samples": 50,
+          "polar_span_deg": 1.5727256055623613,
+          "path_lower_bound_deg": 8.055229804777731,
+          "path_upper_bound_deg": 3572.0636991518104,
+          "radius_lower_deg": 0.7863628027811806,
+          "diameter_upper_deg": 74.32225643746003
+        },
+        {
+          "pair_id": 11,
+          "samples": 50,
+          "polar_span_deg": 0.6797434346247826,
+          "path_lower_bound_deg": 5.2840432489104,
+          "path_upper_bound_deg": 3507.818625270015,
+          "radius_lower_deg": 0.3398717173123913,
+          "diameter_upper_deg": 72.2279137680036
+        },
+        {
+          "pair_id": 12,
+          "samples": 50,
+          "polar_span_deg": 0.8987767923953882,
+          "path_lower_bound_deg": 6.816259271727105,
+          "path_upper_bound_deg": 3237.909457571937,
+          "radius_lower_deg": 0.4493883961976941,
+          "diameter_upper_deg": 67.0913604665136
+        },
+        {
+          "pair_id": 13,
+          "samples": 50,
+          "polar_span_deg": 2.0274477934593946,
+          "path_lower_bound_deg": 10.673141303532041,
+          "path_upper_bound_deg": 3583.4418949635847,
+          "radius_lower_deg": 1.0137238967296973,
+          "diameter_upper_deg": 75.12129762580904
+        },
+        {
+          "pair_id": 14,
+          "samples": 50,
+          "polar_span_deg": 0.544846775312088,
+          "path_lower_bound_deg": 3.122240655068069,
+          "path_upper_bound_deg": 3603.546953768863,
+          "radius_lower_deg": 0.272423387656044,
+          "diameter_upper_deg": 73.97513068896666
+        },
+        {
+          "pair_id": 15,
+          "samples": 50,
+          "polar_span_deg": 1.4706018850152773,
+          "path_lower_bound_deg": 9.21168009825007,
+          "path_upper_bound_deg": 3577.313961886281,
+          "radius_lower_deg": 0.7353009425076387,
+          "diameter_upper_deg": 74.57954362294473
+        },
+        {
+          "pair_id": 16,
+          "samples": 50,
+          "polar_span_deg": 1.1305743047735746,
+          "path_lower_bound_deg": 6.181993665695913,
+          "path_upper_bound_deg": 3430.0240891265753,
+          "radius_lower_deg": 0.5652871523867873,
+          "diameter_upper_deg": 71.14952824306341
+        },
+        {
+          "pair_id": 17,
+          "samples": 50,
+          "polar_span_deg": 2.065068681502737,
+          "path_lower_bound_deg": 13.710256038508675,
+          "path_upper_bound_deg": 3369.4977358860124,
+          "radius_lower_deg": 1.0325343407513685,
+          "diameter_upper_deg": 70.6281141223804
+        },
+        {
+          "pair_id": 18,
+          "samples": 50,
+          "polar_span_deg": 1.0416328283705454,
+          "path_lower_bound_deg": 7.4792923903558375,
+          "path_upper_bound_deg": 3965.324290022046,
+          "radius_lower_deg": 0.5208164141852727,
+          "diameter_upper_deg": 81.83122968780627
+        },
+        {
+          "pair_id": 19,
+          "samples": 50,
+          "polar_span_deg": 0.8928719747382701,
+          "path_lower_bound_deg": 6.8584789066620715,
+          "path_upper_bound_deg": 3973.4121873758168,
+          "radius_lower_deg": 0.44643598736913503,
+          "diameter_upper_deg": 82.14782372137896
+        }
+      ],
+      "100": [
+        {
+          "pair_id": 0,
+          "samples": 100,
+          "polar_span_deg": 1.35757087478963,
+          "path_lower_bound_deg": 15.311348994631523,
+          "path_upper_bound_deg": 6885.283497406487,
+          "radius_lower_deg": 0.678785437394815,
+          "diameter_upper_deg": 71.00867213513624
+        },
+        {
+          "pair_id": 1,
+          "samples": 100,
+          "polar_span_deg": 1.5125983013466069,
+          "path_lower_bound_deg": 10.416357784057794,
+          "path_upper_bound_deg": 7677.578210323996,
+          "radius_lower_deg": 0.7562991506733034,
+          "diameter_upper_deg": 78.7201143518297
+        },
+        {
+          "pair_id": 2,
+          "samples": 100,
+          "polar_span_deg": 2.552045027367001,
+          "path_lower_bound_deg": 27.42651919199843,
+          "path_upper_bound_deg": 6895.639863019525,
+          "radius_lower_deg": 1.2760225136835004,
+          "diameter_upper_deg": 73.10226740649301
+        },
+        {
+          "pair_id": 3,
+          "samples": 100,
+          "polar_span_deg": 1.2456158777470634,
+          "path_lower_bound_deg": 11.298791366967485,
+          "path_upper_bound_deg": 6638.523861312122,
+          "radius_lower_deg": 0.6228079388735317,
+          "diameter_upper_deg": 67.96758883919844
+        },
+        {
+          "pair_id": 4,
+          "samples": 100,
+          "polar_span_deg": 0.9928107892583675,
+          "path_lower_bound_deg": 12.68934513045794,
+          "path_upper_bound_deg": 6181.666008108105,
+          "radius_lower_deg": 0.49640539462918376,
+          "diameter_upper_deg": 63.48337996434214
+        },
+        {
+          "pair_id": 5,
+          "samples": 100,
+          "polar_span_deg": 2.188809695974051,
+          "path_lower_bound_deg": 10.513628291102911,
+          "path_upper_bound_deg": 7421.156985585419,
+          "radius_lower_deg": 1.0944048479870254,
+          "diameter_upper_deg": 77.29732552651343
+        },
+        {
+          "pair_id": 6,
+          "samples": 100,
+          "polar_span_deg": 2.391980736992224,
+          "path_lower_bound_deg": 29.809325455038113,
+          "path_upper_bound_deg": 6790.942206810955,
+          "radius_lower_deg": 1.195990368496112,
+          "diameter_upper_deg": 70.64849968112985
+        },
+        {
+          "pair_id": 7,
+          "samples": 100,
+          "polar_span_deg": 1.2981031400514027,
+          "path_lower_bound_deg": 10.0070178035012,
+          "path_upper_bound_deg": 6871.769433318612,
+          "radius_lower_deg": 0.6490515700257014,
+          "diameter_upper_deg": 70.65852820372507
+        },
+        {
+          "pair_id": 8,
+          "samples": 100,
+          "polar_span_deg": 1.5617200326372611,
+          "path_lower_bound_deg": 14.22432716776796,
+          "path_upper_bound_deg": 7206.570656331695,
+          "radius_lower_deg": 0.7808600163186306,
+          "diameter_upper_deg": 74.43336219143234
+        },
+        {
+          "pair_id": 9,
+          "samples": 100,
+          "polar_span_deg": 1.2449565307213604,
+          "path_lower_bound_deg": 9.996618885042864,
+          "path_upper_bound_deg": 6808.795441883111,
+          "radius_lower_deg": 0.6224782653606802,
+          "diameter_upper_deg": 70.13984297742812
+        },
+        {
+          "pair_id": 10,
+          "samples": 100,
+          "polar_span_deg": 1.9827205686929332,
+          "path_lower_bound_deg": 15.022101164865148,
+          "path_upper_bound_deg": 7286.356303923094,
+          "radius_lower_deg": 0.9913602843464666,
+          "diameter_upper_deg": 75.3616883131248
+        },
+        {
+          "pair_id": 11,
+          "samples": 100,
+          "polar_span_deg": 1.3559379713712687,
+          "path_lower_bound_deg": 9.71389108115649,
+          "path_upper_bound_deg": 7104.584490488521,
+          "radius_lower_deg": 0.6779689856856344,
+          "diameter_upper_deg": 73.13047945254644
+        },
+        {
+          "pair_id": 12,
+          "samples": 100,
+          "polar_span_deg": 1.6927841092663058,
+          "path_lower_bound_deg": 13.259195643431603,
+          "path_upper_bound_deg": 6616.245783734783,
+          "radius_lower_deg": 0.8463920546331529,
+          "diameter_upper_deg": 68.5716867476186
+        },
+        {
+          "pair_id": 13,
+          "samples": 100,
+          "polar_span_deg": 2.9019759871495054,
+          "path_lower_bound_deg": 20.770274781487643,
+          "path_upper_bound_deg": 7363.139690131817,
+          "radius_lower_deg": 1.4509879935747527,
+          "diameter_upper_deg": 77.13180418255376
+        },
+        {
+          "pair_id": 14,
+          "samples": 100,
+          "polar_span_deg": 1.3147916610489503,
+          "path_lower_bound_deg": 7.207291038417395,
+          "path_upper_bound_deg": 7300.713106775468,
+          "radius_lower_deg": 0.6573958305244751,
+          "diameter_upper_deg": 75.38664635862611
+        },
+        {
+          "pair_id": 15,
+          "samples": 100,
+          "polar_span_deg": 2.0263742858174467,
+          "path_lower_bound_deg": 19.945228262180088,
+          "path_upper_bound_deg": 7295.983142972452,
+          "radius_lower_deg": 1.0131871429087234,
+          "diameter_upper_deg": 75.66618812143636
+        },
+        {
+          "pair_id": 16,
+          "samples": 100,
+          "polar_span_deg": 1.8599061969200648,
+          "path_lower_bound_deg": 13.866135742991162,
+          "path_upper_bound_deg": 6994.173612522418,
+          "radius_lower_deg": 0.9299530984600324,
+          "diameter_upper_deg": 72.5561888664015
+        },
+        {
+          "pair_id": 17,
+          "samples": 100,
+          "polar_span_deg": 3.195435152821794,
+          "path_lower_bound_deg": 28.59196013071969,
+          "path_upper_bound_deg": 6859.578483244229,
+          "radius_lower_deg": 1.597717576410897,
+          "diameter_upper_deg": 72.72632047601886
+        },
+        {
+          "pair_id": 18,
+          "samples": 100,
+          "polar_span_deg": 2.811677922385229,
+          "path_lower_bound_deg": 15.616168758915649,
+          "path_upper_bound_deg": 8132.3977098980295,
+          "radius_lower_deg": 1.4058389611926145,
+          "diameter_upper_deg": 85.11348510773448
+        },
+        {
+          "pair_id": 19,
+          "samples": 100,
+          "polar_span_deg": 1.5206393790703672,
+          "path_lower_bound_deg": 14.94207097398067,
+          "path_upper_bound_deg": 8077.836612663852,
+          "radius_lower_deg": 0.7603196895351836,
+          "diameter_upper_deg": 83.35487208152904
+        }
+      ]
+    }
+  },
+  "clean_retrieval": {
+    "archive": "outputs/analysis/embedding-text/gt_eda_embedding/gt_eda_embedding",
+    "split": "eda_holdout",
+    "role": "target",
+    "encoder": "l14",
+    "model_revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "caption_id": 0,
+    "query_ids": [
+      "im_000003",
+      "im_000012",
+      "im_000017",
+      "im_000022",
+      "im_000024",
+      "im_000031",
+      "im_000035",
+      "im_000048",
+      "im_000064",
+      "im_000075",
+      "im_000080",
+      "im_000085",
+      "im_000089",
+      "im_000094",
+      "im_000098"
+    ],
+    "gallery_size": 15,
+    "methods": {
+      "visual": {
+        "unique_top1": 1.0,
+        "mean_rank": 1.0,
+        "rank_by_query": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "caption": {
+        "unique_top1": 1.0,
+        "mean_rank": 1.0,
+        "rank_by_query": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "early_fusion": {
+        "unique_top1": 1.0,
+        "mean_rank": 1.0,
+        "rank_by_query": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "late_rank_fusion": {
+        "unique_top1": 1.0,
+        "mean_rank": 1.0,
+        "rank_by_query": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  }
+}
