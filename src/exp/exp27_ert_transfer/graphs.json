@@ -1,0 +1,685 @@
+{
+  "schema": "exp27-graphs-v1",
+  "note": "Frozen entity-relation graphs (DESIGN_vi.md section 2). Entities and edges are written by hand from the independent LLaVA target captions of the bank; indices refer to entities; edge = [entity_i, entity_j, relation], undirected in the loss. Only what the caption states explicitly.",
+  "pairs": {
+    "20": {
+      "target_caption": "A kitten is sitting in a toilet bowl.",
+      "entities": [
+        "a kitten",
+        "a toilet bowl"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sitting in"
+        ]
+      ]
+    },
+    "21": {
+      "target_caption": "A group of sheep laying in the grass.",
+      "entities": [
+        "a group of sheep",
+        "the grass"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "laying in"
+        ]
+      ]
+    },
+    "22": {
+      "target_caption": "Two canoes are sitting on the beach.",
+      "entities": [
+        "two canoes",
+        "a beach"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sitting on"
+        ]
+      ]
+    },
+    "23": {
+      "target_caption": "A plate of toast with a knife and a book on the table.",
+      "entities": [
+        "a plate of toast",
+        "a knife",
+        "a book",
+        "a table"
+      ],
+      "edges": [
+        [
+          0,
+          3,
+          "on"
+        ],
+        [
+          1,
+          3,
+          "on"
+        ],
+        [
+          2,
+          3,
+          "on"
+        ]
+      ]
+    },
+    "24": {
+      "target_caption": "A pair of scissors and a pencil are on a table.",
+      "entities": [
+        "a pair of scissors",
+        "a pencil",
+        "a table"
+      ],
+      "edges": [
+        [
+          0,
+          2,
+          "on"
+        ],
+        [
+          1,
+          2,
+          "on"
+        ]
+      ]
+    },
+    "25": {
+      "target_caption": "A man is teaching a group of children how to play soccer.",
+      "entities": [
+        "a man",
+        "a group of children"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "teaching"
+        ]
+      ]
+    },
+    "26": {
+      "target_caption": "A bunch of bananas are on display in a wooden crate.",
+      "entities": [
+        "a bunch of bananas",
+        "a wooden crate"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "on display in"
+        ]
+      ]
+    },
+    "27": {
+      "target_caption": "A white teddy bear is holding a brown teddy bear.",
+      "entities": [
+        "a white teddy bear",
+        "a brown teddy bear"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "holding"
+        ]
+      ]
+    },
+    "28": {
+      "target_caption": "A baby is holding a toothbrush in his mouth.",
+      "entities": [
+        "a baby",
+        "a toothbrush"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "in the mouth of"
+        ]
+      ]
+    },
+    "29": {
+      "target_caption": "An elephant with a tusk and a trunk is standing in front of a forest.",
+      "entities": [
+        "an elephant with a tusk and a trunk",
+        "a forest"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "standing in front of"
+        ]
+      ]
+    },
+    "30": {
+      "target_caption": "A man is surfing on a wave in the ocean.",
+      "entities": [
+        "a man",
+        "a wave",
+        "the ocean"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "surfing on"
+        ],
+        [
+          1,
+          2,
+          "in"
+        ]
+      ]
+    },
+    "31": {
+      "target_caption": "A clock tower with a bull on top.",
+      "entities": [
+        "a clock tower",
+        "a bull"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on top of"
+        ]
+      ]
+    },
+    "32": {
+      "target_caption": "A man stands on a busy street with cars and a bus driving by.",
+      "entities": [
+        "a man",
+        "a busy street",
+        "cars",
+        "a bus"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "stands on"
+        ],
+        [
+          2,
+          1,
+          "driving by on"
+        ],
+        [
+          3,
+          1,
+          "driving by on"
+        ]
+      ]
+    },
+    "33": {
+      "target_caption": "A man wearing a costume with bananas on his head and a blue and purple outfit.",
+      "entities": [
+        "a man in a blue and purple outfit",
+        "bananas"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on the head of"
+        ]
+      ]
+    },
+    "34": {
+      "target_caption": "A white vase with a blue bird on it.",
+      "entities": [
+        "a white vase",
+        "a blue bird"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on"
+        ]
+      ]
+    },
+    "35": {
+      "target_caption": "A painting of a table with a pitcher, bowl, and oranges.",
+      "entities": [
+        "a table",
+        "a pitcher",
+        "a bowl",
+        "oranges"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on"
+        ],
+        [
+          2,
+          0,
+          "on"
+        ],
+        [
+          3,
+          0,
+          "on"
+        ]
+      ]
+    },
+    "36": {
+      "target_caption": "A black bird is eating a piece of fruit in a pot.",
+      "entities": [
+        "a black bird",
+        "a piece of fruit",
+        "a pot"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "eating"
+        ],
+        [
+          1,
+          2,
+          "in"
+        ]
+      ]
+    },
+    "37": {
+      "target_caption": "A large group of people are on a boat in the water.",
+      "entities": [
+        "a large group of people",
+        "a boat",
+        "the water"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "on"
+        ],
+        [
+          1,
+          2,
+          "in"
+        ]
+      ]
+    },
+    "38": {
+      "target_caption": "A group of people are riding a train through a forest.",
+      "entities": [
+        "a group of people",
+        "a train",
+        "a forest"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "riding"
+        ],
+        [
+          1,
+          2,
+          "through"
+        ]
+      ]
+    },
+    "39": {
+      "target_caption": "A blue and white boat is tied to a dock.",
+      "entities": [
+        "a blue and white boat",
+        "a dock"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "tied to"
+        ]
+      ]
+    },
+    "40": {
+      "target_caption": "A group of zebras and antelope grazing in a field.",
+      "entities": [
+        "a group of zebras",
+        "antelope",
+        "a field"
+      ],
+      "edges": [
+        [
+          0,
+          2,
+          "grazing in"
+        ],
+        [
+          1,
+          2,
+          "grazing in"
+        ]
+      ]
+    },
+    "41": {
+      "target_caption": "A television is on a table in front of a window with curtains.",
+      "entities": [
+        "a television",
+        "a table",
+        "a window with curtains"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "on"
+        ],
+        [
+          1,
+          2,
+          "in front of"
+        ]
+      ]
+    },
+    "42": {
+      "target_caption": "A man is riding a bike next to a train.",
+      "entities": [
+        "a man",
+        "a bike",
+        "a train"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "riding"
+        ],
+        [
+          0,
+          2,
+          "next to"
+        ]
+      ]
+    },
+    "43": {
+      "target_caption": "A young girl eating a slice of pizza.",
+      "entities": [
+        "a young girl",
+        "a slice of pizza"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "eating"
+        ]
+      ]
+    },
+    "44": {
+      "target_caption": "Two giraffes are standing next to a fence.",
+      "entities": [
+        "two giraffes",
+        "a fence"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "standing next to"
+        ]
+      ]
+    },
+    "45": {
+      "target_caption": "A bed with a floral comforter and a wooden headboard.",
+      "entities": [
+        "a bed",
+        "a floral comforter",
+        "a wooden headboard"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "with"
+        ],
+        [
+          0,
+          2,
+          "with"
+        ]
+      ]
+    },
+    "46": {
+      "target_caption": "A table with a variety of food and drinks on it.",
+      "entities": [
+        "a table",
+        "a variety of food",
+        "drinks"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on"
+        ],
+        [
+          2,
+          0,
+          "on"
+        ]
+      ]
+    },
+    "47": {
+      "target_caption": "A woman wearing a hat and sunglasses is sitting on a boat.",
+      "entities": [
+        "a woman wearing a hat and sunglasses",
+        "a boat"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sitting on"
+        ]
+      ]
+    },
+    "48": {
+      "target_caption": "Two giraffes are standing in a field of tall grass.",
+      "entities": [
+        "two giraffes",
+        "a field of tall grass"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "standing in"
+        ]
+      ]
+    },
+    "49": {
+      "target_caption": "A man in a black costume is leading a white horse.",
+      "entities": [
+        "a man in a black costume",
+        "a white horse"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "leading"
+        ]
+      ]
+    },
+    "50": {
+      "target_caption": "A plate of food with broccoli and salmon.",
+      "entities": [
+        "a plate of food",
+        "broccoli",
+        "salmon"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "with"
+        ],
+        [
+          0,
+          2,
+          "with"
+        ]
+      ]
+    },
+    "51": {
+      "target_caption": "A brown teddy bear with a bow on its neck.",
+      "entities": [
+        "a brown teddy bear",
+        "a bow"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on the neck of"
+        ]
+      ]
+    },
+    "52": {
+      "target_caption": "A fire truck with a Santa Claus on top of it.",
+      "entities": [
+        "a fire truck",
+        "Santa Claus"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on top of"
+        ]
+      ]
+    },
+    "53": {
+      "target_caption": "A chocolate donut with pink sprinkles sits on a paper plate next to a cup of coffee.",
+      "entities": [
+        "a chocolate donut with pink sprinkles",
+        "a paper plate",
+        "a cup of coffee"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sits on"
+        ],
+        [
+          0,
+          2,
+          "next to"
+        ]
+      ]
+    },
+    "54": {
+      "target_caption": "A herd of sheep grazing in a field.",
+      "entities": [
+        "a herd of sheep",
+        "a field"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "grazing in"
+        ]
+      ]
+    },
+    "55": {
+      "target_caption": "A zebra standing in the snow.",
+      "entities": [
+        "a zebra",
+        "the snow"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "standing in"
+        ]
+      ]
+    },
+    "56": {
+      "target_caption": "A group of elephants are standing under a tree.",
+      "entities": [
+        "a group of elephants",
+        "a tree"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "standing under"
+        ]
+      ]
+    },
+    "57": {
+      "target_caption": "A man riding an elephant with a NY sign on it.",
+      "entities": [
+        "a man",
+        "an elephant",
+        "a NY sign"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "riding"
+        ],
+        [
+          2,
+          1,
+          "on"
+        ]
+      ]
+    },
+    "58": {
+      "target_caption": "A soccer player is about to kick the ball.",
+      "entities": [
+        "a soccer player",
+        "the ball"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "about to kick"
+        ]
+      ]
+    },
+    "59": {
+      "target_caption": "A bowl of pasta with broccoli on top.",
+      "entities": [
+        "a bowl of pasta",
+        "broccoli"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "on top of"
+        ]
+      ]
+    }
+  },
+  "provenance": {
+    "source": "reports/exp27_ert_transfer_20261212/graphs_20_59.json",
+    "source_sha256": "138388bd044bf464a23cfc269b155e0dcc911a9bc109949ecad9931c6cb7a6a3",
+    "caption_bank_sha256": "37397f35533ae0a71982622ced09799612883cad169a5b922de523500c96cd0e"
+  }
+}

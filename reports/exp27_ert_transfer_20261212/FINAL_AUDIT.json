@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-12T12:43:46.323635+00:00",
+  "status": "pass",
+  "runs": 120,
+  "rows": 36000,
+  "pngs": 360,
+  "issues": [],
+  "fingerprint": "bf1bf66d08d1be9b4770e0a3775757a018b6133793bc483fbba9c5cbd5b29975",
+  "api_key_set": false,
+  "judge_scores": {
+    "qwen3_vl": 0,
+    "internvl": 0
+  }
+}

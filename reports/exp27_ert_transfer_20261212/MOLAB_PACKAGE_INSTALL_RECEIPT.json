@@ -1,0 +1,37 @@
+{
+  "approval_provenance": "User explicitly approved all three MoLab-only packages on2026-12-12; relayed by root agent",
+  "checked_at_utc": "2026-12-12T04:12:37.546171+00:00",
+  "selected_versions": {
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "sentencepiece": "0.2.3"
+  },
+  "stack_before": {
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "transformers": "5.20.1",
+    "numpy": "2.4.6",
+    "huggingface-hub": "2.2.0",
+    "pillow": "13.0.0",
+    "openai": "3.35.0"
+  },
+  "stack_after": {
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "transformers": "5.20.1",
+    "numpy": "2.4.6",
+    "huggingface-hub": "2.2.0",
+    "pillow": "13.0.0",
+    "openai": "3.35.0"
+  },
+  "imports_passed": true,
+  "nf4_cuda_check": {
+    "finite": true,
+    "shape": [
+      128,
+      64
+    ],
+    "mean_abs_error": 0.07312622666358948
+  },
+  "local_machine_install": false
+}

@@ -1,0 +1,167 @@
+{
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "workspace": "Lung Thá»‹ Linh Le's Workspace",
+  "probe": {
+    "checked_at_utc": "2026-12-12T04:02:55.415578+00:00",
+    "dependencies": {
+      "torch": {
+        "available": true,
+        "version": "2.11.0"
+      },
+      "torchvision": {
+        "available": true,
+        "version": "0.26.0"
+      },
+      "transformers": {
+        "available": true,
+        "version": "5.20.1"
+      },
+      "huggingface_hub": {
+        "available": true,
+        "version": "2.2.0"
+      },
+      "numpy": {
+        "available": true,
+        "version": "2.4.6"
+      },
+      "PIL": {
+        "available": true,
+        "version": "13.0.0"
+      },
+      "openai": {
+        "available": true,
+        "version": "3.35.0"
+      },
+      "bitsandbytes": {
+        "available": false,
+        "error": "ModuleNotFoundError"
+      },
+      "accelerate": {
+        "available": false,
+        "error": "ModuleNotFoundError"
+      },
+      "tenacity": {
+        "available": true,
+        "version": "9.1.4"
+      },
+      "tqdm": {
+        "available": true,
+        "version": "4.70.1"
+      },
+      "sentencepiece": {
+        "available": false,
+        "error": "ModuleNotFoundError"
+      },
+      "matplotlib": {
+        "available": true,
+        "version": "3.11.2"
+      }
+    },
+    "models": [],
+    "processes": [],
+    "cuda": true,
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "vram_free_gb": 101.390548992,
+    "vram_total_gb": 101.975851008,
+    "transformers_classes": {
+      "AutoModelForImageTextToText": true,
+      "AutoProcessor": true,
+      "BitsAndBytesConfig": true,
+      "Qwen3VLForConditionalGeneration": true
+    },
+    "exp27_root_exists": false,
+    "status": null,
+    "eager_inline_export_test": {
+      "bytes": 216,
+      "sha256": "a2741b48db37d53ff21c7ffc80b39d1acca5c08c1ecb2d17f5a04145bd8f0775",
+      "contains_base64": false,
+      "contains_file_reference": true,
+      "element_type": "download"
+    }
+  },
+  "missing_packages_requiring_approval": [],
+  "package_install_performed": true,
+  "model_download_performed": false,
+  "weights_present_in_checked_caches": false,
+  "duplicate_exp27_found": false,
+  "durable_export": {
+    "mo_download_eager_is_persistent": false,
+    "reason": "Actual eager bytes test rendered @file reference and no inline base64; vulnerable after sandbox reset",
+    "required_fix": "Explicit base64 data URI in retained notebook output, compact summary ZIP and stage checkpoints, SHA-verified local decode"
+  },
+  "verification_gate": "Waiting final independentPASS exactrunner before model-backed execution",
+  "planned_scope": {
+    "pairs": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "arms": [
+      "E27A_10V",
+      "E27B_10V_OT",
+      "E27C_10V_ERT"
+    ],
+    "production_runs": 120,
+    "steps_per_run": 300,
+    "heldout_encoders": 3,
+    "local_vlms": 2,
+    "no_api_judge": true,
+    "no_gpt5": true
+  },
+  "package_install_approval": "User explicitly approved bitsandbytes/accelerate/sentencepiece on2026-12-12",
+  "package_install_receipt": "MOLAB_PACKAGE_INSTALL_RECEIPT.json",
+  "installed_versions": {
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "sentencepiece": "0.2.3"
+  },
+  "nf4_cuda_check": {
+    "finite": true,
+    "shape": [
+      128,
+      64
+    ],
+    "mean_abs_error": 0.07312622666358948
+  },
+  "existing_stack_unchanged": true,
+  "surrogate_prefetch_pid": 10348,
+  "surrogate_prefetch_cache": "/marimo/exp27_ert_transfer_20261212/hf_cache",
+  "durable_data_uri_export_test": "local SHA and ZIP CRC PASS; explicit dataURI link retained in notebook output"
+}

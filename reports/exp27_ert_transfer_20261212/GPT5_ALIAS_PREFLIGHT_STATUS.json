@@ -1,0 +1,29 @@
+{
+  "checked_utc": "2026-12-12T13:16:48.613585+00:00",
+  "model": "gpt-5",
+  "key_set": true,
+  "images_ok": 160,
+  "expected_images": 160,
+  "metadata_available": true,
+  "logical_caption_preflight_calls": 1,
+  "state": "caption_preflight_failed",
+  "resolved_model_id": "gpt-5",
+  "official_openai_endpoint": true,
+  "caption_error_details": {
+    "error_type": "NotFoundError",
+    "http_status": 404,
+    "code": "model_not_found",
+    "type": "invalid_request_error",
+    "param": null
+  },
+  "caption_available": false,
+  "caption_error": {
+    "error_type": "NotFoundError",
+    "http_status": 404,
+    "request_id": "req_092161a1e86d45c6889a3b6ec0dcce38"
+  },
+  "bulk_caption_calls_started": 0,
+  "gpt5_judgments_started": 0,
+  "previous_2vlm_results_preserved": true,
+  "action": "Stopped after one logical GPT-5 alias caption request failed; no alternative model substituted."
+}
