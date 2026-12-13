@@ -11,9 +11,7 @@
 - Idea 2 [Data]: Dùng text và lấy text grounding ra làm vùng miêu chạy sinh nhiễu
   - Idea 2.1 [Preprocessing+Sequence]: 
     + dùng attention grounding của CLIP theo concept nhỏ
-    +  
-
-
+  
 - Idea 3 [Preprocessing+Sequence]: Dùng dynamic update thay vì fixed salient region (thay cho random crop) tức là train theo dạng chuỗi ảnh thay đổi và lấy thông tin thay đổi cho lần tối ưu tiếp theo
 - Idea 4 [Encoder+Loss]: Áp dụng những phương pháp trên chạy tối ưu loss trong không gian chung (vector của ảnh nhiễu, ảnh source và ảnh target)
   - Idea 4.1 [Encoder]: Những thứ có thể sửa trong CLIP encoder:
@@ -71,7 +69,6 @@ Preprocessing:
   + positive and negative bank generatation: 
     + input: source image, target image, prompt
     + output: 10 captions for source and image
-
   + Loss function for optimization (literature: https://chatgpt.com/c/6ad723b9-5b44-83ec-8d4e-3e49457a7ef2):
     + InfoNCE
     + SoftCSE: https://dl.acm.org/doi/epdf/10.1145/3627673.3679745
@@ -104,7 +101,6 @@ contraint:
 - dùng concept generate từ Qwen3-VL-8B để dùng làm negative samples, chọn theo k_neg samples gần với
 - XAI dùng Causal self-attention của Qwen3-VL không phải Gradient-weighted attention rollout của CLIP, dùng attention để lấy ra vùng
 - dùng thêm một text encoder giống MPC Attack để encode lấy thêm tính năng ngữ nghĩa của text
-
 
 - H4: Hàm loss và cách tối ưu theo OT không mạnh trong nhiều model -> Dùng hàm loss của MPC thay vì optimal transport
 Áp dụng những phương pháp trên chạy tối ưu loss trong không gian chung (vector của ảnh nhiễu, ảnh source và ảnh target)
@@ -174,23 +170,18 @@ Relation concept: playing with toy
 2. 
 
 
-
-
 ## Insight:
-
-- Nếu dựa vào image không thì sẽ bias (chỉ biến đổi được transformation) --> không giải thích được tại sao
+- Nếu dựa vào image không thì sẽ bias -> dựa vào text based
 - Có những paper trước đó khi người ta làm thì có insights:
     + Text: Token trong embedding (local - k liên kết với token khác, global - có liên kết cao) là thứ giải thích phần captioning
     + Image: những patch tokens trong ảnh (cls token hay x_cls) là nguyên nhân model transfer được (align giữa 2 patch tokens của adv image và target image)
-- Có những hướng analyze:
-    + Lý do attack yếu:
-        + Feature engineer: tokenize, layer DNN trong ViT 
-        + Modeling (surrogate model): loss, optimize (representation/optimization mechanism) -> này áp dụng mấy techniques bên whitebox thử 
-            + Text: Attention map
-            + Image: 
-        + Data: preprocessing (normalization, augmentation, ...) - transform/trajectory mechanism
-- Detail problem hiện tại: 
-    + Giải quyết bài toán alignment: text token - image token
+-Lý do attack yếu:
+    + Feature engineer: tokenize, layer DNN trong ViT 
+    + Modeling (surrogate model): loss, optimize (representation/optimization mechanism) -> này áp dụng mấy techniques bên whitebox thử 
+        + Text: Attention map
+        + Image: 
+    + Data: preprocessing (normalization, augmentation, ...) - transform/trajectory mechanism
+
 - Có vấn đề ở phần multi labels (nhiều concepts)
 - Trong captioning -> phần global bị một problem là semanttic phân phối k đúng vào concept regions (V-Attack) -> Value matrix
 - Khi attack thì salient region sẽ bị phân tán ra khi tăng steps trong attack (SAGA Attack) 
@@ -200,8 +191,7 @@ Relation concept: playing with toy
     + Image-Local: Ảnh -> patch tokens -> encode -> vector
     + Text (Global): Text -> eos token -> encode -> vector
 
-  
-- Nhiều crop ước lượng gradient ổn định hơn -> ViT patch tokenization (chuyển đổi giữa text-image)
+- Nhiều crop + transformation ước lượng gradient ổn định hơn -> ViT patch tokenization (M-Attack-V2)
 - Gradient stability quan trọng hơn số lượng crop đơn thuần
 - Crop quá nhỏ  mất semantic context -> [0.5 - 1] 
 - crop để so semantic và update là khác nhau
@@ -248,9 +238,10 @@ https://github.com/VILA-Lab/M-Attack-V2
 https://github.com/jaehyun-kwak/SAGA
 
 
-concept-prompt:
-https://github.com/refkxh/BiCo/blob/main/bico/prompt_aug.py -> này ngon
-https://github.com/ExplainableML/finer/blob/main/train/generate_training_data/prompts/object_prompts.py
+concept decomposition and negative samples rewrite:
+https://github.com/refkxh/BiCo/blob/main/bico/prompt_aug.py 
++ object: https://github.com/ExplainableML/finer/blob/main/train/generate_training_data/prompts/object_prompts.py
++ attribute: https://github.com/ExplainableML/finer/blob/main/train/generate_training_data/prompts/attribute_prompts.py
 https://github.com/j-min/DSG/blob/main/dsg/query_utils.py
 
 
@@ -260,6 +251,10 @@ https://proceedings.neurips.cc/paper_files/paper/2024/file/45d4924460c37853d5788
 
 https://arxiv.org/pdf/2512.00713
 https://arxiv.org/pdf/2509.22755
+
+
+--------------------------------------------
+# Prompt version 1
 
 You are a visual semantic concept extractor.
 
@@ -283,6 +278,9 @@ JSON schema:
   "relations": ["..."],
   "compositions": ["..."]
 }
+
+--------------------------------------------
+
 
 https://chatgpt.com/c/6ae0e299-1460-83ec-bc4a-87d783f3ba74
 
@@ -318,7 +316,10 @@ Có thể chạy trên nhiều trình duyệt và nhiều accounts có thể thi
 ### Hypothesis Insight
 - Text (target and source) embedding làm loss tối ưu hơn chỉ dùng image embedding
 - update perturabtion toàn ảnh sẽ tốt hơn (MPCAttack)
-- 
+
+
+Caption fail:
+https://chatgpt.com/share/6af002e3-1b44-83ec-b2d0-2ef407a4b0ea
 
 
 ## Preprocessing
@@ -355,42 +356,6 @@ dùng prompt trên để concept decomposition, tách ra những concept quan tr
 không code dơ, dính chùm nhau
 
 
-venv --python 3.11.15 /marimo/v3_env
-source /marimo/v3_env/bin/activate
-
-cd /marimo/vlm_attack_v3/src/My-Attack-V3
-
-python -u generate_adversarial_examples_MPCAttack.py \
-  --cle_data_path "/marimo/datasets/resources/images/bigscale" \
-  --tgt_data_path "/marimo/datasets/resources/images/target_images" \
-  --output /marimo/outputs/v3_sample0 \
-  --device cuda:0 \
-  --batch_size 32 \
-  --num_samples 1 \
-  --start_index 0 \
-  --input_res 224 \
-  --clip_backbone B16 B32 Laion \
-  --ensemble True \
-  --crop_scale 0.5 0.9 \
-  --num_negatives 10 \
-  --steps 300 \
-  --epsilon 16 \
-  --alpha 1 \
-  --lam 0.6 \
-  --tau 0.2 \
-  --omega 2 \
-  --seed 2026 \
-  --save_every 30 \
-  --max_seconds 4500 
-
-
-| Parameter | Mặc định | Ý nghĩa |
-|---|---|---|
-| `--save_every` | `30` | Lưu checkpoint mỗi 30 updates; code còn lưu update 1 và bước cuối. |
-| `--max_seconds` | `4500` | Giới hạn toàn lần gọi CLI: **75 phút**, gồm chuẩn bị bank, load model, attack, chờ review và hậu xử lý. Không phải 75 phút cho mỗi ảnh. |
-| `--review_dir` | `<output>/reviews` | Thư mục đọc file review ở các điểm dừng bank, update 1 và complete. |
-| `--approved_plan` | Không có | Đường dẫn file ghi nhận approval. **Không tham gia thuật toán**, nhưng bản code hiện tại bắt buộc kiểm tra nó trước khi chạy. |
-
 
 cd .\My-Attack-V3
 conda create -n myattack-v3 python=3.11 -y
@@ -399,8 +364,16 @@ conda activate myattack-v3
 python -m pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 
-# Design the algorithm
 
+
+Contribution:
+- Data: concept selection pipeline
+  + VLM concept extraction
+  + 
+- Loss: 
+- Model: Mean of middle layers 
+
+# Design the algorithm
 Stage 1. Create caption bank
 - generate K captions with VLM (Qwen3-VL)
   + input: target and source images, prompt, K
@@ -409,12 +382,12 @@ Stage 1. Create caption bank
 Stage 2. Create negative samples 
 - concept decomposition -> tách các concept quan trọng trong caption
   + input: positive caption: str, prompt: str, n_limit
-  + output: concept_list = [...]
+  + output: dictionary = []
 - embedding K source captions, K target captions -> K
 - select concept words:
   + input: concepts_list, model surrogate f, N
   + output: concept_candidates_list = [c1, c2, ...]
-  (chọn theo concepts nào có ảnh hưởng semantic nhất (thường là subject-object --> relation --> ))
+  (chọn theo concepts nào có ảnh hưởng semantic nhất (thường là object -> attribute -> relation))
 - generate negative samples: có 2 techniques 
   1. Semantic LLM: 2 captions + concept_candidates_list -> select hard negative concepts theo semantic => output: list negative_captions 
   2. Replace words: LLM tự đưa từ đó thay thế words trong caption
@@ -426,7 +399,7 @@ Stage 3. Embedding vector
 - output: source_image_vector, target_image_vector, K source_text_vectors, K neg_text_vectors, K targe_text_vectors
 
 - tokens: CLS cho image, EOS cho text
-- layers: 2 hướng (late layers | late layers + middle layers)
+- layers: 2 hướng (late layers | late layers + middle layers) --> dùng mean middle layers + late layers
 - output: lấy mean theo layers v tokens
 
 
@@ -442,7 +415,7 @@ Stage 6. Optimization
 - Crop regions of adv and tar
 
 - loss: alpha_1 * loss_concept + alpha_2 * loss_InfoNCE
-  + loss_concept
+  + loss_concept dùng embedding của concept lấy mean lại 
   + loss_InfoNCE: tính theo mean k positives + k negatives
 - update: x_adv = x_adv + per (toàn ảnh)
 
@@ -452,7 +425,7 @@ Note:
   + vector dim: lọc theo phân bố của concept ảnh hưởng tới semantic trong ảnh
   + Select components:
     + layers: Hidden states
-    + tokens:  local tokens (concepts, patch tokens), EOS, CLS
+    + tokens:  local tokens (concepts, patch tokens), EOS, CLS 
     + vector dimension
     + MLP, FFN, Attention
 
@@ -465,12 +438,199 @@ Note:
   + Concept và words trong caption nào semantic ở layers nào, token nào, dim nào mạnh hơn | giữa các model có khác nhau không
   + Vùng textual semantic, visual semantic 
   + Semantic structure nào được chia sẻ 
-
-
-
-
-
+Xem thêm phương pháp: 
+https://chatgpt.com/c/6af0327a-fb04-83ec-8afc-ad90b816e78e
 
 
 
 contraint: không được viết lại toàn bộ hàm trong các file đã có, khi muốn thêm cái gì mới thì tạo hàm hoặc class để viết thêm và thêm vào run_attack để tôi check, ghi docstring đầy đủ để tôi nắm, code sạch, theo format không ghi liền nhau, không xuống hàng vô cớ
+Chỉnh code xong thì setup trên molab notebook chạy attack 200 samples bằng code của My-Attack-V4 cho tôi hiện log trong quá trình chạy attack để tôi theo dõi, sau đó chạy luôn sinh text description bằng các model LLaVA-1.5-7B, InternVL3-8B, Qwen3-VL-8B, GPT-5 mini và đánh giá bằng gpt-4o, tôi để sẵn API key trong .env, lấy nó và đưa lên molab
+lưu ý viết code trên notebook và chạy hiện log, cuối cell thì có phần zip kết quả lại cho tôi để tôi tải kết quả về, code cell ngắn và chạy lệnh không code gì thêm vào notebook   
+
+
+từ plan này, chỉnh cho tôi folder [My-Attack-V4](src/My-Attack-V4/) thêm cho tôi các hàm trong stage 1, 2 để sẵn class, function vào function run_attack(args) trong file [generate_adversarial_examples_MPCAttack.py](src/My-Attack-V4/generate_adversarial_examples_MPCAttack.py) tôi vừa copy bản cũ ra, lưu ý là viết hàm rồi khai báo và chỉnh sửa lại những thành phần theo yêu cầu (chỉnh những hàm liên quan)
+contraint: không được viết lại toàn bộ hàm trong các file đã có, khi muốn thêm cái gì mới thì tạo hàm hoặc class để viết thêm và thêm vào run_attack để tôi check, ghi docstring đầy đủ để tôi nắm, code sạch, theo format không ghi liền nhau, không xuống hàng vô cớ trong code, đảm bảo chạy được code không lỗi
+
+Đưa code này lên molab, sau đó chạy attack cho tôi 200 ảnh để test xem phương pháp negative samples và concept-guided này có hiệu quả không
+chạy xong thì lưu kết quả vào 
+Sau khi chạy xong attack thì chạy sinh caption trên các model sau:
+Open-source: LLaVA-1.5-7B, InternVL3-8B, Qwen3-VL-8B;
+Close-source: GPT-5 mini
+lưu kết quả vào zip để tôi tải về và xem kết quả
+
+Chạy thử 10 mẫu trước xem kết quả attack có tấn công được 9/10 samples không
+Nếu không thì lấy mẫu trở về phân tích và tối ưu code của stage 2 và stage 3
+Thử các components khác trong model để embed mạnh hơn
+
+10/9
+chạy test khảo sát cho tôi về những concepts của các thành phần sau trong các model VLM
+có những loại concepts sau: object, attribute, scene, action, 
+xem thành phần nào ảnh hưởng semantic giữa text và image nhất để tôi 
+
+11/9
+nhớ phân tích cái này:
+
+
+------------------------------------------------------------------------------------
+Problems:
+- Caption sinh từ model không ổn định
+- Crop ảnh random + augmentation --> Gradient không hội tụ mượt mà bị ziczac 
+- Overfit vào late layers
+
+Solutions:
+Đang làm
+- Tạo negative samples cho text caption
+- Lấy trung bình late layers và midde layers
+
+Sắp làm
+- algorithm crop ảnh random + augmentation cho từng ảnh nhiễu và ảnh target
+- 
+- Thêm regularization sao mà cho gradient hội tụ nhanh - không tăng giảm bất thường 
+
+
+
+Analysis:
+- Chạy sinh 10 captions của các model VLM xem mô tả của nó như nào về ảnh?
+- Chạy embed các câu captions xem phân phối trong không gian như nào -> có thể có noise
+  + chạy embedding bằng các model surrogate trong mpc
+  + so sánh phân phối vector xem trùng nhau hay xa nhau -> mean là gì? source là gì?
+- Chạy giảm chiều dữ liệu xem phân phối như nào + t-sne visualize ra xem sao
+- Chạy 
+
+
+## Tokens: 
+Câu hỏi là tokens nào sẽ chứa nhiều semantic và ảnh hưởng đến ASR nhất.
+dựa vào MPCAttack tôi cần chạy phân tích ASR xem phần tokens nào có thể tăng ASR trong text embedding hay nhất thiết là EOT
+có 3 loại: 
+- token CLS của ảnh và token EOS của text
+- mix 2 loại: CLS - EOS, patch 
+
+Phương pháp	Đưa văn bản nào vào CLIP?	Lấy embedding ở đâu?	Pooling	Có giữ ngữ cảnh câu gốc?
+1. Full Sentence EOT	Toàn bộ caption	Token EOT cuối câu	Không mean token	Có, đầy đủ
+2. Content Mean	Toàn bộ caption	Hidden states của mọi lexical token	Mean token	Có, qua contextual states
+3. Concept Context Mean	Toàn bộ caption	Hidden states tại các vị trí concept được chọn	Mean token	Có, nhưng chỉ pooling concept
+4. Concept Only EOT	Từng concept độc lập	EOT của từng concept	Mean concept embeddings	Không có ngữ cảnh câu gốc
+5. Deleted Concepts EOT	Caption sau khi xóa selected concepts	EOT của câu còn lại	Không mean token	Chỉ giữ ngữ cảnh còn lại
+
+1, 2: Không dùng selected concepts để quyết định token nào được đưa vào embedding.
+Phương pháp 3: Sử dụng concepts để chọn vị trí token, nhưng vẫn encode toàn bộ caption.
+Phương pháp 4: Tách concepts ra khỏi câu rồi encode từng concept độc lập.
+Phương pháp 5: Xóa concepts khỏi câu và encode phần văn bản còn lại.
+
+Result 
+Full sentence EOT	19/20	95%
+Concept only EOT	19/20	95%
+Deleted concepts EOT	19/20	95%
+Concept context mean	18/20	90%
+Content mean	17/20	85%
+
+Phương pháp	Mean | sim khi thành công |	Số mẫu thất bại |	Số mẫu đạt sim ≥ 0.8
+full_sentence_eot	0.721	1	9
+content_mean	0.771	3	11
+concept_context_mean	0.750	2	12
+concept_only_eot	0.721	1	9
+deleted_concepts_eot	0.742	1	10
+
+Insight: 
+- full_sentence_eot có độ phân tán nhỏ nhất, cho thấy kết quả ổn định hơn trên 20 mẫu.
+- Hard case: 0, 9, 11
+  - Case 9 có trường hợp sim 0.8 của ... dù không nhắc tới target subject
+- Object concepts có độ nhạy cao nhất
+- Nên chọn chiều dimension nhạy cảm với các yếu tố (concepts, caption, tokens, ...  )
+
+
+https://chatgpt.com/share/6af3df7b-e42c-83ec-86bc-ecec18c6ceec
+https://chatgpt.com/share/6af3e7bb-a338-83ec-9ee6-ec053dfd5855
+https://chatgpt.com/share/6af42ce9-b3a8-83ec-9396-f86021473bc6
+
+Problem: 
+- concept decomposition phân loại chưa chính xác
+- selection chỉ dựa vào deletion importance
+=> Chỉnh lại pipeline phân loại concepts 
+
+## Layers
+
+Cấu hình	ASR	Similarity TB	Số mẫu ≥0,8
+Baseline last	95%	0,690	8/20
+Text 50%	95%	0,740	14/20
+Text 25/50/75%	90%	0,685	11/20
+Text 50% + last	100%	0,705	9/20
+Text 25/50/75/100%	90%	0,665	10/20
+Image 50%	25%	0,235	3/20
+Image 25/50/75%	45%	0,485	6/20
+Image 50% + last	85%	0,675	10/20
+Image 25/50/75/100%	90%	0,715	11/20
+
+Insight:
+- Last layer của vision encoder ảnh hưởng ASR nhất
+- Text 50% có thể tạo mức target alignment mạnh hơn.
+- Text middle + last là cấu hình text tốt nhất quan sát được.
+- Không phải càng kết hợp nhiều layer thì attack càng mạnh - Dùng cả 25%, 50%, 75% và 100% cho text chỉ đạt ASR 90%, thấp hơn kết hợp 50% + 100%.
+
+
+tôi cần một notebook khảo sát xem những concepts hay semantic token dùng với hidden states nào, layers nào thì sẽ mạnh hơn
+Số lượng mẫu: 50
+Phương pháp chạy: MPCAttack
+
+contraint: code ra notebook chạy khảo sát và đưa lên kaggle chạy để ra insight về thành phần model nào thì dùng cho concepts nào, tôi cần một lượng thông tin khảo sát để thiết kế giải thuật
+
+https://chatgpt.com/share/6af438c1-4c84-83ec-a1ca-1c70f6af5eef
+
+### Layer + tuning  
+https://chatgpt.com/share/6b0946ef-13a0-83ec-b694-e313ac688966
+
+https://chatgpt.com/share/6b0959b1-6028-83ec-b60b-6e2741b16fb1
+
+
+## Dimension 
+
+
+
+## Cropping -> này để tìm giải thuật cho cropping không bị giao động trong gradient
+
+
+## Model surrogate 
+Insight: 
+- Model DinoV2 nhạy với ảnh --> embedding chắc ngon hơn
+- InternVL không nhạy embedding trong optimization
+- CLIP B/32 và CLIP B/16 có tương quan cao với nhau  
+- Gradient có dấu hiệu hội tụ về độ lớn, nhưng chưa ổn định hoàn toàn. Việc sử dụng random crop và sign-based momentum có thể gây dao động khi đã gần hội tụ.
+
+
+## Caption
+Insight:
+- Model nào sinh caption --> xu hướng attack cho model mạnh hơn (phân phối sinh caption (semantic + description) ở vùng đó cao hơn)
+
+
+https://chatgpt.com/share/6afebadb-84c4-83ec-8d4a-a532c7b71268
+https://chatgpt.com/share/6afebabc-78e4-83ec-a790-9832fec492f5
+
+[https://www.kaggle.com/datasets/zintom/blackbox-adversarial-attack-dataset](https://www.kaggle.com/datasets/zintom/blackbox-adversarial-attack-dataset)
+
+
+
+## Loss 
+- Text embedding loss: trong đó thì text lấy trung bình 3 layer giữa và 3 layer cuối để embedding, lấy token EOT của các layer đó, lấy ensemble 3 model CLIP, hàm loss thì dùng 1 - cos()
+1 - cos(t_, t_)
+  + Middle Layer Mean Pooling
+  + 
+- Kullback–Leibler Divergence Loss
+
+
+
+
+
+1. Concat text and image vector
+
+- hàm loss bỏ thành phần local OT, thay bằng một hàm loss 1 - cos(z_source, z_target) trong đó thì z_source hay z_target 
+2 trường hợp: trường hợp 1 dùng torch.concat của vector text embedding và image embedding, trường hợp 2 chỉ dùng text embedding 
+
+
+
+2. Augmentation of cropping image:
+
+
+
+3. 
+
+

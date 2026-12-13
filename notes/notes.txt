@@ -407,10 +407,6 @@ GPU:
 - vastai
 - GPU Khoa 
 
-
-
-
-
 ------------------------------------------------------------------------------------------------------------
 GradCAM:
 https://openaccess.thecvf.com/content_ICCV_2017/papers/Selvaraju_Grad-CAM_Visual_Explanations_ICCV_2017_paper.pdf
@@ -437,7 +433,6 @@ GPT 5.6: a close-up of a dog lying next to a dark-colored animal
 Gemini 3.1 Pro: A black and white dog rests upside down on a dark, textured blanket.
 
 
-## Analyze 2:
 
 
 
