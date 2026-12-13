@@ -1,0 +1,32 @@
+{
+  "approval_scope": "omegaconf, hydra-core and required antlr4-python3-runtime in MoLab only",
+  "approved_by_user": true,
+  "imports_ok": true,
+  "log": "/marimo/exp28_head2head_20261212/approved_base_install.log",
+  "packages": {
+    "antlr4-python3-runtime": "4.9.3",
+    "hydra-core": "1.3.2",
+    "omegaconf": "2.3.0"
+  },
+  "returncode": 0,
+  "stack_unchanged": true,
+  "utc": "2026-12-12T19:11:52.796763+00:00",
+  "versions_after": {
+    "Pillow": "13.0.0",
+    "huggingface_hub": "2.2.0",
+    "numpy": "2.4.6",
+    "openai": "3.35.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "transformers": "5.20.1"
+  },
+  "versions_before": {
+    "Pillow": "13.0.0",
+    "huggingface_hub": "2.2.0",
+    "numpy": "2.4.6",
+    "openai": "3.35.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "transformers": "5.20.1"
+  }
+}

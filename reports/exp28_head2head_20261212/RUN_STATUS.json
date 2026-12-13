@@ -1,0 +1,111 @@
+{
+  "experiment": "exp28_head2head_20261212",
+  "status": "running",
+  "stage": "prefetch",
+  "as_of_utc": "2026-12-12T19:15:49.865660+00:00",
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "notebook_title_seen": "Exp27 - ERT transfer - FOA40 - 20261212",
+  "notebook_mode_seen": "Editor header shows 'Editing in your sandbox'; RTX Pro 6000 text visible in the header; cell area renders blank",
+  "runner": {
+    "name": "h57_ops_cur_zz20261212T173414Z_exp28.py",
+    "sha256": "51c80ebce4705f79fd21b2701d7439c3901831f3907ce980b79154b5bc141da0",
+    "sorts_after_all_known_runners": true,
+    "last_known_runner_in_sandbox_listing": "h57_ops_cur_zz20261212T131627Z_exp27_gpt5_alias_preflight.py"
+  },
+  "cell": {
+    "source": "outputs/exp28_head2head_20261212/exp28_molab_notebook.py",
+    "sha256": "6afb9611f3640cdddb616317699fb921be55e9c462995b78d62b9ce6b4547e81",
+    "body": [
+      "from glob import glob",
+      "exec(open(sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]).read(), globals())"
+    ]
+  },
+  "verifier": "reports/exp28_head2head_20261212/exp28_verifier_v2.json (verdict PASS)",
+  "prior_activity_on_this_notebook": "Last cell output seen is the Exp27 GPT-5 alias preflight (2026-12-12, caption_preflight_failed, model_not_found 404). No active run was visible in any cell output.",
+  "uploaded": true,
+  "cell_set": true,
+  "dispatched": true,
+  "progress": {
+    "ERT_completed": 0,
+    "PRAF_completed": 0,
+    "per_method_total": 100,
+    "seconds_per_run": {
+      "ERT": null,
+      "PRAF": null
+    }
+  },
+  "completion_estimate": "not available: nothing has run",
+  "errors": [
+    "Chrome http://127.0.0.1:9222/json/version returned 404 for connect_over_cdp; resolved by connecting to the browser websocket in DevToolsActivePort (path not recorded).",
+    "Websocket connect timed out at 30 s on two attempts (TimeoutError); a later attempt connected. Connect timeout raised to 150 s.",
+    "The notebook cell frame (molab.run) stayed blank (frame text length 0) for 4 to 5 minutes, including one reload. Cell editor count was 0, so the cell could not be edited.",
+    "On the last attempt the reused tab failed a screenshot: Page.screenshot: Timeout 30000ms exceeded (waiting for fonts to load... fonts loaded). The tab is not painting.",
+    "The first tab showed 'You are currently connected as a reader. Take over'. Take over was not clicked in that tab; the later tabs did not show it in the frame text."
+  ],
+  "tabs": {
+    "molab_tabs_on_this_notebook": 4,
+    "note": "Counted by URL prefix only; no tab content was read. The launcher opened up to three of them (about 17:46, 17:52 and 17:57Z). The fourth origin is unknown and may be the user's own tab. Nothing was closed, because the tabs cannot be told apart safely.",
+    "reader_tab_left_open": true
+  },
+  "processes": "No exp28_molab_driver.py process is running (checked 18:09Z). Driver script: .playwright-mcp/exp28_molab_driver.py. Log: .playwright-mcp/exp28_driver.log.",
+  "manual_steps": [],
+  "reattach": "Open the notebook, Take over, and read the cell output. The table header is 'Exp28 head-to-head (ERT vs MPC vs PRAF; 100 pairs; 4 VLMs)'. Do not upload or press Control+Enter again while a run is live; the runner attaches to a live run.",
+  "current_attempt": {
+    "browser_connection": "connected; plugin retry succeeded",
+    "page_id": 6,
+    "mode": "Editor; Take over completed; existing one cell editable",
+    "dispatch": "DISPATCH exp28_head2head_20261212 20261212T173414Z",
+    "result": "E28_PREFLIGHT_OK; E28_INSTALL gemma_venv ok=True base ok=True; base_missing=[] gemma_missing=[]; supervisor launched",
+    "packages_requested": [
+      "omegaconf",
+      "hydra-core"
+    ],
+    "package_approval_pending": false,
+    "supervisor_launched": true,
+    "smoke_started": false,
+    "attack_started": false,
+    "raw_cdp_used": false,
+    "evidence": ".playwright-mcp/exp28_dispatched_snapshot.txt",
+    "latest_runner_in_sandbox": "h57_ops_cur_zz20261212T173414Z_exp28.py"
+  },
+  "errors_current": [],
+  "actual_dispatch": {
+    "filename": "h57_ops_cur_zz20261212T191232Z_exp28.py",
+    "embedded_tag": "20261212T173414Z",
+    "sha256": "51c80ebce4705f79fd21b2701d7439c3901831f3907ce980b79154b5bc141da0",
+    "bytes_identical_to_verified_runner": true,
+    "source_filename": "h57_ops_cur_zz20261212T173414Z_exp28.py",
+    "supervisor_pid": 27840,
+    "launch_observed_utc": "2026-12-12T19:14:34Z",
+    "fresh_live_check": "verified runner checks current process/status before unpack; no existing live Exp28 run was attached"
+  },
+  "approved_base_install": {
+    "status": "pass",
+    "receipt": "MOLAB_BASE_INSTALL_RECEIPT.json",
+    "stack_unchanged": true,
+    "packages": {
+      "omegaconf": "2.3.0",
+      "hydra-core": "1.3.2",
+      "antlr4-python3-runtime": "4.9.3"
+    }
+  },
+  "prefetch_observed": {
+    "utc": "2026-12-12T19:15:14Z",
+    "cached": [
+      "clip-vit-base-patch16",
+      "clip-vit-base-patch32",
+      "CLIP-ViT-g-14-laion2B-s12B-b42K"
+    ],
+    "downloading": [
+      "CLIP-ViT-G-14-laion2B-s12B-b42K"
+    ]
+  },
+  "visible_logs": {
+    "verified": true,
+    "refresh_seconds": 20,
+    "stage": "prefetch",
+    "total_attack_runs": 200,
+    "counts": "ERT0/100; PRAF0/100; MPC bundled pending",
+    "evidence": ".playwright-mcp/exp28_running_snapshot.txt"
+  }
+}

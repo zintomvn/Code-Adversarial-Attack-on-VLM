@@ -1,0 +1,113 @@
+{
+  "verdict": "PASS",
+  "supersedes": "exp28_verifier_v1.json (FAIL: B1 protocol collision, B2 notebook exec scoping)",
+  "runner_sha256": "51c80ebce4705f79fd21b2701d7439c3901831f3907ce980b79154b5bc141da0",
+  "bundle_sha256": "051d3ad1428ac6a04a446718499129f05880685be1d3ecf0fdcc8e74a7e50112",
+  "notebook_sha256": "6afb9611f3640cdddb616317699fb921be55e9c462995b78d62b9ce6b4547e81",
+  "blocking": [],
+  "blocking_resolved_from_v1": [
+    {
+      "id": "B1",
+      "problem": "attack.py protocol.json collision with the supervisor document under run/",
+      "resolution": "The supervisor document is now run/exp28_protocol.json (supervisor.py:694-713; write_protocol called at supervisor.py:762). run/protocol.json is written only by attack.py (attack.py:606-608). Regression tests at tests/test_exp28.py:1242-1293 call the real attack.main, assert the supervisor document is not named protocol.json, and assert that a foreign run/protocol.json raises 'Output protocol differs'."
+    },
+    {
+      "id": "B2",
+      "problem": "exec in the notebook cell without explicit globals",
+      "resolution": "build_bundle.py:90 and outputs/exp28_head2head_20261212/exp28_molab_notebook.py:10 now call exec(..., globals()). The runner header (runner_template.py:2 and the emitted runner) uses the same form."
+    }
+  ],
+  "non_blocking": [
+    {
+      "file": "src/exp/exp28_head2head/supervisor.py",
+      "line": "505-521 (_judge)",
+      "problem": "A judge failure (state 'error', returncode != 0, or an exception) is written to status.json but not appended to errors. run() derives the final state from errors (state 'error' if errors else 'complete'), so the run can end as 'complete' while the judge stage is incomplete (judge.py exits 5 when any row is missing).",
+      "recommendation": "Append the judge outcome to errors when returncode != 0, so the final state reports it."
+    },
+    {
+      "file": "src/exp/exp28_head2head/judge.py",
+      "line": "score_with_retry (ATTEMPTS=3, backoff 2 s and 4 s)",
+      "problem": "A persistent judge failure (invalid key, 401/403, insufficient_quota) is retried for every one of the 1200 judgements, about 6 s each, so the stage takes about 2 hours before it reports. The rows are not lost and the stage is non-fatal, but the wall-clock cost is large. The GPT-5.4 preflight in the captions stage mitigates an invalid key earlier.",
+      "recommendation": "Abort the stage after N consecutive failures (for example 20) or on an authentication or quota error type, and record the stop in judge_run.json."
+    },
+    {
+      "file": "src/exp/exp28_head2head/analyze.py",
+      "line": "97-99 (usable_models)",
+      "problem": "A VLM enters the pooled AvgSim only if it has a score for every pair and every method. The judge is now tolerant of single failures, so one transient failure removes a whole VLM from H8 and H9 and the verdict becomes provisional with 3 VLMs rather than 4.",
+      "recommendation": "Re-run the judge (the cache fills only missing rows) before analysis, and report the missing count next to each verdict."
+    },
+    {
+      "file": "src/exp/exp28_head2head/methods.py",
+      "line": "collect_baseline (no per-pair guard) and finalize_ert",
+      "problem": "NOT DONE item, reviewed: check_pair now catches OSError, ValueError and SyntaxError (receipts.py:44-58), so a truncated or unreadable PNG no longer raises. The remaining raise path is shutil.copyfile failing (for example disk full) or write_receipt failing, which is rare. Not blocking.",
+      "recommendation": "Optional: wrap each pair in try/except and write a rejected receipt."
+    },
+    {
+      "file": "src/exp/exp28_head2head/captions.py",
+      "line": "251-252 (caption_items)",
+      "problem": "NOT DONE item, reviewed: caption selection still uses adv.png existence. collect_baseline copies the file before checking it, and import_mpc writes it before checking it, so a rejected image stays on disk and would be captioned and judged. Latent: the 100 saved MPC images all have max linf 16 (0 over budget, checked this pass against inputs/images/source), ERT enforces the quantized check in attack.py, and PRAF output is clamped to epsilon. Not blocking.",
+      "recommendation": "Filter by receipt status == 'complete' (one line), before launch if convenient."
+    },
+    {
+      "file": "src/exp/exp28_head2head/build_bundle.py",
+      "line": 239,
+      "problem": "Still open from v1: the exp27_identity check loops over pairs 0..59 (checked 120, all_identical false in BUILD_MANIFEST.json). Pairs 20..59 were verified identical in v1, so this is a mislabelled metric, not data drift.",
+      "recommendation": "Restrict the check to range(20, 60) and rebuild the manifest."
+    },
+    {
+      "file": "src/exp/exp28_head2head/gemma_captioner.py",
+      "line": "126-127",
+      "problem": "Still open from v1: a 64-token truncation without EOS is an error for Gemma only; the other VLMs keep truncated text.",
+      "recommendation": "Record truncation counts per method and state the policy in the summary."
+    },
+    {
+      "file": "src/exp/exp28_head2head/supervisor.py",
+      "line": "run_lanes (~396-420) and lane_plan",
+      "problem": "Still open from v1: no VRAM guard and no per-lane peak-memory log. lane_plan puts ERT before PRAF in each lane, so the first pass starts three ERT processes at once. The earlier estimate was about 40-45 GB against about 102 GB total, but this is not measured.",
+      "recommendation": "Log torch.cuda.max_memory_allocated per lane in status.json, and optionally stagger the start of lanes b and c by about 60 s."
+    },
+    {
+      "file": "src/exp/exp28_head2head/captions.py",
+      "line": 63,
+      "problem": "Still open, disclosed: GPT-5.4 is called with reasoning effort None; Exp27 used 'minimal'. Applies to all methods equally.",
+      "recommendation": "Record the deviation next to the GPT-5.4 numbers."
+    },
+    {
+      "file": "outputs/exp28_head2head_20261212/exp28_molab_notebook.py",
+      "line": 10,
+      "problem": "The cell runs sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]. If /marimo later holds a runner whose name sorts after this one (for example another experiment), the cell launches that runner instead.",
+      "recommendation": "Pin the exact runner file name in the notebook."
+    },
+    {
+      "file": "src/PRAF-Attack/1_PRAF-Attack.py",
+      "line": "set_environment (global RNG per process); log prefix [img=i]",
+      "problem": "Still open from v1: PRAF output depends on which pairs ran earlier in the same process (reproducibility only). The [img=i] log index is chunk-relative, not a pair id (display only).",
+      "recommendation": "Note it in the protocol, or reseed per pair before launch."
+    }
+  ],
+  "checked": [
+    "Hashes: runner h57_ops_cur_zz20261212T173414Z_exp28.py = 51c80ebc..., exp28_bundle.zip = 051d3ad1..., exp28_molab_notebook.py = 6afb9611..., all as given by the coordinator and as recorded in BUILD_MANIFEST.json.",
+    "Runner embeds _e28_SHA256 = 051d3ad1...; the embedded base64 payload decodes in memory to 29,339,045 bytes with sha256 051d3ad1..., which matches the bundle sha.",
+    "Bundle code members are byte-identical to src for supervisor.py, judge.py, methods.py, receipts.py, captions.py, protocol.py, analyze.py, gemma_captioner.py, baseline_launch.py, ert_launch.py, attack.py, graphs.json and COPIES_SHA256.json. runner_template.py and build_bundle.py are builder-side and are not in the zip, as expected.",
+    "ERT attack.py and its copies (core, models, transport, surrogates26, vendor ladder/historical_ladder/eval_protocol_v32) are byte-identical to Exp27 (re-compared this pass).",
+    "Collision fix: attack.py:551-573 build_protocol has no lane or pair field, so the three ERT lanes write identical run/protocol.json documents. No tuples are present, so the JSON round trip equals the in-memory document. attack.py:71-75 atomic_json uses a per-PID temp name, so concurrent lanes do not collide. Per-lane attack_index_{lane}.json and disjoint per-pair ERT outputs.",
+    "The smoke writes run/smoke/ (separate protocol), so the smoke gate is unaffected.",
+    "Real entry points: ERT goes through ert_launch.py to attack.main (widening only), and the unit tests call attack.main directly (tests/test_exp28.py:1242-1293). PRAF goes through baseline_launch.py and the unchanged upstream 1_PRAF-Attack.py; the command comes from protocol.launcher_command and praf_official_args, unchanged.",
+    "ERT model loading: models.py:19-32 loads with local_files_only and the same allow_patterns as the supervisor prefetch (CLIP_SNAPSHOTS), so the cache and the loader agree.",
+    "Prefetch: the second snapshot_download is now inside try/except (supervisor.py ~282-290), so a failure no longer aborts run().",
+    "Lane retry: ATTEMPTS_PER_STEP=2 requeues a failed step once; _start_next recomputes pending pairs, so finished pairs are not attacked again.",
+    "Live-run attach: runner E28_BUNDLE_MISMATCH refuses to attach to a live run from another bundle (runner_template.py ~690-695).",
+    "Install: base pip install is constrained by base_constraints.txt built from the current versions, with before and after comparison and an import check; a base change or failure stops the run before unpack (runner_template.py ~210-240). The Gemma venv pins are as approved.",
+    "Judge: per-judgement retries (3 tries), failures to judge_errors.jsonl, cache keyed by identity, exit 5 when incomplete, and the script still refuses without E28_JUDGE_APPROVED=1. The runner sets that variable, which IMPLEMENTATION_SPEC.md:37 records as a user approval on 2026-12-12.",
+    "MPC images: all 100 saved images in inputs/mpc_adv have max linf 16 against the clean source (0 over epsilon), computed by reading the PNGs only.",
+    "Unit tests: python -m unittest discover -s tests -p test_*.py in src/exp/exp28_head2head gave Ran 105 tests, OK (CPU fakes; no weights, network, API, or runner run). The count rose from 85 to 105."
+  ],
+  "not_checked": [
+    "No execution of the runner, supervisor, attack, held-out, captioning or judge code; no marimo run. The notebook fix is verified by reading the code and by the earlier exec-scoping probe only.",
+    "MoLab runtime: /marimo contents (other h57_ops_cur_* runners), HF cache, actual GPU memory, real pip resolution in the base environment, disk space for the Gemma venv (torch CUDA wheels).",
+    "Model weights and HF revisions, GPT-5.4 availability and preflight, judge output quality, held-out weights, GRAPH_REVIEW.csv, and the content of graphs 60..99.",
+    "Repo-wide secret scan not repeated in this pass; judge.py was read in full and prints no key (the key is read from the environment only).",
+    "Retry and sleep timing of the judge, lane start timing, and the wall-clock estimate are not measured.",
+    "runner_template.py and build_bundle.py have no previous copy to diff against; their effect was checked by reading the emitted runner and notebook, not by a full diff."
+  ]
+}

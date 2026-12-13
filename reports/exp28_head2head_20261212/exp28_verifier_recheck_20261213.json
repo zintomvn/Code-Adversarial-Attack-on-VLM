@@ -1,0 +1,65 @@
+{
+  "schema": "exp28-independent-recheck-v1",
+  "verdict": "PASS",
+  "created_utc": "2026-12-12T19:01:48Z",
+  "research_objective": "Compare ERT, reused MPCAttack images and PRAF on the same 100 FOA source-target pairs and epsilon16 using common held-out, caption and judge protocols.",
+  "reviewer": {
+    "role": "Independent verifier subagent; did not build the experiment or drive the browser",
+    "model": "Inherited Codex model; exact runtime identifier unavailable",
+    "requested_haiku_available": false
+  },
+  "prior_receipt": "exp28_verifier_v2.json",
+  "runtime_changed_since_prior_pass": false,
+  "runner": "h57_ops_cur_zz20261212T173414Z_exp28.py",
+  "runner_sha256": "51c80ebce4705f79fd21b2701d7439c3901831f3907ce980b79154b5bc141da0",
+  "bundle_sha256": "051d3ad1428ac6a04a446718499129f05880685be1d3ecf0fdcc8e74a7e50112",
+  "notebook_sha256": "6afb9611f3640cdddb616317699fb921be55e9c462995b78d62b9ce6b4547e81",
+  "cpu_tests": {
+    "status": "PASS",
+    "tests": 105,
+    "seconds": 60.298,
+    "log": "outputs/exp28_head2head_20261212/verifier_recheck_20261213.log",
+    "command": "python -m unittest discover -s src/exp/exp28_head2head/tests -p test_*.py -v",
+    "offline_flags": ["E28_NO_AUTORUN=1", "HF_HUB_OFFLINE=1", "TRANSFORMERS_OFFLINE=1"],
+    "scope": "CPU fakes, synthetic PNGs and random tensors only; no pretrained loaders, model weights, API, network or runner execution"
+  },
+  "artifact_audit": {
+    "status": "PASS",
+    "details": "outputs/exp28_head2head_20261212/verifier_recheck_20261213_artifacts.json",
+    "script": "outputs/exp28_head2head_20261212/verifier_recheck_20261213.py",
+    "runner_embedded_payload_matches_bundle": true,
+    "zip_crc": "PASS",
+    "manifest_members_checked": 368,
+    "current_code_matches_bundle": true,
+    "science_copies_byte_identical_to_exp27": true,
+    "clean_pngs_checked": 200,
+    "independent_llava_bank_rows_checked": 200,
+    "graph_pairs": 100,
+    "graph_entities": 248,
+    "graph_edges": 148,
+    "graph_review_rows_marked_y": 100,
+    "reused_mpc_pngs_checked": 100,
+    "mpc_max_quantized_linf": 16,
+    "mpc_attack_must_not_be_rerun": true
+  },
+  "blocking_findings": [],
+  "deployment_requirements": [
+    "Executor must check the actual MoLab status/processes and exact uploaded runner before dispatch, then pass the real ERT/PRAF 3-step GPU smoke and confirm production logs render.",
+    "A PASS here is not a measured attack result or a GPU-runtime/dependency availability claim.",
+    "Use only the user's editable Chrome account/workspace. Do not launch while the notebook cannot render or while another live Exp28 run exists.",
+    "GPT-5.4 must pass its single-image API preflight; if unavailable, record the skipped branch and mark H8/H9 provisional rather than substitute another caption model."
+  ],
+  "disclosed_output_acceptance_caveats": [
+    "The prior v2 findings remain disclosed. In particular global status complete is insufficient evidence of a complete judge stage: verify exactly1200 valid unique judge rows, or explicitly report the missing branches/rows and provisional inference.",
+    "caption_items currently selects existing PNGs rather than filtering complete receipts. The bundled100 MPC images pass; ERT/PRAF enforce perturbation bounds. Any subsequently rejected or corrupt image must not be accepted as an evaluated output in final comparisons; cross-check score image hashes against complete valid receipts and mark invalid affected results missing.",
+    "PRAF retains upstream process-level RNG sequencing; chunk order may affect reproduction. Do not silently reseed or otherwise alter the baseline method.",
+    "All previously disclosed v2 non-blocking caveats remain applicable, including full-model runtime compatibility and memory checks inside MoLab."
+  ],
+  "files_written_by_this_verifier": [
+    "outputs/exp28_head2head_20261212/verifier_recheck_20261213.py",
+    "outputs/exp28_head2head_20261212/verifier_recheck_20261213.log",
+    "outputs/exp28_head2head_20261212/verifier_recheck_20261213_artifacts.json",
+    "reports/exp28_head2head_20261212/exp28_verifier_recheck_20261213.json"
+  ],
+  "existing_experiment_code_modified": false
+}

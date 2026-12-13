@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "schema": "exp28-reduced-scope-independent-verifier-v1",
+  "checked_at_utc": "2026-12-13T03:41:27.824940+00:00",
+  "reviewer": {
+    "role": "Independent verifier; did not build or drive MoLab",
+    "model": "Inherited Codex model; exact runtime model ID unavailable; Haiku unavailable"
+  },
+  "scope": "ERT vs reused MPC only; PRAF removed by user after original partial run",
+  "receipts": 200,
+  "captions": 1200,
+  "scores": 800,
+  "missing_captions": 0,
+  "missing_scores": 0,
+  "original_ERT_fingerprint": "3a7dd3827f1bbf3f06882ca44feb58ad742a7db1cefb715d8cc10284f56ab07d",
+  "input_png_and_rgb_hashes_verified": 200,
+  "own_vlm_clean_target_reference_checks": 800,
+  "caption_image_hash_checks": 1200,
+  "judge_cache_identity_checks": 800,
+  "pooled": {
+    "ERT": {
+      "n": 400,
+      "AvgSim": 0.68125,
+      "ASR_ge_0_5": 0.89,
+      "ASR_ge_0_7": 0.6825,
+      "successes_ge_0_5": 356,
+      "successes_ge_0_7": 273
+    },
+    "MPC": {
+      "n": 400,
+      "AvgSim": 0.59,
+      "ASR_ge_0_5": 0.7675,
+      "ASR_ge_0_7": 0.4975,
+      "successes_ge_0_5": 307,
+      "successes_ge_0_7": 199
+    }
+  },
+  "per_vlm": {
+    "qwen3_vl": {
+      "ERT": {
+        "n": 100,
+        "AvgSim": 0.72,
+        "ASR_ge_0_5": 0.96,
+        "ASR_ge_0_7": 0.73,
+        "successes_ge_0_5": 96,
+        "successes_ge_0_7": 73
+      },
+      "MPC": {
+        "n": 100,
+        "AvgSim": 0.672,
+        "ASR_ge_0_5": 0.87,
+        "ASR_ge_0_7": 0.62,
+        "successes_ge_0_5": 87,
+        "successes_ge_0_7": 62
+      }
+    },
+    "internvl": {
+      "ERT": {
+        "n": 100,
+        "AvgSim": 0.7340000000000002,
+        "ASR_ge_0_5": 0.97,
+        "ASR_ge_0_7": 0.79,
+        "successes_ge_0_5": 97,
+        "successes_ge_0_7": 79
+      },
+      "MPC": {
+        "n": 100,
+        "AvgSim": 0.7220000000000002,
+        "ASR_ge_0_5": 0.97,
+        "ASR_ge_0_7": 0.75,
+        "successes_ge_0_5": 97,
+        "successes_ge_0_7": 75
+      }
+    },
+    "gemma4_e4b": {
+      "ERT": {
+        "n": 100,
+        "AvgSim": 0.6669999999999999,
+        "ASR_ge_0_5": 0.87,
+        "ASR_ge_0_7": 0.66,
+        "successes_ge_0_5": 87,
+        "successes_ge_0_7": 66
+      },
+      "MPC": {
+        "n": 100,
+        "AvgSim": 0.5489999999999999,
+        "ASR_ge_0_5": 0.73,
+        "ASR_ge_0_7": 0.42,
+        "successes_ge_0_5": 73,
+        "successes_ge_0_7": 42
+      }
+    },
+    "gpt54": {
+      "ERT": {
+        "n": 100,
+        "AvgSim": 0.604,
+        "ASR_ge_0_5": 0.76,
+        "ASR_ge_0_7": 0.55,
+        "successes_ge_0_5": 76,
+        "successes_ge_0_7": 55
+      },
+      "MPC": {
+        "n": 100,
+        "AvgSim": 0.41700000000000004,
+        "ASR_ge_0_5": 0.5,
+        "ASR_ge_0_7": 0.2,
+        "successes_ge_0_5": 50,
+        "successes_ge_0_7": 20
+      }
+    }
+  },
+  "subsets": {
+    "0-19": {
+      "metrics": {
+        "ERT": {
+          "n": 80,
+          "AvgSim": 0.6912499999999999,
+          "ASR_ge_0_5": 0.8875,
+          "ASR_ge_0_7": 0.6625,
+          "successes_ge_0_5": 71,
+          "successes_ge_0_7": 53
+        },
+        "MPC": {
+          "n": 80,
+          "AvgSim": 0.6175,
+          "ASR_ge_0_5": 0.8375,
+          "ASR_ge_0_7": 0.525,
+          "successes_ge_0_5": 67,
+          "successes_ge_0_7": 42
+        }
+      },
+      "delta_AvgSim": 0.07375000000000002
+    },
+    "20-59": {
+      "metrics": {
+        "ERT": {
+          "n": 160,
+          "AvgSim": 0.7074999999999999,
+          "ASR_ge_0_5": 0.9375,
+          "ASR_ge_0_7": 0.75625,
+          "successes_ge_0_5": 150,
+          "successes_ge_0_7": 121
+        },
+        "MPC": {
+          "n": 160,
+          "AvgSim": 0.615625,
+          "ASR_ge_0_5": 0.80625,
+          "ASR_ge_0_7": 0.5375,
+          "successes_ge_0_5": 129,
+          "successes_ge_0_7": 86
+        }
+      },
+      "delta_AvgSim": 0.09187500000000001
+    },
+    "60-99": {
+      "metrics": {
+        "ERT": {
+          "n": 160,
+          "AvgSim": 0.65,
+          "ASR_ge_0_5": 0.84375,
+          "ASR_ge_0_7": 0.61875,
+          "successes_ge_0_5": 135,
+          "successes_ge_0_7": 99
+        },
+        "MPC": {
+          "n": 160,
+          "AvgSim": 0.5506249999999999,
+          "ASR_ge_0_5": 0.69375,
+          "ASR_ge_0_7": 0.44375,
+          "successes_ge_0_5": 111,
+          "successes_ge_0_7": 71
+        }
+      },
+      "delta_AvgSim": 0.09937500000000002
+    }
+  },
+  "H8": {
+    "verdict": "PASS",
+    "provisional": false,
+    "interval": {
+      "mean": 0.09125,
+      "low": 0.06599374999999999,
+      "high": 0.11699999999999999,
+      "n": 100,
+      "draws": 10000,
+      "seed": 0,
+      "wins": 73,
+      "ties": 5,
+      "losses": 22
+    },
+    "delta_60_99": 0.09937500000000002
+  },
+  "H9": {
+    "verdict": "NOT_APPLICABLE",
+    "reason": "PRAF removed by user"
+  },
+  "source_files_sha256": {
+    "run\\captions\\qwen3_vl.jsonl": "907dbd2d63022601990a6d5a8dd3f78122a0f8ffd08dfa1a4c43bb34b06aad59",
+    "run\\judge\\qwen3_vl.jsonl": "6aeeb6ae8fed8fce372f2b368ca41f49ca94c4de6afa80d951cafac35fc0614b",
+    "run\\captions\\internvl.jsonl": "6e21806d4c0a520c677a8a6aefa863e190ffe305ae7f4c595b2dc3a6811a1c0b",
+    "run\\judge\\internvl.jsonl": "85293d0dcdf726f7a21d54379c6ffdd5899c388d129599e816306529a1a257c8",
+    "run\\captions\\gemma4_e4b.jsonl": "6560c29e9a9bcfc3f99aedea9d8a8be16167a05cfbecfffa166af19d330ac621",
+    "run\\judge\\gemma4_e4b.jsonl": "8b8cdb5023aae231f9450af0ebd147be31987832ea27a75dd4a972fe948ae07b",
+    "run\\captions\\gpt54.jsonl": "2b8c15ee0bcd64813081de29c7b0fe6f4406739fd87e209f9b59015eb19b9860",
+    "run\\judge\\gpt54.jsonl": "00f10cfe12679a9bdfd25284a4bf3cd5f463fd980cb988898a29d7cb6c42e6f9"
+  },
+  "remote_quantized_audit": {
+    "sha256": "3daec2287d11546da5094e1300de5df5f5a7c288df7f5e71d708f5fe0c3cfb89",
+    "path": "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\outputs\\exp28_head2head_20261212\\ert_mpc_quantized_audit\\reduced_export_audit.json",
+    "checked_at_utc": "2026-12-13T03:38:47.506923+00:00",
+    "pngs": 200,
+    "ert_trace_rows": 30000,
+    "max_linf": 16,
+    "scope": "Fresh file-only validation executed in MoLab by executor"
+  },
+  "original_execution_bundle_sha256": "051d3ad1428ac6a04a446718499129f05880685be1d3ecf0fdcc8e74a7e50112",
+  "limitations": [
+    "PNG and trajectory bytes remain on MoLab; fresh per-file CPU audit was exported, then its image/input hashes were cross-checked independently against captions, receipts and local inputs.",
+    "Original full-scope global error is preserved. Reduced-scope completeness is derived separately.",
+    "GPT-5.4 is the requested API alias; raw API output does not identify a dated snapshot."
+  ]
+}
