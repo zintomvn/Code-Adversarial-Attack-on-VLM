@@ -1,0 +1,7 @@
+{
+  "source": "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\outputs\\analysis\\clip_eda_hypotheses.md",
+  "source_sha256": "d1b068eef01b5a50a996df5736020ab43f3484992fea3e4566d4872bcf9f3ff2",
+  "bytes": 65512,
+  "analysis_type": "Source-summary interpretation; no raw EDA replay or new model calls",
+  "source_sections_dates": "Kept verbatim, not independently verified execution timestamps"
+}

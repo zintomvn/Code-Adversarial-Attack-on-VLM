@@ -1,0 +1,17 @@
+{
+  "PRAF-Attack.md": {
+    "sha256": "4566fa109ef5fb6c7839f1bd8b014f90ce2569be59a9ef49a32105e3d480f034",
+    "bytes": 21946,
+    "read_scope": "entire supplied local technical extraction"
+  },
+  "SPARK.md": {
+    "sha256": "8f9911c76a66fafe3f2b9ba2f7cdc4cf6241231f5337d3fd0cc668f11c37e501",
+    "bytes": 20750,
+    "read_scope": "entire supplied local technical extraction"
+  },
+  "IAU-FOA_2026.md": {
+    "sha256": "c340ce21f1569ba52c342dd5b908f7534105668109fb158c26a369f73926f32a",
+    "bytes": 15346,
+    "read_scope": "entire supplied local technical extraction"
+  }
+}

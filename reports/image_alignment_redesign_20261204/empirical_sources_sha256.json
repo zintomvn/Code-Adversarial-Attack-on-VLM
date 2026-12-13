@@ -1,0 +1,8 @@
+{
+  "reports/anisotropy_fusion_text_loss_20261202.md": "98e018ac98f259c86a2708cec9063bcfa5936df6ff1a365fca8395c23a23cac8",
+  "reports/cross_experiment_eda_20261202/fusion_geometry_inference.json": "f3e89d1b89da286d1f1976f72fe127268f8ec268c74883d5a80d50efe96227bc",
+  "reports/gradient_embedding_research_20261203/logged_geometry_metrics.json": "be168c07621ec7b2d09d2051dfd24c9d952807ad6eccc4e4f51c10f849227cff",
+  "reports/final_log_problem_audit_20261204/group_e15_e18.json": "d82c51ba544f8ab2190e05c7ac68da7b5333f057db2a4a0f4ebdb4b3415070ba",
+  "src/exp/exp15_18_support_optimization/attack.py": "d13426823f74d792d8c970b50db80dfb7a39d2d4875f24bfd7138255f4a14497",
+  "src/exp/exp12_calibrated_alignment/attack.py": "71bca14382b6a78f54992387ffbacbfe596c3c191a02a976cd4db5136b90083f"
+}

@@ -1,0 +1,195 @@
+{
+  "checked_utc": "2026-12-04T17:30:23.162401+00:00",
+  "recovery": "Existing trusted MoLab persistent pair cache only; no encoding/attack rerun",
+  "pairs": 20,
+  "trajectory_rows": 6000,
+  "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62",
+  "original_combined_145MB_archive_present": false,
+  "cache_provenance": [
+    {
+      "pair_id": 0,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_-F2JAfIY15vAOnJ_W7_w-KzsWNgXLKd3gHD7ABS0Ozk.pickle",
+      "pickle_sha256": "6ce4e920b4e654a7df95048823a1a3e5114e39c2ba28b958474a055ca9b2912c",
+      "pair_zip_sha256": "34f820a50a0df3c9d8bd33f25dc3ccf4d4a8c90cd51a5e8b0e3ef2f15e017238",
+      "trace_sha256": "1dca213f6165c732b7afe08c710461f32ce2a339ba6c1e58f183bdae4387987c",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 11,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_2qPThZ4MJapduhetGZrIda7U3bpOx6cyVZ8NUsp3-cw.pickle",
+      "pickle_sha256": "68ff83f3fd577e04c05d6e69b5d135347feb1e9c23c1d2c66b0edbfaa39ec6b0",
+      "pair_zip_sha256": "6a96a00aee7192ca53649f510122b6de0fea73217ce1efbe44195d9a7ddc6531",
+      "trace_sha256": "ee4f9c706e5f08e2ced1d96eac9b4b41669e6ea80f82b8fbafe510681ee54810",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 10,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_3NUawiMRnFO5lcPUFj1xWd2siF34x6F5eNUBWeFUBR0.pickle",
+      "pickle_sha256": "9abdcc6a80f8f18f395e2f4e3ea7cd4228139d8ffa7527774ef86bf6c685e881",
+      "pair_zip_sha256": "b35af929bb9f14d696dc509216cc6bc4d8b114b8f3e7eb866476c8cd8c4b95cf",
+      "trace_sha256": "fe211023d993b99d4cae74313abc8b14d5afb3cc358912a2ae9838fa1c7e0d2f",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 8,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_43KaOmVSZoH6ZYqfo5TuD7fbbuEcq60URyXaZg7Vuu0.pickle",
+      "pickle_sha256": "69d8b2422ee5026621d53a20e4381969a40db33f9097686b9fb1b3eb1350b484",
+      "pair_zip_sha256": "8dd46d589f6d694330c628f5fa6eb93727f98d52df6c44dc0adeef69a45f8248",
+      "trace_sha256": "1a79dfb25632fb40d815f287c621588cf1b662780d00f674a4052084f2bbd9be",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 19,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_KKf43UEK7ncQCj4IqN7-tNPlRauN1TBw79d5s9gik78.pickle",
+      "pickle_sha256": "4e19605c1a79cc8e1b40cf0455429c260c3f726da1b8f802483311c029e5c563",
+      "pair_zip_sha256": "3e5226ba8063a092e8e71d17a3e2bc0bbbcb6cf6864ce3a355187f9a61ea4964",
+      "trace_sha256": "0d9b475126b09ca0f28627c34f0a44f75eb69b683227cc333d2a5f1071f229f2",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 15,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_LxlYVC0fSfXDIUmpAH5SBl8cNdHR2jQVOSHpS3zq2Ts.pickle",
+      "pickle_sha256": "a580d936d52d93850e4b70d6501fd67506be5b9c27421519823d49e59e9f7aa7",
+      "pair_zip_sha256": "165e3b75013fad1e56fcb122497f422d51137360842bbcb273ec6ffb7761816d",
+      "trace_sha256": "991776721a504c9df67c03aa405ef155dbdc72f232ca788b79fcc55e275d58a5",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 18,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_NuiJBarY2yqkAVJKSUwWyuKLPI2ARvO5hJhtQdkhNR0.pickle",
+      "pickle_sha256": "e9a5d556d0c641656fd3d9f497d583e4f74f8882e2e3c8e9291560333830dac2",
+      "pair_zip_sha256": "f9b1379193d98d42cd9cef439cd43eb093333c351e3d658a7edb2a531c8d8610",
+      "trace_sha256": "c04e597d63b44affd43bb3fb37dd13f09f66f2f746c8dd383437adbb273b10d2",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 12,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_SlAJ__IxdVf6evbKixWwaaTtGuZEmoMytzktgtaKUzk.pickle",
+      "pickle_sha256": "8b4dd1b69db7c797ca352790ba4b2a023b25174f4bb87d7316467f5a32b586ef",
+      "pair_zip_sha256": "437ecfee78b812ab84ccc426d1d642907c9c427a8fc3e1798f6f275399c0b482",
+      "trace_sha256": "b0e293a9af75f4c71f85ba6ee172f02c9d9087b1adb679678e295fdb58388723",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 6,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_USbH897samJbcVPUT5HOfroooTr4GOJIGfE8yVv_fKQ.pickle",
+      "pickle_sha256": "b6cb2bdae8ebf2f41680ccbc4718d801cbe93927c3b1501ff9f84927191128f7",
+      "pair_zip_sha256": "c75ae0f78399bc1f13a51990a6f948f73b74dbf986f7c68adb9f516acbb10bbd",
+      "trace_sha256": "085136052f9b076d96a2f626002387e4cbda47a00fe044895a8e48bf6b0cd1ec",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 17,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_VIKKqIaxSQVtDNDJAlcs0dLIqnVxNojAXJ7io02EjOQ.pickle",
+      "pickle_sha256": "a470703408776eb7d858498022600b5f920f0d17ae76fd8546cd3fc29947b0a0",
+      "pair_zip_sha256": "34dab0c5d5ff79314689e4a5d28b8c88b771720cd559991b1b15d4a64bb21f4e",
+      "trace_sha256": "df38c2aa3d36b967e85b6b37426ec509c3ad7419415a0d2e2e818ffcbdf41c70",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 4,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_WeffQDCb7WyROGoDKkHxHFSYUXz71PoLOhOp_PSRk9M.pickle",
+      "pickle_sha256": "32e4950b583bc81a162124ff5bc138b104653479e8a6b2511e3aad095934a0ce",
+      "pair_zip_sha256": "882c47f03ab365b5bcc5b94a63c6a74e3379f42c4515a9655fc0e9715158adff",
+      "trace_sha256": "7f8be06281f834fb5d263121c4f808af08dc0d4b87e2dd5dbe417688bef31c02",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 16,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_YyBOPOCOucdQhuPEX5TDUPtNgTTeXzmXZJoWlb3mmi0.pickle",
+      "pickle_sha256": "df7d2f1e247f86b4c2a22d3c55698e38adda5bc93f1341c6daeb8ae11c96a108",
+      "pair_zip_sha256": "f6549fe7298611f99f0684ba1a3d849902b3924568952a8305a34aaa3e461aff",
+      "trace_sha256": "d0d8ac2060e3ec44a47b4084007b56985dfa98660cca8ada40bc31c41af75707",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 7,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_ZAqSZnPgZrVNiSjzSnPXWUzxwh8hlhIlq7l5BhQV5N4.pickle",
+      "pickle_sha256": "6c1c3fbd58f303cf6591de1d58a0d8e14d0b2cbf7964d7cab480f3fe3dafef0f",
+      "pair_zip_sha256": "fe87b3be24bbcf7abfc1cdcec597813d452123fd1fdf97eee2916680b042bba7",
+      "trace_sha256": "c55b425b552d5e116073bc88cd4279343fa266f9c6f3b5b9d4660028b3e5655e",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 14,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_bWodSedbkt8mWnFGBvQUZ4qoAcUkhM8FuyFTBi9kRXg.pickle",
+      "pickle_sha256": "a82a0382315ec8a830d900c5df9616a6bfa7b8adc74303faeffa069024a2479f",
+      "pair_zip_sha256": "3b2343a298a416fbae64a1a6b07a150a325cfc27d53f8960c44305b41c17662e",
+      "trace_sha256": "190e26c6b01b3395542e28dd1b6d54e99ea0e24137d482920f24b07423b5ebf9",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 2,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_jDZ-ZlzGKwDifDfvL3CQy5mM0-La6ee6n8h50lbTWzM.pickle",
+      "pickle_sha256": "75c5bcee291019d588d5b3e91440696cf7cd203967b68ffa19f1695c5823f11c",
+      "pair_zip_sha256": "b5926868858d4c882da2a1e3e01ef3125206278eafa46967518cbe91c5f8c89d",
+      "trace_sha256": "f748a04ad2f1be037624b9c611ed6ba110665ec2edc1166e6d6ce47600d85d3c",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 9,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_l67YxPByuD0hnd7uTdgk2vTCte2C-7J9kUvwyN62IJA.pickle",
+      "pickle_sha256": "43905c5f376bd06b5cad52314ecd9cf6a7bdb1d00c39571a8f94ade2f9dcb1d2",
+      "pair_zip_sha256": "024b62caa044744c0aa61a1dc450100c39dd84f8f3f12b90492bf916a15a9442",
+      "trace_sha256": "dd1f43a112006dc39dc90b9e09e77733824077d633e64f0f18d07a8497c725ba",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 3,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_sP2TcEHUt-2kLc_6n4bIPsNE-1rxMU8ImN0r3t0hWmE.pickle",
+      "pickle_sha256": "0cc417782e32b531093dbbc87d3424426cac6ac7d2271d700c4489b78b18c87d",
+      "pair_zip_sha256": "39f9da8a13178ab834c01e97982868d0b5987854cc14deed16b1a20a200b23c4",
+      "trace_sha256": "0e0d886ba429e40543d45850bbd0b62c75cb6ad74155686d4890c001ebe9b844",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 5,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_tXLvrlMqUW33HxhgTH5zdjfPWJ2kGd8Z18ZmtRz9i-A.pickle",
+      "pickle_sha256": "bd8e48ccd382b9c4ab531d4115a57eabb11547b13bea4f61ef5d36167a51845f",
+      "pair_zip_sha256": "2b59edb9041076264426ffb76f208ea10b3a1e30d9a4eb22721362776316ead4",
+      "trace_sha256": "bb1363524241f7577dd0e360889265b579abfcefe00f8418adb93f3b097d0ffe",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 13,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_uoivBfYiBe3C45ZFXp5AJoEd-LfQbNHHNTF6lY-6PhM.pickle",
+      "pickle_sha256": "9c99b0b6e8a99ceecea9bd5ade818f54e5754c8e1aadb2072f36ef4d1e881436",
+      "pair_zip_sha256": "0cea6230557e18b28c6c7a2e6373ed47f7117a506de704aaf299a668420d348e",
+      "trace_sha256": "06b122282f7ce005d334217f5906b9cf04988b7b88adf1482dadb21888023275",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    },
+    {
+      "pair_id": 1,
+      "pickle": "/marimo/__marimo__/cache/ablation_persist_pair_v1/D_xDwegiIakNk3PN2OnTNIVpl5n-H_dDqq0opzhWB6TOA.pickle",
+      "pickle_sha256": "756d01a2c8a58b018bfdf247370a6e58e0ed3424851eea7de8c250a548afd380",
+      "pair_zip_sha256": "eddfd5c8a349be290bf7e7783bee83cd3959b5317efff7ecb0af9897482d863c",
+      "trace_sha256": "3a285e95bfb825d20acb60b62d18ee390f51aed900ce607222c99f263a2b6c98",
+      "rows": 300,
+      "fingerprint": "df1490ced5cea20f7b5f16df82dd537604c846a9ec3190d166c9a3b6439e3c62"
+    }
+  ],
+  "index_policy": "Original incremental index snapshots retained; canonical is largest snapshot, not newly fabricated",
+  "path": "/marimo/recovered_e1_20261205/e1_existing_full_raw_recovered.zip",
+  "bytes": 11894357,
+  "sha256": "21f9e7f8536c68070402f3ceab233f7b14cb86bff863fa14b7849bcff9e2236a",
+  "members": 124
+}

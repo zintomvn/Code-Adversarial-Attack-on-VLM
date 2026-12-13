@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-04T17:49:00.556540+00:00",
+  "path": "/marimo/mdiag01_endpoint_20261205/mdiag01_complete.zip",
+  "bytes": 945293,
+  "sha256": "ccba4f6308666a72cc7b8b9a95292f9548014f248bb8438b6ad38681d39335b2",
+  "members": 22,
+  "pairs": [
+    0,
+    6,
+    10
+  ],
+  "result_sha256": {
+    "0": "8a0265221956a4e8543d7c4550328aef52eb3cef63ed583c4bb98dfd28a2f19d",
+    "6": "1a0246a94489514d52266105e9a4cb37279cf7ffefb4baed6a35841e0de690e0",
+    "10": "8d9de7235bfce558ebc6e154b111bbd3fe9b4d74f3701e7117aa05d2d8d35e88"
+  },
+  "cached_disk_readback_verified": true,
+  "cache_pickle": "/marimo/__marimo__/cache/mdiag01_archive_v1/mdiag_persist_archive/D_LPgOg8vCmgsh2ZMSK6oHBrB8-zeiRHPgZx9bHwNlQMI.pickle",
+  "cache_pickle_sha256": "c47b68eb6dafab441fa95d8e9fe88d3cd0a83ecf265b300a576b8c73ef5ec9a8",
+  "jobs": "",
+  "gpu": "0 MiB, 0 %\n"
+}

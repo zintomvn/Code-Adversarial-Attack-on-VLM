@@ -1,0 +1,42 @@
+{
+  "rows": 6000,
+  "summary": {
+    "G": {
+      "mean_first": -1.2681624597311019,
+      "mean_last": -2.356912386417389,
+      "mean_step250_minus300": 0.021576799154281567
+    },
+    "O": {
+      "mean_first": 0.6363358998298645,
+      "mean_last": 0.05070825561095262,
+      "mean_step250_minus300": 0.014370110827148896
+    },
+    "D": {
+      "mean_first": 0.6082488010327022,
+      "mean_last": 0.1881834516922633,
+      "mean_step250_minus300": 0.0035036911567052215
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0000\\trajectory.jsonl": "1dca213f6165c732b7afe08c710461f32ce2a339ba6c1e58f183bdae4387987c",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0001\\trajectory.jsonl": "3a285e95bfb825d20acb60b62d18ee390f51aed900ce607222c99f263a2b6c98",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0002\\trajectory.jsonl": "f748a04ad2f1be037624b9c611ed6ba110665ec2edc1166e6d6ce47600d85d3c",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0003\\trajectory.jsonl": "0e0d886ba429e40543d45850bbd0b62c75cb6ad74155686d4890c001ebe9b844",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0004\\trajectory.jsonl": "7f8be06281f834fb5d263121c4f808af08dc0d4b87e2dd5dbe417688bef31c02",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0005\\trajectory.jsonl": "bb1363524241f7577dd0e360889265b579abfcefe00f8418adb93f3b097d0ffe",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0006\\trajectory.jsonl": "085136052f9b076d96a2f626002387e4cbda47a00fe044895a8e48bf6b0cd1ec",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0007\\trajectory.jsonl": "c55b425b552d5e116073bc88cd4279343fa266f9c6f3b5b9d4660028b3e5655e",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0008\\trajectory.jsonl": "1a79dfb25632fb40d815f287c621588cf1b662780d00f674a4052084f2bbd9be",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0009\\trajectory.jsonl": "dd1f43a112006dc39dc90b9e09e77733824077d633e64f0f18d07a8497c725ba",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0010\\trajectory.jsonl": "fe211023d993b99d4cae74313abc8b14d5afb3cc358912a2ae9838fa1c7e0d2f",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0011\\trajectory.jsonl": "ee4f9c706e5f08e2ced1d96eac9b4b41669e6ea80f82b8fbafe510681ee54810",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0012\\trajectory.jsonl": "b0e293a9af75f4c71f85ba6ee172f02c9d9087b1adb679678e295fdb58388723",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0013\\trajectory.jsonl": "06b122282f7ce005d334217f5906b9cf04988b7b88adf1482dadb21888023275",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0014\\trajectory.jsonl": "190e26c6b01b3395542e28dd1b6d54e99ea0e24137d482920f24b07423b5ebf9",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0015\\trajectory.jsonl": "991776721a504c9df67c03aa405ef155dbdc72f232ca788b79fcc55e275d58a5",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0016\\trajectory.jsonl": "d0d8ac2060e3ec44a47b4084007b56985dfa98660cca8ada40bc31c41af75707",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0017\\trajectory.jsonl": "df38c2aa3d36b967e85b6b37426ec509c3ad7419415a0d2e2e818ffcbdf41c70",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0018\\trajectory.jsonl": "c04e597d63b44affd43bb3fb37dd13f09f66f2f746c8dd383437adbb273b10d2",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\recovered_e1_20261205\\raw\\osrt_ablation_20261201\\production_worker0\\E1_OSRT_no_OT\\0019\\trajectory.jsonl": "0d9b475126b09ca0f28627c34f0a44f75eb69b683227cc333d2a5f1071f229f2"
+  }
+}
