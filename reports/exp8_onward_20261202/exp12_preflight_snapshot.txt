@@ -1,0 +1,197 @@
+uid=3_0 RootWebArea "notebook.py" url="https://sb-381b4810a0a52492-session.sb.molab.run/session/eyJub3RlYm9va19pZCI6Im5iX2kzbmNYZHMxZXZSVHpDQ1NqVlk3N2QiLCJvcmdfaWQiOiJvcmdfM0tvWTZ6d0g0dVVFVEdueDk5SmpFZlZVTVNrIiwidXNlcl9pZCI6InVzZXJfM0tvWTZlcUhaaEtMNW5UY3ZwSlJqUEJPbGttIiwic2FuZGJveF9pZCI6InNiLTM4MWI0ODEwYTBhNTI0OTIiLCJ0dW5uZWxfdXJsIjoiL3YxL3NhbmRib3hlcy9zYi0zODFiNDgxMGEwYTUyNDkyL3Byb3h5LyIsImF1dGhfdG9rZW4iOiJlODA1MjA2NWRhM2M2MGQ2ZGMwN2E5NDcxZmI5OTZhOTE1NGEwMTMxMmFhOTNmZjI0ODVjMzQxMDJjOWYzMDg2IiwiZXhwaXJlc19hdCI6MTc5NjIzNTcyOX3iQ-fFVDbhzHqmTs264dbVYoV65R-UVddi1XgCKWWTng"
+  uid=3_1 listbox "Sidebar panels" orientation="vertical"
+    uid=3_2 option description="Click to start dragging." selectable
+    uid=3_3 option description="Click to start dragging." selectable
+    uid=3_4 option description="Click to start dragging." selectable
+    uid=3_5 option description="Click to start dragging." selectable
+    uid=3_6 option description="Click to start dragging." selectable
+    uid=3_7 option description="Click to start dragging." selectable
+    uid=3_8 option description="Click to start dragging." selectable
+  uid=3_9 button
+  uid=3_10 button
+  uid=3_11 separator orientation="horizontal" value="10" valuemax="75" valuemin="10" valuetext=""
+  uid=4_0 generic
+    uid=4_1 generic
+      uid=4_2 button
+      uid=4_3 button disableable disabled
+      uid=4_4 button
+        uid=4_5 button expandable haspopup="dialog"
+          uid=4_6 button
+      uid=4_7 generic live="polite" relevant="additions text"
+      uid=4_8 generic
+        uid=4_9 textbox autocomplete="list" multiline value="def e8_progress(tick):
+    from pathlib import Path
+    from collections import deque
+    from datetime import datetime,timezone,timedelta
+    import json,html
+    root=Path("/marimo/osrt_exp8_onward_20261202")
+    arms=("E8_OSRT_actual_step_audit","E9_OSRT_feasible_step_projection","E10_OSRT_PCGrad_sign","E11_OSRT_half_step")
+    def read(p):
+        try:return json.loads(p.read_text())
+        except (OSError,ValueError):return {}
+    def last(p):
+        if not p.is_file():return {}
+        for line in reversed(deque(p.open(),maxlen=3)):
+            try:return json.loads(line)
+            except ValueError:pass
+        return {}
+    state=read(root/"pipeline_status.json")
+    persistence=read(root/"persistence_status.json")
+    decision=read(root/"pilot_decision.json")
+    rows=[]
+    for arm in arms:
+        folder=root/"production"/arm
+        completed=0;active={}"
+      uid=4_10 image "Fix generated"
+      uid=4_11 StaticText "Showing fix"
+      uid=4_12 StaticText "Show prompt"
+      uid=4_13 switch
+      uid=4_14 button "Keep change"
+      uid=4_15 button
+      uid=4_16 button "Revert change"
+  uid=4_17 generic
+    uid=4_18 generic
+      uid=4_19 button
+      uid=4_20 button disableable disabled
+      uid=4_21 button
+        uid=4_22 button expandable haspopup="dialog"
+          uid=4_23 button
+      uid=4_24 generic live="polite" relevant="additions text"
+      uid=4_25 generic
+        uid=4_26 textbox autocomplete="list" multiline value=""""MoLab notebook definitions: explicit disk-backed pair archives and readable progress."""
+import marimo as e8_ui
+
+
+@e8_ui.persistent_cache(save_path="/marimo/__marimo__/cache/e8_pair_archive_store_v1")
+def e8_persist_pair(stage, arm, pair_id, receipt_sha256):
+    from pathlib import Path
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from io import BytesIO
+    import hashlib, json, re
+    root = Path("/marimo/osrt_exp8_onward_20261202")
+    allowed = ("E8_OSRT_actual_step_audit", "E9_OSRT_feasible_step_projection", "E10_OSRT_PCGrad_sign", "E11_OSRT_half_step")
+    is_smoke = bool(re.fullmatch(r"smoke_[0-9]{10,24}", stage))
+    if (stage != "production" and not is_smoke) or arm not in allowed or pair_id not in range(20):
+        raise ValueError("Unexpected checkpoint identity")
+    run = root / "attempts" / stage.removeprefix("smoke_") / "smoke" / arm if is_smoke else root / stage / arm"
+      uid=4_27 image "Fix generated"
+      uid=4_28 StaticText "Showing fix"
+      uid=4_29 StaticText "Show prompt"
+      uid=4_30 switch
+      uid=4_31 button "Keep change"
+      uid=4_32 button
+      uid=4_33 button "Revert change"
+  uid=4_34 generic
+    uid=4_35 generic
+      uid=4_36 generic live="polite" relevant="additions text"
+      uid=4_37 generic
+        uid=4_38 textbox autocomplete="list" focusable focused multiline value="def e12_preflight():
+    from pathlib import Path
+    from datetime import datetime,timezone
+    import json,subprocess,importlib.util,os,sys,hashlib
+    root=Path("/marimo/osrt_exp12_14_20261203");root.mkdir(exist_ok=True)
+    result=dict(checked_utc=datetime.now(timezone.utc).isoformat(),python=sys.version,root=str(root),
+        gpu=subprocess.run(["nvidia-smi","--query-gpu=name,memory.total,memory.used,utilization.gpu","--format=csv,noheader"],capture_output=True,text=True).stdout.strip(),
+        packages={n:importlib.util.find_spec(n) is not None for n in ("torch","torchvision","transformers","accelerate","bitsandbytes","huggingface_hub","PIL","numpy")},
+        old_results_exist=Path("/marimo/osrt_exp8_onward_20261202/pipeline_status.json").exists(),
+        inputs={n:dict(exists=(Path("/marimo")/n).is_file(),bytes=(Path("/marimo")/n).stat().st_size if (Path("/marimo")/n).is_file() else None) for n in ("dev100_clean_inputs.zip","eda_h57_llava_dev100_caption_bank.json","S2PA_OSRT10_released_local_ot_vs_a_n50_results.zip","fixed_e1_evaluation_cache.zip")},
+        hf_snapshots=[str(p.relative_to(Path.home())) for p in (Path.home()/".cache/huggingface/hub").glob("models--*/snapshots/*") if p.is_dir()],
+        cache_pickle_count=sum(1 for p in Path("/marimo/__marimo__/cache").rglob("*.pickle")),
+        credential_files={n:(Path("/marimo")/n).is_file() for n in (".env",".env_1")})
+    if importlib.util.find_spec("torch"):
+        import torch
+        result["torch"]=dict(version=torch.__version__,cuda_available=torch.cuda.is_available())
+    (root/"preflight.json").write_text(json.dumps(result,indent=2))
+    return result
+e12_preflight_result=e12_preflight()
+import marimo as e12_ui
+e12_ui.Html("<pre>"+__import__("html").escape(__import__("json").dumps(e12_preflight_result,indent=2))+"</pre>")
+
+"
+      uid=4_39 image "Fix generated"
+      uid=4_40 StaticText "Showing fix"
+      uid=4_41 StaticText "Show prompt"
+      uid=4_42 switch
+      uid=4_43 button "Keep change"
+      uid=4_44 button
+      uid=4_45 button "Revert change"
+      uid=4_46 StaticText "{
+  "checked_utc": "2026-12-02T17:53:56.307282+00:00",
+  "python": "3.13.11 (main, Feb  3 2026, 03:08:54) [GCC 14.2.0]",
+  "root": "/marimo/osrt_exp12_14_20261203",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 0 MiB, 0 %",
+  "packages": {
+    "torch": true,
+    "torchvision": true,
+    "transformers": true,
+    "accelerate": false,
+    "bitsandbytes": false,
+    "huggingface_hub": true,
+    "PIL": true,
+    "numpy": true
+  },
+  "old_results_exist": false,
+  "inputs": {
+    "dev100_clean_inputs.zip": {
+      "exists": false,
+      "bytes": null
+    },
+    "eda_h57_llava_dev100_caption_bank.json": {
+      "exists": false,
+      "bytes": null
+    },
+    "S2PA_OSRT10_released_local_ot_vs_a_n50_results.zip": {
+      "exists": true,
+      "bytes": 15673659
+    },
+    "fixed_e1_evaluation_cache.zip": {
+      "exists": false,
+      "bytes": null
+    }
+  },
+  "hf_snapshots": [],
+  "cache_pickle_count": 2802,
+  "credential_files": {
+    ".env": true,
+    ".env_1": true
+  },
+  "torch": {
+    "version": "2.11.0+cu130",
+    "cuda_available": true
+  }
+}"
+  uid=4_47 button "PYTHON"
+  uid=4_48 button "MARKDOWN"
+  uid=4_49 button "SQL"
+  uid=4_50 button "GENERATE WITH AI"
+  uid=4_51 status atomic live="assertive" relevant="additions text"
+  uid=4_52 complementary "marimo-lens"
+    uid=4_53 button "Move Lens" description="Drag or use arrow keys to move. Shift moves faster. Home resets position."
+    uid=4_54 button "Select a target" description="Select a target (Option/Alt+L)" keyshortcuts="Alt+L"
+    uid=4_55 button "Collapse Lens" description="Collapse Lens"
+  uid=4_56 status atomic live="polite" relevant="additions text"
+  uid=4_57 status atomic live="polite" relevant="additions text"
+  uid=3_26 button "Config" expandable haspopup="menu"
+  uid=3_27 button "Config" expandable haspopup="dialog"
+  uid=3_28 button "Shutdown"
+  uid=4_58 button
+  uid=3_29 button
+  uid=3_30 button
+  uid=4_59 button
+  uid=4_60 button
+  uid=3_31 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+  uid=3_32 listbox "Developer panel tabs" orientation="vertical"
+    uid=3_33 option "Errors" description="Click to start dragging." selectable value="Errors"
+    uid=3_34 option "Scratchpad" description="Click to start dragging." selectable value="Scratchpad"
+    uid=3_35 option "Tracing" description="Click to start dragging." selectable value="Tracing"
+    uid=3_36 option "Secrets" description="Click to start dragging." selectable value="Secrets"
+    uid=3_37 option "Logs" description="Click to start dragging." selectable value="Logs"
+    uid=3_38 option "Terminal" description="Click to start dragging." selectable value="Terminal"
+    uid=3_39 option "Snippets" description="Click to start dragging." selectable value="Snippets"
+  uid=3_40 button "Kernel"
+  uid=3_41 button
+  uid=3_42 contentinfo
+    uid=3_43 StaticText "0"
+    uid=3_44 StaticText "0"
+  uid=3_46 region "Notifications (F8)"
+    uid=3_47 list

@@ -1,0 +1,266 @@
+{
+  "scope": "Existing frozen source and 40 actual trajectories; no new model run",
+  "E7_requirement_status": "incorrect_interpretation_adv_crop_removed",
+  "unchanged_files": {
+    "models.py": {
+      "E1_sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "new_sha256": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "equal": true
+    },
+    "core.py": {
+      "E1_sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "new_sha256": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "equal": true
+    },
+    "artifact_utils.py": {
+      "E1_sha256": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+      "new_sha256": "1aa86365a2842109c5c9fb415198058e475d2a14a3d407c4e1208d06ebfcc4cc",
+      "equal": true
+    },
+    "vendor/ladder.py": {
+      "E1_sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "new_sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "equal": true
+    },
+    "vendor/historical_ladder.py": {
+      "E1_sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "new_sha256": "aab6b01d1c3f2133a4f03915720fde573a4de7b29ba968ae3bf8471115ff57c0",
+      "equal": true
+    },
+    "vendor/eval_protocol_v32.py": {
+      "E1_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+      "new_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+      "equal": true
+    }
+  },
+  "arms": {
+    "E7_OSRT_full_frame_gradient": {
+      "pairs": 20,
+      "rows": 6000,
+      "first_distance_mean": 0.5791836619377136,
+      "last_distance_mean": 0.15077103674411774,
+      "gradient_weight_abs_deviation_from_one_mean": 3.8530642024007616e-10,
+      "gradient_weight_abs_deviation_from_one_max": 3.0175552945266304e-08,
+      "steps_201_300_GO_cos_mean": -0.28941424723082165,
+      "steps_201_300_GO_negative_fraction": 0.867,
+      "step300_delta_update_changed_fraction_mean": 0.9105830550193786,
+      "step300_outward_blocked_fraction_mean": 0.05249255858361721,
+      "inputs": [
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0000\\trajectory.jsonl",
+          "sha256": "281d6d2cedfa13698b100dbb4ef323a5da7e201d7c2a9ec97adf5ed2191ae396",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0001\\trajectory.jsonl",
+          "sha256": "1c86ea134d496f6673204930146d260eb44e1af5d199f20032ad26103b292e3a",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0002\\trajectory.jsonl",
+          "sha256": "bb2b5614e55890326311e40bd675cba241b40a304529adf5c21ad1f2a2d68494",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0003\\trajectory.jsonl",
+          "sha256": "2ffbd362d232833c63ec73940dc349e19b47d2a6b97f8e6924b109f64a335fd5",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0004\\trajectory.jsonl",
+          "sha256": "4cde75efb2a478d116e2def4ca839df0e7adb391cc061462591a5df2a7b6a6a6",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0005\\trajectory.jsonl",
+          "sha256": "b22a5584f4fa4ad4d6f5f702264eb26bfe3af07a422c2626456cfe99eeb0543a",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0006\\trajectory.jsonl",
+          "sha256": "d8e2b3d7b79bddf1f3754c9b47a7b8b492df708ae17106cf8dbbb83fc6c406d1",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0007\\trajectory.jsonl",
+          "sha256": "80cb53faf3b765438112837d91286d366a0f05c23b593b47ac754109f39f90dd",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0008\\trajectory.jsonl",
+          "sha256": "416b35f06dad17afb0a00aeefd13a1d4d0321fd3dd7ed262e41604096cd71fe0",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0009\\trajectory.jsonl",
+          "sha256": "09b617b3c0eb6268c1248b99d1af32278bc5cff28757834a2064cac533f32af5",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0010\\trajectory.jsonl",
+          "sha256": "e9c4cc92da379c5125508792df6d97fff8251b53a16a69759170ac73647e7824",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0011\\trajectory.jsonl",
+          "sha256": "eaaaa5fdd4a03d21cfbc44457b1463fb9cd686cdd4a547ef0712451dbe4b945e",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0012\\trajectory.jsonl",
+          "sha256": "b5f65f7f9793ff513da48fd3f94c6b342d4ae0f1da321e1b56017167f4d656f9",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0013\\trajectory.jsonl",
+          "sha256": "e7eec5afe953f72933106924a4ae31a867bf0b566d26bd8929091fb251015a93",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0014\\trajectory.jsonl",
+          "sha256": "7acf6f0da357729d8a83f4f3dd8b04c1a055c67e39eae693d9d459b2d903469b",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0015\\trajectory.jsonl",
+          "sha256": "3a25ec0490dcbb34f63049197f2350584a10dd553f1729d162af7bf049005abc",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0016\\trajectory.jsonl",
+          "sha256": "5784ebee8bb004f51b601265534b3994644de5b0a3f68185c0e5748b644bcd90",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0017\\trajectory.jsonl",
+          "sha256": "9f42d3fc4431c0f21b8f9f5963ac66220908bf092ef9dc8577a7f565340d69a0",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0018\\trajectory.jsonl",
+          "sha256": "f5410ccdb3ec009ff7bb66fe7176a08bff74e64ab08cb9f321514a0ae2a3f828",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E7_OSRT_full_frame_gradient\\E7_OSRT_full_frame_gradient\\0019\\trajectory.jsonl",
+          "sha256": "8f90f6919577e8c8f3cfc468887982a26a602b7f083187d6d5b0086cd5e9f70c",
+          "rows": 300
+        }
+      ]
+    },
+    "E41_OSRT_crop_multi_resolution": {
+      "pairs": 20,
+      "rows": 6000,
+      "first_distance_mean": 0.6113974928855896,
+      "last_distance_mean": 0.21856381495793661,
+      "gradient_weight_abs_deviation_from_one_mean": 0.02923320398661983,
+      "gradient_weight_abs_deviation_from_one_max": 0.32312593393587985,
+      "steps_201_300_GO_cos_mean": 0.06881899150188026,
+      "steps_201_300_GO_negative_fraction": 0.42,
+      "step300_delta_update_changed_fraction_mean": 0.5695066526532173,
+      "step300_outward_blocked_fraction_mean": 0.06335565391927958,
+      "inputs": [
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0000\\trajectory.jsonl",
+          "sha256": "17bd108faf6f67fd26abe52aa11a739a0f60de6e3d666124a30405d65ea1a547",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0001\\trajectory.jsonl",
+          "sha256": "c6e0a21317c4ea99595bc06af2b5d825dd2c5261e7a3b0ad61241fe3a7b09436",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0002\\trajectory.jsonl",
+          "sha256": "b02fc2769503d29e3980e8673af3ecb791aa0d477f64fa0e409a83a79f053a6a",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0003\\trajectory.jsonl",
+          "sha256": "dea5df268bf5c2bcd1f83403e9d7d25797e8556fa8bffb78bc539ff69fefbc33",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0004\\trajectory.jsonl",
+          "sha256": "e60fbed019b1efe43c62e7a96ddb15faf55b6b07149125b3df7de96738b9131d",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0005\\trajectory.jsonl",
+          "sha256": "7d833a6df41eb2cb6f476ca205be32d8dc0d60de72f2b8fb5f5e2294e50d27d0",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0006\\trajectory.jsonl",
+          "sha256": "8f16a26560d0f65e936d5d75027beafb825e2e5f1bb34698bfdf0c5f6615073e",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0007\\trajectory.jsonl",
+          "sha256": "8f4fd0c9946f4b4e1c7caf220a82dfa9f5cfff37af2a9e4140eb98d1c73d0764",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0008\\trajectory.jsonl",
+          "sha256": "4a38a7f43a8916e17311bb45355d028d882223e7ce7263099b1231d01bdb6d73",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0009\\trajectory.jsonl",
+          "sha256": "5ffb793e858ea389f0b287698100d3ced8d954020e03cd30d679482516a5c19a",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0010\\trajectory.jsonl",
+          "sha256": "120d0cc1e28c7dce45f5d9a97fce0b820be2cf8bdcab1b7c4e8afeaf32802daa",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0011\\trajectory.jsonl",
+          "sha256": "c0f332cb9244d9b6bfa92ed60195211fa38a4325c39dcde6d672eb016f8f28c2",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0012\\trajectory.jsonl",
+          "sha256": "acd0fcd005c90d0630e3593e530d5199ae94504937fb48dca87764e0bdef649a",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0013\\trajectory.jsonl",
+          "sha256": "dec7297d684c883c5a7b964107542f96bc890115c333d9746df4c62d1d1d360d",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0014\\trajectory.jsonl",
+          "sha256": "7920f07766664acee0780a68b720dd277ec02a914aeac841e728b333b5e5642a",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0015\\trajectory.jsonl",
+          "sha256": "5c5f2e14c23bb4d93bee79b1c9de2ed2ac339c107458abbc7f12aa45e63d04a8",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0016\\trajectory.jsonl",
+          "sha256": "c9f2442e87dbf1ca9ee36c5bfa35fdb9b8775d89a3dbed60b8964ca7fcd9786b",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0017\\trajectory.jsonl",
+          "sha256": "7ffd050fa88feb10836dae0d6aee49b5a74893f5b51ac5786821f78e55aba70e",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0018\\trajectory.jsonl",
+          "sha256": "9cbfd21aaad12422e532c3e233b1c920de7e9d8ac6852bd1fc293477d45057db",
+          "rows": 300
+        },
+        {
+          "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp7_exp41_20261202\\raw_results\\production\\E41_OSRT_crop_multi_resolution\\E41_OSRT_crop_multi_resolution\\0019\\trajectory.jsonl",
+          "sha256": "8bf2b457f4d879059d1961dcb95f89d280bf145933f098a3fad18f3d14c5ee84",
+          "rows": 300
+        }
+      ]
+    }
+  }
+}

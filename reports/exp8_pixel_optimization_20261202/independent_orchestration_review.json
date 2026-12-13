@@ -1,0 +1,23 @@
+{
+  "status": "passed_source_review_ready_for_gpu_smoke_and_E8_pilot",
+  "files": {
+    "pipeline.py": {
+      "sha256": "3d104e957adacb0f5c6d540949f937b9c05d831dfb0c3c9489451dfaa7639b11",
+      "bytes": 13718,
+      "utf8_syntax": "passed"
+    },
+    "notebook_support.py": {
+      "sha256": "308b40d1035db514040cad6bc016a95efc239ac47842f14d26791a846b01288f",
+      "bytes": 15157,
+      "utf8_syntax": "passed"
+    }
+  },
+  "review_scope": "critical staged gates only",
+  "smoke_pairs": 8,
+  "pilot_pairs": 2,
+  "pilot_steps": 300,
+  "production_count_gate_pass": 62,
+  "production_count_gate_fail": 22,
+  "internal_pilot_review_required_for_E9_E10": true,
+  "actual_model_run_by_reviewer": false
+}

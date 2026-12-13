@@ -1,0 +1,37 @@
+{
+  "status": "passed_cpu_math_probe_baseline_parity",
+  "pretrained_models_used": false,
+  "step_rules": {
+    "analytic_projection_iterations": 27,
+    "independent_2d_cases": 60,
+    "independent_2d_max_error": 1.8543386004488127e-07,
+    "explicit_fallback_cases": 1,
+    "pcgrad_original_vectors": true,
+    "half_step": true,
+    "zero_norm_guard": true,
+    "finite_iteration_fallback": true
+  },
+  "e8_exact_E1": {
+    "steps": 3,
+    "total_gradients": true,
+    "steps_exact": true,
+    "losses_views_controller_exact": true,
+    "png_bytes_exact": true
+  },
+  "probe": {
+    "steps_tested": [
+      1,
+      2
+    ],
+    "same_view_frozen_weight_finite_losses_match": true,
+    "disabling_probes_changes_no_updates_png_or_controller": true
+  },
+  "historical_files_unchanged": 68,
+  "bundle": {
+    "sha256": "9f74bd64375815100a62798d6cdb6426465d2faa791616de0c88517c6a29cd74",
+    "bytes": 64715,
+    "sources": 16,
+    "crc_and_live_sha_passed": true
+  },
+  "ready_for_actual_molab_smoke": true
+}

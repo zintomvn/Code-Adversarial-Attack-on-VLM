@@ -1,0 +1,89 @@
+{
+  "coverage": {
+    "full_trajectories_recovered": [],
+    "expected_full_rows": 6000,
+    "full_rows_recovered": 0,
+    "selected_mean_steps": [
+      1,
+      10,
+      50,
+      100,
+      200,
+      300
+    ],
+    "selected_mean_n_pairs": 20,
+    "endpoint_full_row": {
+      "pair": 0,
+      "step": 300
+    },
+    "historical_active_snapshots": [
+      {
+        "pair": 3,
+        "step": 200
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\checkpoint_session_observation.json",
+      "sha256": "a8fcb2b6f87fb65b517304bcf2a347a8468a0d4557843e8c36ec1acdda433e6a",
+      "bytes": 8629
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_6_results_check.json",
+      "sha256": "53c90336cd0fc2baa8fce89bc71119a95776cd3a157da79eb129a7307ebfa1e8",
+      "bytes": 45588
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\gpt5\\rows.json",
+      "sha256": "7fab4060cecf8fd26b6fe7e5f3ed5f3d972d7e8fa3d1afba47f24ccb18d2576b",
+      "bytes": 15523
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\gpt5\\scores.json",
+      "sha256": "2d700da303ed73331ab4e939acbe46a5bc430774ec070c40cb1fba81d27f0afe",
+      "bytes": 60234
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\internvl\\rows.json",
+      "sha256": "b8d1f96422f1ba9d8e18ee30f2d133a499f9605fceb3f7a245f0297311ab1692",
+      "bytes": 15683
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\internvl\\scores.json",
+      "sha256": "45aaf1f4b28f4b8e71ae2abd03994295f29aabd4fd6d0892b54acf81f9fd309c",
+      "bytes": 59683
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\qwen3_vl\\rows.json",
+      "sha256": "044c4646021c8ecc8fad746a796d659cd1b594a544370d8ba7c578688dc831b7",
+      "bytes": 15683
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\qwen3_vl\\scores.json",
+      "sha256": "8fac473572f228916932d396c548e62720425fad2c5e40d29c0b3dbf3c76b6cb",
+      "bytes": 59471
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\exp3_deep_analysis\\raw\\evaluation\\E3_OSRT_text_centroid\\rows.json",
+      "sha256": "4f9b95bc26e894b1de4235acf1c4a623dba60ed98238584e9df4c757fc26c171",
+      "bytes": 46883
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\first_production_endpoint_audit.json",
+      "sha256": "62c82f39f78b8d9c3119f419fb090d938d733db8f652c42e1360668ee8d98cb0",
+      "bytes": 12961
+    },
+    {
+      "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp3_6_20261201\\logic_audit_exp4_6.json",
+      "sha256": "192464dfaa38d9e69d29ccae3d5b8036eea38a137cdfd250b6afa26d8d4e00e5",
+      "bytes": 115673
+    },
+    {
+      "path": "D:\\University\\Research\\Graduation thesis\\Experiments\\Code-Adversarial-Attack-on-VLM\\outputs\\v5\\S2PA_OSRT10_fixed_alignment_audit_n50\\foa_n50_fixed_alignment_results\\caption_bank.json",
+      "sha256": "77cc37c0e043355bdeb4c53d47c6e502e7745e7aef6c34697e2102bbc50ed2fa",
+      "bytes": 185898
+    }
+  ],
+  "analysis_source_sha256": "cc8855b2ac7ec0afac7f012f7525990e447ee534ff0a7e1ea9d65625478fa37c"
+}

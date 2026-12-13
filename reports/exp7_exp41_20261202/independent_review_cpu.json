@@ -1,0 +1,68 @@
+{
+  "status": "passed_cpu_source_bundle_review",
+  "pretrained_models_used": false,
+  "arms": [
+    {
+      "arm": "E7_OSRT_full_frame_gradient",
+      "steps": 2,
+      "max_gradient_errors": [
+        2.842170943040401e-14,
+        2.842170943040401e-14
+      ],
+      "support": [
+        {
+          "full_nonzero_fraction": 1.0
+        },
+        {
+          "full_nonzero_fraction": 1.0
+        }
+      ],
+      "direct_objective_and_controller_match": true,
+      "input_tensors_immutable": true
+    },
+    {
+      "arm": "E41_OSRT_crop_multi_resolution",
+      "steps": 2,
+      "max_gradient_errors": [
+        4.263256414560601e-14,
+        8.526512829121202e-14
+      ],
+      "support": [
+        {
+          "box": [
+            4,
+            11,
+            218,
+            183
+          ],
+          "outside_nonzero": 0
+        },
+        {
+          "box": [
+            15,
+            28,
+            186,
+            195
+          ],
+          "outside_nonzero": 0
+        }
+      ],
+      "direct_objective_and_controller_match": true,
+      "input_tensors_immutable": true
+    }
+  ],
+  "historical_files_unchanged": 49,
+  "e41_all224_matches_frozen_e1": {
+    "pixel_gradients_exact": true,
+    "losses_weights_and_cosines_exact": true,
+    "png_bytes_exact": true,
+    "steps": 2
+  },
+  "bundle": {
+    "sha256": "9e80af255475ee36104479a4ea7fc614e3332ce6971c7808e12d6b791114515f",
+    "bytes": 61864,
+    "source_files": 14,
+    "crc_passed": true,
+    "all_members_match_live_sources": true
+  }
+}

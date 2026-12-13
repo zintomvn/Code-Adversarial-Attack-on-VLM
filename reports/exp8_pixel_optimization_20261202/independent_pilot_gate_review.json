@@ -1,0 +1,175 @@
+{
+  "status": "independently_recomputed_gate_fail",
+  "source_zip_sha256": "37d3b63c499152ef9c402c408abd3377933adc48103ed98a31f787b72029cdd2",
+  "rows": 600,
+  "per_pair": [
+    {
+      "pair": 0,
+      "harm_rows": 3,
+      "first_distance": 0.4921928445498149,
+      "last_distance": 0.1663204034169515
+    },
+    {
+      "pair": 1,
+      "harm_rows": 2,
+      "first_distance": 0.6219469308853149,
+      "last_distance": 0.20971850554148355
+    }
+  ],
+  "harmed_rows": [
+    {
+      "pair": 0,
+      "step": 91,
+      "components": [
+        "O"
+      ]
+    },
+    {
+      "pair": 0,
+      "step": 237,
+      "components": [
+        "O"
+      ]
+    },
+    {
+      "pair": 0,
+      "step": 299,
+      "components": [
+        "O"
+      ]
+    },
+    {
+      "pair": 1,
+      "step": 197,
+      "components": [
+        "O"
+      ]
+    },
+    {
+      "pair": 1,
+      "step": 279,
+      "components": [
+        "O"
+      ]
+    }
+  ],
+  "union_harm_fraction": 0.008333333333333333,
+  "finite_probes": [
+    {
+      "pair": 0,
+      "step": 1,
+      "G": -0.14342997074127206,
+      "O": -0.14379349946975706,
+      "harm_components": []
+    },
+    {
+      "pair": 0,
+      "step": 10,
+      "G": -0.1339190244674684,
+      "O": -0.11399558186531064,
+      "harm_components": []
+    },
+    {
+      "pair": 0,
+      "step": 50,
+      "G": -0.05873441696166992,
+      "O": -0.025778586789965627,
+      "harm_components": []
+    },
+    {
+      "pair": 0,
+      "step": 150,
+      "G": -0.06337623596191433,
+      "O": -0.0034892539842985605,
+      "harm_components": []
+    },
+    {
+      "pair": 0,
+      "step": 299,
+      "G": -0.05051951408386168,
+      "O": -0.020483921049162745,
+      "harm_components": [
+        "O"
+      ]
+    },
+    {
+      "pair": 1,
+      "step": 1,
+      "G": -0.0885440587997437,
+      "O": -0.0417402982711792,
+      "harm_components": []
+    },
+    {
+      "pair": 1,
+      "step": 10,
+      "G": -0.14463717937469456,
+      "O": -0.09723293781280512,
+      "harm_components": []
+    },
+    {
+      "pair": 1,
+      "step": 50,
+      "G": -0.12328660488128662,
+      "O": -0.04664599597454072,
+      "harm_components": []
+    },
+    {
+      "pair": 1,
+      "step": 150,
+      "G": -0.08566164970397949,
+      "O": -0.027865345776081102,
+      "harm_components": []
+    },
+    {
+      "pair": 1,
+      "step": 299,
+      "G": -0.07043027877807617,
+      "O": -0.020618994534015653,
+      "harm_components": []
+    }
+  ],
+  "qualifying_probes": [],
+  "shadow_count": 10,
+  "shadow_fallbacks": 0,
+  "shadow_fastpath_count": 9,
+  "shadow_max_iterations": 7,
+  "shadow_max_seconds": 0.02710860099978163,
+  "selected_arms": [
+    "E11_OSRT_half_step"
+  ],
+  "expected_production_pairs": 22,
+  "actual_pipeline": {
+    "stage": "production",
+    "pid": 19750,
+    "checked_utc": "2026-12-02T13:31:25.891730+00:00",
+    "status": "running",
+    "arm": "E11_OSRT_half_step",
+    "worker_pids": {
+      "E11_OSRT_half_step": 21464
+    },
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300
+  },
+  "manifest_source_code_sha256": "faa8ff611d458ce308c518ba8bbf8d90a8d2b7509d5e27a40eb3fe34b5b47029"
+}

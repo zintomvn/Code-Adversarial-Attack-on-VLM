@@ -1,0 +1,293 @@
+uid=3_0 RootWebArea "notebook.py" url="https://sb-381b4810a0a52492-session.sb.molab.run/session/eyJub3RlYm9va19pZCI6Im5iX2kzbmNYZHMxZXZSVHpDQ1NqVlk3N2QiLCJvcmdfaWQiOiJvcmdfM0tvWTZ6d0g0dVVFVEdueDk5SmpFZlZVTVNrIiwidXNlcl9pZCI6InVzZXJfM0tvWTZlcUhaaEtMNW5UY3ZwSlJqUEJPbGttIiwic2FuZGJveF9pZCI6InNiLTM4MWI0ODEwYTBhNTI0OTIiLCJ0dW5uZWxfdXJsIjoiL3YxL3NhbmRib3hlcy9zYi0zODFiNDgxMGEwYTUyNDkyL3Byb3h5LyIsImF1dGhfdG9rZW4iOiJlODA1MjA2NWRhM2M2MGQ2ZGMwN2E5NDcxZmI5OTZhOTE1NGEwMTMxMmFhOTNmZjI0ODVjMzQxMDJjOWYzMDg2IiwiZXhwaXJlc19hdCI6MTc5NjIzNTcyOX3iQ-fFVDbhzHqmTs264dbVYoV65R-UVddi1XgCKWWTng"
+  uid=5_0 log live="assertive" relevant="additions"
+  uid=5_2 log live="polite" relevant="additions"
+  uid=3_1 listbox "Sidebar panels" orientation="vertical"
+    uid=3_2 option description="Press Enter to start dragging." focusable focused selectable selected
+    uid=8_0 option description="Press Enter to start dragging." selectable
+    uid=8_1 option description="Press Enter to start dragging." selectable
+    uid=8_2 option description="Press Enter to start dragging." selectable
+    uid=8_3 option description="Press Enter to start dragging." selectable
+    uid=8_4 option description="Press Enter to start dragging." selectable
+    uid=8_5 option description="Press Enter to start dragging." selectable
+  uid=8_6 button
+  uid=8_7 button
+  uid=8_8 separator orientation="horizontal" value="10" valuemax="75" valuemin="10" valuetext=""
+  uid=8_9 generic
+    uid=8_10 generic
+      uid=8_16 generic live="polite" relevant="additions text"
+      uid=8_17 generic
+        uid=8_18 textbox autocomplete="list" multiline value="import marimo as e12_ui
+e12_ui.md("# Exp12–14 · preparing isolated run\nRestoring pinned inputs and checking remote caches. Previous experiments remain archived.")"
+      uid=8_19 image "Fix generated"
+      uid=8_20 StaticText "Showing fix"
+      uid=8_21 StaticText "Show prompt"
+      uid=8_22 switch
+      uid=8_23 button "Keep change"
+      uid=8_24 button
+      uid=8_25 button "Revert change"
+      uid=9_0 button
+      uid=9_1 heading "Exp12–14 · preparing isolated run" level="1"
+      uid=9_2 StaticText "Restoring pinned inputs and checking remote caches. Previous experiments remain archived."
+  uid=8_26 generic
+    uid=8_27 generic
+      uid=8_28 generic live="polite" relevant="additions text"
+      uid=8_29 generic
+        uid=8_30 textbox autocomplete="list" multiline value="def e12_restore_uploads(items):
+    from pathlib import Path
+    import hashlib,json
+    allowed={"dev100_clean_inputs.zip","eda_h57_llava_dev100_caption_bank.json","fixed_e1_evaluation_cache.zip","osrt_exp12_code.zip"}
+    records=[]
+    for item in items:
+        if item.name not in allowed: raise ValueError("Unexpected upload")
+        raw=item.contents
+        path=Path("/marimo")/item.name
+        path.write_bytes(raw)
+        records.append(dict(name=item.name,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
+    Path("/marimo/osrt_exp12_14_20261203/upload_receipt.json").write_text(json.dumps(records,indent=2))
+e12_upload=e12_ui.ui.file(filetypes=[".zip",".json"],multiple=True,on_change=e12_restore_uploads)
+e12_ui.vstack([e12_ui.md("Restore pinned experiment code and non-weight inputs"),e12_upload])
+
+"
+      uid=8_31 image "Fix generated"
+      uid=8_32 StaticText "Showing fix"
+      uid=8_33 StaticText "Show prompt"
+      uid=8_34 switch
+      uid=8_35 button "Keep change"
+      uid=8_36 button
+      uid=8_37 button "Revert change"
+      uid=9_3 StaticText "Restore pinned experiment code and non-weight inputs"
+      uid=9_4 button "Upload"
+      uid=9_5 button "Choose Files" value="No file chosen"
+  uid=8_41 generic
+    uid=8_42 generic
+      uid=8_43 generic live="polite" relevant="additions text"
+      uid=8_44 generic
+        uid=8_45 textbox autocomplete="list" multiline value="def e12_prepare_remote():
+    from pathlib import Path
+    from zipfile import ZipFile
+    from datetime import datetime,timezone
+    import json,hashlib,os,subprocess,sys
+    root=Path("/marimo/osrt_exp12_14_20261203");code=root/"code"
+    pins={"dev100_clean_inputs.zip":"3e8cda85c531ef65c1f22ca6294f054930ef8b722b9f55cb96e2430c98117d90","eda_h57_llava_dev100_caption_bank.json":"37397f35533ae0a71982622ced09799612883cad169a5b922de523500c96cd0e"}
+    for name,h in pins.items():
+        if hashlib.sha256((Path("/marimo")/name).read_bytes()).hexdigest()!=h:raise ValueError("Pinned input mismatch")
+    archive=Path("/marimo/osrt_exp12_code.zip")
+    with ZipFile(archive) as z:
+        if z.testzip() is not None:raise ValueError("Code CRC")
+        m=json.loads(z.read("BUNDLE_SHA256.json"))
+        for n,h in m.items():
+            if not (code/n).resolve().is_relative_to(code.resolve()) or hashlib.sha256(z.read(n)).hexdigest()!=h:raise ValueError("Code member mismatch")
+        z.extractall(code)
+    fixed=root/"fixed_e1_evaluation_cache"
+    with ZipFile("/marimo/fixed_e1_evaluation_cache.zip") as z:
+        for n in z.namelist():
+            if not (fixed/n).resolve().is_relative_to(fixed.resolve()):raise ValueError("Cache path escaped")
+        z.extractall(fixed)
+    envkeys=("HF_HOME","HF_HUB_CACHE","TRANSFORMERS_CACHE","XDG_CACHE_HOME")
+    roots=[Path(os.environ.get("HF_HOME",str(Path.home()/".cache/huggingface"))),Path("/marimo/.cache/huggingface"),Path("/root/.cache/huggingface")]
+    snapshots=[str(p) for r in roots if r.exists() for p in r.glob("**/snapshots/*") if p.is_dir()]
+    install=[sys.executable,"-m","pip","install","accelerate","bitsandbytes"]
+    log=(root/"dependency_install.log").open("w")
+    process=subprocess.Popen(install,stdout=log,stderr=subprocess.STDOUT)
+    script=root/"prefetch_surrogates.py"
+    script.write_text("import sys\nfrom pathlib import Path\nsys.path.insert(0,"+repr(str(code))+")\nfrom models import baseline\nfrom huggingface_hub import snapshot_download\nfor repo,spec in baseline().CLIP_SNAPSHOTS.items():\n print('CACHE_OR_FETCH',repo,flush=True)\n snapshot_download(repo,revision=spec[0],allow_patterns=list(spec[1]))\n print('READY',repo,flush=True)\n")
+    hf=(root/"surrogate_cache.log").open("w")
+    dl=subprocess.Popen([sys.executable,"-u",str(script)],stdout=hf,stderr=subprocess.STDOUT)
+    result=dict(checked_utc=datetime.now(timezone.utc).isoformat(),input_pins_verified=True,code_bundle_sha256=hashlib.sha256(archive.read_bytes()).hexdigest(),code_sources=len(m),fixed_cache_paths=[str(p.relative_to(fixed)) for p in fixed.glob("*/*")],hf_environment={k:os.environ.get(k) for k in envkeys},existing_hf_snapshots=snapshots,dependency_install_pid=process.pid,surrogate_cache_pid=dl.pid)
+    (root/"prepare_receipt.json").write_text(json.dumps(result,indent=2))
+    return result
+e12_prepare_result=e12_prepare_remote()
+e12_ui.Html("<pre>"+__import__("html").escape(__import__("json").dumps(e12_prepare_result,indent=2))+"</pre>")
+
+"
+      uid=8_46 image "Fix generated"
+      uid=8_47 StaticText "Showing fix"
+      uid=8_48 StaticText "Show prompt"
+      uid=8_49 switch
+      uid=8_50 button "Keep change"
+      uid=8_51 button
+      uid=8_52 button "Revert change"
+      uid=9_6 alert atomic live="assertive" relevant="additions text"
+        uid=9_7 heading "FileNotFoundError" level="5"
+        uid=9_8 StaticText "[Errno 2] No such file or directory: '/marimo/dev100_clean_inputs.zip'"
+      uid=9_9 button "Copy to clipboard"
+      uid=9_10 button "Toggle text wrapping"
+      uid=9_11 generic
+        uid=9_12 button "Collapse traceback" expandable expanded
+        uid=9_13 StaticText "Traceback (most recent call last):"
+        uid=9_14 StaticText "
+  Cell "
+        uid=9_15 link "marimo://notebook.py#cell=cell-2"
+          uid=9_16 StaticText "marimo://notebook.py#cell=cell-2"
+        uid=9_17 button
+        uid=9_18 StaticText ", line "
+        uid=9_19 StaticText "35"
+        uid=9_20 StaticText ", in "
+        uid=9_21 StaticText "<module>"
+        uid=9_22 StaticText "
+"
+        uid=9_23 StaticText "    "
+        uid=9_24 StaticText "e12_prepare_result"
+        uid=9_25 StaticText "="
+        uid=9_26 StaticText "e12_prepare_remote"
+        uid=9_27 StaticText "()"
+        uid=9_28 StaticText "
+  Cell "
+        uid=9_29 link "marimo://notebook.py#cell=cell-2"
+          uid=9_30 StaticText "marimo://notebook.py#cell=cell-2"
+        uid=9_31 button
+        uid=9_32 StaticText ", line "
+        uid=9_33 StaticText "9"
+        uid=9_34 StaticText ", in "
+        uid=9_35 StaticText "e12_prepare_remote"
+        uid=9_36 StaticText "
+"
+        uid=9_37 StaticText "    "
+        uid=9_38 StaticText "if"
+        uid=9_39 StaticText " "
+        uid=9_40 StaticText "hashlib"
+        uid=9_41 StaticText "."
+        uid=9_42 StaticText "sha256"
+        uid=9_43 StaticText "(("
+        uid=9_44 StaticText "Path"
+        uid=9_45 StaticText "("
+        uid=9_46 StaticText ""/marimo""
+        uid=9_47 StaticText ")"
+        uid=9_48 StaticText "/"
+        uid=9_49 StaticText "name"
+        uid=9_50 StaticText ")"
+        uid=9_51 StaticText "."
+        uid=9_52 StaticText "read_bytes"
+        uid=9_53 StaticText "())"
+        uid=9_54 StaticText "."
+        uid=9_55 StaticText "hexdigest"
+        uid=9_56 StaticText "()"
+        uid=9_57 StaticText "!="
+        uid=9_58 StaticText "h"
+        uid=9_59 StaticText ":"
+        uid=9_60 StaticText "raise"
+        uid=9_61 StaticText " "
+        uid=9_62 StaticText "ValueError"
+        uid=9_63 StaticText "("
+        uid=9_64 StaticText ""Pinned input mismatch""
+        uid=9_65 StaticText ")"
+        uid=9_66 StaticText "
+"
+        uid=9_67 StaticText "                      "
+        uid=9_68 StaticText "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^"
+        uid=9_69 StaticText "
+  File "
+        uid=9_70 StaticText """
+        uid=9_71 StaticText "/usr/local/lib/python3.13/pathlib/_abc.py"
+        uid=9_72 StaticText """
+        uid=9_73 StaticText ", line "
+        uid=9_74 StaticText "625"
+        uid=9_75 StaticText ", in "
+        uid=9_76 StaticText "read_bytes"
+        uid=9_77 StaticText "
+"
+        uid=9_78 StaticText "    "
+        uid=9_79 StaticText "with"
+        uid=9_80 StaticText " "
+        uid=9_81 StaticText "self"
+        uid=9_82 StaticText "."
+        uid=9_83 StaticText "open"
+        uid=9_84 StaticText "("
+        uid=9_85 StaticText "mode"
+        uid=9_86 StaticText "="
+        uid=9_87 StaticText "'rb'"
+        uid=9_88 StaticText ")"
+        uid=9_89 StaticText " "
+        uid=9_90 StaticText "as"
+        uid=9_91 StaticText " "
+        uid=9_92 StaticText "f"
+        uid=9_93 StaticText ":"
+        uid=9_94 StaticText "
+"
+        uid=9_95 StaticText "         "
+        uid=9_96 StaticText "~~~~~~~~~^^^^^^^^^^^"
+        uid=9_97 StaticText "
+  File "
+        uid=9_98 StaticText """
+        uid=9_99 StaticText "/usr/local/lib/python3.13/pathlib/_local.py"
+        uid=9_100 StaticText """
+        uid=9_101 StaticText ", line "
+        uid=9_102 StaticText "537"
+        uid=9_103 StaticText ", in "
+        uid=9_104 StaticText "open"
+        uid=9_105 StaticText "
+"
+        uid=9_106 StaticText "    "
+        uid=9_107 StaticText "return"
+        uid=9_108 StaticText " "
+        uid=9_109 StaticText "io"
+        uid=9_110 StaticText "."
+        uid=9_111 StaticText "open"
+        uid=9_112 StaticText "("
+        uid=9_113 StaticText "self"
+        uid=9_114 StaticText ","
+        uid=9_115 StaticText " "
+        uid=9_116 StaticText "mode"
+        uid=9_117 StaticText ","
+        uid=9_118 StaticText " "
+        uid=9_119 StaticText "buffering"
+        uid=9_120 StaticText ","
+        uid=9_121 StaticText " "
+        uid=9_122 StaticText "encoding"
+        uid=9_123 StaticText ","
+        uid=9_124 StaticText " "
+        uid=9_125 StaticText "errors"
+        uid=9_126 StaticText ","
+        uid=9_127 StaticText " "
+        uid=9_128 StaticText "newline"
+        uid=9_129 StaticText ")"
+        uid=9_130 StaticText "
+"
+        uid=9_131 StaticText "           "
+        uid=9_132 StaticText "~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+        uid=9_133 StaticText "
+"
+        uid=9_134 StaticText "FileNotFoundError"
+        uid=9_135 StaticText ": "
+        uid=9_136 StaticText "[Errno 2] No such file or directory: '/marimo/dev100_clean_inputs.zip'"
+        uid=9_137 StaticText "
+"
+        uid=9_138 button "Inline AI Fix"
+        uid=9_139 button "Fix options" expandable haspopup="menu"
+        uid=9_140 button "Launch debugger"
+        uid=9_141 button "Get help" expandable haspopup="menu"
+  uid=8_54 button "PYTHON"
+  uid=8_55 button "MARKDOWN"
+  uid=8_56 button "SQL"
+  uid=8_57 button "GENERATE WITH AI"
+  uid=8_58 status atomic live="assertive" relevant="additions text"
+  uid=9_142 complementary "marimo-lens"
+    uid=9_143 button "Move Lens" description="Drag or use arrow keys to move. Shift moves faster. Home resets position."
+    uid=9_144 button "Select a target" description="Select a target (Option/Alt+L)" keyshortcuts="Alt+L"
+    uid=9_145 button "Collapse Lens" description="Collapse Lens"
+  uid=9_146 status atomic live="polite" relevant="additions text"
+  uid=9_147 status atomic live="polite" relevant="additions text"
+  uid=8_65 button "Config" expandable haspopup="menu"
+  uid=8_66 button "Config" expandable haspopup="dialog"
+  uid=8_67 button "Shutdown"
+  uid=8_68 button
+  uid=8_69 button
+  uid=8_70 button
+  uid=8_71 button
+  uid=8_72 button
+  uid=8_73 separator orientation="horizontal" value="90" valuemax="90" valuemin="25" valuetext=""
+  uid=3_32 listbox "Developer panel tabs" orientation="vertical"
+    uid=8_74 option "Errors" description="Press Enter to start dragging." selectable value="Errors"
+    uid=8_75 option "Scratchpad" description="Press Enter to start dragging." selectable value="Scratchpad"
+    uid=8_76 option "Tracing" description="Press Enter to start dragging." selectable value="Tracing"
+    uid=8_77 option "Secrets" description="Press Enter to start dragging." selectable value="Secrets"
+    uid=8_78 option "Logs" description="Press Enter to start dragging." selectable value="Logs"
+    uid=8_79 option "Terminal" description="Press Enter to start dragging." selectable value="Terminal"
+    uid=8_80 option "Snippets" description="Press Enter to start dragging." selectable value="Snippets"
+  uid=8_81 button "Kernel"
+  uid=8_82 button
+  uid=8_83 contentinfo
+    uid=8_84 StaticText "1"
+    uid=8_85 StaticText "0"
+  uid=8_86 region "Notifications (F8)"
+    uid=8_87 list
