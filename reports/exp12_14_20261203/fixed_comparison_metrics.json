@@ -1,0 +1,46 @@
+{
+  "E1_OSRT_no_OT": {
+    "gpt5": {
+      "mean": 0.755,
+      "asr_count": 20,
+      "n": 20
+    },
+    "internvl": {
+      "mean": 0.755,
+      "asr_count": 20,
+      "n": 20
+    },
+    "qwen3_vl": {
+      "mean": 0.705,
+      "asr_count": 19,
+      "n": 20
+    },
+    "pooled": {
+      "mean": 0.7383333333333333,
+      "asr_count": 59,
+      "n": 60
+    }
+  },
+  "LocalOT_historical": {
+    "gpt5": {
+      "mean": 0.75,
+      "asr_count": 20,
+      "n": 20
+    },
+    "internvl": {
+      "mean": 0.7150000000000001,
+      "asr_count": 18,
+      "n": 20
+    },
+    "qwen3_vl": {
+      "mean": 0.725,
+      "asr_count": 18,
+      "n": 20
+    },
+    "pooled": {
+      "mean": 0.73,
+      "asr_count": 56,
+      "n": 60
+    }
+  }
+}

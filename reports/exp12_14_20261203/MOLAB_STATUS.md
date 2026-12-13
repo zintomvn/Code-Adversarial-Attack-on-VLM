@@ -1,0 +1,7 @@
+# Exp12-14 MoLab: complete
+
+Checked 2026-12-03 10:15 Bangkok. Pipeline PID22046 finished all authorized attacks, captions and evaluation at 09:12:43 Bangkok. E12, E12C, E13 and E14 each completed 20/20 pairs; E12D completed its 2/2 pilot pairs. All 82 checkpoints passed persistent disk readback; no errors. All 246 adversarial caption/judge rows (240 main plus six pilot) and exact fixed clean-target references/baseline reuse were verified independently.
+
+[Results](RESULTS.md), [original summaries](final_results_check.json), [per-row verification](final_evaluation_verification.json). The notebook shows the completed panel. Remote artifacts remain at /marimo/osrt_exp12_14_20261203. Local verified evaluation ZIP: C:/Users/Mario/Documents/ResearchReports/osrt_exp12_14_20261203/evaluation_results_complete.zip, 700675 bytes, SHA256 c4adb970eb16093ef6bf0f32b0eeff28b2372cb2bbc36717bf3bbc97136b66d7 (CRC and 336 manifest hashes passed). No model weights or credentials were exported.
+
+Full local archive verified: C:/Users/Mario/Documents/ResearchReports/osrt_exp12_14_20261203/exp12_14_all_results_complete.zip, 109108049 bytes, SHA256 cd3e1b86a3806c2ec9a30c2aec8cc1ce701bbdbd09334213930fd7d43c7e38d2. All 807 members passed SHA/CRC and all 36600 trajectory rows have consecutive steps and finite losses. Fully extracted into the local raw_results directory. Both full and evaluation-only downloads are visible in the notebook; compact code-hidden view restored.

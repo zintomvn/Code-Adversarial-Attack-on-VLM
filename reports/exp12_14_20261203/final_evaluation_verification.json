@@ -1,0 +1,209 @@
+{
+  "checked_utc": "2026-12-03T03:15:00.911280+00:00",
+  "archive_sha256": "c4adb970eb16093ef6bf0f32b0eeff28b2372cb2bbc36717bf3bbc97136b66d7",
+  "all_checks_passed": true,
+  "arms": {
+    "E12_OSRT_target_calibrated_text": {
+      "per_model": {
+        "gpt5": {
+          "average_similarity": 0.74,
+          "asr_ge_0.5_count": 20,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "internvl": {
+          "average_similarity": 0.725,
+          "asr_ge_0.5_count": 19,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "qwen3_vl": {
+          "average_similarity": 0.6950000000000001,
+          "asr_ge_0.5_count": 18,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        }
+      },
+      "n_pairs": 20,
+      "pooled": {
+        "average_similarity": 0.7200000000000001,
+        "asr_ge_0.5_count": 57,
+        "n_pair_vlm": 60
+      }
+    },
+    "E12C_OSRT_image_attraction_control": {
+      "per_model": {
+        "gpt5": {
+          "average_similarity": 0.7150000000000001,
+          "asr_ge_0.5_count": 20,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "internvl": {
+          "average_similarity": 0.675,
+          "asr_ge_0.5_count": 17,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "qwen3_vl": {
+          "average_similarity": 0.7,
+          "asr_ge_0.5_count": 19,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        }
+      },
+      "n_pairs": 20,
+      "pooled": {
+        "average_similarity": 0.6966666666666667,
+        "asr_ge_0.5_count": 56,
+        "n_pair_vlm": 60
+      }
+    },
+    "E13_OSRT_half_step_600": {
+      "per_model": {
+        "gpt5": {
+          "average_similarity": 0.6799999999999999,
+          "asr_ge_0.5_count": 17,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "internvl": {
+          "average_similarity": 0.72,
+          "asr_ge_0.5_count": 19,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "qwen3_vl": {
+          "average_similarity": 0.72,
+          "asr_ge_0.5_count": 20,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        }
+      },
+      "n_pairs": 20,
+      "pooled": {
+        "average_similarity": 0.7066666666666667,
+        "asr_ge_0.5_count": 56,
+        "n_pair_vlm": 60
+      }
+    },
+    "E14_OSRT_unit_step_600": {
+      "per_model": {
+        "gpt5": {
+          "average_similarity": 0.74,
+          "asr_ge_0.5_count": 20,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "internvl": {
+          "average_similarity": 0.74,
+          "asr_ge_0.5_count": 19,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        },
+        "qwen3_vl": {
+          "average_similarity": 0.765,
+          "asr_ge_0.5_count": 19,
+          "n": 20,
+          "caption_status_ok": 20,
+          "judge_score_verified": 20,
+          "exact_fixed_reference_matches": 20,
+          "exact_fixed_baseline_caption_score_matches": 20
+        }
+      },
+      "n_pairs": 20,
+      "pooled": {
+        "average_similarity": 0.7483333333333333,
+        "asr_ge_0.5_count": 58,
+        "n_pair_vlm": 60
+      }
+    },
+    "E12D_OSRT_calibration_audit": {
+      "per_model": {
+        "gpt5": {
+          "average_similarity": 0.6,
+          "asr_ge_0.5_count": 2,
+          "n": 2,
+          "caption_status_ok": 2,
+          "judge_score_verified": 2,
+          "exact_fixed_reference_matches": 2,
+          "exact_fixed_baseline_caption_score_matches": 2
+        },
+        "internvl": {
+          "average_similarity": 0.6499999999999999,
+          "asr_ge_0.5_count": 2,
+          "n": 2,
+          "caption_status_ok": 2,
+          "judge_score_verified": 2,
+          "exact_fixed_reference_matches": 2,
+          "exact_fixed_baseline_caption_score_matches": 2
+        },
+        "qwen3_vl": {
+          "average_similarity": 0.6,
+          "asr_ge_0.5_count": 2,
+          "n": 2,
+          "caption_status_ok": 2,
+          "judge_score_verified": 2,
+          "exact_fixed_reference_matches": 2,
+          "exact_fixed_baseline_caption_score_matches": 2
+        }
+      },
+      "n_pairs": 2,
+      "pooled": {
+        "average_similarity": 0.6166666666666666,
+        "asr_ge_0.5_count": 6,
+        "n_pair_vlm": 6
+      }
+    }
+  },
+  "fixed_cache": {
+    "gpt5": {
+      "captions_sha256": "3a5a3489f75d821d6f3e7cb5fc85f4304508c44e55dec0125f952229b1e4db88",
+      "scores_sha256": "d0ac12788a47761f2474996cebea5364495142f8f594e52a67acf3dbd8997c7f"
+    },
+    "internvl": {
+      "captions_sha256": "426871996c8fe79ecad159ccc4f756cd7b1210684c19ccf74e476024b2a6aa6a",
+      "scores_sha256": "64e880dcc571d552577f0dca568fafe0595c6f0773fdee75361e94e1fb32c0bf"
+    },
+    "qwen3_vl": {
+      "captions_sha256": "7a1d3df0e0bdeb579547c52beb83bd53febc09910d1a3e5043fbca97f838a6a9",
+      "scores_sha256": "6afbcee711279c8d14c66d3c2d12076c798c83a83216952ef5be143f1a63ebd3"
+    }
+  },
+  "new_adversarial_captions": 246,
+  "new_adversarial_judgments": 246,
+  "verified_complete_attack_receipts": 82
+}

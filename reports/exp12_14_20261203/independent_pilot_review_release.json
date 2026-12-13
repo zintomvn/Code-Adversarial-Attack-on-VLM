@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "reviewer": "/root/fusion_geometry_research",
+  "pilot_trace_sha256": {
+    "0": "48ae0e894a3df2611f5fd5214738517e25d994a14923ee5451d320b4c593660b",
+    "1": "62724d43fac3f44e74d576b596a88980fe750735a8c6168b3ff012b9e35dace9"
+  },
+  "code_manifest_sha256": "8ec0645f482785879639f2c52309c1a23b33679bf2a0db82c39417a597091bab",
+  "scope": "Internal authorization to continue preregistered E12/E12C/E13/E14 after verified materiality gate; no efficacy or semantic-benefit claim.",
+  "cutoff_count": 5880,
+  "observations": 9000,
+  "cutoff_fraction": 0.6533333333333333,
+  "mean_shadow_actual_update_changed_fraction": 0.055286313249522816,
+  "finite_rows": 600,
+  "smoke_pairs_disk_verified": 10,
+  "pilot_pairs_disk_verified": 2,
+  "pilot_archive_sha256": "35b43e46467f83b7448e88e50c5c6707d6b4c610cd6550f4e13e274451f61978",
+  "checked_utc": "2026-12-02T18:55:14.017588+00:00"
+}

@@ -1,0 +1,92 @@
+{
+  "checked_utc": "2026-12-02T19:00:13.795342+00:00",
+  "pipeline": {
+    "stage": "production",
+    "pid": 22046,
+    "checked_utc": "2026-12-02T18:55:59.236052+00:00",
+    "status": "running",
+    "arm": "E12_OSRT_target_calibrated_text",
+    "worker_pids": {
+      "E12_OSRT_target_calibrated_text": 25302
+    },
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300
+  },
+  "persistence": {
+    "production_pairs_disk_verified": 3,
+    "errors": []
+  },
+  "watcher_alive": true,
+  "pairs": [
+    {
+      "arm": "E12D_OSRT_calibration_audit",
+      "pair": 0,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.1663204034169515,
+      "losses": {
+        "G": -2.483383131027222,
+        "O": 0.005277558206580579
+      }
+    },
+    {
+      "arm": "E12D_OSRT_calibration_audit",
+      "pair": 1,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.20971850554148355,
+      "losses": {
+        "G": -2.3389768600463867,
+        "O": 0.07932861298322677
+      }
+    },
+    {
+      "arm": "E12_OSRT_target_calibrated_text",
+      "pair": 0,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.17078761259714761,
+      "losses": {
+        "G": 0.22805843949317933,
+        "O": 0.0011334974318742753
+      }
+    },
+    {
+      "arm": "E12_OSRT_target_calibrated_text",
+      "pair": 1,
+      "rows": 37,
+      "step": 37,
+      "distance": 0.3948189814885457,
+      "losses": {
+        "G": 0.7151962399482727,
+        "O": 0.24050213396549225
+      }
+    }
+  ],
+  "download": {
+    "bytes": 3132355,
+    "sha256": "e8c202a9520527fb5be9d08ee39550818270f067c81334b1399d94eee4fe656a",
+    "members": 44
+  }
+}

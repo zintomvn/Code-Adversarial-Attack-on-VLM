@@ -1,0 +1,529 @@
+{
+  "checked_utc": "2026-12-02T18:56:21.774813+00:00",
+  "pipeline": {
+    "stage": "production",
+    "pid": 22046,
+    "checked_utc": "2026-12-02T18:55:59.236052+00:00",
+    "status": "running",
+    "arm": "E12_OSRT_target_calibrated_text",
+    "worker_pids": {
+      "E12_OSRT_target_calibrated_text": 25302
+    },
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "steps": 300
+  },
+  "persistence": {
+    "production_pairs_disk_verified": 2,
+    "errors": []
+  },
+  "watcher_alive": true,
+  "pilot": {
+    "passed": true,
+    "gate_type": "intervention materiality only; not efficacy or semantic validity",
+    "cutoff_count": 5880,
+    "observations": 9000,
+    "cutoff_fraction": 0.6533333333333333,
+    "mean_shadow_actual_update_changed_fraction": 0.055286313249522816,
+    "thresholds": {
+      "cutoff_margin_gt": 0.0001,
+      "cutoff_fraction_ge": 0.2,
+      "mean_shadow_update_changed_fraction_ge": 0.01
+    },
+    "finite_probes": [
+      {
+        "pair": 0,
+        "step": 1,
+        "probe": {
+          "before": {
+            "Goriginal": -1.6574543714523315,
+            "Gimage": 0.8023856759071349,
+            "Gtext": 0.1906869649887085,
+            "Gcal": 0.9930726289749146,
+            "O": 0.5496224582195282
+          },
+          "actual_after": {
+            "Goriginal": -1.8008843421936036,
+            "Gcal": 0.8496426224708558,
+            "Gimage": 0.6940431952476502,
+            "Gtext": 0.1555994212627411,
+            "O": 0.4058289587497711
+          },
+          "actual_change": {
+            "Goriginal": -0.14342997074127206,
+            "Gimage": -0.10834248065948471,
+            "Gtext": -0.035087543725967396,
+            "Gcal": -0.1434300065040588,
+            "O": -0.14379349946975706
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -1.800889539718628,
+            "Gcal": 0.8496374607086181,
+            "Gimage": 0.694040024280548,
+            "Gtext": 0.15559742748737335,
+            "O": 0.40581865906715386
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.14343516826629643,
+            "Gimage": -0.10834565162658694,
+            "Gtext": -0.035089537501335144,
+            "Gcal": -0.14343516826629643,
+            "O": -0.1438037991523743
+          }
+        }
+      },
+      {
+        "pair": 0,
+        "step": 10,
+        "probe": {
+          "before": {
+            "Goriginal": -1.974920678138733,
+            "Gimage": 0.5643482446670532,
+            "Gtext": 0.09331905841827393,
+            "Gcal": 0.6576672911643981,
+            "O": 0.327230429649353
+          },
+          "actual_after": {
+            "Goriginal": -2.1088397026062013,
+            "Gcal": 0.5237483203411102,
+            "Gimage": 0.4529930472373962,
+            "Gtext": 0.0707552693784237,
+            "O": 0.21323484778404236
+          },
+          "actual_change": {
+            "Goriginal": -0.1339190244674684,
+            "Gimage": -0.11135519742965705,
+            "Gtext": -0.02256378903985022,
+            "Gcal": -0.13391897082328796,
+            "O": -0.11399558186531064
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.1088499546051027,
+            "Gcal": 0.5237380504608155,
+            "Gimage": 0.45298752784729,
+            "Gtext": 0.07075052037835121,
+            "O": 0.21322425603866577
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.13392927646636976,
+            "Gimage": -0.11136071681976323,
+            "Gtext": -0.022568538039922717,
+            "Gcal": -0.1339292407035827,
+            "O": -0.11400617361068724
+          }
+        }
+      },
+      {
+        "pair": 0,
+        "step": 50,
+        "probe": {
+          "before": {
+            "Goriginal": -2.3702996253967283,
+            "Gimage": 0.31451389789581297,
+            "Gtext": 0,
+            "Gcal": 0.31451389789581297,
+            "O": 0.07274944111704826
+          },
+          "actual_after": {
+            "Goriginal": -2.4290340423583983,
+            "Gcal": 0.2716274201869965,
+            "Gimage": 0.2716274201869965,
+            "Gtext": 0,
+            "O": 0.04697085432708263
+          },
+          "actual_change": {
+            "Goriginal": -0.05873441696166992,
+            "Gimage": -0.042886477708816484,
+            "Gtext": 0,
+            "Gcal": -0.042886477708816484,
+            "O": -0.025778586789965627
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.4130772590637206,
+            "Gcal": 0.26554342806339265,
+            "Gimage": 0.26554342806339265,
+            "Gtext": 0,
+            "O": 0.038132565282285216
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.042777633666992276,
+            "Gimage": -0.048970469832420316,
+            "Gtext": 0,
+            "Gcal": -0.048970469832420316,
+            "O": -0.03461687583476304
+          }
+        }
+      },
+      {
+        "pair": 0,
+        "step": 150,
+        "probe": {
+          "before": {
+            "Goriginal": -2.441024112701416,
+            "Gimage": 0.26921826899051665,
+            "Gtext": 0,
+            "Gcal": 0.26921826899051665,
+            "O": 0.02136966045945883
+          },
+          "actual_after": {
+            "Goriginal": -2.50440034866333,
+            "Gcal": 0.19275918006896975,
+            "Gimage": 0.19275918006896975,
+            "Gtext": 0,
+            "O": 0.01788040647516027
+          },
+          "actual_change": {
+            "Goriginal": -0.06337623596191433,
+            "Gimage": -0.0764590889215469,
+            "Gtext": 0,
+            "Gcal": -0.0764590889215469,
+            "O": -0.0034892539842985605
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.495752668380737,
+            "Gcal": 0.18916952013969424,
+            "Gimage": 0.18916952013969424,
+            "Gtext": 0,
+            "O": 0.020488357823342088
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.05472855567932111,
+            "Gimage": -0.08004874885082242,
+            "Gtext": 0,
+            "Gcal": -0.08004874885082242,
+            "O": -0.0008813026361167431
+          }
+        }
+      },
+      {
+        "pair": 0,
+        "step": 299,
+        "probe": {
+          "before": {
+            "Goriginal": -2.4647546768188477,
+            "Gimage": 0.2623550653457642,
+            "Gtext": 0,
+            "Gcal": 0.2623550653457642,
+            "O": 0.007303997408598661
+          },
+          "actual_after": {
+            "Goriginal": -2.5152741909027094,
+            "Gcal": 0.21758489608764647,
+            "Gimage": 0.21758489608764647,
+            "Gtext": 0,
+            "O": -0.013179923640564084
+          },
+          "actual_change": {
+            "Goriginal": -0.05051951408386168,
+            "Gimage": -0.04477016925811772,
+            "Gtext": 0,
+            "Gcal": -0.04477016925811772,
+            "O": -0.020483921049162745
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.5062835693359373,
+            "Gcal": 0.20353298783302307,
+            "Gimage": 0.20353298783302307,
+            "Gtext": 0,
+            "O": -0.009169303812086582
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.04152889251708958,
+            "Gimage": -0.05882207751274113,
+            "Gtext": 0,
+            "Gcal": -0.05882207751274113,
+            "O": -0.016473301220685244
+          }
+        }
+      },
+      {
+        "pair": 1,
+        "step": 1,
+        "probe": {
+          "before": {
+            "Goriginal": -1.223306941986084,
+            "Gimage": 1.1111036777496337,
+            "Gtext": 0.3101259469985962,
+            "Gcal": 1.421229600906372,
+            "O": 0.6939716219902039
+          },
+          "actual_after": {
+            "Goriginal": -1.3118510007858277,
+            "Gcal": 1.3326855659484864,
+            "Gimage": 1.0515060901641846,
+            "Gtext": 0.2811794877052307,
+            "O": 0.6522313237190247
+          },
+          "actual_change": {
+            "Goriginal": -0.0885440587997437,
+            "Gimage": -0.059597587585449086,
+            "Gtext": -0.02894645929336548,
+            "Gcal": -0.08854403495788565,
+            "O": -0.0417402982711792
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -1.3118608713150026,
+            "Gcal": 1.3326757192611693,
+            "Gimage": 1.0514951467514038,
+            "Gtext": 0.2811805844306946,
+            "O": 0.6522446870803833
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.08855392932891859,
+            "Gimage": -0.059608530998229936,
+            "Gtext": -0.02894536256790159,
+            "Gcal": -0.08855388164520273,
+            "O": -0.0417269349098206
+          }
+        }
+      },
+      {
+        "pair": 1,
+        "step": 10,
+        "probe": {
+          "before": {
+            "Goriginal": -1.3598688125610354,
+            "Gimage": 1.0337782859802247,
+            "Gtext": 0.2533677637577057,
+            "Gcal": 1.287146019935608,
+            "O": 0.5803985834121703
+          },
+          "actual_after": {
+            "Goriginal": -1.50450599193573,
+            "Gcal": 1.142508935928345,
+            "Gimage": 0.9441615819931028,
+            "Gtext": 0.19834734201431276,
+            "O": 0.4831656455993652
+          },
+          "actual_change": {
+            "Goriginal": -0.14463717937469456,
+            "Gimage": -0.08961670398712185,
+            "Gtext": -0.055020421743392944,
+            "Gcal": -0.14463708400726305,
+            "O": -0.09723293781280512
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -1.504484724998474,
+            "Gcal": 1.1425302267074586,
+            "Gimage": 0.9441874265670775,
+            "Gtext": 0.19834276139736176,
+            "O": 0.48319098949432376
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.14461591243743865,
+            "Gimage": -0.08959085941314715,
+            "Gtext": -0.05502500236034394,
+            "Gcal": -0.14461579322814933,
+            "O": -0.09720759391784656
+          }
+        }
+      },
+      {
+        "pair": 1,
+        "step": 50,
+        "probe": {
+          "before": {
+            "Goriginal": -1.9693281412124635,
+            "Gimage": 0.6738192200660706,
+            "Gtext": 0.009361786022782325,
+            "Gcal": 0.6831809997558593,
+            "O": 0.2374394327402115
+          },
+          "actual_after": {
+            "Goriginal": -2.09261474609375,
+            "Gcal": 0.5602822661399841,
+            "Gimage": 0.5556182503700257,
+            "Gtext": 0.004664009623229504,
+            "O": 0.1907934367656708
+          },
+          "actual_change": {
+            "Goriginal": -0.12328660488128662,
+            "Gimage": -0.11820096969604499,
+            "Gtext": -0.004697776399552821,
+            "Gcal": -0.12289873361587522,
+            "O": -0.04664599597454072
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.090067195892334,
+            "Gcal": 0.5598058342933655,
+            "Gimage": 0.5547104597091675,
+            "Gtext": 0.005095373606309295,
+            "O": 0.19089539647102355
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.12073905467987034,
+            "Gimage": -0.1191087603569031,
+            "Gtext": -0.00426641241647303,
+            "Gcal": -0.12337516546249383,
+            "O": -0.04654403626918796
+          }
+        }
+      },
+      {
+        "pair": 1,
+        "step": 150,
+        "probe": {
+          "before": {
+            "Goriginal": -2.2005521297454833,
+            "Gimage": 0.44881092905998227,
+            "Gtext": 0.009927758108824491,
+            "Gcal": 0.45873868465423584,
+            "O": 0.1606393486261368
+          },
+          "actual_after": {
+            "Goriginal": -2.286213779449463,
+            "Gcal": 0.3794743478298187,
+            "Gimage": 0.3758695900440216,
+            "Gtext": 0.00360475760535337,
+            "O": 0.1327740028500557
+          },
+          "actual_change": {
+            "Goriginal": -0.08566164970397949,
+            "Gimage": -0.07294133901596067,
+            "Gtext": -0.006323000503471121,
+            "Gcal": -0.07926433682441714,
+            "O": -0.027865345776081102
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.28137321472168,
+            "Gcal": 0.3756058096885681,
+            "Gimage": 0.37181444168090816,
+            "Gtext": 0.0037913668551482257,
+            "O": 0.13237884789705276
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.08082108497619656,
+            "Gimage": -0.07699648737907411,
+            "Gtext": -0.0061363912536762655,
+            "Gcal": -0.08313287496566774,
+            "O": -0.028260500729084037
+          }
+        }
+      },
+      {
+        "pair": 1,
+        "step": 299,
+        "probe": {
+          "before": {
+            "Goriginal": -2.3427048206329344,
+            "Gimage": 0.318688976764679,
+            "Gtext": 0.009642302431166172,
+            "Gcal": 0.32833127975463866,
+            "O": 0.08071551099419594
+          },
+          "actual_after": {
+            "Goriginal": -2.4131350994110106,
+            "Gcal": 0.260464072227478,
+            "Gimage": 0.25392754673957824,
+            "Gtext": 0.006536531273741275,
+            "O": 0.060096516460180285
+          },
+          "actual_change": {
+            "Goriginal": -0.07043027877807617,
+            "Gimage": -0.06476143002510076,
+            "Gtext": -0.003105771157424897,
+            "Gcal": -0.06786720752716063,
+            "O": -0.020618994534015653
+          },
+          "contract": "same cached photos/crop/target/directions/detached weights; no controller update",
+          "calibrated_candidate_after": {
+            "Goriginal": -2.4050777435302737,
+            "Gcal": 0.2609543263912201,
+            "Gimage": 0.25237778127193455,
+            "Gtext": 0.008576542511582375,
+            "O": 0.05883943885564804
+          },
+          "calibrated_candidate_change": {
+            "Goriginal": -0.06237292289733931,
+            "Gimage": -0.06631119549274445,
+            "Gtext": -0.0010657599195837975,
+            "Gcal": -0.06737695336341853,
+            "O": -0.0218760721385479
+          }
+        }
+      }
+    ],
+    "pilot_trace_sha256": {
+      "0": "48ae0e894a3df2611f5fd5214738517e25d994a14923ee5451d320b4c593660b",
+      "1": "62724d43fac3f44e74d576b596a88980fe750735a8c6168b3ff012b9e35dace9"
+    },
+    "code_manifest_sha256": "8ec0645f482785879639f2c52309c1a23b33679bf2a0db82c39417a597091bab",
+    "expected_production_pairs": 82,
+    "selected_arms": [
+      "E12_OSRT_target_calibrated_text",
+      "E12C_OSRT_image_attraction_control",
+      "E13_OSRT_half_step_600",
+      "E14_OSRT_unit_step_600"
+    ],
+    "checked_utc": "2026-12-02T18:50:19.181635+00:00"
+  },
+  "pairs": [
+    {
+      "arm": "E12D_OSRT_calibration_audit",
+      "pair": 0,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.1663204034169515,
+      "losses": {
+        "G": -2.483383131027222,
+        "O": 0.005277558206580579
+      }
+    },
+    {
+      "arm": "E12D_OSRT_calibration_audit",
+      "pair": 1,
+      "rows": 300,
+      "step": 300,
+      "distance": 0.20971850554148355,
+      "losses": {
+        "G": -2.3389768600463867,
+        "O": 0.07932861298322677
+      }
+    },
+    {
+      "arm": "E12_OSRT_target_calibrated_text",
+      "pair": 0,
+      "rows": 13,
+      "step": 13,
+      "distance": 0.3059738874435425,
+      "losses": {
+        "G": 0.6011668682098389,
+        "O": 0.32248854041099545
+      }
+    }
+  ],
+  "download": {
+    "bytes": 2175891,
+    "sha256": "d77ecccda422e9af106e1118ee25e2d529c91d13a05267084b89b21fb87bac55",
+    "members": 38
+  }
+}
