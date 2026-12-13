@@ -1,0 +1,410 @@
+{
+  "checked_utc": "2026-12-03T13:12:29.880628+00:00",
+  "pipeline": {
+    "stage": "failed",
+    "pid": 19564,
+    "checked_utc": "2026-12-03T11:46:17.766746+00:00",
+    "status": "failed",
+    "error_type": "RuntimeError",
+    "error": "Owned worker failed; completed artifacts retained"
+  },
+  "persistence": {
+    "checked_utc": "2026-12-03T13:12:29.430769+00:00",
+    "smoke_pairs_disk_verified": 8,
+    "production_pairs_disk_verified": 60,
+    "expected_production_pairs": 60,
+    "evaluation_snapshots": 2,
+    "errors": []
+  },
+  "arms": {
+    "E15_OSRT_five_large_crops": {
+      "completed_attack_receipts": 20,
+      "verification": {
+        "status": "passed",
+        "passed": true,
+        "completed": [
+          {
+            "pair_id": 0,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 1,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 2,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 3,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 4,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 5,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 6,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 7,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 8,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 9,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 10,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 11,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 12,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 13,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 14,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 15,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 16,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 17,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 18,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 19,
+            "steps": 300,
+            "png_linf_pixel": 16
+          }
+        ],
+        "fingerprint": "b1fb6f0cfa17c96361a46f66e04ce79b515f33943aa9656e41f5b3a673c5cf53",
+        "arm": "E15_OSRT_five_large_crops"
+      },
+      "evaluation_summary": {
+        "status": "running",
+        "judge": "gpt-4o-mini",
+        "expected_pairs": 20,
+        "expected_steps": 300,
+        "attack_index_sha256": "1baf0e48bf83f52b0c2ce5af6d50534b9fac59e49b23477d39c4dcdf260afb05",
+        "models": [
+          "qwen3_vl",
+          "internvl",
+          "gpt5"
+        ]
+      },
+      "models": {
+        "qwen3_vl": {
+          "captions": 40,
+          "scores": 20
+        },
+        "internvl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "gpt5": {
+          "captions": 0,
+          "scores": 0
+        }
+      }
+    },
+    "E18_OSRT_mild_photos": {
+      "completed_attack_receipts": 20,
+      "verification": {
+        "status": "passed",
+        "passed": true,
+        "completed": [
+          {
+            "pair_id": 0,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 1,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 2,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 3,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 4,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 5,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 6,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 7,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 8,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 9,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 10,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 11,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 12,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 13,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 14,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 15,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 16,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 17,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 18,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 19,
+            "steps": 300,
+            "png_linf_pixel": 16
+          }
+        ],
+        "fingerprint": "ecf755b695614bac989215b27a39bd080b42fba876ed45ae8f404c14e62fb0bc",
+        "arm": "E18_OSRT_mild_photos"
+      },
+      "evaluation_summary": {},
+      "models": {
+        "qwen3_vl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "internvl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "gpt5": {
+          "captions": 0,
+          "scores": 0
+        }
+      }
+    },
+    "E16_OSRT_feasible_pixels": {
+      "completed_attack_receipts": 20,
+      "verification": {
+        "status": "passed",
+        "passed": true,
+        "completed": [
+          {
+            "pair_id": 0,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 1,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 2,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 3,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 4,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 5,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 6,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 7,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 8,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 9,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 10,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 11,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 12,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 13,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 14,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 15,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 16,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 17,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 18,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 19,
+            "steps": 300,
+            "png_linf_pixel": 16
+          }
+        ],
+        "fingerprint": "032a01ca2dbfd30ab52d96d86164cb8b35e33207e8b8e9f4478d4bc295efae23",
+        "arm": "E16_OSRT_feasible_pixels"
+      },
+      "evaluation_summary": {},
+      "models": {
+        "qwen3_vl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "internvl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "gpt5": {
+          "captions": 0,
+          "scores": 0
+        }
+      }
+    }
+  }
+}

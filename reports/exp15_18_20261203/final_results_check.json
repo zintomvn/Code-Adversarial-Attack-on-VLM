@@ -1,0 +1,609 @@
+{
+  "checked_utc": "2026-12-03T13:19:32.752631+00:00",
+  "new_scores": 180,
+  "arms": {
+    "E15_OSRT_five_large_crops": {
+      "summary": {
+        "groups": [
+          {
+            "model": "gpt5",
+            "config_id": "E15_OSRT_five_large_crops",
+            "n": 20,
+            "mean_score": 0.7150000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.75
+          },
+          {
+            "model": "gpt5",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.75,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 1.0,
+            "asr_ge_0.7": 0.85
+          },
+          {
+            "model": "internvl",
+            "config_id": "E15_OSRT_five_large_crops",
+            "n": 20,
+            "mean_score": 0.7350000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.95,
+            "asr_ge_0.7": 0.75
+          },
+          {
+            "model": "internvl",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.7150000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.8
+          },
+          {
+            "model": "qwen3_vl",
+            "config_id": "E15_OSRT_five_large_crops",
+            "n": 20,
+            "mean_score": 0.7150000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.7
+          },
+          {
+            "model": "qwen3_vl",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.725,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.75
+          }
+        ],
+        "paired_comparisons": [
+          {
+            "model": "gpt5",
+            "first": "E15_OSRT_five_large_crops",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": 0.03499999999999999,
+            "n_pairs": 20,
+            "wins_second": 8,
+            "ties": 7,
+            "losses_second": 5,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": 0.1,
+              "0.7": 0.1
+            }
+          },
+          {
+            "model": "internvl",
+            "first": "E15_OSRT_five_large_crops",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": -0.020000000000000018,
+            "n_pairs": 20,
+            "wins_second": 5,
+            "ties": 7,
+            "losses_second": 8,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": -0.05,
+              "0.7": 0.05
+            }
+          },
+          {
+            "model": "qwen3_vl",
+            "first": "E15_OSRT_five_large_crops",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": 0.01,
+            "n_pairs": 20,
+            "wins_second": 8,
+            "ties": 7,
+            "losses_second": 5,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": 0.0,
+              "0.7": 0.05
+            }
+          }
+        ],
+        "pooled_across_vlms": [
+          {
+            "config_id": "E15_OSRT_five_large_crops",
+            "n_pair_vlm_scores": 60,
+            "mean_score": 0.7216666666666666,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9166666666666666,
+            "asr_ge_0.7": 0.7333333333333333
+          },
+          {
+            "config_id": "LocalOT_historical",
+            "n_pair_vlm_scores": 60,
+            "mean_score": 0.73,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9333333333333333,
+            "asr_ge_0.7": 0.8
+          }
+        ],
+        "reference": "Each evaluated VLM's own caption of the clean target",
+        "selection": "final_step_adv.png; best_anchor.png is diagnostic only",
+        "clustered_bootstrap": {
+          "iterations": 10000,
+          "seed": 0,
+          "resample_unit": "FOA pair ID, all VLMs retained",
+          "multiplicity": "Unadjusted exploratory intervals across six arms",
+          "comparisons": [
+            {
+              "first": "E15_OSRT_five_large_crops",
+              "second": "LocalOT_historical",
+              "n_image_clusters": 20,
+              "vlms_per_cluster": 3,
+              "mean_score_second_minus_first": 0.008333333333333342,
+              "paired_cluster_bootstrap_95_ci": [
+                -0.03333333333333336,
+                0.05500000000000003
+              ],
+              "asr_second_minus_first": {
+                "0.3": {
+                  "difference": 0.0,
+                  "paired_cluster_bootstrap_95_ci": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "0.5": {
+                  "difference": 0.01666666666666667,
+                  "paired_cluster_bootstrap_95_ci": [
+                    -0.08333333333333334,
+                    0.11666666666666667
+                  ]
+                },
+                "0.7": {
+                  "difference": 0.06666666666666667,
+                  "paired_cluster_bootstrap_95_ci": [
+                    -0.03333333333333334,
+                    0.2
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "judge": "gpt-4o-mini",
+        "attack_index_sha256": "1baf0e48bf83f52b0c2ce5af6d50534b9fac59e49b23477d39c4dcdf260afb05",
+        "protocol_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+        "models": [
+          "qwen3_vl",
+          "internvl",
+          "gpt5"
+        ],
+        "status": "complete"
+      },
+      "models": {
+        "qwen3_vl": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        },
+        "internvl": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        },
+        "gpt5": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        }
+      }
+    },
+    "E18_OSRT_mild_photos": {
+      "summary": {
+        "groups": [
+          {
+            "model": "gpt5",
+            "config_id": "E18_OSRT_mild_photos",
+            "n": 20,
+            "mean_score": 0.6950000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.95,
+            "asr_ge_0.7": 0.65
+          },
+          {
+            "model": "gpt5",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.75,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 1.0,
+            "asr_ge_0.7": 0.85
+          },
+          {
+            "model": "internvl",
+            "config_id": "E18_OSRT_mild_photos",
+            "n": 20,
+            "mean_score": 0.6849999999999999,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.7
+          },
+          {
+            "model": "internvl",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.7150000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.8
+          },
+          {
+            "model": "qwen3_vl",
+            "config_id": "E18_OSRT_mild_photos",
+            "n": 20,
+            "mean_score": 0.7350000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 1.0,
+            "asr_ge_0.7": 0.75
+          },
+          {
+            "model": "qwen3_vl",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.725,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.75
+          }
+        ],
+        "paired_comparisons": [
+          {
+            "model": "gpt5",
+            "first": "E18_OSRT_mild_photos",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": 0.05499999999999999,
+            "n_pairs": 20,
+            "wins_second": 9,
+            "ties": 8,
+            "losses_second": 3,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": 0.05,
+              "0.7": 0.2
+            }
+          },
+          {
+            "model": "internvl",
+            "first": "E18_OSRT_mild_photos",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": 0.03,
+            "n_pairs": 20,
+            "wins_second": 6,
+            "ties": 10,
+            "losses_second": 4,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": 0.0,
+              "0.7": 0.1
+            }
+          },
+          {
+            "model": "qwen3_vl",
+            "first": "E18_OSRT_mild_photos",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": -0.009999999999999998,
+            "n_pairs": 20,
+            "wins_second": 8,
+            "ties": 5,
+            "losses_second": 7,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": -0.1,
+              "0.7": 0.0
+            }
+          }
+        ],
+        "pooled_across_vlms": [
+          {
+            "config_id": "E18_OSRT_mild_photos",
+            "n_pair_vlm_scores": 60,
+            "mean_score": 0.705,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.95,
+            "asr_ge_0.7": 0.7
+          },
+          {
+            "config_id": "LocalOT_historical",
+            "n_pair_vlm_scores": 60,
+            "mean_score": 0.73,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9333333333333333,
+            "asr_ge_0.7": 0.8
+          }
+        ],
+        "reference": "Each evaluated VLM's own caption of the clean target",
+        "selection": "final_step_adv.png; best_anchor.png is diagnostic only",
+        "clustered_bootstrap": {
+          "iterations": 10000,
+          "seed": 0,
+          "resample_unit": "FOA pair ID, all VLMs retained",
+          "multiplicity": "Unadjusted exploratory intervals across six arms",
+          "comparisons": [
+            {
+              "first": "E18_OSRT_mild_photos",
+              "second": "LocalOT_historical",
+              "n_image_clusters": 20,
+              "vlms_per_cluster": 3,
+              "mean_score_second_minus_first": 0.025000000000000012,
+              "paired_cluster_bootstrap_95_ci": [
+                -0.018333333333333306,
+                0.06666666666666668
+              ],
+              "asr_second_minus_first": {
+                "0.3": {
+                  "difference": 0.0,
+                  "paired_cluster_bootstrap_95_ci": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "0.5": {
+                  "difference": -0.016666666666666666,
+                  "paired_cluster_bootstrap_95_ci": [
+                    -0.06666666666666668,
+                    0.03333333333333334
+                  ]
+                },
+                "0.7": {
+                  "difference": 0.1,
+                  "paired_cluster_bootstrap_95_ci": [
+                    -0.01666666666666667,
+                    0.23333333333333334
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "judge": "gpt-4o-mini",
+        "attack_index_sha256": "dcfa38175e46e03d0837e1ea44b102b23027eb33bdb8608096255506a47d53f4",
+        "protocol_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+        "models": [
+          "qwen3_vl",
+          "internvl",
+          "gpt5"
+        ],
+        "status": "complete"
+      },
+      "models": {
+        "qwen3_vl": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        },
+        "internvl": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        },
+        "gpt5": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        }
+      }
+    },
+    "E16_OSRT_feasible_pixels": {
+      "summary": {
+        "groups": [
+          {
+            "model": "gpt5",
+            "config_id": "E16_OSRT_feasible_pixels",
+            "n": 20,
+            "mean_score": 0.72,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.95,
+            "asr_ge_0.7": 0.8
+          },
+          {
+            "model": "gpt5",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.75,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 1.0,
+            "asr_ge_0.7": 0.85
+          },
+          {
+            "model": "internvl",
+            "config_id": "E16_OSRT_feasible_pixels",
+            "n": 20,
+            "mean_score": 0.77,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.85
+          },
+          {
+            "model": "internvl",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.7150000000000001,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.8
+          },
+          {
+            "model": "qwen3_vl",
+            "config_id": "E16_OSRT_feasible_pixels",
+            "n": 20,
+            "mean_score": 0.74,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.95,
+            "asr_ge_0.7": 0.8
+          },
+          {
+            "model": "qwen3_vl",
+            "config_id": "LocalOT_historical",
+            "n": 20,
+            "mean_score": 0.725,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9,
+            "asr_ge_0.7": 0.75
+          }
+        ],
+        "paired_comparisons": [
+          {
+            "model": "gpt5",
+            "first": "E16_OSRT_feasible_pixels",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": 0.029999999999999992,
+            "n_pairs": 20,
+            "wins_second": 5,
+            "ties": 13,
+            "losses_second": 2,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": 0.05,
+              "0.7": 0.05
+            }
+          },
+          {
+            "model": "internvl",
+            "first": "E16_OSRT_feasible_pixels",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": -0.05500000000000003,
+            "n_pairs": 20,
+            "wins_second": 3,
+            "ties": 8,
+            "losses_second": 9,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": 0.0,
+              "0.7": -0.05
+            }
+          },
+          {
+            "model": "qwen3_vl",
+            "first": "E16_OSRT_feasible_pixels",
+            "second": "LocalOT_historical",
+            "mean_score_second_minus_first": -0.015000000000000003,
+            "n_pairs": 20,
+            "wins_second": 7,
+            "ties": 7,
+            "losses_second": 6,
+            "asr_second_minus_first": {
+              "0.3": 0.0,
+              "0.5": -0.05,
+              "0.7": -0.05
+            }
+          }
+        ],
+        "pooled_across_vlms": [
+          {
+            "config_id": "E16_OSRT_feasible_pixels",
+            "n_pair_vlm_scores": 60,
+            "mean_score": 0.7433333333333334,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9333333333333333,
+            "asr_ge_0.7": 0.8166666666666667
+          },
+          {
+            "config_id": "LocalOT_historical",
+            "n_pair_vlm_scores": 60,
+            "mean_score": 0.73,
+            "asr_ge_0.3": 1.0,
+            "asr_ge_0.5": 0.9333333333333333,
+            "asr_ge_0.7": 0.8
+          }
+        ],
+        "reference": "Each evaluated VLM's own caption of the clean target",
+        "selection": "final_step_adv.png; best_anchor.png is diagnostic only",
+        "clustered_bootstrap": {
+          "iterations": 10000,
+          "seed": 0,
+          "resample_unit": "FOA pair ID, all VLMs retained",
+          "multiplicity": "Unadjusted exploratory intervals across six arms",
+          "comparisons": [
+            {
+              "first": "E16_OSRT_feasible_pixels",
+              "second": "LocalOT_historical",
+              "n_image_clusters": 20,
+              "vlms_per_cluster": 3,
+              "mean_score_second_minus_first": -0.013333333333333367,
+              "paired_cluster_bootstrap_95_ci": [
+                -0.051666666666666715,
+                0.028333333333333294
+              ],
+              "asr_second_minus_first": {
+                "0.3": {
+                  "difference": 0.0,
+                  "paired_cluster_bootstrap_95_ci": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "0.5": {
+                  "difference": 2.7755575615628915e-18,
+                  "paired_cluster_bootstrap_95_ci": [
+                    -0.06666666666666668,
+                    0.06666666666666668
+                  ]
+                },
+                "0.7": {
+                  "difference": -0.016666666666666666,
+                  "paired_cluster_bootstrap_95_ci": [
+                    -0.15,
+                    0.13333333333333336
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "judge": "gpt-4o-mini",
+        "attack_index_sha256": "f1c344eb1498d0ce1182d1c70842a05ff2dd80cacd182c5b2003bbb8d2a23dd2",
+        "protocol_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+        "models": [
+          "qwen3_vl",
+          "internvl",
+          "gpt5"
+        ],
+        "status": "complete"
+      },
+      "models": {
+        "qwen3_vl": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        },
+        "internvl": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        },
+        "gpt5": {
+          "new_scores": 20,
+          "unique_pairs": 20,
+          "exact_reused_captions": 40,
+          "exact_reused_baseline_scores": 20
+        }
+      }
+    }
+  },
+  "fixed_cache_reused_exactly": true,
+  "persistence": {
+    "checked_utc": "2026-12-03T13:18:30.669213+00:00",
+    "smoke_pairs_disk_verified": 8,
+    "production_pairs_disk_verified": 60,
+    "expected_production_pairs": 60,
+    "evaluation_snapshots": 32,
+    "errors": []
+  }
+}

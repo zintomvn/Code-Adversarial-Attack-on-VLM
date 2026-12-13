@@ -1,0 +1,454 @@
+{
+  "checked_utc": "2026-12-03T13:14:04.169674+00:00",
+  "pipeline": {
+    "stage": "caption_evaluate",
+    "pid": 1025,
+    "checked_utc": "2026-12-03T13:13:32.859903+00:00",
+    "status": "running",
+    "arm": "E15_OSRT_five_large_crops",
+    "worker_pids": {
+      "E15_OSRT_five_large_crops": 1072
+    },
+    "recovery": "evaluation only; attacks reused"
+  },
+  "persistence": {
+    "checked_utc": "2026-12-03T13:13:59.559953+00:00",
+    "smoke_pairs_disk_verified": 8,
+    "production_pairs_disk_verified": 60,
+    "expected_production_pairs": 60,
+    "evaluation_snapshots": 5,
+    "errors": []
+  },
+  "arms": {
+    "E15_OSRT_five_large_crops": {
+      "completed_attack_receipts": 20,
+      "verification": {
+        "status": "passed",
+        "passed": true,
+        "completed": [
+          {
+            "pair_id": 0,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 1,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 2,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 3,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 4,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 5,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 6,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 7,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 8,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 9,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 10,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 11,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 12,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 13,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 14,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 15,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 16,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 17,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 18,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 19,
+            "steps": 300,
+            "png_linf_pixel": 16
+          }
+        ],
+        "fingerprint": "b1fb6f0cfa17c96361a46f66e04ce79b515f33943aa9656e41f5b3a673c5cf53",
+        "arm": "E15_OSRT_five_large_crops"
+      },
+      "evaluation_summary": {
+        "status": "running",
+        "judge": "gpt-4o-mini",
+        "expected_pairs": 20,
+        "expected_steps": 300,
+        "attack_index_sha256": "1baf0e48bf83f52b0c2ce5af6d50534b9fac59e49b23477d39c4dcdf260afb05",
+        "models": [
+          "qwen3_vl",
+          "internvl",
+          "gpt5"
+        ]
+      },
+      "models": {
+        "qwen3_vl": {
+          "captions": 60,
+          "scores": 35
+        },
+        "internvl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "gpt5": {
+          "captions": 0,
+          "scores": 0
+        }
+      }
+    },
+    "E18_OSRT_mild_photos": {
+      "completed_attack_receipts": 20,
+      "verification": {
+        "status": "passed",
+        "passed": true,
+        "completed": [
+          {
+            "pair_id": 0,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 1,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 2,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 3,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 4,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 5,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 6,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 7,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 8,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 9,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 10,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 11,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 12,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 13,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 14,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 15,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 16,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 17,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 18,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 19,
+            "steps": 300,
+            "png_linf_pixel": 16
+          }
+        ],
+        "fingerprint": "ecf755b695614bac989215b27a39bd080b42fba876ed45ae8f404c14e62fb0bc",
+        "arm": "E18_OSRT_mild_photos"
+      },
+      "evaluation_summary": {},
+      "models": {
+        "qwen3_vl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "internvl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "gpt5": {
+          "captions": 0,
+          "scores": 0
+        }
+      }
+    },
+    "E16_OSRT_feasible_pixels": {
+      "completed_attack_receipts": 20,
+      "verification": {
+        "status": "passed",
+        "passed": true,
+        "completed": [
+          {
+            "pair_id": 0,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 1,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 2,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 3,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 4,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 5,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 6,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 7,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 8,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 9,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 10,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 11,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 12,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 13,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 14,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 15,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 16,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 17,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 18,
+            "steps": 300,
+            "png_linf_pixel": 16
+          },
+          {
+            "pair_id": 19,
+            "steps": 300,
+            "png_linf_pixel": 16
+          }
+        ],
+        "fingerprint": "032a01ca2dbfd30ab52d96d86164cb8b35e33207e8b8e9f4478d4bc295efae23",
+        "arm": "E16_OSRT_feasible_pixels"
+      },
+      "evaluation_summary": {},
+      "models": {
+        "qwen3_vl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "internvl": {
+          "captions": 0,
+          "scores": 0
+        },
+        "gpt5": {
+          "captions": 0,
+          "scores": 0
+        }
+      }
+    }
+  },
+  "caption_dependency_verified.json": {
+    "versions": {
+      "torch": "2.11.0",
+      "transformers": "5.20.1",
+      "accelerate": "1.16.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "credential_available": true
+  },
+  "evaluation_resume_receipt.json": {
+    "pid": 1025,
+    "checked_utc": "2026-12-03T13:13:20.531739+00:00",
+    "scope": "caption and evaluate only",
+    "attacks_reused": 60
+  },
+  "eval_log_tail": [
+    "{\"status\": \"passed\", \"passed\": true, \"completed\": [{\"pair_id\": 0, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 1, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 2, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 3, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 4, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 5, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 6, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 7, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 8, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 9, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 10, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 11, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 12, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 13, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 14, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 15, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 16, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 17, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 18, \"steps\": 300, \"png_linf_pixel\": 16}, {\"pair_id\": 19, \"steps\": 300, \"png_linf_pixel\": 16}], \"fingerprint\": \"b1fb6f0cfa17c96361a46f66e04ce79b515f33943aa9656e41f5b3a673c5cf53\", \"arm\": \"E15_OSRT_five_large_crops\"}",
+    "{\"stage\": \"caption_evaluate\", \"pid\": 1025, \"checked_utc\": \"2026-12-03T13:13:32.859903+00:00\", \"status\": \"running\", \"arm\": \"E15_OSRT_five_large_crops\", \"worker_pids\": {\"E15_OSRT_five_large_crops\": 1072}, \"recovery\": \"evaluation only; attacks reused\"}"
+  ],
+  "worker_log_tail": [
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "/tmp/uv-venv/lib/python3.13/site-packages/bitsandbytes/backends/cuda/ops.py:957: UserWarning: inner dimension (4304) is not aligned for fast kernel with blocksize=64, falling back to slower implementation.",
+    "  warn(",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`",
+    "[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`"
+  ],
+  "caption_events": [
+    "{\"timestamp_utc\": \"2026-12-03T13:14:01.756411+00:00\", \"event\": \"judge_completed\", \"caption_model\": \"qwen3_vl\", \"config_id\": \"E15_OSRT_five_large_crops\", \"pair_id\": 11, \"seconds\": 0.4832744079994882}",
+    "{\"timestamp_utc\": \"2026-12-03T13:14:02.303469+00:00\", \"event\": \"judge_completed\", \"caption_model\": \"qwen3_vl\", \"config_id\": \"E15_OSRT_five_large_crops\", \"pair_id\": 12, \"seconds\": 0.5457398380003724}",
+    "{\"timestamp_utc\": \"2026-12-03T13:14:02.801574+00:00\", \"event\": \"judge_completed\", \"caption_model\": \"qwen3_vl\", \"config_id\": \"E15_OSRT_five_large_crops\", \"pair_id\": 13, \"seconds\": 0.49616423599945847}",
+    "{\"timestamp_utc\": \"2026-12-03T13:14:03.490964+00:00\", \"event\": \"judge_completed\", \"caption_model\": \"qwen3_vl\", \"config_id\": \"E15_OSRT_five_large_crops\", \"pair_id\": 14, \"seconds\": 0.6875775459993747}"
+  ],
+  "watcher_alive": true,
+  "gpu": "0 %, 6679 MiB"
+}

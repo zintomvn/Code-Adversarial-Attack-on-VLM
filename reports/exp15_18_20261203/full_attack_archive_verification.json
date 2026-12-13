@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "zip_sha256": "79bb171005611674320413d9c18bee7da6c30b9707f21f061c7227dd99fe59a1",
+  "bytes": 50411365,
+  "members": 310,
+  "all_member_sha256_verified": true,
+  "receipts": 60,
+  "trajectories": 60,
+  "total_trajectory_rows": 18000,
+  "archive_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp15_18_20261203\\exp15_16_18_all60_attack_logs_images.zip",
+  "raw_path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp15_18_20261203\\raw_attack_complete"
+}
