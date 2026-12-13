@@ -1,0 +1,2722 @@
+{
+  "status": "passed_independent_saved_log_audit",
+  "source_rows_E11": 6000,
+  "n_pair_clusters": 20,
+  "source_rows_E8": 600,
+  "E11_mean_distance_by_step": {
+    "1": 0.6152582804361979,
+    "50": 0.3832615246375402,
+    "100": 0.27753917475541434,
+    "150": 0.23713550766309105,
+    "200": 0.21654075384140015,
+    "300": 0.1986491193373998
+  },
+  "archived_E1_mean_distance_by_step": {
+    "1": 0.6082488010327022,
+    "50": 0.2887667546669642,
+    "100": 0.2264661818742752,
+    "200": 0.19738311767578126,
+    "300": 0.1881834516922633
+  },
+  "E1_step150": {
+    "available_exact": false,
+    "bin141_150_mean": 0.2078419527411461,
+    "note": "Bin is not exact step150; E1 raw trajectories absent from this local package"
+  },
+  "phases": {
+    "early_1_50": {
+      "n_steps": 1000,
+      "fixed_distance": 0.48566470344861346,
+      "raw_GO_cosine": 0.16784253285271633,
+      "raw_GO_negative_fraction": 0.268,
+      "actual_step_harm_fraction": {
+        "G": 0.0,
+        "O": 0.007
+      },
+      "actual_step_union_harm_fraction": 0.007,
+      "step_l1_mean": 0.33799150988459586,
+      "outward_blocked_fraction": 0.00019751806623389713,
+      "bound_occupancy": 0.0002720689784073329,
+      "delta_changed_fraction": 0.6759830197691917,
+      "image_out_of_range_fraction": 0.0111823113782375,
+      "component_gradient_norm": {
+        "G": 0.0049101670717354865,
+        "O": 0.002001279680582229
+      },
+      "losses": {
+        "G": -1.5665326265335084,
+        "O": 0.4294031696297228
+      },
+      "embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.6519539664685726,
+          0.5919499529898167,
+          0.5077933447808027
+        ],
+        "post_full_image_text_cosines": [
+          0.22398161725699903,
+          0.20070764791965484,
+          0.10685279292520136
+        ],
+        "post_full_image_source_cosines": [
+          0.7681291757524014,
+          0.8269789707660675,
+          0.750719503313303
+        ]
+      }
+    },
+    "middle_101_200": {
+      "n_steps": 2000,
+      "fixed_distance": 0.24044690227508544,
+      "raw_GO_cosine": 0.014213512426910387,
+      "raw_GO_negative_fraction": 0.4965,
+      "actual_step_harm_fraction": {
+        "G": 0.0,
+        "O": 0.0185
+      },
+      "actual_step_union_harm_fraction": 0.0185,
+      "step_l1_mean": 0.3271485422551632,
+      "outward_blocked_fraction": 0.015569289135280997,
+      "bound_occupancy": 0.028563828091369942,
+      "delta_changed_fraction": 0.6542970845103264,
+      "image_out_of_range_fraction": 0.026324895839672537,
+      "component_gradient_norm": {
+        "G": 0.0029186204666038977,
+        "O": 0.0014515883391723037
+      },
+      "losses": {
+        "G": -2.203764144921303,
+        "O": 0.11351351861885652
+      },
+      "embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8659594478905202,
+          0.8147253358662129,
+          0.7956244827210903
+        ],
+        "post_full_image_text_cosines": [
+          0.33133394476771355,
+          0.31048158611357213,
+          0.3076280365884304
+        ],
+        "post_full_image_source_cosines": [
+          0.48890066251158715,
+          0.5273812949061394,
+          0.40017665596306323
+        ]
+      }
+    },
+    "late_201_300": {
+      "n_steps": 2000,
+      "fixed_distance": 0.20620927345752715,
+      "raw_GO_cosine": -0.024235228882171625,
+      "raw_GO_negative_fraction": 0.5485,
+      "actual_step_harm_fraction": {
+        "G": 0.0005,
+        "O": 0.0205
+      },
+      "actual_step_union_harm_fraction": 0.021,
+      "step_l1_mean": 0.3220876563638449,
+      "outward_blocked_fraction": 0.02263575832382776,
+      "bound_occupancy": 0.04498581564892083,
+      "delta_changed_fraction": 0.6441753127276898,
+      "image_out_of_range_fraction": 0.032005021655902965,
+      "component_gradient_norm": {
+        "G": 0.0023470204272598495,
+        "O": 0.0013466545126284474
+      },
+      "losses": {
+        "G": -2.3018634885072706,
+        "O": 0.07300438501921672
+      },
+      "embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8868988115787506,
+          0.8530148293375969,
+          0.8395501056015492
+        ],
+        "post_full_image_text_cosines": [
+          0.34409974844753743,
+          0.3290962046533823,
+          0.33093741060048343
+        ],
+        "post_full_image_source_cosines": [
+          0.46543271152675153,
+          0.4896455735564232,
+          0.36643678895384074
+        ]
+      }
+    },
+    "all": {
+      "n_steps": 6000,
+      "fixed_distance": 0.28313211692041823,
+      "raw_GO_cosine": 0.039577636842372914,
+      "raw_GO_negative_fraction": 0.45416666666666666,
+      "actual_step_harm_fraction": {
+        "G": 0.00016666666666666666,
+        "O": 0.017
+      },
+      "actual_step_union_harm_fraction": 0.017166666666666667,
+      "step_l1_mean": 0.32822235227624574,
+      "outward_blocked_fraction": 0.013707653227629634,
+      "bound_occupancy": 0.026062093119719673,
+      "delta_changed_fraction": 0.6564447045524915,
+      "image_out_of_range_fraction": 0.024575835888671765,
+      "component_gradient_norm": {
+        "G": 0.0031836099651894375,
+        "O": 0.0015472631380155993
+      },
+      "losses": {
+        "G": -2.094549139682452,
+        "O": 0.16711789523089324
+      },
+      "embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8273868755251169,
+          0.7762779961675406,
+          0.7460136186356345
+        ],
+        "post_full_image_text_cosines": [
+          0.3129553117354711,
+          0.29089886402835446,
+          0.27345549657801166
+        ],
+        "post_full_image_source_cosines": [
+          0.5375529990345239,
+          0.5806954712718725,
+          0.46142713840554156
+        ]
+      }
+    }
+  },
+  "finite_step_probe_summary": {
+    "n": 100,
+    "increases_gt_1e_5": {
+      "G": 0,
+      "O": 2
+    },
+    "mean_changes": {
+      "G": -0.07527741634845735,
+      "O": -0.03226274482853478
+    },
+    "increasing_cases": [
+      {
+        "pair_id": 5,
+        "step": 299,
+        "actual_harm": {
+          "G": false,
+          "O": true
+        },
+        "change": {
+          "G": -0.09010944366455043,
+          "O": 0.006968054734170438
+        }
+      },
+      {
+        "pair_id": 15,
+        "step": 150,
+        "actual_harm": {
+          "G": false,
+          "O": true
+        },
+        "change": {
+          "G": -0.08255465030670184,
+          "O": 0.003812896460294715
+        }
+      }
+    ],
+    "actual_harm_and_same_component_increases": [
+      {
+        "pair_id": 5,
+        "step": 299,
+        "actual_harm": {
+          "G": false,
+          "O": true
+        },
+        "change": {
+          "G": -0.09010944366455043,
+          "O": 0.006968054734170438
+        }
+      },
+      {
+        "pair_id": 15,
+        "step": 150,
+        "actual_harm": {
+          "G": false,
+          "O": true
+        },
+        "change": {
+          "G": -0.08255465030670184,
+          "O": 0.003812896460294715
+        }
+      }
+    ]
+  },
+  "E8_same_two_pairs": {
+    "0": {
+      "rows": 300,
+      "distances": {
+        "1": 0.4921928445498149,
+        "50": 0.20607829093933105,
+        "100": 0.1885798176129659,
+        "150": 0.1814135511716207,
+        "200": 0.17218919595082602,
+        "300": 0.1663204034169515
+      },
+      "phases": {
+        "all": {
+          "n_steps": 300,
+          "fixed_distance": 0.19325765622986688,
+          "raw_GO_cosine": -0.13337002925740987,
+          "raw_GO_negative_fraction": 0.7,
+          "actual_step_harm_fraction": {
+            "G": 0.0,
+            "O": 0.01
+          },
+          "actual_step_union_harm_fraction": 0.01,
+          "step_l1_mean": 0.5531551263729731,
+          "outward_blocked_fraction": 0.018705622495229668,
+          "bound_occupancy": 0.045921267171700794,
+          "delta_changed_fraction": 0.5531551263729731,
+          "image_out_of_range_fraction": 0.1531165822315961,
+          "component_gradient_norm": {
+            "G": 0.0016798281446487333,
+            "O": 0.0011431847623316572
+          },
+          "losses": {
+            "G": -2.397393146832784,
+            "O": 0.050322105646914375
+          },
+          "embedding_cosines": {
+            "post_full_image_target_cosines": [
+              0.8702920943498611,
+              0.8903400808572769,
+              0.862431298494339
+            ],
+            "post_full_image_text_cosines": [
+              0.33737814128398896,
+              0.3039298563698928,
+              0.34817701009412605
+            ],
+            "post_full_image_source_cosines": [
+              0.5599876827001572,
+              0.6062620667616526,
+              0.5291737780968349
+            ]
+          }
+        },
+        "late_201_300": {
+          "n_steps": 100,
+          "fixed_distance": 0.1689021819829941,
+          "raw_GO_cosine": -0.17916224788050034,
+          "raw_GO_negative_fraction": 0.73,
+          "actual_step_harm_fraction": {
+            "G": 0.0,
+            "O": 0.02
+          },
+          "actual_step_union_harm_fraction": 0.02,
+          "step_l1_mean": 0.516170269548893,
+          "outward_blocked_fraction": 0.02536597792059183,
+          "bound_occupancy": 0.06578363995999098,
+          "delta_changed_fraction": 0.516170269548893,
+          "image_out_of_range_fraction": 0.1982271698117256,
+          "component_gradient_norm": {
+            "G": 0.0014242743595968932,
+            "O": 0.0010647157963830979
+          },
+          "losses": {
+            "G": -2.464096014022827,
+            "O": 0.0029870950923505
+          },
+          "embedding_cosines": {
+            "post_full_image_target_cosines": [
+              0.8812959653139114,
+              0.9242232900857925,
+              0.8884193938970566
+            ],
+            "post_full_image_text_cosines": [
+              0.34659731477499006,
+              0.31771962076425553,
+              0.367085343003273
+            ],
+            "post_full_image_source_cosines": [
+              0.5423530346155166,
+              0.5933515048027038,
+              0.5032455632090569
+            ]
+          }
+        }
+      }
+    },
+    "1": {
+      "rows": 300,
+      "distances": {
+        "1": 0.6219469308853149,
+        "50": 0.36472264925638836,
+        "100": 0.2752550443013509,
+        "150": 0.24411608775456747,
+        "200": 0.2227512796719869,
+        "300": 0.20971850554148355
+      },
+      "phases": {
+        "all": {
+          "n_steps": 300,
+          "fixed_distance": 0.2825721774498622,
+          "raw_GO_cosine": 0.1343409177378434,
+          "raw_GO_negative_fraction": 0.29,
+          "actual_step_harm_fraction": {
+            "G": 0.0,
+            "O": 0.006666666666666667
+          },
+          "actual_step_union_harm_fraction": 0.006666666666666667,
+          "step_l1_mean": 0.6358732476830482,
+          "outward_blocked_fraction": 0.04449646042058399,
+          "bound_occupancy": 0.09532733453806334,
+          "delta_changed_fraction": 0.6358732476830482,
+          "image_out_of_range_fraction": 0.028776860372163357,
+          "component_gradient_norm": {
+            "G": 0.0019412288890453056,
+            "O": 0.0009155324588452156
+          },
+          "losses": {
+            "G": -2.1478939770857495,
+            "O": 0.1699557606521994
+          },
+          "embedding_cosines": {
+            "post_full_image_target_cosines": [
+              0.8272978613773981,
+              0.786922876238823,
+              0.7427353411912918
+            ],
+            "post_full_image_text_cosines": [
+              0.3074062669277191,
+              0.2871398654580116,
+              0.24875797355547546
+            ],
+            "post_full_image_source_cosines": [
+              0.5833942572275798,
+              0.5754583391547203,
+              0.44521340290705363
+            ]
+          }
+        },
+        "late_201_300": {
+          "n_steps": 100,
+          "fixed_distance": 0.21622446298599243,
+          "raw_GO_cosine": 0.12471977093398116,
+          "raw_GO_negative_fraction": 0.34,
+          "actual_step_harm_fraction": {
+            "G": 0.0,
+            "O": 0.01
+          },
+          "actual_step_union_harm_fraction": 0.01,
+          "step_l1_mean": 0.6293601077795029,
+          "outward_blocked_fraction": 0.060800846554338935,
+          "bound_occupancy": 0.13519085861742497,
+          "delta_changed_fraction": 0.6293601077795029,
+          "image_out_of_range_fraction": 0.03346746042370796,
+          "component_gradient_norm": {
+            "G": 0.001742536729434505,
+            "O": 0.0008693602308630943
+          },
+          "losses": {
+            "G": -2.30773464846611,
+            "O": 0.10163542972318827
+          },
+          "embedding_cosines": {
+            "post_full_image_target_cosines": [
+              0.8716762733459472,
+              0.8650160372257233,
+              0.8492453879117966
+            ],
+            "post_full_image_text_cosines": [
+              0.3169707226753235,
+              0.3035963696241379,
+              0.282626591026783
+            ],
+            "post_full_image_source_cosines": [
+              0.5244141656160355,
+              0.4978565689921379,
+              0.36789262413978574
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pair_outcomes": {
+    "proxy_distance_higher_than_E1": 18,
+    "caption_mean_lower_than_E1": 13,
+    "mean_final_regret": 0.0016311923662821442,
+    "mean_distance_reduction_after150": 0.03848638832569122
+  },
+  "model_score_changes": {
+    "qwen3_vl": {
+      "E11": 0.6900000000000001,
+      "E1": 0.705,
+      "mean_difference": -0.015000000000000013,
+      "wins": 7,
+      "ties": 6,
+      "losses": 7
+    },
+    "internvl": {
+      "E11": 0.665,
+      "E1": 0.755,
+      "mean_difference": -0.09000000000000001,
+      "wins": 4,
+      "ties": 7,
+      "losses": 9
+    },
+    "gpt5": {
+      "E11": 0.67,
+      "E1": 0.755,
+      "mean_difference": -0.08499999999999999,
+      "wins": 2,
+      "ties": 8,
+      "losses": 10
+    }
+  },
+  "largest_caption_regressions": [
+    {
+      "pair_id": 9,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.5,
+          "E1": 0.8,
+          "difference": -0.30000000000000004
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        },
+        "gpt5": {
+          "E11": 0.4,
+          "E1": 0.8,
+          "difference": -0.4
+        }
+      },
+      "pooled_score_E11": 0.5333333333333333,
+      "pooled_score_E1": 0.8333333333333334,
+      "pooled_score_difference": -0.30000000000000004,
+      "E11_final_distance": 0.19170679648717245,
+      "E1_final_distance": 0.17768530050913492,
+      "E11_distance_difference_vs_E1": 0.014021495978037535,
+      "best_distance": 0.1908687949180603,
+      "best_step": 299,
+      "final_regret": 0.0008380015691121512,
+      "distance_reduction_after150": 0.02023218075434366,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.19539973199367522,
+        "raw_GO_cosine": 0.08785368726657491,
+        "raw_GO_negative_fraction": 0.41,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.01
+        },
+        "actual_step_union_harm_fraction": 0.01,
+        "step_l1_mean": 0.3174077832698822,
+        "outward_blocked_fraction": 0.02508443558588624,
+        "bound_occupancy": 0.048727810494601724,
+        "delta_changed_fraction": 0.6348155665397645,
+        "image_out_of_range_fraction": 0.014501554211601615,
+        "component_gradient_norm": {
+          "G": 0.0019803005148423835,
+          "O": 0.0013521194277564064
+        },
+        "losses": {
+          "G": -2.3738981676101685,
+          "O": 0.060437214698642494
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9184086173772812,
+            0.8872586745023727,
+            0.8628218585252762
+          ],
+          "post_full_image_text_cosines": [
+            0.33722019821405413,
+            0.32824965089559555,
+            0.32306154906749723
+          ],
+          "post_full_image_source_cosines": [
+            0.44662382811307905,
+            0.4766544744372368,
+            0.2712473157048225
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9221874475479126,
+          0.8929039239883423,
+          0.8657354116439819
+        ],
+        "post_full_image_text_cosines": [
+          0.3408748507499695,
+          0.3317389488220215,
+          0.3203411400318146
+        ],
+        "post_full_image_source_cosines": [
+          0.4401407539844513,
+          0.4783034324645996,
+          0.2676811218261719
+        ]
+      }
+    },
+    {
+      "pair_id": 19,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.7,
+          "difference": -0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.3,
+          "E1": 0.8,
+          "difference": -0.5
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.9,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.5666666666666667,
+      "pooled_score_E1": 0.7999999999999999,
+      "pooled_score_difference": -0.2333333333333333,
+      "E11_final_distance": 0.24791582425435385,
+      "E1_final_distance": 0.24380892515182495,
+      "E11_distance_difference_vs_E1": 0.004106899102528899,
+      "best_distance": 0.2439760168393453,
+      "best_step": 294,
+      "final_regret": 0.003939807415008545,
+      "distance_reduction_after150": 0.041876455148061126,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.25675608674685163,
+        "raw_GO_cosine": 0.2623950130356518,
+        "raw_GO_negative_fraction": 0.18,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.32619326025247575,
+        "outward_blocked_fraction": 0.02910627856850624,
+        "bound_occupancy": 0.05323242083191872,
+        "delta_changed_fraction": 0.6523865205049515,
+        "image_out_of_range_fraction": 0.024550315719097854,
+        "component_gradient_norm": {
+          "G": 0.003536158149363473,
+          "O": 0.0021177074720617386
+        },
+        "losses": {
+          "G": -2.1701981189250947,
+          "O": 0.0632123273559846
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8375939035415649,
+            0.810179449915886,
+            0.7489368838071823
+          ],
+          "post_full_image_text_cosines": [
+            0.32375757932662963,
+            0.28682031720876694,
+            0.3444521179795265
+          ],
+          "post_full_image_source_cosines": [
+            0.3947646275162697,
+            0.4284552964568138,
+            0.2675981529057026
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8408563137054443,
+          0.80964195728302,
+          0.7680633068084717
+        ],
+        "post_full_image_text_cosines": [
+          0.328111857175827,
+          0.2938615083694458,
+          0.3541640043258667
+        ],
+        "post_full_image_source_cosines": [
+          0.3761042058467865,
+          0.41656631231307983,
+          0.2571505606174469
+        ]
+      }
+    },
+    {
+      "pair_id": 15,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.7,
+          "difference": -0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.6,
+          "E1": 0.9,
+          "difference": -0.30000000000000004
+        },
+        "gpt5": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        }
+      },
+      "pooled_score_E11": 0.6333333333333333,
+      "pooled_score_E1": 0.8333333333333334,
+      "pooled_score_difference": -0.20000000000000004,
+      "E11_final_distance": 0.21953386068344116,
+      "E1_final_distance": 0.1791655421257019,
+      "E11_distance_difference_vs_E1": 0.04036831855773926,
+      "best_distance": 0.2133588194847107,
+      "best_step": 287,
+      "final_regret": 0.006175041198730469,
+      "distance_reduction_after150": 0.04475494225819904,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.2254788686831792,
+        "raw_GO_cosine": -0.11002410801234333,
+        "raw_GO_negative_fraction": 0.67,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.02
+        },
+        "actual_step_union_harm_fraction": 0.02,
+        "step_l1_mean": 0.328464864641428,
+        "outward_blocked_fraction": 0.012909624576568603,
+        "bound_occupancy": 0.025957761462777854,
+        "delta_changed_fraction": 0.656929729282856,
+        "image_out_of_range_fraction": 0.004391408832743764,
+        "component_gradient_norm": {
+          "G": 0.003204448989126831,
+          "O": 0.0019666453206446024
+        },
+        "losses": {
+          "G": -2.173330589771271,
+          "O": 0.07772397813759743
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8872676342725754,
+            0.8331458085775375,
+            0.8439213728904724
+          ],
+          "post_full_image_text_cosines": [
+            0.3099112474918366,
+            0.2397591346502304,
+            0.2513344539701939
+          ],
+          "post_full_image_source_cosines": [
+            0.45822877138853074,
+            0.4107609912753105,
+            0.2967684990167618
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8690691590309143,
+          0.8434542417526245,
+          0.8496640920639038
+        ],
+        "post_full_image_text_cosines": [
+          0.3227173089981079,
+          0.24415667355060577,
+          0.2726742625236511
+        ],
+        "post_full_image_source_cosines": [
+          0.4002300798892975,
+          0.40282174944877625,
+          0.27542704343795776
+        ]
+      }
+    },
+    {
+      "pair_id": 16,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        },
+        "internvl": {
+          "E11": 0.6,
+          "E1": 0.5,
+          "difference": 0.09999999999999998
+        },
+        "gpt5": {
+          "E11": 0.4,
+          "E1": 0.8,
+          "difference": -0.4
+        }
+      },
+      "pooled_score_E11": 0.5666666666666667,
+      "pooled_score_E1": 0.7333333333333334,
+      "pooled_score_difference": -0.1666666666666667,
+      "E11_final_distance": 0.20025259256362915,
+      "E1_final_distance": 0.1791780193646749,
+      "E11_distance_difference_vs_E1": 0.021074573198954255,
+      "best_distance": 0.1984286904335022,
+      "best_step": 282,
+      "final_regret": 0.0018239021301269531,
+      "distance_reduction_after150": 0.0479062000910441,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.20749414245287578,
+        "raw_GO_cosine": -0.12941957509188215,
+        "raw_GO_negative_fraction": 0.72,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.04
+        },
+        "actual_step_union_harm_fraction": 0.04,
+        "step_l1_mean": 0.3264071075618267,
+        "outward_blocked_fraction": 0.020883954772725703,
+        "bound_occupancy": 0.04185766000300646,
+        "delta_changed_fraction": 0.6528142151236535,
+        "image_out_of_range_fraction": 0.07390571720898151,
+        "component_gradient_norm": {
+          "G": 0.0020525898260530086,
+          "O": 0.0010565706901252269
+        },
+        "losses": {
+          "G": -2.3437354979515077,
+          "O": 0.03629378139803884
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8800509691238403,
+            0.868277006149292,
+            0.8151579409837723
+          ],
+          "post_full_image_text_cosines": [
+            0.3694692414999008,
+            0.3397499093413353,
+            0.358861423432827
+          ],
+          "post_full_image_source_cosines": [
+            0.39516311943531035,
+            0.44318213999271394,
+            0.32298262536525724
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8768507242202759,
+          0.8770797252655029,
+          0.8401132822036743
+        ],
+        "post_full_image_text_cosines": [
+          0.36699363589286804,
+          0.3393561840057373,
+          0.360767126083374
+        ],
+        "post_full_image_source_cosines": [
+          0.39016345143318176,
+          0.4290776252746582,
+          0.3169949948787689
+        ]
+      }
+    },
+    {
+      "pair_id": 0,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.3,
+          "E1": 0.2,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.4,
+          "E1": 0.9,
+          "difference": -0.5
+        },
+        "gpt5": {
+          "E11": 0.5,
+          "E1": 0.6,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.39999999999999997,
+      "pooled_score_E1": 0.5666666666666667,
+      "pooled_score_difference": -0.16666666666666666,
+      "E11_final_distance": 0.1689403255780538,
+      "E1_final_distance": 0.17023398478825888,
+      "E11_distance_difference_vs_E1": -0.0012936592102050781,
+      "best_distance": 0.16829919815063477,
+      "best_step": 283,
+      "final_regret": 0.0006411274274190359,
+      "distance_reduction_after150": 0.02387597163518268,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.17436722199122112,
+        "raw_GO_cosine": -0.24358940783509986,
+        "raw_GO_negative_fraction": 0.84,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.02
+        },
+        "actual_step_union_harm_fraction": 0.02,
+        "step_l1_mean": 0.2906172549724579,
+        "outward_blocked_fraction": 0.011179248820990324,
+        "bound_occupancy": 0.024267378374934197,
+        "delta_changed_fraction": 0.5812345099449158,
+        "image_out_of_range_fraction": 0.12753314711153507,
+        "component_gradient_norm": {
+          "G": 0.0017172060080338268,
+          "O": 0.0012552702880930155
+        },
+        "losses": {
+          "G": -2.4460798616409303,
+          "O": 0.015198025569741732
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9119089210033416,
+            0.8973513734340668,
+            0.8752612495422363
+          ],
+          "post_full_image_text_cosines": [
+            0.3398669320344925,
+            0.3170201122760773,
+            0.3561851254105568
+          ],
+          "post_full_image_source_cosines": [
+            0.5625115144252777,
+            0.5942577141523361,
+            0.49467974215745925
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9154220819473267,
+          0.9014897346496582,
+          0.884920597076416
+        ],
+        "post_full_image_text_cosines": [
+          0.34056514501571655,
+          0.3211745321750641,
+          0.3583994507789612
+        ],
+        "post_full_image_source_cosines": [
+          0.5485941767692566,
+          0.5827937126159668,
+          0.4968820810317993
+        ]
+      }
+    }
+  ],
+  "per_pair": [
+    {
+      "pair_id": 0,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.3,
+          "E1": 0.2,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.4,
+          "E1": 0.9,
+          "difference": -0.5
+        },
+        "gpt5": {
+          "E11": 0.5,
+          "E1": 0.6,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.39999999999999997,
+      "pooled_score_E1": 0.5666666666666667,
+      "pooled_score_difference": -0.16666666666666666,
+      "E11_final_distance": 0.1689403255780538,
+      "E1_final_distance": 0.17023398478825888,
+      "E11_distance_difference_vs_E1": -0.0012936592102050781,
+      "best_distance": 0.16829919815063477,
+      "best_step": 283,
+      "final_regret": 0.0006411274274190359,
+      "distance_reduction_after150": 0.02387597163518268,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.17436722199122112,
+        "raw_GO_cosine": -0.24358940783509986,
+        "raw_GO_negative_fraction": 0.84,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.02
+        },
+        "actual_step_union_harm_fraction": 0.02,
+        "step_l1_mean": 0.2906172549724579,
+        "outward_blocked_fraction": 0.011179248820990324,
+        "bound_occupancy": 0.024267378374934197,
+        "delta_changed_fraction": 0.5812345099449158,
+        "image_out_of_range_fraction": 0.12753314711153507,
+        "component_gradient_norm": {
+          "G": 0.0017172060080338268,
+          "O": 0.0012552702880930155
+        },
+        "losses": {
+          "G": -2.4460798616409303,
+          "O": 0.015198025569741732
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9119089210033416,
+            0.8973513734340668,
+            0.8752612495422363
+          ],
+          "post_full_image_text_cosines": [
+            0.3398669320344925,
+            0.3170201122760773,
+            0.3561851254105568
+          ],
+          "post_full_image_source_cosines": [
+            0.5625115144252777,
+            0.5942577141523361,
+            0.49467974215745925
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9154220819473267,
+          0.9014897346496582,
+          0.884920597076416
+        ],
+        "post_full_image_text_cosines": [
+          0.34056514501571655,
+          0.3211745321750641,
+          0.3583994507789612
+        ],
+        "post_full_image_source_cosines": [
+          0.5485941767692566,
+          0.5827937126159668,
+          0.4968820810317993
+        ]
+      }
+    },
+    {
+      "pair_id": 1,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.7,
+          "difference": 0.0
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.7,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.5,
+          "E1": 0.7,
+          "difference": -0.19999999999999996
+        }
+      },
+      "pooled_score_E11": 0.6333333333333333,
+      "pooled_score_E1": 0.6999999999999998,
+      "pooled_score_difference": -0.06666666666666665,
+      "E11_final_distance": 0.23404471079508463,
+      "E1_final_distance": 0.20971850554148355,
+      "E11_distance_difference_vs_E1": 0.024326205253601074,
+      "best_distance": 0.23289708296457926,
+      "best_step": 294,
+      "final_regret": 0.001147627830505371,
+      "distance_reduction_after150": 0.057332058747609466,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.24462211350599927,
+        "raw_GO_cosine": 0.038453314618931894,
+        "raw_GO_negative_fraction": 0.45,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.3275405487418175,
+        "outward_blocked_fraction": 0.03756244588643312,
+        "bound_occupancy": 0.07425727922469377,
+        "delta_changed_fraction": 0.655081097483635,
+        "image_out_of_range_fraction": 0.028259326573461294,
+        "component_gradient_norm": {
+          "G": 0.0018618767207954079,
+          "O": 0.000961384882684797
+        },
+        "losses": {
+          "G": -2.2456122143268584,
+          "O": 0.12578503511846065
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8725529062747955,
+            0.8363119798898697,
+            0.7945884239673614
+          ],
+          "post_full_image_text_cosines": [
+            0.30277573853731155,
+            0.2892348548769951,
+            0.2627109107375145
+          ],
+          "post_full_image_source_cosines": [
+            0.5622549551725388,
+            0.5339624148607254,
+            0.3912374114990234
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8882479071617126,
+          0.8419414758682251,
+          0.8094784021377563
+        ],
+        "post_full_image_text_cosines": [
+          0.3069270849227905,
+          0.2873692214488983,
+          0.2704198360443115
+        ],
+        "post_full_image_source_cosines": [
+          0.5566844940185547,
+          0.5118303298950195,
+          0.38245096802711487
+        ]
+      }
+    },
+    {
+      "pair_id": 2,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "internvl": {
+          "E11": 0.8,
+          "E1": 0.9,
+          "difference": -0.09999999999999998
+        },
+        "gpt5": {
+          "E11": 0.7,
+          "E1": 0.7,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.7666666666666666,
+      "pooled_score_E1": 0.7999999999999999,
+      "pooled_score_difference": -0.033333333333333326,
+      "E11_final_distance": 0.18409754832585654,
+      "E1_final_distance": 0.17687002817789713,
+      "E11_distance_difference_vs_E1": 0.00722752014795941,
+      "best_distance": 0.18326755364735922,
+      "best_step": 296,
+      "final_regret": 0.0008299946784973145,
+      "distance_reduction_after150": 0.03989491860071817,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.19188695152600604,
+        "raw_GO_cosine": 0.0007651105703851353,
+        "raw_GO_negative_fraction": 0.55,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.32188482508063315,
+        "outward_blocked_fraction": 0.030603010114282368,
+        "bound_occupancy": 0.059776917211711404,
+        "delta_changed_fraction": 0.6437696501612663,
+        "image_out_of_range_fraction": 0.006229007099755109,
+        "component_gradient_norm": {
+          "G": 0.0017008953896583989,
+          "O": 0.0009857665660092606
+        },
+        "losses": {
+          "G": -2.3625202748775482,
+          "O": 0.041000343700987284
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8655015939474106,
+            0.8815645521879196,
+            0.8808234906196595
+          ],
+          "post_full_image_text_cosines": [
+            0.3724875071644783,
+            0.3490511256456375,
+            0.3554509171843529
+          ],
+          "post_full_image_source_cosines": [
+            0.38841444462537766,
+            0.4796169978380203,
+            0.32850142419338224
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8796989917755127,
+          0.8843631148338318,
+          0.8888285160064697
+        ],
+        "post_full_image_text_cosines": [
+          0.3772711455821991,
+          0.35105693340301514,
+          0.3595675230026245
+        ],
+        "post_full_image_source_cosines": [
+          0.3939611315727234,
+          0.4649399518966675,
+          0.3304766118526459
+        ]
+      }
+    },
+    {
+      "pair_id": 3,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.7,
+          "difference": -0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.7333333333333334,
+      "pooled_score_E1": 0.7666666666666666,
+      "pooled_score_difference": -0.033333333333333326,
+      "E11_final_distance": 0.17131370306015015,
+      "E1_final_distance": 0.17212218046188354,
+      "E11_distance_difference_vs_E1": -0.0008084774017333984,
+      "best_distance": 0.17020833492279053,
+      "best_step": 267,
+      "final_regret": 0.0011053681373596191,
+      "distance_reduction_after150": 0.013607382774353027,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.1740815003712972,
+        "raw_GO_cosine": 0.03975346693559542,
+        "raw_GO_negative_fraction": 0.37,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.3228080752491951,
+        "outward_blocked_fraction": 0.022104059997946023,
+        "bound_occupancy": 0.0445157702639699,
+        "delta_changed_fraction": 0.6456161504983902,
+        "image_out_of_range_fraction": 0.00893295582383871,
+        "component_gradient_norm": {
+          "G": 0.0017430341470753773,
+          "O": 0.0008251353679224849
+        },
+        "losses": {
+          "G": -2.391610804080963,
+          "O": 0.05016984095671797
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9075653630495072,
+            0.8871688503026962,
+            0.8499597132205963
+          ],
+          "post_full_image_text_cosines": [
+            0.3760266152024269,
+            0.3463315734267235,
+            0.43632458329200746
+          ],
+          "post_full_image_source_cosines": [
+            0.5590030699968338,
+            0.5740141630172729,
+            0.36429394483566285
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9024843573570251,
+          0.8857991099357605,
+          0.8530634045600891
+        ],
+        "post_full_image_text_cosines": [
+          0.38144031167030334,
+          0.35041314363479614,
+          0.4491591155529022
+        ],
+        "post_full_image_source_cosines": [
+          0.5466427803039551,
+          0.572226881980896,
+          0.3579876720905304
+        ]
+      }
+    },
+    {
+      "pair_id": 4,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "internvl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.6,
+          "difference": 0.20000000000000007
+        }
+      },
+      "pooled_score_E11": 0.8000000000000002,
+      "pooled_score_E1": 0.7333333333333334,
+      "pooled_score_difference": 0.0666666666666667,
+      "E11_final_distance": 0.1439585487047831,
+      "E1_final_distance": 0.13806315263112387,
+      "E11_distance_difference_vs_E1": 0.0058953960736592426,
+      "best_distance": 0.1439199447631836,
+      "best_step": 285,
+      "final_regret": 3.860394159951874e-05,
+      "distance_reduction_after150": 0.02004800240198773,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.147311580379804,
+        "raw_GO_cosine": -0.03289139018588633,
+        "raw_GO_negative_fraction": 0.55,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.02
+        },
+        "actual_step_union_harm_fraction": 0.02,
+        "step_l1_mean": 0.31939615234732627,
+        "outward_blocked_fraction": 0.018910700539126992,
+        "bound_occupancy": 0.039887329116463664,
+        "delta_changed_fraction": 0.6387923046946525,
+        "image_out_of_range_fraction": 0.03778174094855785,
+        "component_gradient_norm": {
+          "G": 0.0020340013946406545,
+          "O": 0.0012725546915316954
+        },
+        "losses": {
+          "G": -2.481971227169037,
+          "O": 0.03163983197367634
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9464874136447906,
+            0.9469559293985367,
+            0.9291301918029785
+          ],
+          "post_full_image_text_cosines": [
+            0.33487020403146744,
+            0.3424833196401596,
+            0.3495822274684906
+          ],
+          "post_full_image_source_cosines": [
+            0.4986406597495079,
+            0.49882018864154815,
+            0.4213228604197502
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9449238777160645,
+          0.9538697600364685,
+          0.9307647943496704
+        ],
+        "post_full_image_text_cosines": [
+          0.33495891094207764,
+          0.3467806279659271,
+          0.35545098781585693
+        ],
+        "post_full_image_source_cosines": [
+          0.5001310110092163,
+          0.5022143721580505,
+          0.4116538166999817
+        ]
+      }
+    },
+    {
+      "pair_id": 5,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.5,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.5,
+          "E1": 0.7,
+          "difference": -0.19999999999999996
+        },
+        "gpt5": {
+          "E11": 0.7,
+          "E1": 0.7,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.6,
+      "pooled_score_E1": 0.6333333333333333,
+      "pooled_score_difference": -0.033333333333333326,
+      "E11_final_distance": 0.2290674646695455,
+      "E1_final_distance": 0.2116896708806356,
+      "E11_distance_difference_vs_E1": 0.017377793788909912,
+      "best_distance": 0.22825749715169272,
+      "best_step": 299,
+      "final_regret": 0.0008099675178527832,
+      "distance_reduction_after150": 0.07947836319605509,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.24693992098172504,
+        "raw_GO_cosine": -0.19993403922778408,
+        "raw_GO_negative_fraction": 0.77,
+        "actual_step_harm_fraction": {
+          "G": 0.01,
+          "O": 0.06
+        },
+        "actual_step_union_harm_fraction": 0.07,
+        "step_l1_mean": 0.3131972400844097,
+        "outward_blocked_fraction": 0.032011319417506456,
+        "bound_occupancy": 0.06431919503957033,
+        "delta_changed_fraction": 0.6263944801688194,
+        "image_out_of_range_fraction": 0.034661989081650975,
+        "component_gradient_norm": {
+          "G": 0.003316738896537572,
+          "O": 0.0017861361370887607
+        },
+        "losses": {
+          "G": -2.1590646893978116,
+          "O": 0.06770780603849562
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8066319918632507,
+            0.7783461099863053,
+            0.8349204522371292
+          ],
+          "post_full_image_text_cosines": [
+            0.33324698328971863,
+            0.3329846665263176,
+            0.3248799079656601
+          ],
+          "post_full_image_source_cosines": [
+            0.238502858877182,
+            0.39710429579019546,
+            0.3542373564839363
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8145013451576233,
+          0.8034735918045044,
+          0.8544161319732666
+        ],
+        "post_full_image_text_cosines": [
+          0.35175853967666626,
+          0.3341324031352997,
+          0.33612585067749023
+        ],
+        "post_full_image_source_cosines": [
+          0.24874794483184814,
+          0.3795583248138428,
+          0.35393083095550537
+        ]
+      }
+    },
+    {
+      "pair_id": 6,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.9,
+          "E1": 0.9,
+          "difference": 0.0
+        },
+        "internvl": {
+          "E11": 0.9,
+          "E1": 0.9,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.9,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.8666666666666667,
+      "pooled_score_E1": 0.9,
+      "pooled_score_difference": -0.033333333333333326,
+      "E11_final_distance": 0.16543360551198324,
+      "E1_final_distance": 0.1652854084968567,
+      "E11_distance_difference_vs_E1": 0.00014819701512655548,
+      "best_distance": 0.16377556324005127,
+      "best_step": 297,
+      "final_regret": 0.0016580422719319754,
+      "distance_reduction_after150": 0.00961238145828247,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.1688558594385783,
+        "raw_GO_cosine": -0.20977566662257,
+        "raw_GO_negative_fraction": 0.8,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.06
+        },
+        "actual_step_union_harm_fraction": 0.06,
+        "step_l1_mean": 0.3325895118713379,
+        "outward_blocked_fraction": 0.015345516791567206,
+        "bound_occupancy": 0.032100339438766244,
+        "delta_changed_fraction": 0.6651790237426758,
+        "image_out_of_range_fraction": 0.02035594664514065,
+        "component_gradient_norm": {
+          "G": 0.0014720334217417986,
+          "O": 0.0008856852271128446
+        },
+        "losses": {
+          "G": -2.432614405632019,
+          "O": 0.028287542796548226
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9067663699388504,
+            0.8750464832782745,
+            0.9002400082349777
+          ],
+          "post_full_image_text_cosines": [
+            0.37319541573524473,
+            0.35615282744169235,
+            0.3576203113794327
+          ],
+          "post_full_image_source_cosines": [
+            0.5359419316053391,
+            0.5999470102787018,
+            0.4822480446100235
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9171396493911743,
+          0.8831540942192078,
+          0.9016060829162598
+        ],
+        "post_full_image_text_cosines": [
+          0.3666191101074219,
+          0.3540673851966858,
+          0.35756200551986694
+        ],
+        "post_full_image_source_cosines": [
+          0.5332702398300171,
+          0.6082021594047546,
+          0.46551162004470825
+        ]
+      }
+    },
+    {
+      "pair_id": 7,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.5,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.3,
+          "E1": 0.5,
+          "difference": -0.2
+        },
+        "gpt5": {
+          "E11": 0.4,
+          "E1": 0.7,
+          "difference": -0.29999999999999993
+        }
+      },
+      "pooled_score_E11": 0.43333333333333335,
+      "pooled_score_E1": 0.5666666666666667,
+      "pooled_score_difference": -0.13333333333333333,
+      "E11_final_distance": 0.19337900479634604,
+      "E1_final_distance": 0.1792404850323995,
+      "E11_distance_difference_vs_E1": 0.014138519763946533,
+      "best_distance": 0.1926832397778829,
+      "best_step": 298,
+      "final_regret": 0.0006957650184631348,
+      "distance_reduction_after150": 0.05855941772460935,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.2043963122367859,
+        "raw_GO_cosine": 0.307573653816418,
+        "raw_GO_negative_fraction": 0.09,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.33131200820207596,
+        "outward_blocked_fraction": 0.02148975563235581,
+        "bound_occupancy": 0.04467235248535872,
+        "delta_changed_fraction": 0.6626240164041519,
+        "image_out_of_range_fraction": 0.00025815794651862234,
+        "component_gradient_norm": {
+          "G": 0.0022592722717672585,
+          "O": 0.000941609091241844
+        },
+        "losses": {
+          "G": -2.188387641906738,
+          "O": 0.18082902352511884
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9127054989337922,
+            0.8457301557064056,
+            0.8538154512643814
+          ],
+          "post_full_image_text_cosines": [
+            0.29214474409818647,
+            0.3301487809419632,
+            0.3027873781323433
+          ],
+          "post_full_image_source_cosines": [
+            0.5424277168512345,
+            0.5811530405282974,
+            0.46406558334827425
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.919336199760437,
+          0.8562082052230835,
+          0.8602546453475952
+        ],
+        "post_full_image_text_cosines": [
+          0.3003886938095093,
+          0.3381078541278839,
+          0.31824803352355957
+        ],
+        "post_full_image_source_cosines": [
+          0.5313844680786133,
+          0.564222514629364,
+          0.4506163001060486
+        ]
+      }
+    },
+    {
+      "pair_id": 8,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.6,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.7666666666666666,
+      "pooled_score_E1": 0.7333333333333334,
+      "pooled_score_difference": 0.033333333333333326,
+      "E11_final_distance": 0.1987504561742147,
+      "E1_final_distance": 0.1791666547457377,
+      "E11_distance_difference_vs_E1": 0.019583801428476988,
+      "best_distance": 0.1987504561742147,
+      "best_step": 300,
+      "final_regret": 0.0,
+      "distance_reduction_after150": 0.030564447244008364,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.20552068769931794,
+        "raw_GO_cosine": -0.17629036041650575,
+        "raw_GO_negative_fraction": 0.8,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.09
+        },
+        "actual_step_union_harm_fraction": 0.09,
+        "step_l1_mean": 0.3182888500392437,
+        "outward_blocked_fraction": 0.023054248597472907,
+        "bound_occupancy": 0.04364071700721979,
+        "delta_changed_fraction": 0.6365777000784874,
+        "image_out_of_range_fraction": 0.026322344820946454,
+        "component_gradient_norm": {
+          "G": 0.0022350692248437553,
+          "O": 0.0010721867688698694
+        },
+        "losses": {
+          "G": -2.354722774028778,
+          "O": 0.08917487108707428
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9098070514202118,
+            0.8711522728204727,
+            0.824658151268959
+          ],
+          "post_full_image_text_cosines": [
+            0.3378941610455513,
+            0.37349074721336367,
+            0.267581807076931
+          ],
+          "post_full_image_source_cosines": [
+            0.4207483664155006,
+            0.3844566780328751,
+            0.2988465556502342
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9147375226020813,
+          0.8756119608879089,
+          0.8291972875595093
+        ],
+        "post_full_image_text_cosines": [
+          0.3376219868659973,
+          0.38322144746780396,
+          0.27879589796066284
+        ],
+        "post_full_image_source_cosines": [
+          0.41721293330192566,
+          0.37409707903862,
+          0.3008502125740051
+        ]
+      }
+    },
+    {
+      "pair_id": 9,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.5,
+          "E1": 0.8,
+          "difference": -0.30000000000000004
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        },
+        "gpt5": {
+          "E11": 0.4,
+          "E1": 0.8,
+          "difference": -0.4
+        }
+      },
+      "pooled_score_E11": 0.5333333333333333,
+      "pooled_score_E1": 0.8333333333333334,
+      "pooled_score_difference": -0.30000000000000004,
+      "E11_final_distance": 0.19170679648717245,
+      "E1_final_distance": 0.17768530050913492,
+      "E11_distance_difference_vs_E1": 0.014021495978037535,
+      "best_distance": 0.1908687949180603,
+      "best_step": 299,
+      "final_regret": 0.0008380015691121512,
+      "distance_reduction_after150": 0.02023218075434366,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.19539973199367522,
+        "raw_GO_cosine": 0.08785368726657491,
+        "raw_GO_negative_fraction": 0.41,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.01
+        },
+        "actual_step_union_harm_fraction": 0.01,
+        "step_l1_mean": 0.3174077832698822,
+        "outward_blocked_fraction": 0.02508443558588624,
+        "bound_occupancy": 0.048727810494601724,
+        "delta_changed_fraction": 0.6348155665397645,
+        "image_out_of_range_fraction": 0.014501554211601615,
+        "component_gradient_norm": {
+          "G": 0.0019803005148423835,
+          "O": 0.0013521194277564064
+        },
+        "losses": {
+          "G": -2.3738981676101685,
+          "O": 0.060437214698642494
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.9184086173772812,
+            0.8872586745023727,
+            0.8628218585252762
+          ],
+          "post_full_image_text_cosines": [
+            0.33722019821405413,
+            0.32824965089559555,
+            0.32306154906749723
+          ],
+          "post_full_image_source_cosines": [
+            0.44662382811307905,
+            0.4766544744372368,
+            0.2712473157048225
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9221874475479126,
+          0.8929039239883423,
+          0.8657354116439819
+        ],
+        "post_full_image_text_cosines": [
+          0.3408748507499695,
+          0.3317389488220215,
+          0.3203411400318146
+        ],
+        "post_full_image_source_cosines": [
+          0.4401407539844513,
+          0.4783034324645996,
+          0.2676811218261719
+        ]
+      }
+    },
+    {
+      "pair_id": 10,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.8,
+          "difference": -0.10000000000000009
+        },
+        "internvl": {
+          "E11": 0.8,
+          "E1": 0.7,
+          "difference": 0.10000000000000009
+        },
+        "gpt5": {
+          "E11": 0.7,
+          "E1": 0.7,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.7333333333333334,
+      "pooled_score_E1": 0.7333333333333334,
+      "pooled_score_difference": 0.0,
+      "E11_final_distance": 0.2002410888671875,
+      "E1_final_distance": 0.19929216305414835,
+      "E11_distance_difference_vs_E1": 0.0009489258130391531,
+      "best_distance": 0.19963606198628744,
+      "best_step": 299,
+      "final_regret": 0.0006050268809000559,
+      "distance_reduction_after150": 0.043412864208221436,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.20947800119717916,
+        "raw_GO_cosine": 0.042668577567036105,
+        "raw_GO_negative_fraction": 0.52,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.3224698984622955,
+        "outward_blocked_fraction": 0.02230880590155721,
+        "bound_occupancy": 0.045579559057950976,
+        "delta_changed_fraction": 0.644939796924591,
+        "image_out_of_range_fraction": 0.016626275116577743,
+        "component_gradient_norm": {
+          "G": 0.0022827901958953588,
+          "O": 0.0012296400748891755
+        },
+        "losses": {
+          "G": -2.3715874166488646,
+          "O": 0.04735519157839008
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8796897959709168,
+            0.8565311568975449,
+            0.8400643384456634
+          ],
+          "post_full_image_text_cosines": [
+            0.3409756511449814,
+            0.29372341006994246,
+            0.326991925239563
+          ],
+          "post_full_image_source_cosines": [
+            0.40645706564188006,
+            0.4664156463742256,
+            0.34576271414756776
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8813272714614868,
+          0.8673366904258728,
+          0.847714900970459
+        ],
+        "post_full_image_text_cosines": [
+          0.354267418384552,
+          0.29576200246810913,
+          0.33786946535110474
+        ],
+        "post_full_image_source_cosines": [
+          0.4123627841472626,
+          0.45811885595321655,
+          0.33999818563461304
+        ]
+      }
+    },
+    {
+      "pair_id": 11,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.8,
+          "E1": 0.7,
+          "difference": 0.10000000000000009
+        },
+        "internvl": {
+          "E11": 0.6,
+          "E1": 0.5,
+          "difference": 0.09999999999999998
+        },
+        "gpt5": {
+          "E11": 0.5,
+          "E1": 0.5,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.6333333333333333,
+      "pooled_score_E1": 0.5666666666666667,
+      "pooled_score_difference": 0.0666666666666667,
+      "E11_final_distance": 0.19666425387064615,
+      "E1_final_distance": 0.1876364747683207,
+      "E11_distance_difference_vs_E1": 0.00902777910232544,
+      "best_distance": 0.19517743587493896,
+      "best_step": 257,
+      "final_regret": 0.0014868179957071848,
+      "distance_reduction_after150": 0.035184502601623535,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.20083191653092702,
+        "raw_GO_cosine": 0.006772352695025105,
+        "raw_GO_negative_fraction": 0.48,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.03
+        },
+        "actual_step_union_harm_fraction": 0.03,
+        "step_l1_mean": 0.31904724821448327,
+        "outward_blocked_fraction": 0.031289394032210115,
+        "bound_occupancy": 0.05865127947181463,
+        "delta_changed_fraction": 0.6380944964289665,
+        "image_out_of_range_fraction": 0.03737895864993334,
+        "component_gradient_norm": {
+          "G": 0.0023933218454476445,
+          "O": 0.001058197562233545
+        },
+        "losses": {
+          "G": -2.340453184127808,
+          "O": 0.07041302732564508
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8986460655927658,
+            0.8710184276103974,
+            0.8510490828752517
+          ],
+          "post_full_image_text_cosines": [
+            0.3344955289363861,
+            0.33908594846725465,
+            0.2998454955220222
+          ],
+          "post_full_image_source_cosines": [
+            0.5175234600901604,
+            0.5903658664226532,
+            0.37283364236354827
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9026889801025391,
+          0.879985511302948,
+          0.8520143032073975
+        ],
+        "post_full_image_text_cosines": [
+          0.3321571350097656,
+          0.3422538638114929,
+          0.3037295341491699
+        ],
+        "post_full_image_source_cosines": [
+          0.5042086243629456,
+          0.5747040510177612,
+          0.36847826838493347
+        ]
+      }
+    },
+    {
+      "pair_id": 12,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.8,
+          "difference": -0.10000000000000009
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.9,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.7666666666666666,
+      "pooled_score_E1": 0.8333333333333334,
+      "pooled_score_difference": -0.0666666666666667,
+      "E11_final_distance": 0.17122368017832437,
+      "E1_final_distance": 0.16192702452341715,
+      "E11_distance_difference_vs_E1": 0.009296655654907227,
+      "best_distance": 0.17122368017832437,
+      "best_step": 300,
+      "final_regret": 0.0,
+      "distance_reduction_after150": 0.01815436283747357,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.17911599040031434,
+        "raw_GO_cosine": -0.10641660032163075,
+        "raw_GO_negative_fraction": 0.69,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.01
+        },
+        "actual_step_union_harm_fraction": 0.01,
+        "step_l1_mean": 0.31559745624661445,
+        "outward_blocked_fraction": 0.02057218546047807,
+        "bound_occupancy": 0.040282737351953986,
+        "delta_changed_fraction": 0.6311949124932289,
+        "image_out_of_range_fraction": 0.037747859954833984,
+        "component_gradient_norm": {
+          "G": 0.0025153870577923954,
+          "O": 0.0016837400814983994
+        },
+        "losses": {
+          "G": -2.3893449573516845,
+          "O": 0.05570481002208544
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8913105642795562,
+            0.8489138609170914,
+            0.9067183458805084
+          ],
+          "post_full_image_text_cosines": [
+            0.439756675362587,
+            0.39427281051874163,
+            0.39765960395336153
+          ],
+          "post_full_image_source_cosines": [
+            0.4657818838953972,
+            0.45492612272500993,
+            0.37002230793237684
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8925250768661499,
+          0.8618796467781067,
+          0.909726083278656
+        ],
+        "post_full_image_text_cosines": [
+          0.4545157551765442,
+          0.39731287956237793,
+          0.4040762782096863
+        ],
+        "post_full_image_source_cosines": [
+          0.4516926109790802,
+          0.4420207142829895,
+          0.3649715483188629
+        ]
+      }
+    },
+    {
+      "pair_id": 13,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.6,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.5,
+          "difference": 0.19999999999999996
+        },
+        "gpt5": {
+          "E11": 0.7,
+          "E1": 0.6,
+          "difference": 0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.6999999999999998,
+      "pooled_score_E1": 0.5666666666666667,
+      "pooled_score_difference": 0.1333333333333333,
+      "E11_final_distance": 0.20907342433929443,
+      "E1_final_distance": 0.20747780799865723,
+      "E11_distance_difference_vs_E1": 0.001595616340637207,
+      "best_distance": 0.20438899596532187,
+      "best_step": 296,
+      "final_regret": 0.004684428373972566,
+      "distance_reduction_after150": 0.02635812759399414,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.2173159486055374,
+        "raw_GO_cosine": -0.022657642651420853,
+        "raw_GO_negative_fraction": 0.56,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.34068109586834905,
+        "outward_blocked_fraction": 0.013601655247621238,
+        "bound_occupancy": 0.029267178904265164,
+        "delta_changed_fraction": 0.6813621917366981,
+        "image_out_of_range_fraction": 0.0018767272122204304,
+        "component_gradient_norm": {
+          "G": 0.00252441854798235,
+          "O": 0.0017914044199278578
+        },
+        "losses": {
+          "G": -2.117999394893646,
+          "O": 0.11273281173134456
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8821244442462921,
+            0.862576671242714,
+            0.7733596366643906
+          ],
+          "post_full_image_text_cosines": [
+            0.329202963411808,
+            0.3191087067127228,
+            0.33908786296844484
+          ],
+          "post_full_image_source_cosines": [
+            0.5213597393035889,
+            0.4953047811985016,
+            0.37740315109491346
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8920369148254395,
+          0.8577231168746948,
+          0.7870407104492188
+        ],
+        "post_full_image_text_cosines": [
+          0.32945501804351807,
+          0.33045369386672974,
+          0.3496994376182556
+        ],
+        "post_full_image_source_cosines": [
+          0.5117805004119873,
+          0.48848724365234375,
+          0.350427508354187
+        ]
+      }
+    },
+    {
+      "pair_id": 14,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.9,
+          "E1": 0.8,
+          "difference": 0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.9,
+          "E1": 0.9,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.9,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.8666666666666667,
+      "pooled_score_E1": 0.8666666666666667,
+      "pooled_score_difference": 0.0,
+      "E11_final_distance": 0.20849291483561197,
+      "E1_final_distance": 0.20060616731643677,
+      "E11_distance_difference_vs_E1": 0.007886747519175202,
+      "best_distance": 0.20849291483561197,
+      "best_step": 300,
+      "final_regret": 0.0,
+      "distance_reduction_after150": 0.049414575099945096,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.21491563498973845,
+        "raw_GO_cosine": 0.18073068705114714,
+        "raw_GO_negative_fraction": 0.25,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.32846981167793277,
+        "outward_blocked_fraction": 0.027497342098504306,
+        "bound_occupancy": 0.054007824808359146,
+        "delta_changed_fraction": 0.6569396233558655,
+        "image_out_of_range_fraction": 0.020581951085478067,
+        "component_gradient_norm": {
+          "G": 0.002046966839116067,
+          "O": 0.001128804432810284
+        },
+        "losses": {
+          "G": -2.189627970457077,
+          "O": 0.16169814413785935
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8884706854820251,
+            0.8384624987840652,
+            0.8574804216623306
+          ],
+          "post_full_image_text_cosines": [
+            0.3144353175163269,
+            0.31894376158714294,
+            0.29499480724334715
+          ],
+          "post_full_image_source_cosines": [
+            0.5546046131849289,
+            0.5418781149387359,
+            0.49926382839679717
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8879388570785522,
+          0.8448190689086914,
+          0.8708770871162415
+        ],
+        "post_full_image_text_cosines": [
+          0.3195769190788269,
+          0.3177221417427063,
+          0.3014427423477173
+        ],
+        "post_full_image_source_cosines": [
+          0.5492098927497864,
+          0.5304490923881531,
+          0.4871324896812439
+        ]
+      }
+    },
+    {
+      "pair_id": 15,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.7,
+          "difference": -0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.6,
+          "E1": 0.9,
+          "difference": -0.30000000000000004
+        },
+        "gpt5": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        }
+      },
+      "pooled_score_E11": 0.6333333333333333,
+      "pooled_score_E1": 0.8333333333333334,
+      "pooled_score_difference": -0.20000000000000004,
+      "E11_final_distance": 0.21953386068344116,
+      "E1_final_distance": 0.1791655421257019,
+      "E11_distance_difference_vs_E1": 0.04036831855773926,
+      "best_distance": 0.2133588194847107,
+      "best_step": 287,
+      "final_regret": 0.006175041198730469,
+      "distance_reduction_after150": 0.04475494225819904,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.2254788686831792,
+        "raw_GO_cosine": -0.11002410801234333,
+        "raw_GO_negative_fraction": 0.67,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.02
+        },
+        "actual_step_union_harm_fraction": 0.02,
+        "step_l1_mean": 0.328464864641428,
+        "outward_blocked_fraction": 0.012909624576568603,
+        "bound_occupancy": 0.025957761462777854,
+        "delta_changed_fraction": 0.656929729282856,
+        "image_out_of_range_fraction": 0.004391408832743764,
+        "component_gradient_norm": {
+          "G": 0.003204448989126831,
+          "O": 0.0019666453206446024
+        },
+        "losses": {
+          "G": -2.173330589771271,
+          "O": 0.07772397813759743
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8872676342725754,
+            0.8331458085775375,
+            0.8439213728904724
+          ],
+          "post_full_image_text_cosines": [
+            0.3099112474918366,
+            0.2397591346502304,
+            0.2513344539701939
+          ],
+          "post_full_image_source_cosines": [
+            0.45822877138853074,
+            0.4107609912753105,
+            0.2967684990167618
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8690691590309143,
+          0.8434542417526245,
+          0.8496640920639038
+        ],
+        "post_full_image_text_cosines": [
+          0.3227173089981079,
+          0.24415667355060577,
+          0.2726742625236511
+        ],
+        "post_full_image_source_cosines": [
+          0.4002300798892975,
+          0.40282174944877625,
+          0.27542704343795776
+        ]
+      }
+    },
+    {
+      "pair_id": 16,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        },
+        "internvl": {
+          "E11": 0.6,
+          "E1": 0.5,
+          "difference": 0.09999999999999998
+        },
+        "gpt5": {
+          "E11": 0.4,
+          "E1": 0.8,
+          "difference": -0.4
+        }
+      },
+      "pooled_score_E11": 0.5666666666666667,
+      "pooled_score_E1": 0.7333333333333334,
+      "pooled_score_difference": -0.1666666666666667,
+      "E11_final_distance": 0.20025259256362915,
+      "E1_final_distance": 0.1791780193646749,
+      "E11_distance_difference_vs_E1": 0.021074573198954255,
+      "best_distance": 0.1984286904335022,
+      "best_step": 282,
+      "final_regret": 0.0018239021301269531,
+      "distance_reduction_after150": 0.0479062000910441,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.20749414245287578,
+        "raw_GO_cosine": -0.12941957509188215,
+        "raw_GO_negative_fraction": 0.72,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.04
+        },
+        "actual_step_union_harm_fraction": 0.04,
+        "step_l1_mean": 0.3264071075618267,
+        "outward_blocked_fraction": 0.020883954772725703,
+        "bound_occupancy": 0.04185766000300646,
+        "delta_changed_fraction": 0.6528142151236535,
+        "image_out_of_range_fraction": 0.07390571720898151,
+        "component_gradient_norm": {
+          "G": 0.0020525898260530086,
+          "O": 0.0010565706901252269
+        },
+        "losses": {
+          "G": -2.3437354979515077,
+          "O": 0.03629378139803884
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8800509691238403,
+            0.868277006149292,
+            0.8151579409837723
+          ],
+          "post_full_image_text_cosines": [
+            0.3694692414999008,
+            0.3397499093413353,
+            0.358861423432827
+          ],
+          "post_full_image_source_cosines": [
+            0.39516311943531035,
+            0.44318213999271394,
+            0.32298262536525724
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8768507242202759,
+          0.8770797252655029,
+          0.8401132822036743
+        ],
+        "post_full_image_text_cosines": [
+          0.36699363589286804,
+          0.3393561840057373,
+          0.360767126083374
+        ],
+        "post_full_image_source_cosines": [
+          0.39016345143318176,
+          0.4290776252746582,
+          0.3169949948787689
+        ]
+      }
+    },
+    {
+      "pair_id": 17,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.7,
+          "E1": 0.8,
+          "difference": -0.10000000000000009
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.9,
+          "difference": -0.20000000000000007
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.7333333333333334,
+      "pooled_score_E1": 0.8333333333333334,
+      "pooled_score_difference": -0.10000000000000005,
+      "E11_final_distance": 0.18283424774805704,
+      "E1_final_distance": 0.18030275901158652,
+      "E11_distance_difference_vs_E1": 0.002531488736470522,
+      "best_distance": 0.18283424774805704,
+      "best_step": 300,
+      "final_regret": 0.0,
+      "distance_reduction_after150": 0.05127513408660889,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.1960807377099991,
+        "raw_GO_cosine": -0.15925563407892052,
+        "raw_GO_negative_fraction": 0.69,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.02
+        },
+        "actual_step_union_harm_fraction": 0.02,
+        "step_l1_mean": 0.30778658375144,
+        "outward_blocked_fraction": 0.015386572293937206,
+        "bound_occupancy": 0.03096393954008818,
+        "delta_changed_fraction": 0.61557316750288,
+        "image_out_of_range_fraction": 0.1039550095051527,
+        "component_gradient_norm": {
+          "G": 0.003322695209644735,
+          "O": 0.0020491956453770398
+        },
+        "losses": {
+          "G": -2.3337914583683013,
+          "O": 0.06434376226863242
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.900185859799385,
+            0.8242802542448043,
+            0.8126649957895279
+          ],
+          "post_full_image_text_cosines": [
+            0.3584660801291466,
+            0.3477233347296715,
+            0.3605466991662979
+          ],
+          "post_full_image_source_cosines": [
+            0.4224556520581245,
+            0.39549767822027204,
+            0.2920500457286835
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.9049079418182373,
+          0.8344391584396362,
+          0.8246763944625854
+        ],
+        "post_full_image_text_cosines": [
+          0.38267162442207336,
+          0.35849612951278687,
+          0.3655795156955719
+        ],
+        "post_full_image_source_cosines": [
+          0.42905595898628235,
+          0.3995707333087921,
+          0.28604307770729065
+        ]
+      }
+    },
+    {
+      "pair_id": 18,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        },
+        "internvl": {
+          "E11": 0.7,
+          "E1": 0.7,
+          "difference": 0.0
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.8,
+          "difference": 0.0
+        }
+      },
+      "pooled_score_E11": 0.7666666666666666,
+      "pooled_score_E1": 0.7666666666666666,
+      "pooled_score_difference": 0.0,
+      "E11_final_distance": 0.25605833530426025,
+      "E1_final_distance": 0.24419877926508585,
+      "E11_distance_difference_vs_E1": 0.011859556039174407,
+      "best_distance": 0.24991401036580405,
+      "best_step": 288,
+      "final_regret": 0.006144324938456208,
+      "distance_reduction_after150": 0.05818547805150348,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.2633362617095311,
+        "raw_GO_cosine": -0.061416016756154435,
+        "raw_GO_negative_fraction": 0.58,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.03
+        },
+        "actual_step_union_harm_fraction": 0.03,
+        "step_l1_mean": 0.3315935507416725,
+        "outward_blocked_fraction": 0.021814612140879035,
+        "bound_occupancy": 0.04375086288899183,
+        "delta_changed_fraction": 0.663187101483345,
+        "image_out_of_range_fraction": 0.01425003957003355,
+        "component_gradient_norm": {
+          "G": 0.0027412038948386908,
+          "O": 0.0015133361046900972
+        },
+        "losses": {
+          "G": -2.1707191209793093,
+          "O": 0.0803803309632931
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8343005818128586,
+            0.7400250709056855,
+            0.7354301023483276
+          ],
+          "post_full_image_text_cosines": [
+            0.3617961847782135,
+            0.33758910089731214,
+            0.3087891048192978
+          ],
+          "post_full_image_source_cosines": [
+            0.41724595218896865,
+            0.44613785594701766,
+            0.31337057322263717
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8301371335983276,
+          0.7748003602027893,
+          0.7292650938034058
+        ],
+        "post_full_image_text_cosines": [
+          0.3646637201309204,
+          0.33544427156448364,
+          0.3156415522098541
+        ],
+        "post_full_image_source_cosines": [
+          0.4049499034881592,
+          0.42222335934638977,
+          0.29799556732177734
+        ]
+      }
+    },
+    {
+      "pair_id": 19,
+      "score_by_model": {
+        "qwen3_vl": {
+          "E11": 0.6,
+          "E1": 0.7,
+          "difference": -0.09999999999999998
+        },
+        "internvl": {
+          "E11": 0.3,
+          "E1": 0.8,
+          "difference": -0.5
+        },
+        "gpt5": {
+          "E11": 0.8,
+          "E1": 0.9,
+          "difference": -0.09999999999999998
+        }
+      },
+      "pooled_score_E11": 0.5666666666666667,
+      "pooled_score_E1": 0.7999999999999999,
+      "pooled_score_difference": -0.2333333333333333,
+      "E11_final_distance": 0.24791582425435385,
+      "E1_final_distance": 0.24380892515182495,
+      "E11_distance_difference_vs_E1": 0.004106899102528899,
+      "best_distance": 0.2439760168393453,
+      "best_step": 294,
+      "final_regret": 0.003939807415008545,
+      "distance_reduction_after150": 0.041876455148061126,
+      "late": {
+        "n_steps": 100,
+        "fixed_distance": 0.25675608674685163,
+        "raw_GO_cosine": 0.2623950130356518,
+        "raw_GO_negative_fraction": 0.18,
+        "actual_step_harm_fraction": {
+          "G": 0.0,
+          "O": 0.0
+        },
+        "actual_step_union_harm_fraction": 0.0,
+        "step_l1_mean": 0.32619326025247575,
+        "outward_blocked_fraction": 0.02910627856850624,
+        "bound_occupancy": 0.05323242083191872,
+        "delta_changed_fraction": 0.6523865205049515,
+        "image_out_of_range_fraction": 0.024550315719097854,
+        "component_gradient_norm": {
+          "G": 0.003536158149363473,
+          "O": 0.0021177074720617386
+        },
+        "losses": {
+          "G": -2.1701981189250947,
+          "O": 0.0632123273559846
+        },
+        "embedding_cosines": {
+          "post_full_image_target_cosines": [
+            0.8375939035415649,
+            0.810179449915886,
+            0.7489368838071823
+          ],
+          "post_full_image_text_cosines": [
+            0.32375757932662963,
+            0.28682031720876694,
+            0.3444521179795265
+          ],
+          "post_full_image_source_cosines": [
+            0.3947646275162697,
+            0.4284552964568138,
+            0.2675981529057026
+          ]
+        }
+      },
+      "final_embedding_cosines": {
+        "post_full_image_target_cosines": [
+          0.8408563137054443,
+          0.80964195728302,
+          0.7680633068084717
+        ],
+        "post_full_image_text_cosines": [
+          0.328111857175827,
+          0.2938615083694458,
+          0.3541640043258667
+        ],
+        "post_full_image_source_cosines": [
+          0.3761042058467865,
+          0.41656631231307983,
+          0.2571505606174469
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Alpha0.5 and alpha1 share300iterations and Linfinity16 but nominal step-length budgets differ150vs300; comparable movement budget needs an unrun controlled follow-up.",
+    "Saved scalar cosine diagnostics describe projections on fixed image/text/source references; they do not identify embedding covariance, anisotropy or full feature geometry.",
+    "Lower proxy at300 with continued gains is consistent with slower/insufficient optimization, but no600step alpha0.5 intervention exists to establish this causes caption regression.",
+    "Actual gradient directional derivative is first-order local; finite probe is the executed step on frozen sampled views, not a held-out semantic measure.",
+    "Coordinate changes count pixel-channels in delta after Linfinity projection before rendered image clamp; out-of-range does not quantify visible pixel update.",
+    "E8n2 is a paired diagnostic, not20pair performance estimate. E1 curve is archived analysis rather than newly inspected raw logs."
+  ],
+  "source_sha256": {
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\qwen3_vl\\rows.json": "1f71b02d9bc2a809659b0bcaf7c783a57dd6a4b3b3a95d934c432679f9156dad",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\qwen3_vl\\rows.json": "58aaf331e3a9ec564fda493501f967ff4bff8eb42c5845d240bcae483920d60c",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\internvl\\rows.json": "3b0dbff6ff5b46d050ffbcc02e76f85ca1ccb219f5bb31dda70a7f5385746c1e",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\internvl\\rows.json": "0c58dddbe61251a2e418949ff6ac607f08facb4daccb549947e459e50964ccef",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\raw_evaluation_audit\\E1\\gpt5\\rows.json": "89491405c25eb4bdf58be59edee4270926f8830845fb3e4f6d3ac83008c32277",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\evaluation\\E11_OSRT_half_step\\gpt5\\rows.json": "ae75ff1b8638f895937736b667f326ef546903db4e39cd279178b31daf22a580",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_ablation_20261201\\convergence_analysis\\convergence_metrics.json": "c166c1b93faac9a9130868e25d10be6a8f0d9ddb810a55d124a815a89ef422d0",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0000\\trajectory.jsonl": "350e265e95083c608be0beb13c99b3a0611c988db34a37f8667c4a2b2d36d632",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0001\\trajectory.jsonl": "45bfd13377341f0fef807286b7d13948f0227b1ee5f32907590500554ef6899c",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0002\\trajectory.jsonl": "c114951190861b633f6103697ba855af702cc39de462614c121a765c0e827dee",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0003\\trajectory.jsonl": "9d07ac78f9ae15c2385541d6de5472f93559a8770e9e5d9c87c10d6994c9246d",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0004\\trajectory.jsonl": "a0bd2e5c0e4103d3ca23186f8d188b8770d5b0024b0c7f26aaf3751b44fb15af",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0005\\trajectory.jsonl": "d7940de0381415c7de44ca8d4f914d68e0d4bc50d8bd9285e2f21f4acc00572a",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0006\\trajectory.jsonl": "f83a769db9b88083b08bbca389c8f1ee89b37bae806c2f7c33f0318cba64cb30",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0007\\trajectory.jsonl": "07ef3d21ffb0b60b8cccde763f5e8c75f4a10437fc09df8de739a5bb064032da",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0008\\trajectory.jsonl": "d5b0a8b27c9d3f7f5ac892ab245f692541ab56e3adb828d6e4cd6dfd992b498e",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0009\\trajectory.jsonl": "bb81747fc4acf8bd4583b50e883bd7ae68b583d558bacfb4a6d6290b2c755afa",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0010\\trajectory.jsonl": "89b118e6b8039e8f25829ea4f4e837c8b7bad97bfbfbbe2fe029b48b1447d517",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0011\\trajectory.jsonl": "4633fde6e3631a92e6eaee6c0d48c902ec56b2cfdf4781cf7a1a29e254f4e30d",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0012\\trajectory.jsonl": "12b5c6bb852f4ec9c8704a3cc100e51dc99b0c1faf0a064d0b58d94883827e32",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0013\\trajectory.jsonl": "7aa1d460bb83998ea0294a2e9796e51c251bc3d944699b381d4b8fbcc75e264f",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0014\\trajectory.jsonl": "748648c20ad7ea6fce67ffde50cc9f3eb4de4c0d808f5f5e0fa12d08243db1e8",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0015\\trajectory.jsonl": "54da4893ff8a5a87fc13801ea71ff2d44f832c0e0eaa64ef727844ecda1a6640",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0016\\trajectory.jsonl": "43f16439959cd73c0e74c855ec065398a1df1ac1814f0cf0ad440e383ec45ae8",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0017\\trajectory.jsonl": "1ffb62a1a03e8867a2a80f5b54052cc9f09e18d71ca444705d3e24d56cd430cc",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0018\\trajectory.jsonl": "05d6ef17b53d0d6896969b05cc5167821cdd96bc98d2ce970e5a8b35157d3871",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E11_OSRT_half_step\\E11_OSRT_half_step\\0019\\trajectory.jsonl": "09a5a1c9ec6e87ec017ca1c12289116a0d893f7d6d03fa16ca2284f1e51510b4",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E8_OSRT_actual_step_audit\\E8_OSRT_actual_step_audit\\0000\\trajectory.jsonl": "bbadced5f286b2c06efd8b8323d434fcd10809bb3f374000c79eba885bd2dc84",
+    "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp8_onward_20261202\\raw_results\\production\\E8_OSRT_actual_step_audit\\E8_OSRT_actual_step_audit\\0001\\trajectory.jsonl": "1097d836e91ed7dafbdfd1cb9455885aea667fcfdf214a5c4297139afe1dc43b"
+  }
+}
