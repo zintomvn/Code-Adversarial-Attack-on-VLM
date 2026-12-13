@@ -1,0 +1,83 @@
+{
+  "objective": "Compare saved MPC and Exp27 on the same clean source-target image pairs, FOA IDs20-59; each VLM uses its own clean-target caption as judge reference.",
+  "comparison_type": "historical descriptive; clean reference captions and caption generation settings may differ",
+  "model": "Qwen3-VL-8B",
+  "matched_pairs": 40,
+  "source_target_rgb_hash_matches": 40,
+  "requested_bundle_new800_matches": 0,
+  "requested_bundle_matching_adversarial_pngs": 0,
+  "recovered_old200_png_hash_matches": 40,
+  "exact_reference_matches": 0,
+  "all_pairs": {
+    "MPC_score": {
+      "n": 40,
+      "AvgSim": 0.6825,
+      "successes_ge_0_5": 38,
+      "ASR_ge_0_5": 0.95
+    },
+    "E27A_10V": {
+      "n": 40,
+      "AvgSim": 0.7325,
+      "successes_ge_0_5": 39,
+      "ASR_ge_0_5": 0.975
+    },
+    "E27B_10V_OT": {
+      "n": 40,
+      "AvgSim": 0.7525000000000001,
+      "successes_ge_0_5": 39,
+      "ASR_ge_0_5": 0.975
+    },
+    "E27C_10V_ERT": {
+      "n": 40,
+      "AvgSim": 0.7675,
+      "successes_ge_0_5": 40,
+      "ASR_ge_0_5": 1.0
+    }
+  },
+  "exact_reference_subset": {
+    "MPC_score": {
+      "n": 0
+    },
+    "E27A_10V": {
+      "n": 0
+    },
+    "E27B_10V_OT": {
+      "n": 0
+    },
+    "E27C_10V_ERT": {
+      "n": 0
+    }
+  },
+  "differences_vs_MPC": {
+    "E27A_10V": {
+      "mean": 0.049999999999999996,
+      "ci95_percentile": [
+        -0.00500000000000001,
+        0.1075
+      ],
+      "wins": 18,
+      "ties": 12,
+      "losses": 10
+    },
+    "E27B_10V_OT": {
+      "mean": 0.06999999999999999,
+      "ci95_percentile": [
+        0.01749999999999998,
+        0.125
+      ],
+      "wins": 21,
+      "ties": 7,
+      "losses": 12
+    },
+    "E27C_10V_ERT": {
+      "mean": 0.08499999999999999,
+      "ci95_percentile": [
+        0.03249999999999998,
+        0.13999999999999999
+      ],
+      "wins": 22,
+      "ties": 9,
+      "losses": 9
+    }
+  }
+}

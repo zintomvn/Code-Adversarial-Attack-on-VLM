@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checks": [
+    "40 unique FOA IDs20-59",
+    "source and target RGB hashes verified by comparison script;80 actual clean PNG/RGB hashes checked",
+    "40 archived MPC PNG hashes match score records",
+    "independent score selection from original MPC file: AvgSim0.6825,38/40",
+    "independent Exp27 aggregate recomputation matches existing status",
+    "MPC positions13-22,24-33,35-44,46-55",
+    "0 exact reference matches; historical comparison caveat required"
+  ],
+  "input_sha256": {
+    "datasets\\h57_mpc200_pack\\h57_mpc200_victim_scores_v1.json": "ac2ac2d1a5f1ab2db862d7bbd39cfa8a43608c0253b3d8f69d08dbe955dc6ca0",
+    "datasets\\h57_mpc200_pack\\h57_mpc200_position_map_v1.json": "fcd5e05c39d271ac07eea2d87b40df9464402024ee85d025fd8bcb7382d77933",
+    "outputs\\exp28_head2head_20261212\\inputs\\exp27_reference\\judge_qwen3_vl.jsonl": "0c80e72c36a9eb1104506225a978ce8df6e19d7fd8ad10475048791ef52b507d"
+  }
+}
