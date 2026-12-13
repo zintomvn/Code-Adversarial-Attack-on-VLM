@@ -1,0 +1,27 @@
+{
+  "date_local": "2026-12-06",
+  "folder_id": "1BVEL9rGQv8RzFz7iGRmYP60Ckr0F6kEZ",
+  "folder_url": "https://drive.google.com/drive/folders/1BVEL9rGQv8RzFz7iGRmYP60Ckr0F6kEZ",
+  "public_sharing_added": false,
+  "contains_model_weights": false,
+  "contains_credentials": false,
+  "artifacts": [
+    {
+      "role": "original_source_and_cohort_only_not_a_runtime_results_backup",
+      "file_id": "1m5pT1WwujSVsN-WVJfABPxoatuib7dZX",
+      "bytes": 98193035,
+      "sha256": "fe52968549ff06ad2099eaa66e466e2600eeae99207810042e6d3363228162f8",
+      "upload_acknowledged": true,
+      "independent_drive_metadata_sha_verified": true
+    },
+    {
+      "role": "frozen_scientific_source_original_release",
+      "file_id": "108dCYHaLCltyX9YNWcUzo2nTNghl5cc_",
+      "bytes": 277574,
+      "sha256": "548b1e7e6d7d43a01ab21ed5f401fe4bf498dfdf3832da66bbe917336f5dd36d",
+      "upload_acknowledged": true,
+      "independent_drive_metadata_sha_verified": true
+    }
+  ],
+  "notes": "No old raw caption/reference/score, attack endpoint or spent-budget ledger was recovered by uploading these source/input files. Do not treat this backup as evidence of recovery of the reclaimed runtime."
+}

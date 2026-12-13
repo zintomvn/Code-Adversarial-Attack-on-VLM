@@ -2,6 +2,8 @@
 
 Ngày 06/12/2026, Asia/Bangkok. Subagent MoLab xác minh filesystem có 200 dòng điểm và 200 pair duy nhất mỗi VLM. Cohort đã khóa trong PROTOCOL_vi.md; judge gpt-4o-mini, reference là caption clean target của chính từng VLM. Đây là kết quả MPC, chưa phải so sánh sáu phương pháp.
 
+**Cập nhật sau khi sandbox bị thu hồi:** các số bên dưới là summary đã quan sát ở phiên cũ. Runtime mới chưa khôi phục được raw score/caption/reference tương ứng. Không dùng aggregate này thay raw pair hoặc reference khi so sánh các phương pháp trong lượt tiếp theo; nếu phải tái tạo sẽ ghi một lượt mới riêng.
+
 | VLM | Số pair | AvgSim | ASR >=0,5 |
 |---|---:|---:|---:|
 | Qwen3-VL | 200 | 0,652 | 169/200 = 84,5% |

@@ -10,6 +10,12 @@ Người dùng yêu cầu bỏ Exp15 rồi tiếp tục. Phạm vi còn **MPC, L
 
 Kiểm tra Chrome cho thấy sandbox cũ đã bị MoLab thu hồi, nên các worker cũ đã dừng. Relaunch được chấp nhận cho sandbox `sb-074886d48c2dd679`; đang chờ kernel và kiểm tra các archive được khôi phục. Chưa xác nhận hàng đợi mới đã chạy. Source scheduler mới đặt ngoài cây code đã khóa để giữ fingerprint và cache của các nhánh còn lại; không tự reset ledger H-CG1. Review chuyển tiếp và kiểm tra số artifact thực khôi phục là điều kiện trước resume.
 
+Kernel mới đã kết nối, GPU rảnh. Kiểm tra thực tế chưa thấy runtime root MPC200 hoặc thư mục `mpc200_durable_archive_v1`; chỉ các cache ablation/CG1 cũ được khôi phục. Kiểm tra download history liên quan cũng chưa tìm thấy bản ZIP kết quả MPC200 đã tải xuống local. **Chưa xác minh khôi phục được raw 600 điểm MPC, bank400 hoặc các endpoint mới.** Summary và receipt đã lưu trong repo vẫn là bằng chứng lịch sử, không thay thế raw artifact.
+
+Đính chính về độ bền: readback ZIP từ pickle trên đĩa của sandbox cũ chỉ chứng minh tính toàn vẹn tại thời điểm kiểm tra. Nó chưa chứng minh cloud đã đồng bộ và có thể khôi phục sau khi thu hồi sandbox. Không mở lại production dài dựa trên bằng chứng đó. Đang kiểm tra storage đã đăng ký/kết nối Drive của dự án và những bản sao có thể khôi phục.
+
+Tham chiếu vận hành: [MoLab compute](https://docs.marimo.io/guides/molab/) giới hạn phiên tối đa12giờ; [storage policy](https://marimo.io/pages/molab/storage) nêu giới hạn tùy thời điểm cho cache. Cần kiểm backup độc lập với sandbox trước khi tiếp tục chuỗi nhiều phiên.
+
 Các đoạn production đang chạy bên dưới là lịch sử của sandbox cũ.
 
 ## Lịch sử: production đã bắt đầu ở sandbox cũ

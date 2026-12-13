@@ -1,7 +1,7 @@
 {
   "date_local": "2026-12-06",
   "timezone": "Asia/Bangkok",
-  "status": "sandbox_reclaimed_restoring_five_method_scope",
+  "status": "sandbox_reclaimed_raw_artifact_recovery_not_verified",
   "notebook_url": "https://molab.marimo.io/notebooks/nb_i3ncXds1evRTzCCSjVY77d",
   "runtime_root": "/marimo/__marimo__/cache/n200_compare_20261206",
   "source_patch_sha256": "548b1e7e6d7d43a01ab21ed5f401fe4bf498dfdf3832da66bbe917336f5dd36d",
@@ -28,6 +28,8 @@
   "user_excluded_methods": ["exp15"],
   "target_judge_scores": 3000,
   "restored_production_running_confirmed": false,
+  "new_runtime_missing_mpc200_cache_observed": true,
+  "old_runtime_disk_readback_proves_cloud_survival": false,
   "runtime_gate_written_atomically": true,
   "review_evidence_sha256": "6586c2ec6cdf63e698570a6facd812e8d2f51c705fc29b93b4eccb68699436b7",
   "persistent_evidence_sha256": "7fa031f12fc4d9e01b212698aec65fdbba67e3a43cb54c1608cbbf0a99e8d98e",

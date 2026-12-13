@@ -2,6 +2,42 @@
 
 Research objective: compare targeted caption AvgSim and ASR for MPC, historical OSRT + Local OT, Exp1, Exp15, Exp16 and H-CG1 A on the same saved MPC200 cohort. This review does not establish attack effectiveness.
 
+The user subsequently removed Exp15. The active scope is MPC, Local OT, Exp1, Exp16 and H-CG1 A: five methods, three VLMs,200 pairs and3000 final judge scores. Earlier six-method evidence remains historical.
+
+## Current recovery restriction
+
+After the MoLab sandbox was reclaimed, the new runtime did not contain the old raw MPC evaluation caches, LLaVA bank, attack checkpoints, source/release receipts or authoritative CG1 budget ledger. The locally preserved handoff summary does not contain the600 raw score rows and cannot reconstruct them.
+
+The GPU admission and persistent-pickle readback recorded below are **historical evidence from the old sandbox**. They established an actual same-sandbox disk roundtrip, not survival across provider reclamation. They do not authorize recovery or continued production in the new sandbox. The five-method scope overlay must remain blocked until authoritative artifacts and the original budget ledger are recovered and independently checked. Do not manufacture an empty CG1 ledger, restore scores from aggregate means, or mark a fresh execution as an exact resume.
+
+Before another long run, checkpoint storage must pass an actual external write/read roundtrip and a recovery check from a fresh kernel or runtime. Existing authenticated Drive or other registered durable storage may provide that route. Missing or unverified artifacts must be reported explicitly.
+
+## Five-method overlay source review
+
+The scheduling-only overlay ZIP is17392bytes with SHA256 `8b0745db68d966f530b90d44f39dd209dd1cea31e3a26de54eba918f475105f5`. All seven Python members match the overlay manifest and compile. It installs outside the original `ROOT/code` tree at `ROOT/scheduling_scope_drop_exp15`; the original orchestration Python files remain byte-identical to the frozen548b source patch. This separation preserves LocalOT's original broad source fingerprint, including its original wrapper hashes.
+
+All25 independent/base CPU checks pass. New scope checks verify five-method3000-score coverage, explicit refusal to launch Exp15, exclusion of retained Exp15 artifacts from active reports, unchanged scientific commands for the remaining methods, no regeneration of completed endpoints, exact old-source preservation, proof-bound scope transition, rejection of changed workers/bank/GPU proof/overlay, and refusal to erase or reset an original CG1 reservation.
+
+Source/CPU admission for this overlay is approved. **Actual application or execution is not approved under the presently missing recovery evidence.** The transition requires the original admitted release, cohort, bank, GPU/readback evidence and authoritative CG1 ledger. The resume entry additionally requires a provider-session-independent external storage restore receipt with matching archive hashes. These requirements must be established by actual artifacts and roundtrip checks, not placeholder JSON.
+
+## Optional loopback bridge review
+
+Eight independent bridge boundary tests pass, bringing the combined `test_mpc200_*.py` checks to33. The tests use a separate ephemeral server and a generated test nonce; no live nonce/configuration was read. They cover real authenticated HTTP POST→GET byte/SHA roundtrip, conflicting-name refusal, wrong Origin/Host/nonce rejection, malformed nonce returning403, digest/name traversal refusal, preflight headers, archive path traversal/aliases, file and directory symlinks, nested archives/model-cache/weight suffixes, oversized attack checkpoints and CRC corruption. The server does not deserialize attack checkpoints locally.
+
+Review identified and fixed directory-symlink validation order, noncanonical path aliases, mismatched CG1 arm paths, Windows raw ZIP filename normalization and non-ASCII nonce error handling. Source/CPU checks pass. The actual MoLab browser probe hung and was abandoned; this is **not** a successful browser backup or provider-independent restore proof. The owner stopped the live bridge process without deleting files. Registered cloud file storage remains an acceptable route if an actual updated-artifact recovery from a new sandbox passes.
+
+## Distinct fresh replacement preparation
+
+The proposed replacement run `mpc200_scope5_recovery_20261206_r2` has a separate input generation/hash, new independent LLaVA/reference realizations and a separate declared budget. It retains the old spent CG1 budget as UNKNOWN and excludes historical summary scores from matched scoring. The saved MPC adversarial image bytes are reused, without regenerating the MPC attack. This is not restoration of the lost raw run.
+
+Twelve independent tests in `tests/test_mpc200_fresh_generation.py` pass. They check deterministic distinct input identity, exact saved MPC byte reuse, source preservation, corruption/order/manifest rejection, five-method3000-score scope, source/storage/input admission, actual-session deadlines, full CG1 construction plus flush margin, and an independent watchdog killing a child even while an external flush blocks. The source review corrected a hard-cap overrun risk from synchronous flushes and expanded admission from controller-only hashes to all declared scientific/scheduling files and the actual image cohort.
+
+Fresh controller source/CPU admission is conditional on final source freeze, independently reviewed storage adapter and actual registered/external storage recovery proof before any initial model phase. A new six-arm GPU/checkpoint/storage review is still required before attack production. The actual provider session start must be preserved across phases; supplying the current time to reset deadlines is not valid session accounting. No new pretrained execution or completed replacement benchmark is established by these CPU checks.
+
+Final fresh source freeze: `fresh_source.zip` is93151887bytes with SHA256 `38233e56e54067e178197d12f63ce36a28d84775194968e951cd8d00e1919499`. This supersedes the earlier9a4d3f package after a README-only addition; the six reviewed Python controller files are unchanged. Independent ZIP inspection confirmed every member of the548b scientific source archive remains byte-identical, the six controller-source hashes match the reviewed local files, all Python members compile, and no pretrained weights or lost historical raw results enter the package. All51 combined CPU contracts pass, including12 fresh-generation/controller tests and six Drive storage tests.
+
+The direct Drive adapter uses the existing authenticated private-folder helper. Reviewed behavior publishes immutable changed-artifact shards, verifies actual download SHA, writes an immutable cumulative state index before updating its latest pointer, and acknowledges the exact reservation request only after readback. Fake-transport tests restore all raw fixture data and the CG1 reservation into a new directory; checksum failure, mixed generation, traversal, conflicts and unknown checkpoints fail. The controller also requires the complete immutable source/cohort ZIP to have an external file ID and matching readback hash before compute. These are source/CPU results; actual OAuth transport, new-sandbox recovery, real source ZIP upload/readback and initial-model admission remain separate evidence requirements.
+
 ## Completed CPU and artifact checks
 
 - `python reports/mpc200_comparison_20261206/verify_inputs.py`: passed. All 400 original clean-file hashes match; all 200 saved MPC adversarial PNGs have RGB224 shape and L-infinity at most16 relative to the exact resized/cropped source. Saved original attack command specifies300steps, epsilon16, alpha1. The historical PNG verification stage exited0.
