@@ -1,0 +1,130 @@
+{
+  "checked_at_utc": "2026-12-11T14:28:33Z",
+  "mode": "read_only_status_runner",
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "remote_status": {
+    "state": "running",
+    "phase": "lanes",
+    "started_unix": 1796999089.4167242,
+    "started_utc": "2026-12-11T14:24:49Z",
+    "pid": 291,
+    "lanes": {
+      "a": {
+        "state": "running",
+        "returncode": null,
+        "pairs": [
+          0,
+          11,
+          18
+        ],
+        "log": "logs/lane_a.log"
+      },
+      "b": {
+        "state": "running",
+        "returncode": null,
+        "pairs": [
+          10,
+          12
+        ],
+        "log": "logs/lane_b.log"
+      }
+    },
+    "progress": {
+      "E19_a1_m0": {
+        "0000": {
+          "steps": 99,
+          "status": "running"
+        },
+        "0010": {
+          "steps": 99,
+          "status": "running"
+        }
+      },
+      "E19_a2_m0": {},
+      "E19_a1_m09": {},
+      "E19_a2_m09": {}
+    },
+    "errors": [],
+    "heartbeat_unix": 1796999305.4696486,
+    "heartbeat_utc": "2026-12-11T14:28:25Z",
+    "smoke": {
+      "arms": {
+        "E19_a1_m0": {
+          "steps": 3,
+          "finite": true,
+          "max_linf": 3,
+          "ok": true
+        },
+        "E19_a2_m0": {
+          "steps": 3,
+          "finite": true,
+          "max_linf": 6,
+          "ok": true
+        },
+        "E19_a1_m09": {
+          "steps": 3,
+          "finite": true,
+          "max_linf": 3,
+          "ok": true
+        },
+        "E19_a2_m09": {
+          "steps": 3,
+          "finite": true,
+          "max_linf": 6,
+          "ok": true
+        }
+      },
+      "parity": {
+        "pairs": [
+          {
+            "pair_id": 0,
+            "step1_abs_diff_G": 0,
+            "step1_abs_diff_O": 0,
+            "final_abs_diff_D": null,
+            "step1_ok": true,
+            "final_ok": null
+          }
+        ],
+        "parity_ok": true,
+        "tolerances": {
+          "G_O_step1": 0.001,
+          "D_final": 0.02
+        }
+      }
+    }
+  },
+  "processes": [
+    {
+      "pid": 291,
+      "script": "supervisor.py"
+    },
+    {
+      "pid": 529,
+      "script": "attack.py"
+    },
+    {
+      "pid": 530,
+      "script": "attack.py"
+    }
+  ],
+  "latest_log_steps": [
+    {
+      "lane": "a",
+      "pair_id": 0,
+      "arm": "E19_a1_m0",
+      "step": 100,
+      "total_steps": 300
+    },
+    {
+      "lane": "b",
+      "pair_id": 10,
+      "arm": "E19_a1_m0",
+      "step": 100,
+      "total_steps": 300
+    }
+  ],
+  "completed_production_runs": 0,
+  "expected_production_runs": 20,
+  "heartbeat_age_seconds": 8.3,
+  "launched_new_work": false
+}

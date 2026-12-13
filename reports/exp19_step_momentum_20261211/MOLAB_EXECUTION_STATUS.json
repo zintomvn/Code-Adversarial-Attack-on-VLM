@@ -1,0 +1,229 @@
+{
+  "checked_at_utc": "2026-12-11T15:58:19Z",
+  "status": "complete",
+  "notebook_url": "https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b",
+  "notebook_title": "Exp19 — step momentum — FOA5 — 20261211",
+  "observed_workspace": "Lung Thị Linh Le's Workspace",
+  "observed_mode": "Editor; Editing in your sandbox",
+  "compute": {
+    "cpu": 4,
+    "memory_gib": 32,
+    "gpu": "RTX Pro 6000 (Blackwell)"
+  },
+  "uploaded": true,
+  "runner": "h57_ops_cur_zz20261211T140155Z_exp19.py",
+  "runner_sha256": "f73c2c7340658713558bb4c11e2a0b15ca0ae3edd3aa4b29cf53686f467fa2c8",
+  "bundle_sha256": "84cd704fc5aa1bed46e514e247a73ca42d3931b966fe346d0569480825eef137",
+  "local_verification": {
+    "status": "pass",
+    "cpu_tests": 30,
+    "receipt": "exp19_verifier_v1.json"
+  },
+  "remote_root": "/marimo/exp19_step_momentum_20261211",
+  "started_utc": "2026-12-11T14:24:49Z",
+  "supervisor_pid": 291,
+  "worker_pids": [],
+  "heartbeat_utc": "2026-12-11T15:39:51Z",
+  "phase": "done",
+  "smoke_passed": true,
+  "smoke": {
+    "arms": {
+      "E19_a1_m0": {
+        "steps": 3,
+        "finite": true,
+        "max_linf": 3,
+        "ok": true
+      },
+      "E19_a2_m0": {
+        "steps": 3,
+        "finite": true,
+        "max_linf": 6,
+        "ok": true
+      },
+      "E19_a1_m09": {
+        "steps": 3,
+        "finite": true,
+        "max_linf": 3,
+        "ok": true
+      },
+      "E19_a2_m09": {
+        "steps": 3,
+        "finite": true,
+        "max_linf": 6,
+        "ok": true
+      }
+    },
+    "parity": {
+      "pair_id": 0,
+      "step1_abs_diff_G": 0,
+      "step1_abs_diff_O": 0,
+      "step1_ok": true,
+      "final_D": "pending production"
+    }
+  },
+  "production_started": true,
+  "lanes": {
+    "a": {
+      "state": "complete",
+      "returncode": 0,
+      "pairs": [
+        0,
+        11,
+        18
+      ],
+      "log": "logs/lane_a.log"
+    },
+    "b": {
+      "state": "complete",
+      "returncode": 0,
+      "pairs": [
+        10,
+        12
+      ],
+      "log": "logs/lane_b.log"
+    }
+  },
+  "first_production_steps": [
+    {
+      "pair": 0,
+      "arm": "E19_a1_m0",
+      "step": 1,
+      "D": 0.4921928445498149
+    },
+    {
+      "pair": 10,
+      "arm": "E19_a1_m0",
+      "step": 1,
+      "D": 0.623444139957428
+    }
+  ],
+  "read_only_status_runner": "h57_ops_cur_zz20261211T160000Z_exp19_export.py",
+  "status_instructions": "Run existing cell; read-only dashboard updates at 0/30/60 seconds then ends. Never launches attack.",
+  "expected_result_archive": "/marimo/exp19_step_momentum_20261211/exp19_results.zip",
+  "research_objective": "Test optimizer step size and momentum on Exp16 with four arms x five FOA pairs x300 steps. Diagnostic only; no caption/ASR result.",
+  "weights_downloaded_locally": false,
+  "judge_or_caption_calls": false,
+  "cleanup": {
+    "OSRT": "No longer running in list",
+    "FOA_audit": "Shutdown notebook issued; confirmed no Running badge",
+    "s2pa": "Shutdown notebook issued; confirmation pending"
+  },
+  "prior_blocker": "Resolved by returning to user's signed-in notebook list and importing dedicated one-cell notebook.",
+  "progress": {
+    "E19_a1_m0": {
+      "0000": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0010": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0011": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0012": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0018": {
+        "steps": 300,
+        "status": "complete"
+      }
+    },
+    "E19_a2_m0": {
+      "0000": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0010": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0011": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0012": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0018": {
+        "steps": 300,
+        "status": "complete"
+      }
+    },
+    "E19_a1_m09": {
+      "0000": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0010": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0011": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0012": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0018": {
+        "steps": 300,
+        "status": "complete"
+      }
+    },
+    "E19_a2_m09": {
+      "0000": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0010": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0011": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0012": {
+        "steps": 300,
+        "status": "complete"
+      },
+      "0018": {
+        "steps": 300,
+        "status": "complete"
+      }
+    }
+  },
+  "latest_log_steps": [],
+  "completed_production_runs": 20,
+  "latest_status_receipt": "MOLAB_LIVE_STATUS_20261211T142833Z.json",
+  "dashboard_dependency": "h57_ops_cur_zz20261211T145000Z_exp19_dashboard.py",
+  "live_plot_report": "LIVE_LOSS_ETA_vi.md",
+  "completed_utc": "2026-12-11T15:39:51Z",
+  "final_audit": "FINAL_AUDIT.json",
+  "final_results_report": "RESULTS_vi.md",
+  "archive": {
+    "name": "exp19_results.zip",
+    "bytes": 9608480,
+    "sha256": "33815752df55dd4b4d9e8ee52250e2130e41bb8f449bf369aa5c725d9ae9f081"
+  },
+  "archive_local_download": "pending native browser Save dialog; remote SHA only",
+  "actual_executed_provenance": {
+    "bundle_sha256": "84cd704fc5aa1bed46e514e247a73ca42d3931b966fe346d0569480825eef137",
+    "original_runner_sha256": "f73c2c7340658713558bb4c11e2a0b15ca0ae3edd3aa4b29cf53686f467fa2c8",
+    "code_sha256": {
+      "analyze.py": "9b928207daf1e7ba0d79396cef955347a9f02a1858a7eaad09a26d402b940bf4",
+      "attack.py": "1461a712d03f9036475279c169b009bf8222e8075a23d905ee17ccd03606a5be",
+      "core.py": "a970375514e0b118d40c2b818c431cc049e07c197d9276a7ac7e70618810c4fb",
+      "models.py": "ffb2418d1ced80283084c60025581c5709184af71c5a3712c5f4c0eb6e00e101",
+      "supervisor.py": "282a5c207aa43cd265173fa8f48b04a0ffed2a76ac269b26cc839185a4f42b27",
+      "vendor/historical_ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62",
+      "vendor/ladder.py": "0aaae3f032fc64b5f751790e862b47d2cc16dbde340d831d72ea664ae9f00a62"
+    }
+  }
+}
