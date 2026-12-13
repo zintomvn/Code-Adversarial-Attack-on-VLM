@@ -1,0 +1,27 @@
+{
+  "BASELINE": {
+    "twenty_sample_rows": 20,
+    "markdown_tables_consistent": true,
+    "all_relative_links_exist": true
+  },
+  "E1": {
+    "twenty_sample_rows": 20,
+    "markdown_tables_consistent": true,
+    "all_relative_links_exist": true
+  },
+  "E2": {
+    "twenty_sample_rows": 20,
+    "markdown_tables_consistent": true,
+    "all_relative_links_exist": true
+  },
+  "E3": {
+    "twenty_sample_rows": 20,
+    "markdown_tables_consistent": true,
+    "all_relative_links_exist": true
+  },
+  "E4_1": {
+    "twenty_sample_rows": 20,
+    "markdown_tables_consistent": true,
+    "all_relative_links_exist": true
+  }
+}
