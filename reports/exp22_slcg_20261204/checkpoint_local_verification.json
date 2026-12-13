@@ -1,0 +1,16 @@
+{
+  "path": "C:\\Users\\Mario\\Documents\\ResearchReports\\osrt_exp22_slcg_20261204\\local_backup_0000_step160.zip",
+  "sha256": "35e458f6b038523bd9f4a67d8d325fa208db4fd30d18f40058a98ad777aca500",
+  "bytes": 7957502,
+  "CRC_and_member_SHA_passed": true,
+  "checkpoint_step": 160,
+  "delta_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "delta_linf": 16.0,
+  "trace_hash_verified": true,
+  "contents": "optimizer delta/history/frozen feature panel and provenance only; no encoder model weights"
+}

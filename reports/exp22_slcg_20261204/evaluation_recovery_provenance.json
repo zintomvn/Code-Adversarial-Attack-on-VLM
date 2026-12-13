@@ -1,0 +1,9 @@
+{
+  "reason": "Frozen Exp22 evaluator lacks --fixed-baseline-cache-root; attack completed. Recovery reuses validated Exp15 fixed-cache evaluator with only CONFIG_IDS changed. Original attack bundle and adapter remain unchanged.",
+  "source": "src\\exp\\exp15_18_support_optimization\\evaluation.py",
+  "source_sha256": "d7bf1c8f7a391b0285bc067a4df50997125a1063c70ea3879015f28881f5f3df",
+  "recovery": "notebooks\\evaluation\\exp22_fixed_cache_recovery.py",
+  "recovery_sha256": "f2456068767264646d7debb4deedb0c5e62f71800414d86750d2f796fc8cb33f",
+  "adapter_sha256": "bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+  "only_semantic_change": "Allowed experiment IDs; no model/prompt/judge/generation/cache identity change"
+}

@@ -1,0 +1,52 @@
+{
+  "approved": true,
+  "gate_sha256": "58a795589bf67c22ddd0efaca0fe595c4e301f9ef07311d3e7b6eaf156c2bbad",
+  "code_manifest_sha256": "70c2c763f95b4f5d1c9afd102b84973e6877593c81935f6adba2dfdb66c61396",
+  "allowed_configs": [
+    "E22A2_OSRT_projected_euclidean"
+  ],
+  "reviewer": "independent fusion_geometry_research",
+  "actual_rows": 24,
+  "receipts": 8,
+  "strict_verifiers": 4,
+  "recomputed_influence": {
+    "E22A2_OSRT_projected_euclidean": 0.07606447425981362,
+    "E22C_OSRT_projected_profile": 0.0006266829489807909
+  },
+  "local_norms": {
+    "E22A2_OSRT_projected_euclidean": [
+      0.005068492144346237,
+      0.0015546065988019109,
+      0.001662295893765986,
+      0.0024553260300308466,
+      0.002423155354335904,
+      0.002434600843116641
+    ],
+    "E22C_OSRT_projected_profile": [
+      1.9560058717615902e-05,
+      5.812067320221104e-05,
+      1.9154767869622447e-05,
+      1.1280008948233444e-05,
+      4.075854303664528e-05,
+      6.221956482477253e-06
+    ]
+  },
+  "source_checks": 17,
+  "gate_files_verified": 36,
+  "checkpoint_bytes_not_in_small_export": 8,
+  "checkpoint_evidence": "all8 strict-verifier and actual MoLab disk-restore records verified; checkpoint byte export omitted, no independent local checkpoint load",
+  "trace_sha256": {
+    "E22A2_OSRT_projected_euclidean/0000": "39264248cce8cc87b0ca4fc002a80dfc031cfa18a1189f821863a25b507f8272",
+    "E22A2_OSRT_projected_euclidean/0001": "85b576fb3287bc213e2a9ca6b96bc092b0d1b0885bd2134fc888af5c5e5f7376",
+    "E22C_OSRT_projected_profile/0000": "bde11a69498a37be7219ca601dbfc6bebc8e0a0a0941e765e1c5866f6d5b84f1",
+    "E22C_OSRT_projected_profile/0001": "a8d86c46af36524e653b29f5dcd33abf1a66ab0229214e85365be4999ef1f2d7",
+    "E22D_OSRT_slcg_audit/0000": "e5c24edbc6f3f9f5e4f572fb6931e4f8800cbc232de96d23b11875e9af4a9d45",
+    "E22D_OSRT_slcg_audit/0001": "8647660327164595c2cac9f3f6c8c468771c72186f5eb75637275361126f210b",
+    "E22Z_OSRT_lambda_zero/0000": "e3e8aa0313ce8de46241b72e74867434068185bf8d7aae73ae6f3e97ac708cd4",
+    "E22Z_OSRT_lambda_zero/0001": "0be1254b080ebcabda9961b0bd9141e3534db031db35394d63c6fc6f847f22a6"
+  },
+  "interpretation": "Materiality/numeric/parity only; no efficacy evidence; C inactive at fixed lambda1",
+  "durability_proof_remote_sha256": "5b71ca2d328803d27555525444ee9784b677cc1b86534fd64cd97033aa0b1720",
+  "durability_records_matched": 8,
+  "durability_supplement_local_sha256": "e0aefcb8a657bdd368ae681ceeca19801d95633436522da7c8446f3e7ba75a79"
+}
