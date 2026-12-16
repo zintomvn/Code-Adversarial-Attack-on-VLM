@@ -1,0 +1,12 @@
+Thực nghiệm
+- ghi lại log trong quá trình để tôi check (cỡ 20 giây thì hiện ra)
+- lưu check point để trừ trường hợp molab hết session notebook (12 giờ)
+- khi lưu vào drive thì lưu cả ảnh adversarial và các log liên quan để tôi phân tích
+- xem các exp trước đó để lấy format
+
+Giờ tôi cần chạy attack 1000 samples
+có thể chỉnh parameter id từ đâu tới đâu để biết là chạy từ đâu tới đâu để tôi chia nhiều máy chạy
+tất cả code thì gom vào một file và lệnh chạy đầy đủ để tôi chạy dài
+
+
+
