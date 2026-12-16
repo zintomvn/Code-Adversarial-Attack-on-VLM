@@ -1,0 +1,57 @@
+{
+  "plain_0": {
+    "steps": 400,
+    "mean_union": 0.9590198999521684,
+    "mean_unique": 10
+  },
+  "paired0_0": {
+    "steps": 400,
+    "mean_union": 0.9177457350127551,
+    "mean_unique": 5,
+    "anchors": 2000,
+    "zero": 2000,
+    "at_radius": 2000,
+    "mean_displacement": 0,
+    "mean_iou": 1.0
+  },
+  "shift_4": {
+    "steps": 400,
+    "mean_union": 0.9416366390306122,
+    "mean_unique": 9.945,
+    "anchors": 2000,
+    "zero": 22,
+    "at_radius": 1528,
+    "mean_displacement": 3.4955,
+    "mean_iou": 0.9250742196773378
+  },
+  "shift_8": {
+    "steps": 400,
+    "mean_union": 0.9563527881855868,
+    "mean_unique": 9.945,
+    "anchors": 2000,
+    "zero": 22,
+    "at_radius": 1099,
+    "mean_displacement": 6.017,
+    "mean_iou": 0.8744915387867246
+  },
+  "shift_12": {
+    "steps": 400,
+    "mean_union": 0.9657437818877551,
+    "mean_unique": 9.945,
+    "anchors": 2000,
+    "zero": 22,
+    "at_radius": 758,
+    "mean_displacement": 7.781,
+    "mean_iou": 0.8413602119379479
+  },
+  "shift_16": {
+    "steps": 400,
+    "mean_union": 0.9712365971779336,
+    "mean_unique": 9.945,
+    "anchors": 2000,
+    "zero": 22,
+    "at_radius": 481,
+    "mean_displacement": 8.9355,
+    "mean_iou": 0.8210571037823661
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "exp29-design-v1",
+  "status": "design_only_not_launched",
+  "created_date_bangkok": "2026-12-13",
+  "objective": "Scale ERT to1000 fixed FOA pairs and isolate component contributions with paired ablations and four independent victim VLMs.",
+  "unit": "source_target_pair",
+  "seed": 2023,
+  "steps": 300,
+  "epsilon_pixel": 16,
+  "alpha_pixel": 1,
+  "momentum": 0,
+  "pair_ids": {"start": 0, "end_inclusive": 999, "mapping": "numeric_filename_id_not_lexicographic_ordinal"},
+  "cohorts": {"replication_exploratory": [0,99], "new_test": [100,999]},
+  "milestones": [
+    {"n":100,"new_pair_range":[0,99],"cumulative_attack_tasks":1000,"cumulative_captions":4400,"cumulative_judgments":4000},
+    {"n":200,"new_pair_range":[100,199],"cumulative_attack_tasks":2000,"cumulative_captions":8800,"cumulative_judgments":8000},
+    {"n":500,"new_pair_range":[200,499],"cumulative_attack_tasks":5000,"cumulative_captions":22000,"cumulative_judgments":20000},
+    {"n":1000,"new_pair_range":[500,999],"cumulative_attack_tasks":10000,"cumulative_captions":44000,"cumulative_judgments":40000}
+  ],
+  "within_milestone_order": ["full_new_pairs","all_nine_ablations_new_pairs","evaluate_missing_items_four_vlms","publish_remote_verified_results"],
+  "arms": [
+    {"id":"F_FULL","change":"none; exact E27C/Exp28 reference"},
+    {"id":"A1_NO_G","change":"remove gG from update; retain common full-base local norm control"},
+    {"id":"A2_NO_OSR","change":"remove gO from update; retain common full-base local norm control"},
+    {"id":"A3_NO_LOCAL","change":"gG+gO only"},
+    {"id":"A4_SHARED_CROP_10PHOTO","change":"same rectangle across10 views on each image role; ten photo scales/gains and forwards retained"},
+    {"id":"A5_NO_REL_COST","change":"REL_COST=0; relation loss retained"},
+    {"id":"A6_NO_REL_LOSS","change":"LAMBDA_REL=0; relation cost retained"},
+    {"id":"A7_NO_RELATION","change":"REL_COST=0 and LAMBDA_REL=0; nodes/marginals/solver retained"},
+    {"id":"A8_UNIFORM_NODE_MASS","change":"same entity/scene nodes; b_k=1/K"},
+    {"id":"A9_BALANCED_TRANSPORT","change":"patch_exponent=1; exact target marginal and other costs retained"}
+  ],
+  "victims": [
+    {"id":"qwen3_vl","model":"Qwen/Qwen3-VL-8B-Instruct","revision":"0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"},
+    {"id":"internvl","model":"OpenGVLab/InternVL3-8B-hf","revision":"259a3b64a14623c0ec91a045cb43f7c5af5fa6af"},
+    {"id":"gemma4_e4b","model":"google/gemma-4-E4B-it","revision":"4ecc2ba63bcac23ba4a767fc87025b1450f84c9c"},
+    {"id":"gpt54","model":"gpt-5.4","revision_policy":"preflight actual access and freeze returned model identity before production; never substitute silently"}
+  ],
+  "evaluation": {
+    "clean_reference":"Each victim own clean-target caption, shared across all arms by exact image/model/protocol identity",
+    "attack_caption_bank":"Independent LLaVA only;100..999 bank and reviewed graphs still required",
+    "judge":"gpt-4o-mini",
+    "rubric_sha256":"bef7693aa3a84a10b5e12196996134a03d620cb3fbacfbace1fffaf73a7b8e72",
+    "primary_metric":"AvgSim balanced across pairs and four VLMs",
+    "asr_thresholds":[0.5,0.7],
+    "asr_operator":">=",
+    "bootstrap":{"unit":"pair_cluster","draws":10000,"seed":0},
+    "primary_n":1000,
+    "confirmatory_new_pairs":[100,999],
+    "confirmatory_claim_rule":"Also satisfy effect/CI/Holm gates on unseen100..999 as a separate nine-contrast family; pooled1000-only support is exploratory",
+    "interim_n":[100,200,500],
+    "interim_policy":"descriptive only; no arm dropping or hyperparameter selection",
+    "comparison_family":"nine Full-minus-ablation contrasts",
+    "practical_delta_avgsim":0.02,
+    "multiplicity":{"method":"Holm","alpha":0.05,"p_values":"two-sided paired sign-flip permutation10000draws +1 correction"}
+  },
+  "storage": {
+    "drive_folder_id":"1kT8eW8ekYvLOcMenJJFIGkxN_J_5wfF2",
+    "drive_folder_url":"https://drive.google.com/drive/folders/1kT8eW8ekYvLOcMenJJFIGkxN_J_5wfF2",
+    "connection_verified":false,
+    "adapter_preference":"MoLab native Google Drive Remote Storage fsspec; no assumed POSIX mount",
+    "launch_gate":"write image artifact, read back and validate SHA/CRC, restore after new sandbox and validate again",
+    "final_commit_unit":"one pair-arm ZIP including actual final and checkpoint PNGs,receipt,trajectory,protocol,member hashes",
+    "completion_state":"COMPLETE_REMOTE only after remote content verification and commit record",
+    "step_checkpoint_interval":50,
+    "max_partial_checkpoint_age_seconds":300,
+    "max_unacknowledged_final_pairs":3,
+    "max_unacknowledged_final_age_seconds":300,
+    "api_sync_max_rows":20,
+    "api_sync_max_seconds":60,
+    "model_weights_exported":false,
+    "local_mirror":"verified download after each session; does not replace Drive commit"
+  },
+  "scheduler": {
+    "max_session_hours":12,
+    "initial_pair_arm_tasks_per_session":72,
+    "lanes":3,
+    "admission":"measured per-arm P95 plus initialization/checkpoint/upload drain within budget",
+    "stop_new_dispatch_hours":10.5,
+    "checkpoint_and_drain_hours":11,
+    "exit_by_hours":11.5,
+    "visible_log_refresh_seconds":20,
+    "resume_from_remote_commits":true
+  },
+  "budget": {
+    "historical_full_100_three_lane_hours":6.7139647355,
+    "full_1000_estimated_attack_hours":67.139647355,
+    "all_arms_1000_equal_runtime_estimated_attack_hours":671.39647355,
+    "nominal_nine_hour_compute_sessions_lower_bound":75,
+    "excludes":["bank_and_graph_preparation","model_downloads","session_initialization","captioning","judging","Drive_sync","retries"],
+    "gpt54_unique_caption_requests":11000,
+    "unique_judge_requests":40000
+  },
+  "old_png_recovery": {
+    "rerun_first_100_as_separate_replication":true,
+    "compare_old_sha_manifest":"../exp28_head2head_20261212/ERT_EXPECTED_IMAGE_HASHES.json",
+    "reuse_old_caption_or_score_only_if_exact_image_and_protocol_identity_match":true
+  },
+  "remaining_launch_requirements":["canonical1000manifest","independent_LLaVA_bank1000","frozen_reviewed_graphs1000","Drive_connection_and_restart_restore_test","implemented_and_verified_arm_toggles","checkpoint_resume_parity","measured_pilot_and_API_cost_budget","independent_frozen_bundle_PASS"]
+}

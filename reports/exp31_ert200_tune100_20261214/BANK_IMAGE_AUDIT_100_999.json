@@ -1,0 +1,8 @@
+{
+  "numeric_source_files": 1000,
+  "numeric_target_files": 1000,
+  "bank_image_rows_checked": 1800,
+  "failures": [],
+  "scope": "new LLaVA bank IDs100-999",
+  "bank_sha256": "e8a944ddaf4db82bda4e774472119188daec205536af5b8821f3036cfa51b1d7"
+}
