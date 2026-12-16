@@ -17,6 +17,12 @@ __pycache__/
 
 
 experiments/
+!/experiments/
+/experiments/*
+!/experiments/exp30_ert_tuning_20261213/
+/experiments/exp30_ert_tuning_20261213/*
+!/experiments/exp30_ert_tuning_20261213/*.py
+!/experiments/exp30_ert_tuning_20261213/README.md
 molab/
 !/src/My-Attack-V3/molab/
 /src/My-Attack-V3/molab/*
@@ -44,6 +50,10 @@ docs/research/insights
 docs
 
 tests/
+!/tests/
+/tests/*
+!/tests/test_exp30_ert_tuning.py
+!/tests/test_exp30_parameters.py
 .codex
 .claude
 .gemini
