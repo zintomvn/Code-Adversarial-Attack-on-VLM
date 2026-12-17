@@ -1,5 +1,13 @@
 # Tóm tắt kết quả giả thuyết
 
+## Exp31 — ERT 200 cặp và tuning 100 cặp (14/12/2026)
+
+[Kế hoạch thí nghiệm và phân tích Exp30](exp31_ert200_tune100_20261214/PLAN_vi.md) · [Trạng thái MoLab](exp31_ert200_tune100_20261214/EXECUTION_STATUS_vi.md). Exp30 hoàn tất 88 lượt, 4.400 bước ở 50 bước/lượt và đã qua kiểm ZIP/hash. `lambda_low` cho D trung bình thấp hơn baseline 0,00210 nhưng chỉ thắng 4/8 cặp; proxy E/R cũng thấp hơn. Tín hiệu chưa ổn định, nên giữ đủ 11 cấu hình OFAT cho tuning 300 bước trên 100 cặp. Kế hoạch tái lập ERT gốc trên 200 cặp. Cần tạo và khóa bank LLaVA cùng graph cho 100–199 trước khi mở shard mới.
+
+## Phân tích chuyển giao Exp27–28 và thiết kế Exp30 (13/12/2026)
+
+[Phân tích 1.040 điểm đã lưu](exp30_ert_tuning_20261213/ANALYSIS_vi.md) · [Thiết kế Exp30 hiện hành](exp30_ert_tuning_20261213/README.md). Exp27, ERT−OT ΔAvgSim +0,00375, CI95 [−0,02250 đến +0,02875]. Cả hai proxy E/R tăng trên 39/40 cặp nhưng chỉ 14 trong 39 cặp tăng AvgSim. Exp28, số cặp cùng đạt ≥0,5 trên cả bốn VLM là 68/100 với ERT và 38/100 với MPC, chênh +30 điểm phần trăm [19 đến 42]. Phân tích hồi cứu, giữ nguyên H4–H9. Exp30 chuyển sang thay từng tham số gradient, hàm mất mát và đặc trưng cục bộ. Giữ nguyên quang học, crop và các thành phần khác của Exp28.
+
 ## Exp28 — ERT so với MPC, bỏ PRAF theo yêu cầu người dùng (13/12/2026)
 
 [Kết quả](exp28_head2head_20261212/RESULTS_vi.md) · [Trạng thái phạm vi mới](exp28_head2head_20261212/MOLAB_EXECUTION_STATUS.json). Tái sử dụng dữ liệu đã hoàn tất: ERT 100 ảnh, MPC 100 ảnh đã lưu, 1.200 caption và 800 điểm gpt-4o-mini trên bốn VLM; không chạy lại attack hoặc gọi API mới. AvgSim ERT/MPC **0,68125 / 0,59000**; ASR ≥0,5 **356/400 / 307/400**. **H8 PASS**: ΔAvgSim +0,09125, CI95 cụm theo cặp [+0,06599; +0,11700]; nhóm mới 60–99 +0,099375. ERT cao hơn MPC trên AvgSim của cả bốn VLM. **H9 không áp dụng** vì PRAF bị loại khỏi phạm vi theo user. Audit trực tiếp 200 receipt/PNG hash, RGB224, L∞≤16 và 30.000 dòng ERT PASS; ZIP raw caption/score và audit đã tải local, SHA/CRC đúng. Giữ nguyên lịch sử lượt gốc global error do PRAF smoke fail; không coi PRAF đã hoàn tất.

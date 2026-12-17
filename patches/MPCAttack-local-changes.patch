@@ -1,0 +1,17 @@
+diff --git a/generate_adversarial_examples_MPCAttack.py b/generate_adversarial_examples_MPCAttack.py
+index 78ee759..cfcd327 100644
+--- a/generate_adversarial_examples_MPCAttack.py
++++ b/generate_adversarial_examples_MPCAttack.py
+@@ -165,10 +165,11 @@ def run_attack(args):
+ 
+ 
+         momentum = torch.zeros_like(delta, requires_grad=False)
++        
+         pbar = tqdm(range(300), desc=f"Attack Progress")
+         for epoch in pbar:
+ 
+-            adv_img = img_src + delta
++            adv_img = img_src + delta # update full image
+             local_cropped = source_crop(adv_img)
+ 
+             adv_feats = clip_models(local_cropped)

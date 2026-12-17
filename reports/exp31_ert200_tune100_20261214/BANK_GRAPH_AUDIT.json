@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "graph_count": 1000,
+  "graph_txt_copies_identical": true,
+  "graph_txt_sha256": "016d5c2e5890027603ae2ae69328b3180ccb5a387ed1eea025e9632b164391de",
+  "bank_high_rows": 1800,
+  "bank_low_rows": 200,
+  "caption_parity_mismatches": [],
+  "exp28_exact_graph_mismatch_ids": [],
+  "prebuilt_exp29_graph_json_mismatch_ids": [],
+  "prebuilt_exp29_graph_json_sha256": "0aae317a16f2d4b20a1b8a3d45412979af2277a310f0e08ce431f8a4084e2825",
+  "image_audit": {
+    "numeric_source_files": 1000,
+    "numeric_target_files": 1000,
+    "bank_image_rows_checked": 200,
+    "failures": []
+  },
+  "graph_review_audit": {
+    "rows": 900,
+    "status_counts": {
+      "y": 893,
+      "changed": 7
+    },
+    "mismatches": []
+  },
+  "converted_graph_sha256": "18f5771d869a07d213362e6140d31830038436f4f8a902a2919ab45b9658568e",
+  "bank_high_sha256": "e8a944ddaf4db82bda4e774472119188daec205536af5b8821f3036cfa51b1d7",
+  "bank_low_sha256": "37397f35533ae0a71982622ced09799612883cad169a5b922de523500c96cd0e",
+  "caption_txt_sha256": "55d50d4548359b609e33838f89933923e94e5e9635aaffe79d4d1c44886fef9a"
+}

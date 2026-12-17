@@ -1,0 +1,24 @@
+{
+  "scope": "ERT only;100 pairs x300steps;no caption/judge rerun assumed",
+  "receipt_count": 100,
+  "per_pair_mean_seconds": 720.55955354201,
+  "per_pair_median_seconds": 725.6435729874975,
+  "historical_lane_counts": {
+    "0": 34,
+    "1": 33,
+    "2": 33
+  },
+  "historical_lane_active_seconds": {
+    "0": 24170.273047859995,
+    "1": 23943.312949535008,
+    "2": 23942.369356805997
+  },
+  "estimated_attack_only_hours": 6.713964735516665,
+  "planning_total_hours": [
+    7,
+    8
+  ],
+  "basis": "Measured Exp28 ERT receipts, same GPU and3parallel lanes; overhead/downloads not measured for a newrun",
+  "new_run_authorized": false,
+  "reproducibility": "NewPNG must be compared against preserved oldSHA; otherwise oldcaption/judge scores do not validate regeneratedimages"
+}

@@ -1,16 +1,19 @@
 ---
 name: molab-notebook
-description: How to run GPU experiments on the MoLab (marimo) notebook for this project. Covers the Playwright browser setup, handing work to a subagent, pre-flight so runs never stall, the single-runner-cell rule, waiting, exports and cleanup. Use whenever a task runs, checks or downloads anything on MoLab.
+description: How to run GPU experiments on MoLab (marimo) using the user's account already signed in to Chrome. Covers browser access, handing work to a subagent, pre-flight, the single-runner-cell rule, waiting, exports and cleanup. Use whenever a task runs, checks or downloads anything on MoLab.
 ---
 
 # MoLab notebook
 
-- **Notebook:** https://molab.marimo.io/notebooks/nb_2RmyLHu8FzpsFVvwuCHtDv (RTX PRO 6000 98 GB, 4 vCPU, 32 GB RAM). Spare "kltn-runner-lean" nb_tEQJebtZvLoHHLopWxkLW2: ask before deleting.
+- **Account and workspace (user correction, 2026-12-11):** use the user's own MoLab account already signed in to Chrome and their editable workspace. Do not use Thịnh Lê Trường's account or workspace.
+- **Exp19 notebook (verified editable in the user's account, 2026-12-11):** https://molab.marimo.io/notebooks/nb_ST3mnHC73tUQAvKzGkhY9b — "Exp19 — step momentum — FOA5 — 20261211", dedicated one-cell dispatcher; configured RTX Pro 6000 Blackwell, 4 CPU, 32 GiB RAM. Recheck current run status before dispatching.
+- **Notebook selection:** start from the user's MoLab notebook list in the connected Chrome session and select their editable experiment notebook. Record the confirmed notebook URL in the run status. The historical URL `nb_2RmyLHu8FzpsFVvwuCHtDv` opened a read-only preview owned by Thịnh Lê Trường's Workspace on 2026-12-11; it is not the default target. Historical spare "kltn-runner-lean" `nb_tEQJebtZvLoHHLopWxkLW2` also requires ownership/editability verification; ask before deleting it. Historical GPU configuration: RTX PRO 6000 98 GB, 4 vCPU, 32 GB RAM; verify the selected notebook's actual resources.
 - **Work split:** the main agent does research and writes the admission and brief. A background subagent (Haiku 5.5, high) does all MoLab work. A separate verifier subagent checks code before any long step.
 
-## 1. Browser: Playwright MCP only
-- Server `playwright` (local scope, `~/.claude.json`): `npx -y @playwright/mcp@0.0.84 --extension --browser chrome --profile-dir-name "Profile 5"`, with `npm_config_cache=~/.cache/npx-playwright-mcp`. It drives the user's signed-in Chrome Personal profile through the "Playwright MCP Bridge" extension.
-- If the page shows "Preview… fork to edit" or a sign-in, stop and ask the user. Never sign in, fork or enter credentials.
+## 1. Browser: the user's signed-in Chrome session
+- Use the connected Chrome DevTools tools (explicitly approved by the user on 2026-12-11), or an available Playwright MCP connection to the same user session. Do not assume a hard-coded Chrome profile belongs to the user.
+- Historical Playwright setup, only when it connects to the user's confirmed session: server `playwright` (local scope, `~/.claude.json`), `npx -y @playwright/mcp@0.0.84 --extension --browser chrome --profile-dir-name "Profile 5"`, with `npm_config_cache=~/.cache/npx-playwright-mcp`, through the "Playwright MCP Bridge" extension. Profile 5 is historical configuration, not an account identity.
+- If a historical notebook opens "Preview… fork to edit" or belongs to Thịnh Lê Trường's Workspace, return to the notebook list and look for the user's editable notebook. If the correct account/workspace or notebook cannot be identified, or sign-in is required, stop and ask the user. Never sign in, fork or enter credentials automatically.
 - Cells live in the cross-origin frame `*.molab.run`; use frame locators. Keep ONE notebook tab. The session lasts about 30 min; when it lapses, open a new tab, click Take over, and close the stale one.
 - Only one driver at a time. Main may take a read-only screenshot to confirm state; it never clicks while an executor is active.
 - Screenshots and logs go to `.playwright-mcp/` (the only allowed path).
@@ -36,11 +39,14 @@ description: How to run GPU experiments on the MoLab (marimo) notebook for this 
 
 ## 5. Single runner cell (no cell bloat)
 - Never create cells or type into the notebook; the notebook once grew to 590 cells.
+- If the user's existing notebooks contain other workflows and no compatible dispatcher, preserve them and import a dedicated thin one-cell `.py` notebook for the requested experiment in the user's workspace. Use the standard runner cell below, verify GPU resources, and record its URL. This avoids adding cells to existing notebooks; importing this experiment notebook is part of the authorized run setup.
 - The only cell is `exec(open(sorted(glob('/marimo/h57_ops_cur_*.py'))[-1]).read())`. A guard runner dispatches the newest `h57_ops_cur_zz*.py`. Upload a new `/marimo/h57_ops_cur_zz<UTC>_<tag>.py`, then click run.
 - If dispatch prints `NO_JOB_RUNNER`, re-upload the same file under a new timestamp.
 - **How to run it** (one `browser_run_code_unsafe` call): `f = page.frames().find(fr => fr.url().includes('molab.run'))`, then `f.locator('input[type=file]').nth(0).setInputFiles(path)` and wait 4 s. Focus the `[role=textbox][contenteditable=true]` element whose text includes `exec(open`, press `Control+Enter`, then `f.waitForFunction` on `DISPATCH <name>` plus a done marker. There is no clickable run button to look for.
 - Detached lanes keep running without a runner, but sweep and export only run inside a runner. Reuse the previous executor's runners from `scratchpad/runners/` under a new timestamp.
-- Keep output to a few summary lines; details go to files. Save by clicking Save, not the layout button next to it.
+- **Visible logs (user requirement, 2026-12-11):** when writing or updating experiment code and runners, make progress logs visible in the notebook so the user can check the run directly. File-only logs or a launch/PID message alone are insufficient. Show the current stage (pre-flight, downloads, smoke, attack, analysis/export), timestamp, per-lane pair/arm and step/total, losses when available, completed/total runs, and errors. Flush progress promptly; expose updates at least every 20–30 seconds while work is active, including detached workers and model downloads. A status readout must never launch duplicate work.
+- Keep visible output bounded: refresh a compact progress table and a short recent-log tail rather than appending the entire trace to the cell. Save full logs to files and display their paths. Show completion or failure clearly, with a short error tail on failure. Verify that progress actually renders in the notebook before handing off a run; do not rely solely on the agent's chat updates. Never include secrets in logs.
+- Save by clicking Save, not the layout button next to it.
 - If bloated: back up the source locally with its sha256, then re-import the lean `.py` (Your notebooks → Import → Upload File; set GPU RTX Pro 6000; Apply and restart). Re-upload inputs afterwards.
 
 ## 6. Waiting: block, don't poll
