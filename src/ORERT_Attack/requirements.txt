@@ -1,0 +1,13 @@
+# Attack environment (generate_adversarial_examples_ERT.py). Only the packages the attack code imports, with the exact
+# pins of src/MPCAttack/requirements.txt and src/FOA-Attack/requirements.txt (the two files agree on every line below).
+# Python 3.10 (see README). The evaluation scripts need newer packages: install requirements_eval.txt in a second environment.
+torch==2.6.0                  # MPCAttack / FOA-Attack requirements.txt
+torchvision==0.21.0           # MPCAttack / FOA-Attack requirements.txt
+numpy==1.26.4                 # MPCAttack / FOA-Attack requirements.txt
+pillow==11.1.0                # MPCAttack / FOA-Attack requirements.txt
+tqdm==4.67.1                  # MPCAttack / FOA-Attack requirements.txt
+transformers==4.49.0          # MPCAttack / FOA-Attack requirements.txt (CLIPModel, AutoTokenizer)
+huggingface-hub==0.28.1       # MPCAttack / FOA-Attack requirements.txt (snapshot_download)
+tokenizers==0.21.0            # MPCAttack / FOA-Attack requirements.txt (fast CLIP tokenizer used by transformers)
+safetensors==0.5.0            # MPCAttack / FOA-Attack requirements.txt (model.safetensors of the LAION g-14 snapshot)
+accelerate==1.4.0             # MPCAttack / FOA-Attack requirements.txt (used by transformers for from_pretrained)
