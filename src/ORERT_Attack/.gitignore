@@ -1,0 +1,8 @@
+# credentials and run outputs
+api_keys.yaml
+api_keys.yml
+api_keys.json
+ERT/
+descriptions_src_tgt/
+__pycache__/
+*.pyc

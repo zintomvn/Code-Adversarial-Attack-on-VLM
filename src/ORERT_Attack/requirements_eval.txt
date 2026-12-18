@@ -1,0 +1,19 @@
+# Evaluation environment (blackbox_text_generation.py, gpt_evaluate.py). Separate from requirements.txt because
+# Qwen3-VL, InternVL3-hf and Gemma-4 cannot be loaded with transformers 4.49.0 (the pin of MPCAttack / FOA-Attack).
+# Exact versions of the MoLab stack of the Exp27 / Exp28 runs, taken from:
+#   reports/exp27_ert_transfer_20261212/MOLAB_PACKAGE_INSTALL_RECEIPT.json  (stack_before / stack_after, selected_versions)
+#   reports/exp28_head2head_20261212/MOLAB_BASE_INSTALL_RECEIPT.json        (versions_after)
+#   reports/exp28_head2head_20261212/IMPLEMENTATION_SPEC.md                 (Gemma-4 venv: tokenizers 0.23.3)
+torch==2.11.0                 # Exp27 receipt
+torchvision==0.26.0           # Exp27 receipt
+transformers==5.20.1          # Exp27 receipt; Gemma-4-E4B needs transformers 5.x, config sha pin made with 5.20.1
+tokenizers==0.23.3            # Exp28 IMPLEMENTATION_SPEC (Gemma venv)
+huggingface-hub==2.2.0        # Exp27 receipt
+numpy==2.4.6                  # Exp27 receipt
+pillow==13.0.0                # Exp27 receipt
+openai==3.35.0                # Exp27 receipt (Responses API for gpt-5.4, chat completions for the gpt-4o-mini judge)
+bitsandbytes==0.51.0          # Exp27 receipt (nf4 for Qwen3-VL and InternVL3)
+accelerate==1.16.0            # Exp27 receipt
+sentencepiece==0.2.3          # Exp27 receipt
+tqdm==4.67.1                  # not in the receipts: the MPCAttack pin
+PyYAML==6.0.2                 # not in the receipts: the MPCAttack pin (api_keys.yaml)
