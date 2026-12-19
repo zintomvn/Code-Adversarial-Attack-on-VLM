@@ -1,0 +1,3665 @@
+{
+ "schema": "or-ert-graphs-v1",
+ "pairs": {
+  "0": {
+   "target_caption": "A dog with a toothbrush in its mouth.",
+   "entities": [
+    "a dog",
+    "a toothbrush"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "in the mouth of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "1": {
+   "target_caption": "A group of skiers standing on a snowy slope.",
+   "entities": [
+    "a group of skiers",
+    "a snowy slope"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "2": {
+   "target_caption": "A man is sleeping on a bed with two cats on it.",
+   "entities": [
+    "a man",
+    "a bed",
+    "two cats"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sleeping on"
+    ],
+    [
+     2,
+     1,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "3": {
+   "target_caption": "A pair of rusty scissors are stuck in a plant.",
+   "entities": [
+    "a pair of rusty scissors",
+    "a plant"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "stuck in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "4": {
+   "target_caption": "A cat sitting on a chair in front of a table.",
+   "entities": [
+    "a cat",
+    "a chair",
+    "a table"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ],
+    [
+     1,
+     2,
+     "in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "5": {
+   "target_caption": "A person is sitting at a table with a box of donuts.",
+   "entities": [
+    "a person",
+    "a table",
+    "a box of donuts"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting at"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "6": {
+   "target_caption": "A man and children ride on an elephant.",
+   "entities": [
+    "a man",
+    "children",
+    "an elephant"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "riding on"
+    ],
+    [
+     1,
+     2,
+     "riding on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "7": {
+   "target_caption": "A church with a clock tower and a red sign.",
+   "entities": [
+    "a church",
+    "a clock tower",
+    "a red sign"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "8": {
+   "target_caption": "A woman in a blue shirt is shopping for apples at a market.",
+   "entities": [
+    "a woman in a blue shirt",
+    "apples",
+    "a market"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "shopping for"
+    ],
+    [
+     0,
+     2,
+     "at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "9": {
+   "target_caption": "Two dogs playing in the snow.",
+   "entities": [
+    "two dogs",
+    "snow"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "playing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "10": {
+   "target_caption": "A blue boat is docked in a marina with other boats.",
+   "entities": [
+    "a blue boat",
+    "a marina",
+    "other boats"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "docked in"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "11": {
+   "target_caption": "A train is traveling down a track in a mountainous area.",
+   "entities": [
+    "a train",
+    "a railway track",
+    "mountains"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "traveling down"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "12": {
+   "target_caption": "Two white horses with red feathers on their heads are harnessed to a carriage.",
+   "entities": [
+    "two white horses",
+    "red feathers",
+    "a carriage"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on the heads of"
+    ],
+    [
+     0,
+     2,
+     "harnessed to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "13": {
+   "target_caption": "A person is cutting a cake on a glass plate.",
+   "entities": [
+    "a person",
+    "a cake",
+    "a glass plate"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "cutting"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "14": {
+   "target_caption": "A man riding a horse on a street with people around him.",
+   "entities": [
+    "a man",
+    "a horse",
+    "a street",
+    "people"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ],
+    [
+     3,
+     0,
+     "around"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "15": {
+   "target_caption": "A man in a brown shirt and leather pants talks on a cell phone.",
+   "entities": [
+    "a man in a brown shirt and leather pants",
+    "a cell phone"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "talking on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "16": {
+   "target_caption": "A basket of oranges and lemons.",
+   "entities": [
+    "a basket",
+    "oranges",
+    "lemons"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "in"
+    ],
+    [
+     2,
+     0,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "17": {
+   "target_caption": "A young boy is holding a baseball bat and smiling.",
+   "entities": [
+    "a smiling young boy",
+    "a baseball bat"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "holding"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "18": {
+   "target_caption": "A woman is cutting a birthday cake.",
+   "entities": [
+    "a woman",
+    "a birthday cake"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "cutting"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "19": {
+   "target_caption": "A man with glasses is holding a pair of scissors.",
+   "entities": [
+    "a man with glasses",
+    "a pair of scissors"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "holding"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "20": {
+   "target_caption": "A kitten is sitting in a toilet bowl.",
+   "entities": [
+    "a kitten",
+    "a toilet bowl"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "21": {
+   "target_caption": "A group of sheep laying in the grass.",
+   "entities": [
+    "a group of sheep",
+    "the grass"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "laying in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "22": {
+   "target_caption": "Two canoes are sitting on the beach.",
+   "entities": [
+    "two canoes",
+    "a beach"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "23": {
+   "target_caption": "A plate of toast with a knife and a book on the table.",
+   "entities": [
+    "a plate of toast",
+    "a knife",
+    "a book",
+    "a table"
+   ],
+   "edges": [
+    [
+     0,
+     3,
+     "on"
+    ],
+    [
+     1,
+     3,
+     "on"
+    ],
+    [
+     2,
+     3,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "24": {
+   "target_caption": "A pair of scissors and a pencil are on a table.",
+   "entities": [
+    "a pair of scissors",
+    "a pencil",
+    "a table"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "on"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "25": {
+   "target_caption": "A man is teaching a group of children how to play soccer.",
+   "entities": [
+    "a man",
+    "a group of children"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "teaching"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "26": {
+   "target_caption": "A bunch of bananas are on display in a wooden crate.",
+   "entities": [
+    "a bunch of bananas",
+    "a wooden crate"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on display in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "27": {
+   "target_caption": "A white teddy bear is holding a brown teddy bear.",
+   "entities": [
+    "a white teddy bear",
+    "a brown teddy bear"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "holding"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "28": {
+   "target_caption": "A baby is holding a toothbrush in his mouth.",
+   "entities": [
+    "a baby",
+    "a toothbrush"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "in the mouth of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "29": {
+   "target_caption": "An elephant with a tusk and a trunk is standing in front of a forest.",
+   "entities": [
+    "an elephant with a tusk and a trunk",
+    "a forest"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "30": {
+   "target_caption": "A man is surfing on a wave in the ocean.",
+   "entities": [
+    "a man",
+    "a wave",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "surfing on"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "31": {
+   "target_caption": "A clock tower with a bull on top.",
+   "entities": [
+    "a clock tower",
+    "a bull"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on top of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "32": {
+   "target_caption": "A man stands on a busy street with cars and a bus driving by.",
+   "entities": [
+    "a man",
+    "a busy street",
+    "cars",
+    "a bus"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "stands on"
+    ],
+    [
+     2,
+     1,
+     "driving by on"
+    ],
+    [
+     3,
+     1,
+     "driving by on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "33": {
+   "target_caption": "A man wearing a costume with bananas on his head and a blue and purple outfit.",
+   "entities": [
+    "a man in a blue and purple outfit",
+    "bananas"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on the head of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "34": {
+   "target_caption": "A white vase with a blue bird on it.",
+   "entities": [
+    "a white vase",
+    "a blue bird"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "35": {
+   "target_caption": "A painting of a table with a pitcher, bowl, and oranges.",
+   "entities": [
+    "a table",
+    "a pitcher",
+    "a bowl",
+    "oranges"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on"
+    ],
+    [
+     2,
+     0,
+     "on"
+    ],
+    [
+     3,
+     0,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "36": {
+   "target_caption": "A black bird is eating a piece of fruit in a pot.",
+   "entities": [
+    "a black bird",
+    "a piece of fruit",
+    "a pot"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "eating"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "37": {
+   "target_caption": "A large group of people are on a boat in the water.",
+   "entities": [
+    "a large group of people",
+    "a boat",
+    "the water"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "38": {
+   "target_caption": "A group of people are riding a train through a forest.",
+   "entities": [
+    "a group of people",
+    "a train",
+    "a forest"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     1,
+     2,
+     "through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "39": {
+   "target_caption": "A blue and white boat is tied to a dock.",
+   "entities": [
+    "a blue and white boat",
+    "a dock"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "tied to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "40": {
+   "target_caption": "A group of zebras and antelope grazing in a field.",
+   "entities": [
+    "a group of zebras",
+    "antelope",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "grazing in"
+    ],
+    [
+     1,
+     2,
+     "grazing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "41": {
+   "target_caption": "A television is on a table in front of a window with curtains.",
+   "entities": [
+    "a television",
+    "a table",
+    "a window with curtains"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ],
+    [
+     1,
+     2,
+     "in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "42": {
+   "target_caption": "A man is riding a bike next to a train.",
+   "entities": [
+    "a man",
+    "a bike",
+    "a train"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     0,
+     2,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "43": {
+   "target_caption": "A young girl eating a slice of pizza.",
+   "entities": [
+    "a young girl",
+    "a slice of pizza"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "eating"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "44": {
+   "target_caption": "Two giraffes are standing next to a fence.",
+   "entities": [
+    "two giraffes",
+    "a fence"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "45": {
+   "target_caption": "A bed with a floral comforter and a wooden headboard.",
+   "entities": [
+    "a bed",
+    "a floral comforter",
+    "a wooden headboard"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "46": {
+   "target_caption": "A table with a variety of food and drinks on it.",
+   "entities": [
+    "a table",
+    "a variety of food",
+    "drinks"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on"
+    ],
+    [
+     2,
+     0,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "47": {
+   "target_caption": "A woman wearing a hat and sunglasses is sitting on a boat.",
+   "entities": [
+    "a woman wearing a hat and sunglasses",
+    "a boat"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "48": {
+   "target_caption": "Two giraffes are standing in a field of tall grass.",
+   "entities": [
+    "two giraffes",
+    "a field of tall grass"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "49": {
+   "target_caption": "A man in a black costume is leading a white horse.",
+   "entities": [
+    "a man in a black costume",
+    "a white horse"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "leading"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "50": {
+   "target_caption": "A plate of food with broccoli and salmon.",
+   "entities": [
+    "a plate of food",
+    "broccoli",
+    "salmon"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "51": {
+   "target_caption": "A brown teddy bear with a bow on its neck.",
+   "entities": [
+    "a brown teddy bear",
+    "a bow"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on the neck of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "52": {
+   "target_caption": "A fire truck with a Santa Claus on top of it.",
+   "entities": [
+    "a fire truck",
+    "Santa Claus"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on top of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "53": {
+   "target_caption": "A chocolate donut with pink sprinkles sits on a paper plate next to a cup of coffee.",
+   "entities": [
+    "a chocolate donut with pink sprinkles",
+    "a paper plate",
+    "a cup of coffee"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sits on"
+    ],
+    [
+     0,
+     2,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "54": {
+   "target_caption": "A herd of sheep grazing in a field.",
+   "entities": [
+    "a herd of sheep",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "grazing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "55": {
+   "target_caption": "A zebra standing in the snow.",
+   "entities": [
+    "a zebra",
+    "the snow"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "56": {
+   "target_caption": "A group of elephants are standing under a tree.",
+   "entities": [
+    "a group of elephants",
+    "a tree"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing under"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "57": {
+   "target_caption": "A man riding an elephant with a NY sign on it.",
+   "entities": [
+    "a man",
+    "an elephant",
+    "a NY sign"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     2,
+     1,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "58": {
+   "target_caption": "A soccer player is about to kick the ball.",
+   "entities": [
+    "a soccer player",
+    "the ball"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "about to kick"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "59": {
+   "target_caption": "A bowl of pasta with broccoli on top.",
+   "entities": [
+    "a bowl of pasta",
+    "broccoli"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on top of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "60": {
+   "target_caption": "A stop sign is on a pole with a green street sign above it.",
+   "entities": [
+    "a stop sign",
+    "a pole",
+    "a green street sign"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ],
+    [
+     2,
+     0,
+     "above"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "61": {
+   "target_caption": "A zebra eating grass in a field.",
+   "entities": [
+    "a zebra",
+    "grass in a field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "eating"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "62": {
+   "target_caption": "Two elephants are walking through a forest.",
+   "entities": [
+    "two elephants",
+    "a forest"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "63": {
+   "target_caption": "A woman and a girl are standing next to a suitcase.",
+   "entities": [
+    "a woman",
+    "a girl",
+    "a suitcase"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "standing next to"
+    ],
+    [
+     1,
+     2,
+     "standing next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "64": {
+   "target_caption": "A red airplane is parked on a runway.",
+   "entities": [
+    "a red airplane",
+    "a runway"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "parked on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "65": {
+   "target_caption": "A woman wearing a colorful dress is petting a horse.",
+   "entities": [
+    "a woman wearing a colorful dress",
+    "a horse"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "petting"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "66": {
+   "target_caption": "A large airplane flies through a cloudy sky.",
+   "entities": [
+    "a large airplane",
+    "a cloudy sky"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "flies through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "67": {
+   "target_caption": "A woman is looking at a display of donuts.",
+   "entities": [
+    "a woman",
+    "a display of donuts"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "looking at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "68": {
+   "target_caption": "A herd of zebras grazing in a field.",
+   "entities": [
+    "a herd of zebras",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "grazing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "69": {
+   "target_caption": "A young boy is swinging a baseball bat at a ball.",
+   "entities": [
+    "a young boy",
+    "a baseball bat",
+    "a ball"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swinging"
+    ],
+    [
+     1,
+     2,
+     "at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "70": {
+   "target_caption": "A soccer player in a green shirt and black shorts is running towards a soccer ball.",
+   "entities": [
+    "a soccer player in a green shirt and black shorts",
+    "a soccer ball"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "running towards"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "71": {
+   "target_caption": "A dog is running with a frisbee in its mouth.",
+   "entities": [
+    "a dog",
+    "a frisbee"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "in the mouth of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "72": {
+   "target_caption": "A large white dog sits on a bench next to a man.",
+   "entities": [
+    "a large white dog",
+    "a bench",
+    "a man"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sits on"
+    ],
+    [
+     0,
+     2,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "73": {
+   "target_caption": "A man is riding a jet ski in the ocean.",
+   "entities": [
+    "a man",
+    "a jet ski",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "74": {
+   "target_caption": "A man is swinging a bat at a ball, causing it to fly through the air.",
+   "entities": [
+    "a man",
+    "a bat",
+    "a ball"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swinging"
+    ],
+    [
+     1,
+     2,
+     "at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "75": {
+   "target_caption": "A train is stopped at a station with cars driving by.",
+   "entities": [
+    "a train",
+    "a station",
+    "cars"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "stopped at"
+    ],
+    [
+     2,
+     1,
+     "driving by"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "76": {
+   "target_caption": "A man holding a wine glass in a store.",
+   "entities": [
+    "a man",
+    "a wine glass",
+    "a store"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "holding"
+    ],
+    [
+     0,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "77": {
+   "target_caption": "A woman is petting a sheep while another sheep stands behind her.",
+   "entities": [
+    "a woman",
+    "a sheep",
+    "another sheep"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "petting"
+    ],
+    [
+     2,
+     0,
+     "behind"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "78": {
+   "target_caption": "Two ducks swimming in a pond.",
+   "entities": [
+    "two ducks",
+    "a pond"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swimming in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "79": {
+   "target_caption": "An elephant stands in a grassy field.",
+   "entities": [
+    "an elephant",
+    "a grassy field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "stands in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "80": {
+   "target_caption": "Two tennis rackets are on a table.",
+   "entities": [
+    "two tennis rackets",
+    "a table"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "81": {
+   "target_caption": "A skier in a blue and red suit is going down a snowy hill.",
+   "entities": [
+    "a skier in a blue and red suit",
+    "a snowy hill"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "going down"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "82": {
+   "target_caption": "A group of people riding bikes down a street.",
+   "entities": [
+    "a group of people",
+    "bikes",
+    "a street"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     1,
+     2,
+     "down"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "83": {
+   "target_caption": "Two ducks swimming in a pond.",
+   "entities": [
+    "two ducks",
+    "a pond"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swimming in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "84": {
+   "target_caption": "A blue train car with a white roof and a window.",
+   "entities": [
+    "a blue train car",
+    "a white roof",
+    "a window"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "85": {
+   "target_caption": "An elephant is walking through a forest with trees and greenery.",
+   "entities": [
+    "an elephant",
+    "a forest with trees and greenery"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "86": {
+   "target_caption": "A bird is standing in a cage with a red beak.",
+   "entities": [
+    "a bird with a red beak",
+    "a cage"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "87": {
+   "target_caption": "A stop sign is on a pole on a street.",
+   "entities": [
+    "a stop sign",
+    "a pole",
+    "a street"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "88": {
+   "target_caption": "A sheep and two lambs are standing in a grassy field.",
+   "entities": [
+    "a sheep",
+    "two lambs",
+    "a grassy field"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "standing in"
+    ],
+    [
+     1,
+     2,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "89": {
+   "target_caption": "A brown horse with a white face is walking through a forest.",
+   "entities": [
+    "a brown horse with a white face",
+    "a forest"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "90": {
+   "target_caption": "A street with a traffic light and a sign that says no parking.",
+   "entities": [
+    "a street",
+    "a traffic light",
+    "a no parking sign"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on"
+    ],
+    [
+     2,
+     0,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "91": {
+   "target_caption": "A group of people watch an elephant in a zoo.",
+   "entities": [
+    "a group of people",
+    "an elephant",
+    "a zoo"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "watching"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "92": {
+   "target_caption": "A herd of sheep graze on a grassy field near the ocean.",
+   "entities": [
+    "a herd of sheep",
+    "a grassy field",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "grazing on"
+    ],
+    [
+     1,
+     2,
+     "near"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "93": {
+   "target_caption": "An elephant is eating grass in a field.",
+   "entities": [
+    "an elephant",
+    "grass in a field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "eating"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "94": {
+   "target_caption": "A sheep is standing in a grassy field.",
+   "entities": [
+    "a sheep",
+    "a grassy field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "95": {
+   "target_caption": "A white kitten is laying on a remote control.",
+   "entities": [
+    "a white kitten",
+    "a remote control"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "laying on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "96": {
+   "target_caption": "A flock of sheep grazing in a field.",
+   "entities": [
+    "a flock of sheep",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "grazing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "97": {
+   "target_caption": "Three men are playing a video game together.",
+   "entities": [
+    "three men",
+    "a video game"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "playing"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "98": {
+   "target_caption": "A group of people are standing outside of a building.",
+   "entities": [
+    "a group of people",
+    "a building"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing outside of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "99": {
+   "target_caption": "A cow is drinking from a blue barrel.",
+   "entities": [
+    "a cow",
+    "a blue barrel"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "drinking from"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "100": {
+   "target_caption": "A baby with blonde hair is brushing his teeth.",
+   "entities": [
+    "a baby with blonde hair",
+    "his teeth"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "brushing"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "101": {
+   "target_caption": "A bathroom with two sinks and a mirror.",
+   "entities": [
+    "a bathroom",
+    "two sinks",
+    "a mirror"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "102": {
+   "target_caption": "A group of people riding horses play polo.",
+   "entities": [
+    "a group of people",
+    "horses",
+    "polo"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "riding"
+    ],
+    [
+     0,
+     2,
+     "play"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "103": {
+   "target_caption": "A train is parked at a station.",
+   "entities": [
+    "a train",
+    "a station"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "parked at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "104": {
+   "target_caption": "People are walking on a platform next to a train.",
+   "entities": [
+    "people",
+    "a platform",
+    "a train"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking on"
+    ],
+    [
+     1,
+     2,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "105": {
+   "target_caption": "A black car is parked in front of a red building.",
+   "entities": [
+    "a black car",
+    "a red building"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "parked in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "106": {
+   "target_caption": "A baseball glove with a blue hat on top.",
+   "entities": [
+    "a baseball glove",
+    "a blue hat"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on top of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "107": {
+   "target_caption": "A variety of flowers are displayed in vases, including yellow, orange, and red.",
+   "entities": [
+    "a variety of flowers",
+    "vases"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "displayed in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "108": {
+   "target_caption": "A bus with the number 1022 on the front is driving down a city street.",
+   "entities": [
+    "a bus with the number 1022 on the front",
+    "a city street"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "driving down"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "109": {
+   "target_caption": "A woman is sitting on a bench with her arms raised.",
+   "entities": [
+    "a woman",
+    "a bench"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "110": {
+   "target_caption": "A man is surfing on a wave in the ocean.",
+   "entities": [
+    "a man",
+    "a wave",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "surfing on"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "111": {
+   "target_caption": "A cow is walking down a street with a bunch of people and cars.",
+   "entities": [
+    "a cow",
+    "a street",
+    "a bunch of people",
+    "cars"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking down"
+    ],
+    [
+     1,
+     2,
+     "with"
+    ],
+    [
+     1,
+     3,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "112": {
+   "target_caption": "A white toilet is next to a marble counter.",
+   "entities": [
+    "a white toilet",
+    "a marble counter"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "113": {
+   "target_caption": "A large building with a clock tower and a bridge in front of it.",
+   "entities": [
+    "a large building",
+    "a clock tower",
+    "a bridge"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     2,
+     0,
+     "in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "114": {
+   "target_caption": "A white toilet is in a bathroom with a white tiled wall.",
+   "entities": [
+    "a white toilet",
+    "a bathroom",
+    "a white tiled wall"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "in"
+    ],
+    [
+     1,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "115": {
+   "target_caption": "A herd of zebras drinking water from a pond.",
+   "entities": [
+    "a herd of zebras",
+    "water",
+    "a pond"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "drinking"
+    ],
+    [
+     1,
+     2,
+     "from"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "116": {
+   "target_caption": "A shopping cart is sitting on the sidewalk next to a stop sign.",
+   "entities": [
+    "a shopping cart",
+    "the sidewalk",
+    "a stop sign"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ],
+    [
+     0,
+     2,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "117": {
+   "target_caption": "A giraffe is walking through a grassy field.",
+   "entities": [
+    "a giraffe",
+    "a grassy field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "118": {
+   "target_caption": "A colorful bus with the word Jako on it.",
+   "entities": [
+    "a colorful bus",
+    "the word Jako"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "119": {
+   "target_caption": "A yellow train is traveling down the tracks in a small town.",
+   "entities": [
+    "a yellow train",
+    "the tracks",
+    "a small town"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "traveling down"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "120": {
+   "target_caption": "A white bird is perched on a person's hand.",
+   "entities": [
+    "a white bird",
+    "a person's hand"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "perched on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "121": {
+   "target_caption": "A street sign is on a pole in front of a fence.",
+   "entities": [
+    "a street sign",
+    "a pole",
+    "a fence"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ],
+    [
+     1,
+     2,
+     "in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "122": {
+   "target_caption": "A plane flies over a beach with many people enjoying the ocean.",
+   "entities": [
+    "a plane",
+    "a beach",
+    "many people",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "flies over"
+    ],
+    [
+     1,
+     2,
+     "with"
+    ],
+    [
+     2,
+     3,
+     "enjoying"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "123": {
+   "target_caption": "A man is performing a trick on a skateboard.",
+   "entities": [
+    "a man",
+    "a skateboard"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "performing a trick on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "124": {
+   "target_caption": "A blue sky with a white cloud and a red line.",
+   "entities": [
+    "a blue sky",
+    "a white cloud",
+    "a red line"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "125": {
+   "target_caption": "A woman in a black wetsuit is surfing a wave.",
+   "entities": [
+    "a woman in a black wetsuit",
+    "a wave"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "surfing"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "126": {
+   "target_caption": "A bathroom with a sink, mirror, and towel rack.",
+   "entities": [
+    "a bathroom",
+    "a sink",
+    "a mirror",
+    "a towel rack"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ],
+    [
+     0,
+     3,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "127": {
+   "target_caption": "A train is on the tracks at a train station.",
+   "entities": [
+    "a train",
+    "the tracks",
+    "a train station"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ],
+    [
+     0,
+     2,
+     "at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "128": {
+   "target_caption": "A small kitchen with a table and chairs.",
+   "entities": [
+    "a small kitchen",
+    "a table",
+    "chairs"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "129": {
+   "target_caption": "A blue train with people on the platform.",
+   "entities": [
+    "a blue train",
+    "people",
+    "the platform"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "130": {
+   "target_caption": "A black kitten is laying in a bag.",
+   "entities": [
+    "a black kitten",
+    "a bag"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "laying in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "131": {
+   "target_caption": "A church with a green roof and a clock tower.",
+   "entities": [
+    "a church",
+    "a green roof",
+    "a clock tower"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "132": {
+   "target_caption": "A group of people are standing under a tent on a beach.",
+   "entities": [
+    "a group of people",
+    "a tent",
+    "a beach"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing under"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "133": {
+   "target_caption": "A green truck with a wooden bed is driving down the street.",
+   "entities": [
+    "a green truck",
+    "a wooden bed",
+    "the street"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "driving down"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "134": {
+   "target_caption": "A glazed donut sits on a paper plate next to a cup of coffee.",
+   "entities": [
+    "a glazed donut",
+    "a paper plate",
+    "a cup of coffee"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sits on"
+    ],
+    [
+     1,
+     2,
+     "next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "135": {
+   "target_caption": "A white dog with a black nose is looking out the window.",
+   "entities": [
+    "a white dog with a black nose",
+    "the window"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "looking out"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "136": {
+   "target_caption": "A church with a clock tower and a red sign.",
+   "entities": [
+    "a church",
+    "a clock tower",
+    "a red sign"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "137": {
+   "target_caption": "A group of boats are docked in a harbor.",
+   "entities": [
+    "a group of boats",
+    "a harbor"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "docked in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "138": {
+   "target_caption": "A truck is parked in front of a house with a plane in the background.",
+   "entities": [
+    "a truck",
+    "a house",
+    "a plane",
+    "the background"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "parked in front of"
+    ],
+    [
+     2,
+     3,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "139": {
+   "target_caption": "A herd of elephants are walking through a forest.",
+   "entities": [
+    "a herd of elephants",
+    "a forest"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "140": {
+   "target_caption": "A refrigerator with a bottle of beer on the door.",
+   "entities": [
+    "a refrigerator",
+    "a bottle of beer",
+    "the door"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "141": {
+   "target_caption": "A baseball player is swinging a bat at a ball.",
+   "entities": [
+    "a baseball player",
+    "a bat",
+    "a ball"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swinging"
+    ],
+    [
+     1,
+     2,
+     "at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "142": {
+   "target_caption": "A breakfast plate with eggs and pancakes.",
+   "entities": [
+    "a breakfast plate",
+    "eggs",
+    "pancakes"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "143": {
+   "target_caption": "A red and white sign is on a pole.",
+   "entities": [
+    "a red and white sign",
+    "a pole"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "144": {
+   "target_caption": "A kitchen with a blue wall and a window.",
+   "entities": [
+    "a kitchen",
+    "a blue wall",
+    "a window"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "145": {
+   "target_caption": "A group of giraffes are walking through a grassy field.",
+   "entities": [
+    "a group of giraffes",
+    "a grassy field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking through"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "146": {
+   "target_caption": "Two blue and yellow trains are parked next to each other.",
+   "entities": [
+    "two blue and yellow trains"
+   ],
+   "edges": [],
+   "relation_eligible": false
+  },
+  "147": {
+   "target_caption": "A soldier is standing on a military truck, looking at a green tarp.",
+   "entities": [
+    "a soldier",
+    "a military truck",
+    "a green tarp"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing on"
+    ],
+    [
+     0,
+     2,
+     "looking at"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "148": {
+   "target_caption": "A man in a wetsuit is surfing a wave.",
+   "entities": [
+    "a man in a wetsuit",
+    "a wave"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "surfing"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "149": {
+   "target_caption": "A man and woman ride on the back of an elephant.",
+   "entities": [
+    "a man",
+    "a woman",
+    "an elephant"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "ride on"
+    ],
+    [
+     1,
+     2,
+     "ride on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "150": {
+   "target_caption": "A table full of vegetables including broccoli, potatoes, and onions.",
+   "entities": [
+    "a table",
+    "vegetables"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "full of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "151": {
+   "target_caption": "A train is parked at a station with a man standing next to it.",
+   "entities": [
+    "a train",
+    "a station",
+    "a man"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "parked at"
+    ],
+    [
+     2,
+     0,
+     "standing next to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "152": {
+   "target_caption": "A giraffe is eating leaves from a tree.",
+   "entities": [
+    "a giraffe",
+    "leaves",
+    "a tree"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "eating"
+    ],
+    [
+     1,
+     2,
+     "from"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "153": {
+   "target_caption": "A clock tower with the name Bayview Bank on it.",
+   "entities": [
+    "a clock tower",
+    "the name Bayview Bank"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "154": {
+   "target_caption": "A woman is lighting a hot dog on a plate.",
+   "entities": [
+    "a woman",
+    "a hot dog",
+    "a plate"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "lighting"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "155": {
+   "target_caption": "A motorcycle rider is driving down a street with a building in the background.",
+   "entities": [
+    "a motorcycle rider",
+    "a street",
+    "a building"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "driving down"
+    ],
+    [
+     1,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "156": {
+   "target_caption": "A man and a woman are playing frisbee in a field.",
+   "entities": [
+    "a man",
+    "a woman",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "playing frisbee in"
+    ],
+    [
+     1,
+     2,
+     "playing frisbee in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "157": {
+   "target_caption": "A kitchen with a stove top oven and a microwave above it.",
+   "entities": [
+    "a kitchen",
+    "a stove top oven",
+    "a microwave"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     2,
+     1,
+     "above"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "158": {
+   "target_caption": "Two children and a woman play a video game together.",
+   "entities": [
+    "two children",
+    "a woman",
+    "a video game"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "play"
+    ],
+    [
+     1,
+     2,
+     "play"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "159": {
+   "target_caption": "A man is performing a trick on a skateboard.",
+   "entities": [
+    "a man",
+    "a skateboard"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "performing a trick on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "160": {
+   "target_caption": "A man wearing a red shirt and glasses.",
+   "entities": [
+    "a man",
+    "a red shirt",
+    "glasses"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "wearing"
+    ],
+    [
+     0,
+     2,
+     "wearing"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "161": {
+   "target_caption": "A person is holding a hot dog with ketchup and mustard.",
+   "entities": [
+    "a person",
+    "a hot dog",
+    "ketchup",
+    "mustard"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "holding"
+    ],
+    [
+     1,
+     2,
+     "with"
+    ],
+    [
+     1,
+     3,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "162": {
+   "target_caption": "A bicycle is parked in front of a store.",
+   "entities": [
+    "a bicycle",
+    "a store"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "parked in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "163": {
+   "target_caption": "A woman and two children are sitting at a table eating hot dogs.",
+   "entities": [
+    "a woman",
+    "two children",
+    "a table",
+    "hot dogs"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "sitting at"
+    ],
+    [
+     1,
+     2,
+     "sitting at"
+    ],
+    [
+     0,
+     3,
+     "eating"
+    ],
+    [
+     1,
+     3,
+     "eating"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "164": {
+   "target_caption": "Two cows are standing in a field, one is brown and the other is black and white.",
+   "entities": [
+    "a brown cow",
+    "a black and white cow",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "standing in"
+    ],
+    [
+     1,
+     2,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "165": {
+   "target_caption": "A giraffe is walking in a grassy field.",
+   "entities": [
+    "a giraffe",
+    "a grassy field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walking in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "166": {
+   "target_caption": "A bathroom with a green bucket on the floor.",
+   "entities": [
+    "a bathroom",
+    "a green bucket",
+    "the floor"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     1,
+     2,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "167": {
+   "target_caption": "A bunch of bananas are on a metal rack.",
+   "entities": [
+    "a bunch of bananas",
+    "a metal rack"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "168": {
+   "target_caption": "A giraffe is standing in a fenced area.",
+   "entities": [
+    "a giraffe",
+    "a fenced area"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "169": {
+   "target_caption": "A bench is sitting on a sandy beach.",
+   "entities": [
+    "a bench",
+    "a sandy beach"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "170": {
+   "target_caption": "A skateboarder is performing a trick on a ramp.",
+   "entities": [
+    "a skateboarder",
+    "a ramp"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "performing a trick on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "171": {
+   "target_caption": "A bed with a tan comforter and a brown blanket.",
+   "entities": [
+    "a bed",
+    "a tan comforter",
+    "a brown blanket"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "172": {
+   "target_caption": "A bowl of fruit with a banana, apple, and pomegranate.",
+   "entities": [
+    "a bowl of fruit",
+    "a banana",
+    "apple",
+    "pomegranate"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ],
+    [
+     0,
+     3,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "173": {
+   "target_caption": "A brown horse with a white stripe on its face is standing in a stable.",
+   "entities": [
+    "a brown horse",
+    "a white stripe",
+    "a stable"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "standing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "174": {
+   "target_caption": "A black dog with a white nose is laying on a white and black blanket.",
+   "entities": [
+    "a black dog",
+    "a white nose",
+    "a white and black blanket"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "laying on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "175": {
+   "target_caption": "A man in a yellow and black hat swings a baseball bat.",
+   "entities": [
+    "a man in a yellow and black hat",
+    "a baseball bat"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swings"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "176": {
+   "target_caption": "A group of people are standing in front of a giraffe.",
+   "entities": [
+    "a group of people",
+    "a giraffe"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing in front of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "177": {
+   "target_caption": "A cat sits on a toilet seat.",
+   "entities": [
+    "a cat",
+    "a toilet seat"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sits on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "178": {
+   "target_caption": "A black bear is climbing a tree to reach some fruit.",
+   "entities": [
+    "a black bear",
+    "a tree",
+    "some fruit"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "climbing"
+    ],
+    [
+     0,
+     2,
+     "to reach"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "179": {
+   "target_caption": "A computer keyboard and a camera are shown in a collage.",
+   "entities": [
+    "a computer keyboard",
+    "a camera",
+    "a collage"
+   ],
+   "edges": [
+    [
+     0,
+     2,
+     "shown in"
+    ],
+    [
+     1,
+     2,
+     "shown in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "180": {
+   "target_caption": "A stop sign with a sign underneath it that says \"fasten yo seatbelts\".",
+   "entities": [
+    "a stop sign",
+    "a sign",
+    "fasten yo seatbelts"
+   ],
+   "edges": [
+    [
+     1,
+     0,
+     "underneath"
+    ],
+    [
+     1,
+     2,
+     "says"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "181": {
+   "target_caption": "A row of fire hydrants are lined up on a sidewalk.",
+   "entities": [
+    "a row of fire hydrants",
+    "a sidewalk"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "lined up on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "182": {
+   "target_caption": "A man is surfing on a wave in the ocean.",
+   "entities": [
+    "a man",
+    "a wave",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "surfing on"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "183": {
+   "target_caption": "A young boy is holding a donut in his hand.",
+   "entities": [
+    "a young boy",
+    "a donut",
+    "his hand"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "holding"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "184": {
+   "target_caption": "A black and white photo of a clock tower.",
+   "entities": [
+    "a black and white photo",
+    "a clock tower"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "of"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "185": {
+   "target_caption": "A large wave is crashing on the beach.",
+   "entities": [
+    "a large wave",
+    "the beach"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "crashing on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "186": {
+   "target_caption": "A man is taking a selfie in a mirror.",
+   "entities": [
+    "a man",
+    "a mirror"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "taking a selfie in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "187": {
+   "target_caption": "A woman in a white coat is sitting on a snowboard in the snow.",
+   "entities": [
+    "a woman in a white coat",
+    "a snowboard",
+    "the snow"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sitting on"
+    ],
+    [
+     1,
+     2,
+     "in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "188": {
+   "target_caption": "A sign for the Wisconsin State Fair.",
+   "entities": [
+    "a sign",
+    "the Wisconsin State Fair"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "for"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "189": {
+   "target_caption": "A little girl eating a sandwich.",
+   "entities": [
+    "a little girl",
+    "a sandwich"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "eating"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "190": {
+   "target_caption": "A living room with a fireplace and a bed.",
+   "entities": [
+    "a living room",
+    "a fireplace",
+    "a bed"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ],
+    [
+     0,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "191": {
+   "target_caption": "A man sits on a red chair with a rope tied to it.",
+   "entities": [
+    "a man",
+    "a red chair",
+    "a rope"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "sits on"
+    ],
+    [
+     2,
+     1,
+     "tied to"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "192": {
+   "target_caption": "A herd of sheep are grazing in a field.",
+   "entities": [
+    "a herd of sheep",
+    "a field"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "grazing in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "193": {
+   "target_caption": "A clock tower with a clock on each side.",
+   "entities": [
+    "a clock tower",
+    "a clock"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "194": {
+   "target_caption": "A man in a blue shirt and white shorts is swinging a tennis racket.",
+   "entities": [
+    "a man in a blue shirt and white shorts",
+    "a tennis racket"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "swinging"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "195": {
+   "target_caption": "Four people are standing on a snowy mountain, wearing ski gear and posing for a picture.",
+   "entities": [
+    "four people",
+    "a snowy mountain",
+    "ski gear"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "standing on"
+    ],
+    [
+     0,
+     2,
+     "wearing"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "196": {
+   "target_caption": "A woman in a red bathing suit is paddle boarding in the ocean.",
+   "entities": [
+    "a woman in a red bathing suit",
+    "the ocean"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "paddle boarding in"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "197": {
+   "target_caption": "A bird with a long beak walks on the beach.",
+   "entities": [
+    "a bird with a long beak",
+    "the beach"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "walks on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "198": {
+   "target_caption": "A horse is grazing on the beach.",
+   "entities": [
+    "a horse",
+    "the beach"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "grazing on"
+    ]
+   ],
+   "relation_eligible": true
+  },
+  "199": {
+   "target_caption": "A jockey rides a horse with the number 8 on its back.",
+   "entities": [
+    "a jockey",
+    "a horse",
+    "the number 8"
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "rides"
+    ],
+    [
+     1,
+     2,
+     "with"
+    ]
+   ],
+   "relation_eligible": true
+  }
+ },
+ "provenance": {
+  "merged_from": "exp29 graphs_0000_0999 (pairs 0-99 identical to Exp28 frozen graphs, 20-59 identical to Exp27)",
+  "caption_banks": {
+   "pairs_0_99": "37397f35533ae0a71982622ced09799612883cad169a5b922de523500c96cd0e",
+   "pairs_100_199": "e8a944ddaf4db82bda4e774472119188daec205536af5b8821f3036cfa51b1d7"
+  }
+ }
+}

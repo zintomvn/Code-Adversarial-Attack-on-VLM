@@ -1,0 +1,2410 @@
+{
+  "schema": "orert-caption-bank-v1",
+  "scope": "independent LLaVA-1.5-7B captions of the clean source and target; used only for the entity/text anchors of the attack, never as an evaluation reference",
+  "pairs": {
+    "0": {
+      "source": {
+        "caption": "A black and white panda bear with a white face.",
+        "caption_sha256": "dfcf679e0fc731ba823d77f0f9b55ae8b3e83358952d6a379c3f1bb44166ada0",
+        "rgb_sha256": "6f0eab3a2e62e09ed633107165b55553371dd10a91f00996cd7ef61702ffa7df"
+      },
+      "target": {
+        "caption": "A dog with a toothbrush in its mouth.",
+        "caption_sha256": "4e1fa016efe9f644b08267b94c096e6f96568248b823653ec3af577df27e8b6a",
+        "rgb_sha256": "74468ac7fb05df8b6b5408d0445c4915e215a5ec7fdb77576203bc9cd97771fb"
+      }
+    },
+    "1": {
+      "source": {
+        "caption": "A boat is on a canal next to a building.",
+        "caption_sha256": "aab4c954c7215623d86e7d224c8c57779431cf376b8e01c9ce09415e30149b8f",
+        "rgb_sha256": "568612e715015d6f1efb1500cba03a6f8a56a3f0dbe5362cac5a93d3e4d7e054"
+      },
+      "target": {
+        "caption": "A group of skiers standing on a snowy slope.",
+        "caption_sha256": "38e7c0bee9b45fd7b4384fa4ac6c081be16c258e691568c9968e3c4e46088c30",
+        "rgb_sha256": "a86cb7a3bd8666aed1ca96ec20c080ad613cf3ca01f0b058bdb322dae1addd65"
+      }
+    },
+    "2": {
+      "source": {
+        "caption": "Two butterflies are perched on a flower.",
+        "caption_sha256": "de1cff57d7f885c5dd9bf0ebdb349ff9d44acdcfbaf31df8b3dc084628ae2ef5",
+        "rgb_sha256": "cd8e29571e5fea95dd737dff4c094c1448a98109c502438010cc2ddd76edfda0"
+      },
+      "target": {
+        "caption": "A man is sleeping on a bed with two cats on it.",
+        "caption_sha256": "e026e0477b3aad81652bbfb83c0d075e4ac5218939628cda57455a1e380ad778",
+        "rgb_sha256": "81c1f2cbd438254712b0116288e37ee5a9023cda5839b6f0ccbd4b0a277939e1"
+      }
+    },
+    "3": {
+      "source": {
+        "caption": "A duck is swimming in the water and another duck is splashing in the water.",
+        "caption_sha256": "262f9e7976a4eda6dc4e341d33d02e9e932570a62e878530e3fcec0005111ee7",
+        "rgb_sha256": "21fac750473b2a5dbc160ae246a187f894218d6dd7551f539d3db807649cfa83"
+      },
+      "target": {
+        "caption": "A pair of rusty scissors are stuck in a plant.",
+        "caption_sha256": "4514dcf6cfbfe0eef019ad289e140143b99b48dde0fea427e58621d6e9b0f609",
+        "rgb_sha256": "1c5c55ba91b807b37df237b8174d8f380306474f87d2b3758c000293b44d23ac"
+      }
+    },
+    "4": {
+      "source": {
+        "caption": "A colorful bird with a blue head and yellow, green, and red body is perched on a rope.",
+        "caption_sha256": "7ab0cca2a1b4aa191015f3b5ecf2fe22d92f3e6ddcc85f9e19dc42abacf07302",
+        "rgb_sha256": "4384c8642f213833000b68528acf1f9f0ff7aa31325e5c25e202f1df5d85554d"
+      },
+      "target": {
+        "caption": "A cat sitting on a chair in front of a table.",
+        "caption_sha256": "f398de633ad50f34d852a5446ac8541d70c4afb4a41ce5ca1b29e395ba595411",
+        "rgb_sha256": "0d9702d02881f52476754d9c55d9f736a6138e4703b06a2fce3476155976e196"
+      }
+    },
+    "5": {
+      "source": {
+        "caption": "A baseball player wearing a blue jersey with the number 21 on it.",
+        "caption_sha256": "55aed7a6a4db9e720b58631647734283386741cf1fc5eb56c787c128644d06ec",
+        "rgb_sha256": "7398aa12a555d7eb11bca2cc10cb9cbdb604de7399b04797a0d315cf5e607384"
+      },
+      "target": {
+        "caption": "A person is sitting at a table with a box of donuts.",
+        "caption_sha256": "0a68edaaa9136ed5bbfa97786264bffb496605b2978799005d928d67e9e7f713",
+        "rgb_sha256": "fe9ab1254a9f9e801a200db370c95c09c4743ffc89993a5e6e18c917bb970f79"
+      }
+    },
+    "6": {
+      "source": {
+        "caption": "A tall bird with long legs is walking on a dirt road.",
+        "caption_sha256": "72f7654ccdeda3c4bab577b6e180bf8917941f67a0ee3804e3ecb11ea6aa5ec3",
+        "rgb_sha256": "62640bf5ffafa3cb82cdba58511cdda66ebe49a7f8179a302ebf0616c91db52e"
+      },
+      "target": {
+        "caption": "A man and children ride on an elephant.",
+        "caption_sha256": "53ab5135e257289b35be8e0d6d5c87f09b4707b790cb6390ee8d18e1877f639c",
+        "rgb_sha256": "0c2ed098ae4c1b85f0050793ecf384efad9a202529a6d56f431e7e73cf26a7a4"
+      }
+    },
+    "7": {
+      "source": {
+        "caption": "A large cannon is on display in a brick courtyard.",
+        "caption_sha256": "e087c22736f6183a7b0973dfb5032276bbee3c94c4601ea342a2038e0ec8281c",
+        "rgb_sha256": "1122a723ab2d1b38750236124de67c5fa28bc2b1cbecf437ec048c5b59784208"
+      },
+      "target": {
+        "caption": "A church with a clock tower and a red sign.",
+        "caption_sha256": "3e4f2fb53aa4f15b72f947d16f0b9bdafdd8702b146cec020e4f461855e017c3",
+        "rgb_sha256": "ae4f861462aeafd07fd35813094628b820abe975953eb53f69f0a1056bcd8f3b"
+      }
+    },
+    "8": {
+      "source": {
+        "caption": "A leaf with a black and yellow bug on it.",
+        "caption_sha256": "ba333c14e99524ac2e4708e9bfd3e60d42842af27a2d82ca35bb72557d5edfd6",
+        "rgb_sha256": "e25efb56227a8295528453ea07aebeb536cab96b8e7403ec7912183b007e50e0"
+      },
+      "target": {
+        "caption": "A woman in a blue shirt is shopping for apples at a market.",
+        "caption_sha256": "4446b4e22fdf8c3b35d81a49bd61bf1bcd9482bdad6b56a38b1cf29c4bc148a1",
+        "rgb_sha256": "6532c2e1d0529f4315befd43be60509e6ef079d34323ae7fcdab20318439e3aa"
+      }
+    },
+    "9": {
+      "source": {
+        "caption": "A cup of coffee with a spoon in it.",
+        "caption_sha256": "8c82f1e5d31733e51bbc4a1d500a6dc9a1c2a8b37dc117ccec36f0d014559b02",
+        "rgb_sha256": "6de5db998833dddc5b84484f9c989cb6a77f7cef7cbe2162cea4b17dd890ec78"
+      },
+      "target": {
+        "caption": "Two dogs playing in the snow.",
+        "caption_sha256": "dfa0628f82abdffaee89e34bb38afe3608dd69387e6f6d93ffbea515f90a4f59",
+        "rgb_sha256": "11f94e12daaafc59195ab0176c8f57250e44e4260ea4aac7b11b61bb15bb9fb3"
+      }
+    },
+    "10": {
+      "source": {
+        "caption": "A man and a girl are in a boat, the man is wearing a red jacket and black pants.",
+        "caption_sha256": "312b27bf5bed06e53d5f308411c3d3da6b69fb5dc6b4c87ea871275da2309a81",
+        "rgb_sha256": "f43c36d14e2b598f29f841c0ad8368ad0a9538f875f28bb3eeaf39aa8c37f7ff"
+      },
+      "target": {
+        "caption": "A blue boat is docked in a marina with other boats.",
+        "caption_sha256": "384675d9d7b5b332e348d74681cb5386059e74926ebfdc039150f370d1c2d5dc",
+        "rgb_sha256": "3b4ab25079846f667f1a542f42694ca17cce70cdc45ace30c8b5cbba7a60785f"
+      }
+    },
+    "11": {
+      "source": {
+        "caption": "A butterfly is perched on a pink flower.",
+        "caption_sha256": "463c1a758429fdcc899d89e7414285c45eaa72d438f369702c4b483402dc69df",
+        "rgb_sha256": "92ce1184dd84bd7de659f6a8cfd0507cc7fda1ad860de9fde3c1a33aac3824cf"
+      },
+      "target": {
+        "caption": "A train is traveling down a track in a mountainous area.",
+        "caption_sha256": "aa7936632bf2d6fa1dc4fd51c004b7940f492c96a8d7650b44adefe737175938",
+        "rgb_sha256": "de77b988617758c87c375071b39ee9a6fc4496d19fb39aacac8fabd780369f57"
+      }
+    },
+    "12": {
+      "source": {
+        "caption": "A piano with a Steinway & Sons label is in a room with a statue and a clock.",
+        "caption_sha256": "ceb33a408ebcf50dfafffae723acee08ee13840ddeb61a0ff162467ea4c452d6",
+        "rgb_sha256": "869e529f35eee594ccab0730e96e496997f234acc03db7ab82ad089fbe0ed34f"
+      },
+      "target": {
+        "caption": "Two white horses with red feathers on their heads are harnessed to a carriage.",
+        "caption_sha256": "226ea8ae2ee99a00046ce9e5f2cdf68a08e57016784cf1ff3c0c0358cfe5c503",
+        "rgb_sha256": "2108d95170945b0a4f73a1cba78c8fd5da173320208af81a17e383120a77bb73"
+      }
+    },
+    "13": {
+      "source": {
+        "caption": "A muddy pool of water with a rocky shore.",
+        "caption_sha256": "daffe6041ad1c464bac4760a6600c5a3bc9144a59bf99badf5f19b9e98a56bd1",
+        "rgb_sha256": "bf6c408c54e93fe3d55e77d72228a5dda59b36d55aac23a13074b6cab1152704"
+      },
+      "target": {
+        "caption": "A person is cutting a cake on a glass plate.",
+        "caption_sha256": "1728b3523723d27e3ecca3a4dc568202199b5eb7a9bcc41b6578c3c7d155b1df",
+        "rgb_sha256": "a95b6df226938f4f76d39b3187e08e9f569420f1e3840a9ece9fd2445b457a20"
+      }
+    },
+    "14": {
+      "source": {
+        "caption": "A large library with many books and a hanging light.",
+        "caption_sha256": "c7a875f702e39ea3f608cb3841a9c0812a8db8cc6d94f156a9b141569c46d214",
+        "rgb_sha256": "3149658c68801fb7137408f2c0076e05d78f018f4eeed173b2327572b035dfaa"
+      },
+      "target": {
+        "caption": "A man riding a horse on a street with people around him.",
+        "caption_sha256": "95ed6cfce40e0cb0f62ea6af634acadfd551cdbff3384f1a4c2228db3882a7b1",
+        "rgb_sha256": "5d6e67da47d97df034a5b2bf21dc1b25bfb293dadab0268af7596b5f0fc97ff5"
+      }
+    },
+    "15": {
+      "source": {
+        "caption": "A bird with a blue and black wing is perched on a rock.",
+        "caption_sha256": "634d709e067fc3d54f3a75d9f9e2f73aeac69f4d937fa982138bea90e76302b1",
+        "rgb_sha256": "82d278a93967ce168a0cf2592daddb25692c6ff3118e2fde9fbe10206ca5266c"
+      },
+      "target": {
+        "caption": "A man in a brown shirt and leather pants talks on a cell phone.",
+        "caption_sha256": "d1a9b05500d7049d6bdffc59b1f519234db7e9913bfcd10c8935a4c9968df86b",
+        "rgb_sha256": "a6d63154f97856262e990aac498d30500532696d3477cdb9ace5b1dc05313075"
+      }
+    },
+    "16": {
+      "source": {
+        "caption": "A large church with a clock tower and a courtyard.",
+        "caption_sha256": "7b14ec19b981db3dcaa3f0909edf69266c71b3284f1ad8647344f14d46ef59f3",
+        "rgb_sha256": "6caf02936cb0a9f813cbb3a2fb787782f4ef0b52e8f3fcc1441d65231b943b5a"
+      },
+      "target": {
+        "caption": "A basket of oranges and lemons.",
+        "caption_sha256": "17058bb3d66f705ed266798ec985bfa9f60e47591ae0379938b7c182a9c0dcb9",
+        "rgb_sha256": "b1c56d551598144615c8a744b5051d0204fab8e51a23bd87c2e303c51701da9f"
+      }
+    },
+    "17": {
+      "source": {
+        "caption": "A cup of coffee with a heart shaped foam on top.",
+        "caption_sha256": "a632a8739996fcab64d6c157e5a07af9983f772ad830eb75be20d88554437376",
+        "rgb_sha256": "d92b22d647649a049696bf98c12793b608fb87e4a55d50c4ab6c360c34bba7df"
+      },
+      "target": {
+        "caption": "A young boy is holding a baseball bat and smiling.",
+        "caption_sha256": "b2af585513ee4b88edf943b018f6547c7b209e10ad4568b9fdc1762651619d3e",
+        "rgb_sha256": "aa67d5f4d100dd8b6952bd369ad660fd18c2570c715f20b9f812b5e0320d4706"
+      }
+    },
+    "18": {
+      "source": {
+        "caption": "A barn with a red roof is surrounded by a field.",
+        "caption_sha256": "d802e4d4785debe12f8a57a2ff8412fd3d6bfe904f79b39ee6077f2271205aa1",
+        "rgb_sha256": "193a1ecbe4f84bfde31379d03d3d3fdccba7c5609663b6d241a1dbba8ac814b8"
+      },
+      "target": {
+        "caption": "A woman is cutting a birthday cake.",
+        "caption_sha256": "4fd0314233d64a3d9a30fa5115db2ac005a3f2c85f7a454d8a058779d5938fab",
+        "rgb_sha256": "278cc50dca53670ccb665ebacc252e2c84421a1af12c43e042a048bb06137288"
+      }
+    },
+    "19": {
+      "source": {
+        "caption": "Two men in military uniforms stand in front of flags.",
+        "caption_sha256": "403005ee7ef1db6fe7194ba869a75282c0d60b331de5b359dfc3bc8324b51881",
+        "rgb_sha256": "f2921c87d7cfce5a0f5b3642c9dcb65cb15c203d4f69958d7a2c889065976caa"
+      },
+      "target": {
+        "caption": "A man with glasses is holding a pair of scissors.",
+        "caption_sha256": "5975d30eb716029b3758e4508d3b8f4e246fbb5d70c993a30f7dbd140de0e064",
+        "rgb_sha256": "063cd7eccb5a12227db4506b59f4e485f03f694a34fbeb8d77279eba94b54a01"
+      }
+    },
+    "20": {
+      "source": {
+        "caption": "A gold belt buckle with a cherry design.",
+        "caption_sha256": "8f0c2a41fe1154aecfdd296c644b51551a9fd1b8004d16d6776e4769ea150cde",
+        "rgb_sha256": "aa441030711b3b33dc7ec6fd733d7986be2b78666d23aad0042ee26e794fead7"
+      },
+      "target": {
+        "caption": "A kitten is sitting in a toilet bowl.",
+        "caption_sha256": "e447bb11424835db132ab455f79f46b609a8f00657889bdb815553f31f71b916",
+        "rgb_sha256": "940341b852f72476e5a1a1a23c7e5db04999895a9c7dbbe8ff5a89d007e17191"
+      }
+    },
+    "21": {
+      "source": {
+        "caption": "A bowl of soup with a green leaf on top.",
+        "caption_sha256": "adcc7d8b9239ccaadf90ea2a77ec4734ce8934b5ccc90e6a163a74869f1a4cc4",
+        "rgb_sha256": "d28c51d1952a35519d90d7486ed98092a234e0dacfaf29d0fae05488fa4248fc"
+      },
+      "target": {
+        "caption": "A group of sheep laying in the grass.",
+        "caption_sha256": "94402869b93d220fb5d870e5ceec5ad3344f086f51f06e24a44d022fd8157128",
+        "rgb_sha256": "055451b4b7579a74912ff3ae87d7024ea948d2c44b9e945cdaed78cabdbd4333"
+      }
+    },
+    "22": {
+      "source": {
+        "caption": "A jellyfish is floating in the water.",
+        "caption_sha256": "3e322f48d03916b129889004286bd2445f83b586a5cdbec1fe4993394943264d",
+        "rgb_sha256": "d762bd4a9419bc28157dc3a1a87e75c45cea3ed8190315bdf7b9bdc107e80c38"
+      },
+      "target": {
+        "caption": "Two canoes are sitting on the beach.",
+        "caption_sha256": "1707372210ffa514520d30b5e900e11cb37810c701119771f79486b8471589ca",
+        "rgb_sha256": "fd47b046ff476bdfb7fd771e5a557afba7ccc817721741ed4739b838c1a5047b"
+      }
+    },
+    "23": {
+      "source": {
+        "caption": "A woman holding a sign that says \"Fossil Free Trocalee\" in front of a tent.",
+        "caption_sha256": "b81a5a1700e731e5c2f1d4605a30a9e68f4fb3a4d88f567556523d0521bbb24d",
+        "rgb_sha256": "b3f583d3f72d359a4c24c54cdd495496b413f122853a34f3689dd01177cff6e0"
+      },
+      "target": {
+        "caption": "A plate of toast with a knife and a book on the table.",
+        "caption_sha256": "5d9880c0652f4bb21161fa11533225c8d44c176b2bd62f129e0cd827dc2b504a",
+        "rgb_sha256": "5b9cd8a5e87043ee765e10d65a0310fff61ba0d3946a3615dfa685f0c645f921"
+      }
+    },
+    "24": {
+      "source": {
+        "caption": "A person is holding a dog on a leash.",
+        "caption_sha256": "935886a73b08da5565d3557fff150cb59acd3eb53d0f375d93f8ed0b1989c466",
+        "rgb_sha256": "98e5312a970799076aa46e1d03256be2aa40758ad8afdf88e4171c75a73bdf88"
+      },
+      "target": {
+        "caption": "A pair of scissors and a pencil are on a table.",
+        "caption_sha256": "b087384a2b3d8fdcfa7b1a0c22e9ee7b9a2f804bf61879c573b2b9112ebc73ce",
+        "rgb_sha256": "2df72a646852ddca92abb9a062dec1f5c8aa521329ff7c9fdc7d03c1382abd98"
+      }
+    },
+    "25": {
+      "source": {
+        "caption": "A man and a child are standing under a straw umbrella.",
+        "caption_sha256": "b44b3084cc970ceb03161d40a85d9af12e0555f032c94ed004da1a72558ff3b8",
+        "rgb_sha256": "ba679f6a850ebac68bce4c1b84855b8e2b1277fa272e8f6cef98ef8fd9531394"
+      },
+      "target": {
+        "caption": "A man is teaching a group of children how to play soccer.",
+        "caption_sha256": "92b568d40b596218bb59df49354921d72d22b27104cf669b0fe141c2bc65fed4",
+        "rgb_sha256": "c399149690172afc3b487f22808795f4e14abbf775475ba730172e907c868e45"
+      }
+    },
+    "26": {
+      "source": {
+        "caption": "A person is climbing a rock wall.",
+        "caption_sha256": "1d2f42640c8531edde7624b162d69137df99c77ada20c539cfd3ebd9769ae217",
+        "rgb_sha256": "19aeaccc242d72475ee7bee281268d214f3564baca6cf0096e276cd73166ad34"
+      },
+      "target": {
+        "caption": "A bunch of bananas are on display in a wooden crate.",
+        "caption_sha256": "dbb093209f345fa7523480220a4c264b5bd869f3933d4b0b13434489c8c27e51",
+        "rgb_sha256": "fe82718f548700ab152f2c2a88c85772855a10b2e55d32f869384eb02637d936"
+      }
+    },
+    "27": {
+      "source": {
+        "caption": "A man sits on a bench with a laptop on his lap.",
+        "caption_sha256": "d012fe0c6e32abd6099336a4dfca8887d2ef8670dc564943190f1f9ef533794f",
+        "rgb_sha256": "d9722a967fba96e0f0a2012a619287089863b7429e4bf174d116c9e62e274b08"
+      },
+      "target": {
+        "caption": "A white teddy bear is holding a brown teddy bear.",
+        "caption_sha256": "d435f9d93f0c0fe440c8ec4eb1ee1766f0f5ef6fe065c44665da9a4ed128d840",
+        "rgb_sha256": "1c4c2374bbc70128754d9e764f172571f631b0902b7b4b8fc8458aef7fad6143"
+      }
+    },
+    "28": {
+      "source": {
+        "caption": "A blue ocean with two jellyfish in it.",
+        "caption_sha256": "a5e6d438d6585f906761ceeff9dbd5d2c90229ad88687fb054ea3bd6dbe2ad70",
+        "rgb_sha256": "4d6d89d8d28ebfca45d3b5ffed357730105da19dadc978fa3484e4c4a3a5237b"
+      },
+      "target": {
+        "caption": "A baby is holding a toothbrush in his mouth.",
+        "caption_sha256": "2dcabc4c37cc8a12859eb9338a42e193243873d2dbdeb63915a31a72c66a07c4",
+        "rgb_sha256": "db62bd4bd17a1e43fc055b3110090b456b2c43582dc44424a8496ca49d9301e7"
+      }
+    },
+    "29": {
+      "source": {
+        "caption": "A pizza with mushrooms and broccoli on top.",
+        "caption_sha256": "4c0c88d23ab34a001c2f802cf6eee61d4916d0376a6f522ce07b8568e2dd7f40",
+        "rgb_sha256": "73709715b5b7c1431f992bde4b087e398606a5f095dc76fa99b70d5be3b5cdef"
+      },
+      "target": {
+        "caption": "An elephant with a tusk and a trunk is standing in front of a forest.",
+        "caption_sha256": "f84af2b12e8d5e7966a65488ed0b9f0452698a8bf32eef8d1610c2a884720c70",
+        "rgb_sha256": "b855eadcdfec54d4ec959a4322dbd59741fb96977bd5f8f431313a70a1aac38c"
+      }
+    },
+    "30": {
+      "source": {
+        "caption": "A group of antelope are standing in a field.",
+        "caption_sha256": "43eec2a0d97c3cb8007217a6a948a772c2b66f870ba8e3a0240fbba2241f76cb",
+        "rgb_sha256": "c06e373a480a46f32f68e259162e922e58f9b49c8a5d73c97888bd8da87b16fa"
+      },
+      "target": {
+        "caption": "A man is surfing on a wave in the ocean.",
+        "caption_sha256": "c053db4b03a9c15e5cb8bff5d448d1126b3c26c49e8bea1e67c414c9dc42a636",
+        "rgb_sha256": "5780f5d9776413008242610d0f748ff7b072f08ab01a359e9b1eb1896a13f6ce"
+      }
+    },
+    "31": {
+      "source": {
+        "caption": "A cell phone with a game on the screen.",
+        "caption_sha256": "e597e442421c6e1a47499af684239b859d225b4543d6184d94023ad3334e797f",
+        "rgb_sha256": "c7980edaa1176db0a3f472a134b3466e217c3ab114c6c1049e8da323f70aa648"
+      },
+      "target": {
+        "caption": "A clock tower with a bull on top.",
+        "caption_sha256": "250154de24e730fe836abf5e039b38b935ddada0c702259d37eaa6c307eba96e",
+        "rgb_sha256": "5fd59293a2c7bb10d3ea86aabad0b4be3e750d3de192dc374cd3eae89af3a15a"
+      }
+    },
+    "32": {
+      "source": {
+        "caption": "A silver camera with a black lens.",
+        "caption_sha256": "cf32709c4bc7f9a29e20b5a00896a2b49908e1f621cd8d90e7034a051a311b2b",
+        "rgb_sha256": "f422e23549e3b1ff2d0ebf7656dc05695f3c45bdf8277369f9479ea41f79af8b"
+      },
+      "target": {
+        "caption": "A man stands on a busy street with cars and a bus driving by.",
+        "caption_sha256": "53559c0567285f5e74ee9327ad9e0e364c693b08baba98149d8f14f11b3553ee",
+        "rgb_sha256": "2842f3683fdfb6c6671d380cb63b28a546447f8e8d383af52ba0a21b03cfc363"
+      }
+    },
+    "33": {
+      "source": {
+        "caption": "A bride and groom are walking down the street.",
+        "caption_sha256": "6b136bae0a5cbcf92337d09bbff1bcb8b125c2f91cda66b4ee26c12c7e679780",
+        "rgb_sha256": "bfa6f676df05d906f73eb0b5405d9fb603523fe48c4ac9d5534e2a6915763370"
+      },
+      "target": {
+        "caption": "A man wearing a costume with bananas on his head and a blue and purple outfit.",
+        "caption_sha256": "d44c97089a4980978b3d2f465ee22d154056861c759cb9c6be3ca7b12a390326",
+        "rgb_sha256": "7b52e7b59509a5e663e4cbbce3f294fa7b7b55faef5d58b8c0465f4d90dff636"
+      }
+    },
+    "34": {
+      "source": {
+        "caption": "A large, old building with a green roof.",
+        "caption_sha256": "c7af9269e5b2c2dbdb8a3e2fbf933f7a73419f2a711a60d6438b6ecc27ae6aa4",
+        "rgb_sha256": "d84ac0bd75b830fdba54fd53da4a90356d05d583acb13afa9cef6238d310eccf"
+      },
+      "target": {
+        "caption": "A white vase with a blue bird on it.",
+        "caption_sha256": "4c622fa7d8f254ca551e4f5c2e778fc82fb2c18940350b8de25a9a53992c6f1e",
+        "rgb_sha256": "48d50df5d0fb8939cb36e1afb5ec35148f65879dc78ebfde272eebb74cb2bbce"
+      }
+    },
+    "35": {
+      "source": {
+        "caption": "A blue sky with power lines and a pole.",
+        "caption_sha256": "6926d909ba59c892a6292bec95fdc3436787c29b9787b73d73c650b7f14f356f",
+        "rgb_sha256": "19fb074733bc406f3ee0fa04ba7bfb4c3c3a9c9e392c264232e253f904c66709"
+      },
+      "target": {
+        "caption": "A painting of a table with a pitcher, bowl, and oranges.",
+        "caption_sha256": "5a339217cf5d2c0535f2016d035f8a404a6f0fb2770c2e1eff6f979fda49c114",
+        "rgb_sha256": "84b0ef7e898da26b22835938c433f5425f604523802de63eea04f94b881007d6"
+      }
+    },
+    "36": {
+      "source": {
+        "caption": "A group of football players are fighting for the ball.",
+        "caption_sha256": "1c944c67ff2c93168c5c7f88fcc3891bf505ed2c51b3675a2082e797d035c5e6",
+        "rgb_sha256": "3222aeb623c3f8a305b2b5e7ed5c806c88026c8ecc6c7b9bcd4973a6a54860a4"
+      },
+      "target": {
+        "caption": "A black bird is eating a piece of fruit in a pot.",
+        "caption_sha256": "9541d232ab820279d6500fcb2c1ddda82c2b14b07ea8e1da543970bedaa1cf09",
+        "rgb_sha256": "2db3781d0bd2c7298d6dac6bb024c13b7b5eb1ababcb41315e6553bd10f81fff"
+      }
+    },
+    "37": {
+      "source": {
+        "caption": "A castle with a statue on top of it.",
+        "caption_sha256": "c2dd652858643af3e02e594c72935d5c8094a8f3307e305b9ee02ece64fa19bc",
+        "rgb_sha256": "6d5f833bd993632016e6e36fd2a3e267f9931ae3619192ff5c7cfccf608ccd80"
+      },
+      "target": {
+        "caption": "A large group of people are on a boat in the water.",
+        "caption_sha256": "6ffa5e5c809426e50d8d9d9b7add1344b3dafaa80fc85d3520351ce8a1b08c0a",
+        "rgb_sha256": "b8735ee50523f4938cd597cb43ad17f47420a57b1a171253a6f65ef4cc23aa46"
+      }
+    },
+    "38": {
+      "source": {
+        "caption": "A group of young boys wearing blue football uniforms are walking on a field.",
+        "caption_sha256": "4436e7917c9317c3ce8748fe0f5494156cbec5e3099a419b613778f8275f5b3a",
+        "rgb_sha256": "935edefb7d8757abe789d6216242d2f0ae1a56078704de38766c53af944e3e99"
+      },
+      "target": {
+        "caption": "A group of people are riding a train through a forest.",
+        "caption_sha256": "7b0fdea669f1e9cef04332a0c1fc7e70a8419845e6611577309ab832e153fb22",
+        "rgb_sha256": "e5cb8d08293864a31eed2102beb271d4c7cc75ee6a944264adc8bb5d5a594180"
+      }
+    },
+    "39": {
+      "source": {
+        "caption": "A train with a red car is on the tracks.",
+        "caption_sha256": "bcab1b8684e05f2a79be086577beae46019c8d6d73dc0e984d28321997febdc0",
+        "rgb_sha256": "0b17099395f037d26143e8d1416277b6f5644911e2f4a7fef37176dbf2fa075b"
+      },
+      "target": {
+        "caption": "A blue and white boat is tied to a dock.",
+        "caption_sha256": "6951610a894a371b2b81ed550d33428356088d3a0c49f5b9493bf142e1c933f4",
+        "rgb_sha256": "e9dc06214be059e02bb22c0cf57f4dcc4a67993462ae5d138ee113dbff42377e"
+      }
+    },
+    "40": {
+      "source": {
+        "caption": "A bridge is seen over a body of water with a sunset in the background.",
+        "caption_sha256": "62c7ecb37492913958d8c8cc2363b9448a458b8602a2edb4a65843028af5d6c3",
+        "rgb_sha256": "982f7dbadbedeb4838c9a00ac8e582f47070d0e96999c6ffe308c2783ce5eba8"
+      },
+      "target": {
+        "caption": "A group of zebras and antelope grazing in a field.",
+        "caption_sha256": "01fa4958ed52b1a8923893687673baccd83d8ebd20f9436e5436c62c7ef82f73",
+        "rgb_sha256": "471a4ba766492b52fd75070b0a4230deeb5a537b5bdb96136397d8b34c3f4f5c"
+      }
+    },
+    "41": {
+      "source": {
+        "caption": "A large black beetle is laying on a rock.",
+        "caption_sha256": "6c7d0e0cace750a219429b8d2d4354856ed8ca8d3cbfc756e018d78d7e1952f8",
+        "rgb_sha256": "6c839c5b7d55b26d9b421e48b29f95ebb1f8120c6a3d7b64ea2b94ec09bfb3b1"
+      },
+      "target": {
+        "caption": "A television is on a table in front of a window with curtains.",
+        "caption_sha256": "4ae47c7086e042c67c878b1a3da60ec4e5f171a8cac8fdbd0917d5af90ce57e8",
+        "rgb_sha256": "6e72b2cfc2806baa52497465acc8578afc8d6f13b90da0636b8c151f7ec3d325"
+      }
+    },
+    "42": {
+      "source": {
+        "caption": "A castle with a flag on top of it.",
+        "caption_sha256": "34588528ec20ad28965f41e9cf2300755adfa8a7a259b2f4e5f0180f5242d994",
+        "rgb_sha256": "44fd54746d78a992114c6fc43ccd66bb1e570498e6048f40aa62ddfd3fd103a5"
+      },
+      "target": {
+        "caption": "A man is riding a bike next to a train.",
+        "caption_sha256": "ac9ab06b7a9041b1524569721936f26a38037fb7653cb1c3094724e32ae6cf44",
+        "rgb_sha256": "a3b83179d451a9ad2a6d2ad9dea3589a38ddfefe4b1c7be889fc867cc5667603"
+      }
+    },
+    "43": {
+      "source": {
+        "caption": "A rocky hillside with a large rock on top.",
+        "caption_sha256": "cd5facda9f7cf5e679b667e2af55e61e7ec54a4a28f849a1397daa1cd6dc8a9d",
+        "rgb_sha256": "cb39b96036815d2e2c213e5b11ff4a1861a27bd153a143f045daca804df38929"
+      },
+      "target": {
+        "caption": "A young girl eating a slice of pizza.",
+        "caption_sha256": "7bef757378e8b0ffa01c012662d49ed7ac899691a48c26f91559f5e553ded7c1",
+        "rgb_sha256": "e7c8dbf0a4cce2d5ca1f7448441e800618edf3064b5061653882f2d096de7394"
+      }
+    },
+    "44": {
+      "source": {
+        "caption": "A black shoe with a white sole.",
+        "caption_sha256": "8897ccd1a55f4b38ecfe99c7fa03e69f3cd69bf5248a9fceb35f24827375e18d",
+        "rgb_sha256": "d05a9ce9d33fc4e229189d26c223eb3ee564c23b4762631f43a6bf0cf35fc2bd"
+      },
+      "target": {
+        "caption": "Two giraffes are standing next to a fence.",
+        "caption_sha256": "c8450f936fb2176dc7bd6eef8b867475ddf055483e5a46169855014f10a50d0a",
+        "rgb_sha256": "99b5378bfc6ed5dfb5a6804f09a8d75490e97bcfc78c5f970864ff35e7590769"
+      }
+    },
+    "45": {
+      "source": {
+        "caption": "A man wearing a white suit and a gas mask is covered in cake.",
+        "caption_sha256": "84708272586c8a8807c9d6f048e69f1038ab76a68a690eea3d420ab4eb602e41",
+        "rgb_sha256": "9843d9577b3e9e3db56404aafd83d3fb9101110d8468587bd1682b42e19306c8"
+      },
+      "target": {
+        "caption": "A bed with a floral comforter and a wooden headboard.",
+        "caption_sha256": "7a717415193d16dd2907b467d98653097df6c43ffb75829d884a7d49fd078d5c",
+        "rgb_sha256": "b59981ca38e9e52127fdcb357e15992ddee53bcf6f7c1337e3a240c2d58284ad"
+      }
+    },
+    "46": {
+      "source": {
+        "caption": "A butterfly is feeding on yellow flowers.",
+        "caption_sha256": "20b37ecbd4373ff6f92f0f70e23caa911498b6db044b2f6f19f2a54bb6ed4810",
+        "rgb_sha256": "b4cde196b5cf436fe0c6b986725b6da006b7d093c6de3ceae52e30e7d1575277"
+      },
+      "target": {
+        "caption": "A table with a variety of food and drinks on it.",
+        "caption_sha256": "b27b2b1fc9486ade0203648800462de0f8dd125cbc5d0d884c8891dd106bfb73",
+        "rgb_sha256": "bf6a9cdb3a5e49e78f4f96dc69505b6fc69c291b59d8b295948a1d8ad60a7581"
+      }
+    },
+    "47": {
+      "source": {
+        "caption": "A frozen spider web on a fence.",
+        "caption_sha256": "4cd60f5198ba66e73d02dca0645155bd31f9567abf1e5c6617443cd2b88d41e3",
+        "rgb_sha256": "47e8c4c459381a931471bb85565033b74cb6128accd2a60e4246b8dd2162b998"
+      },
+      "target": {
+        "caption": "A woman wearing a hat and sunglasses is sitting on a boat.",
+        "caption_sha256": "176c8641c2cbd3aff48f7c7486df326502856bb7c507ed87ed613d23b7cb4c2c",
+        "rgb_sha256": "9e7252a9e1ad67a39b4fbfc7318b597b5c2c0e1acd014b4526fe040e28d31ce5"
+      }
+    },
+    "48": {
+      "source": {
+        "caption": "A bunch of dough balls are on a tray.",
+        "caption_sha256": "fa9c495a61417db536d1ceb3433d5a8ef996ace1d4bd11239ff1a3f219c843cf",
+        "rgb_sha256": "62c6f588658190823e93ec9ca4d96d750d3b466b44b62ebea77439d1a7a29fb4"
+      },
+      "target": {
+        "caption": "Two giraffes are standing in a field of tall grass.",
+        "caption_sha256": "0816f586c47257953e0bf22a44be1a889c93bee2e1953073191037206eea5234",
+        "rgb_sha256": "958346663a96db6b9e04a5567450015c3dd9ec4902ac7f1fe6b8ee7394f3d17c"
+      }
+    },
+    "49": {
+      "source": {
+        "caption": "A painting of angels on a ceiling.",
+        "caption_sha256": "9f4b09613f12fbbf31d369c0c59a494eccff0e9a26565abc2d04e974e7662f1f",
+        "rgb_sha256": "e84ebf96344906716ef10c9dc61639443839e5b0816b5a134e42e209746b7a18"
+      },
+      "target": {
+        "caption": "A man in a black costume is leading a white horse.",
+        "caption_sha256": "c4f412eac177e06b94bbd9de2dfde9b486db3cc8d2041fc033797755eb942109",
+        "rgb_sha256": "73551ddd9d8c8f0037742d1c8c7b3fcb5ac6360025c7594207a922b18658fd96"
+      }
+    },
+    "50": {
+      "source": {
+        "caption": "A snail is on a leaf.",
+        "caption_sha256": "63512299ba1305e135e346795113424818fb10a634f0ddda9c5821cfca8d92a1",
+        "rgb_sha256": "31d4563e00509ebe08fe628afc111d4ba1e3774d60e0863980cb3fa715215191"
+      },
+      "target": {
+        "caption": "A plate of food with broccoli and salmon.",
+        "caption_sha256": "d49500ad388b2a2063e0c658af8b42d43dedeb26aa3368a6edb2678c38dbfeb2",
+        "rgb_sha256": "30fd753aba1e3f62079ab0de05267daa637776c39bdf806e41257f57e348accf"
+      }
+    },
+    "51": {
+      "source": {
+        "caption": "A sign is on the wall of a stairway.",
+        "caption_sha256": "b5c71154fa70bd1bb9f1e8873c2fc07997dd25dbbcebb98fd7e0373e186391cd",
+        "rgb_sha256": "db9378544544e135adda18ab43012a35c50b1f04ab90e6199bccfd071bc570a6"
+      },
+      "target": {
+        "caption": "A brown teddy bear with a bow on its neck.",
+        "caption_sha256": "dcedf3938942638c9b2e1d64bca0d4426c24d59486f77d02096f0a2ad5bbacb6",
+        "rgb_sha256": "b6449fc6e1413533b3db5cb42a656d5c0f909df1c571640d9fa05dfef964e8c0"
+      }
+    },
+    "52": {
+      "source": {
+        "caption": "A bridge over water with a sailboat under it.",
+        "caption_sha256": "cd800eea049a4ac3d9aa7c639c8836c51e18e387c3e478b350a440933f234af6",
+        "rgb_sha256": "adee5e79833fe4a9cc03939d0cc43d2c6c3bfb671db444bb1d0ec81bccf19419"
+      },
+      "target": {
+        "caption": "A fire truck with a Santa Claus on top of it.",
+        "caption_sha256": "8f6b7411dd2abc4388f36ec10c9037bcf8a69597a0a5730514096a711a76bc1e",
+        "rgb_sha256": "b33368d15b48953d0ed303107f2ea14127b4c6fa121fbef6b28fb113a3a1eac5"
+      }
+    },
+    "53": {
+      "source": {
+        "caption": "A gorilla is standing in a grassy field.",
+        "caption_sha256": "971c62d536fff2f3c7fcc95a3d05d70e4bf42947b5063109b206670f20740883",
+        "rgb_sha256": "61d11cc512feed2a9c1e274405b77df81785513f6710272fc369512dc82713be"
+      },
+      "target": {
+        "caption": "A chocolate donut with pink sprinkles sits on a paper plate next to a cup of coffee.",
+        "caption_sha256": "9cf0cfd0804f6122c861b0ed028b403359c7c88f724bcf57aba1d4224e393628",
+        "rgb_sha256": "0fa8dbc3821c93be97089f18b015d93d443099717cfd65bfa483a79ae804c65a"
+      }
+    },
+    "54": {
+      "source": {
+        "caption": "People sitting at tables in a restaurant with red walls.",
+        "caption_sha256": "9e72320c1f229b6c7e8807b3125c90cfe212a68513e7e881e9894254bbac70ce",
+        "rgb_sha256": "63581116d135bcbcf0f0fafd9ebf15a4082f74d70573f08ba24564ec99cb79a7"
+      },
+      "target": {
+        "caption": "A herd of sheep grazing in a field.",
+        "caption_sha256": "3419eb3449dfd4143a04fa3c8e6e71dcf9ab24d33d88f7c721d672d9d519e317",
+        "rgb_sha256": "2915d63cbbdc0fbda1b938ee59ff025cc38211eedd8e06fda75408e75bbea0f2"
+      }
+    },
+    "55": {
+      "source": {
+        "caption": "A man in a blue shirt and black shorts holds a tennis racket.",
+        "caption_sha256": "ae7832927bc02690bbab34d6aa94c193dd24dbbbb418f2b944008063a4be275b",
+        "rgb_sha256": "faa3f5e9408e85df148125ff937d1afe007369c700e2ec7724a9f507733a3223"
+      },
+      "target": {
+        "caption": "A zebra standing in the snow.",
+        "caption_sha256": "9d42e03c419fed0c2bc0eee9cce254ca4604c4c6961e8c0e5528475f6036ac4c",
+        "rgb_sha256": "bc606398c4100572f1c50b62bd907bcda55e866144a64039c5178575c871b961"
+      }
+    },
+    "56": {
+      "source": {
+        "caption": "Two cameras are sitting on a table.",
+        "caption_sha256": "9d4270eff22b7cb0f2a1d6344c301834a60e9e4dfbc6b5a62eb5a9e010434004",
+        "rgb_sha256": "6fcf59eb139fa95092a8ca910b9e38697b5fa92b1a1019bb665eddf54ec7b1a2"
+      },
+      "target": {
+        "caption": "A group of elephants are standing under a tree.",
+        "caption_sha256": "4c05262950ba6d6e73f1923658d22ea8a61f841e0719c8bea6e028b8edb59404",
+        "rgb_sha256": "2c836eccf899730c30f325f13a6d82264f9bd276c80cf9b3e1aad738a8110425"
+      }
+    },
+    "57": {
+      "source": {
+        "caption": "A group of soldiers stand in front of a building.",
+        "caption_sha256": "30b23bfe210bef8921fa12a46a2bb346f55d9b23f075f098578274d41eca28a9",
+        "rgb_sha256": "d4813c46d314bbb83b70106ef50cbc9af00a34e92214b25035e333f3749309f9"
+      },
+      "target": {
+        "caption": "A man riding an elephant with a NY sign on it.",
+        "caption_sha256": "98bd7ec4f4e4f5eb570b3485d540f7187a3cd2a73a0fc1344bcae83da96667d0",
+        "rgb_sha256": "f7365172dbfc1f554674d449878f92760dc446a141a56c068a15d9eb2a01cfbf"
+      }
+    },
+    "58": {
+      "source": {
+        "caption": "A black and orange leather wallet.",
+        "caption_sha256": "179f574861fa1dcfff7e6c71f731f1a8eb01b5f6bb13c8f2784dcb1ae35be085",
+        "rgb_sha256": "372025653e20261578132f1a2058dca0da41530b9df5faef7d9b0bbef7ff9e2a"
+      },
+      "target": {
+        "caption": "A soccer player is about to kick the ball.",
+        "caption_sha256": "e08248ba294844d7e0d0f463c900ffcb740b588f8d78f78e915ec981dce0ceda",
+        "rgb_sha256": "41566a965b20d46f841552d8b1de6cda1aeb7cab91869fb66d3cf780cf06e292"
+      }
+    },
+    "59": {
+      "source": {
+        "caption": "A crocodile with its mouth open in a tank.",
+        "caption_sha256": "cdd13c2f8c653e0b363923ce531a9a62567e7d24e6acb25724f4acdaf1e64ec3",
+        "rgb_sha256": "7dbb1aee952822bbb8d7056dd9b0753afaa98dfa87579f3bde23d4d73e07983d"
+      },
+      "target": {
+        "caption": "A bowl of pasta with broccoli on top.",
+        "caption_sha256": "aca0a34301198fa0af92f86aad6ab7b45f002b913082b2f5d9d3a039850afc75",
+        "rgb_sha256": "b63f5c7460a602d1dd4349cadb0ebcdbf5e1a8d295fa7295b31a8102b4e30aff"
+      }
+    },
+    "60": {
+      "source": {
+        "caption": "A bald eagle with its wings spread out.",
+        "caption_sha256": "7198c4b1917ea9229a1dfdd57b8acb9d4e7d9857263b4c9c4ef30901d5b8844d",
+        "rgb_sha256": "c807d6a43318a6a9c0e8b19a974b6b9ee1af57d25769c871d0ad54277769a1f0"
+      },
+      "target": {
+        "caption": "A stop sign is on a pole with a green street sign above it.",
+        "caption_sha256": "115cdf1b0d2bda2150b0b861662fe376d97cdc78c9fc456187eb505feaf56449",
+        "rgb_sha256": "36ce08082fb6ecfee32a7812b3d9d509ea8166c065de38064dbf7044cd6e3ae8"
+      }
+    },
+    "61": {
+      "source": {
+        "caption": "A stone carving of a man and woman.",
+        "caption_sha256": "54a6f417bfe09eeb427096e9d9a876b2df98afa5be5ebebc90254ae81495d22c",
+        "rgb_sha256": "83cf6fd43f42183f1e48a08d2ce63f4e9223bf994ef6a4c8b60e9a1848c13992"
+      },
+      "target": {
+        "caption": "A zebra eating grass in a field.",
+        "caption_sha256": "0a49929f2581f068ef67c2b31d0efc5001b587f5741b1c837611a5352fc1c0c0",
+        "rgb_sha256": "61efa37d19cd18caf50b4c8b04ecc8c759f7960127dc5001ebcf389eb7ac2cc0"
+      }
+    },
+    "62": {
+      "source": {
+        "caption": "A young girl is riding a carousel horse.",
+        "caption_sha256": "75daeb9e8a55cb8443342ca1a60983a53bc69ad9ecda2880f7c1852a9889579e",
+        "rgb_sha256": "f7aac2c79a958978107046546acd0b07d4daa9c0c5becf7c2bdc46683a405921"
+      },
+      "target": {
+        "caption": "Two elephants are walking through a forest.",
+        "caption_sha256": "63dd0c445a7ebb0e127b7b2ccc929e32d2859c0425969d74d41bc17e6aaabacb",
+        "rgb_sha256": "3e4e9f1b823003bde4c9717164f14a86904d585f560819bc588a173802aed411"
+      }
+    },
+    "63": {
+      "source": {
+        "caption": "A row of gold plates are embedded in a brick sidewalk.",
+        "caption_sha256": "dd59796eb5dcf24eeeb1e2c97d1a5749214055a73ca057f6983dad03119b4774",
+        "rgb_sha256": "7f9d29c7dba541183dcaa2d435d4354f48568f76642dbeb6d7de2e574cb46d2a"
+      },
+      "target": {
+        "caption": "A woman and a girl are standing next to a suitcase.",
+        "caption_sha256": "e4aa6e65aeefcf05fb4af9676b91038ab09335814c3762273bb8a354d8f504b5",
+        "rgb_sha256": "8761582b38e6bfabc39c5fa0c2a221bcbb9c083f090dad28ea7b309db47dee37"
+      }
+    },
+    "64": {
+      "source": {
+        "caption": "A row of lit candles in a blue and orange color scheme.",
+        "caption_sha256": "ca61b31893e6f205c55cf7e4ee3e1e7d20f276f55e8bbe97c69bfc16a371bd8a",
+        "rgb_sha256": "4d6d1e858514d33295d0d44db61645361b4d3289f06289e3f59c0b80639ec8d6"
+      },
+      "target": {
+        "caption": "A red airplane is parked on a runway.",
+        "caption_sha256": "cc05fe61d5b6a505d153f34d7f1a3dac19dc99157d293799f057c545f0760053",
+        "rgb_sha256": "200a2f4be9b89629e87d18350d054aba3c9c507ef6bc058cf2505991f15d33eb"
+      }
+    },
+    "65": {
+      "source": {
+        "caption": "A duck with a blue and white striped head is walking through tall grass.",
+        "caption_sha256": "2c9c054a51c1141abd918b57de1641f013d8c34ffa281cfd9bad2d9eb8eae1ac",
+        "rgb_sha256": "8692d52dd37a79a66b2ef90f8cb0d89cb98fdede15ae0d59dd51108dbda9f612"
+      },
+      "target": {
+        "caption": "A woman wearing a colorful dress is petting a horse.",
+        "caption_sha256": "b40d988be8eee4ad863dcd65493efb9423a3e85045578394e907f927a91893d1",
+        "rgb_sha256": "90f500d1c4ab03cd3bca5854f8c6d0ec1522962dfeaef0b4626252e7c3593f17"
+      }
+    },
+    "66": {
+      "source": {
+        "caption": "A white and blue boat is shown from the side.",
+        "caption_sha256": "a132332d3732d2e673fd9e6ca0d802a657dc592e9fc53c6db7fac6f2a8cfa61f",
+        "rgb_sha256": "e6eaa7e350169dd64bb2d1b0b33e22f55ded5829718a6dd7b4e14e8a438d4e5f"
+      },
+      "target": {
+        "caption": "A large airplane flies through a cloudy sky.",
+        "caption_sha256": "e38904ec3333eb963f0714ca99c96bc078dce41313cb984c2b39f2c58dbf8ed3",
+        "rgb_sha256": "9e0ccf0e9ba52568f2617c4b175bd25fdb1e2dc73411aa874e316ce8be44f0f4"
+      }
+    },
+    "67": {
+      "source": {
+        "caption": "A grocery store with a large selection of fruits and beer.",
+        "caption_sha256": "48444ee6af62004f750b643b81eb896ebe93ae8633a5f50d36de85d8ab165102",
+        "rgb_sha256": "46ec59832621905c639379769876ca18a212b2e13edc32c888cdb018d3fb871d"
+      },
+      "target": {
+        "caption": "A woman is looking at a display of donuts.",
+        "caption_sha256": "3bdd933d3e3226886454eed8e9136662df783188599f757300b2159a9e7e5ff1",
+        "rgb_sha256": "37bbd216b407917e12786565a746ec642918e6fbd4c41ffd62cb50e197a160de"
+      }
+    },
+    "68": {
+      "source": {
+        "caption": "A tropical garden with a variety of plants and a pond.",
+        "caption_sha256": "d1dec8822782964fe5650aa683029c0da23cd7a87c637f0ab0b636571786e398",
+        "rgb_sha256": "f4f195d4a5b0a2bb9850a2750918bcaab11cf1005c715297291777110b747d3a"
+      },
+      "target": {
+        "caption": "A herd of zebras grazing in a field.",
+        "caption_sha256": "3fe85204cb0c1a5613a70c9a64e347e49c0a0264b725491f781cce390b355712",
+        "rgb_sha256": "b4781eb4e711a441ca6d999aada25c7d3d14d04ce6a2990c6fc53d665e26f42f"
+      }
+    },
+    "69": {
+      "source": {
+        "caption": "A group of three Asian paper lanterns hang from the ceiling.",
+        "caption_sha256": "5dbb0679e12ee3e83c8c358693b53d005edc23088d1cfe7cd61ee42300ec1ecd",
+        "rgb_sha256": "335e496900ef6481d8af881aa245647625412098cd128bcc551feaa430e3f8b1"
+      },
+      "target": {
+        "caption": "A young boy is swinging a baseball bat at a ball.",
+        "caption_sha256": "53bda437766c8f913df65c7051d57af685072ecd226f17097ddcb6c2ff749690",
+        "rgb_sha256": "0050e228d87ae0d81202fdbfcc83546916e897e67445efb4ddca830f21204925"
+      }
+    },
+    "70": {
+      "source": {
+        "caption": "A trombone player is playing in front of a crowd.",
+        "caption_sha256": "9583f9082839d98b2f99ad574cff07f9b1682c72e2a2734f9b5d669d7b222d34",
+        "rgb_sha256": "46f70817352bc0846c9ab9ba932296b66388f8903003ac95e223cb9d5f73f334"
+      },
+      "target": {
+        "caption": "A soccer player in a green shirt and black shorts is running towards a soccer ball.",
+        "caption_sha256": "4c0e2086e4a9aa53d3d3f3486e57fe526bf2b922f0e066930e9ff4534c853bb7",
+        "rgb_sha256": "259a2cace1f582fd2a071e8d4e2c3e36fee48af6de1e52d4921c479021ec1f36"
+      }
+    },
+    "71": {
+      "source": {
+        "caption": "A blue Range Rover is parked on a rocky hillside.",
+        "caption_sha256": "a042af8d3203da5723f433b8854e8ee74aa11bf33ceee29b2be8c8f5a2c91158",
+        "rgb_sha256": "93c4feef94eaf5bb51a469a41f3e701c23a22192d43826e9e6d5f7fb4861012c"
+      },
+      "target": {
+        "caption": "A dog is running with a frisbee in its mouth.",
+        "caption_sha256": "8c3390fb9b88c61d2ccf0a2d152f8fb66dfd9649f4c92e6edd7d51ebe5758d73",
+        "rgb_sha256": "b4f9339b1dae5532f6bf722674b1be28c919f94501611f3f99ec8650512ca5eb"
+      }
+    },
+    "72": {
+      "source": {
+        "caption": "A man walks down a staircase with a face painted on the steps.",
+        "caption_sha256": "5af9d40343a67af5a89b7a29a7900c2a86dedaae659a437f234018bab9c0f7c8",
+        "rgb_sha256": "f56e3ab0662392a5005172d0f6adbf5fdf03a9ee8b741b8d8cd3d0d44756ff17"
+      },
+      "target": {
+        "caption": "A large white dog sits on a bench next to a man.",
+        "caption_sha256": "459d78c267c535a0874f0979aa795a19b70b0a927b37a9e2403391eb8ca41fd1",
+        "rgb_sha256": "03e9cee407286b30754dbec953bf1292c382530ec00ca56f83218c96a081a1ec"
+      }
+    },
+    "73": {
+      "source": {
+        "caption": "A man with a beard and mustache plays a trumpet.",
+        "caption_sha256": "6574e64be72bd9d2187353458bf5ceca87bbfbaaf5fa0e1a736be0d8169900f6",
+        "rgb_sha256": "7fe58a2c07fc1a2ed4edd5d4c23d8ff7eaa1d5edb29ae397d48855e99ac5e2ea"
+      },
+      "target": {
+        "caption": "A man is riding a jet ski in the ocean.",
+        "caption_sha256": "6788ed5c1d30463ed50db9940692e0600300b102f0dc0361fc5c585562208860",
+        "rgb_sha256": "ffa9728ff9f415e8797bc5942f7007d7d2940fc75ce3f29598c058c0b4409b4b"
+      }
+    },
+    "74": {
+      "source": {
+        "caption": "A colorful umbrella is hanging on a tree branch.",
+        "caption_sha256": "6291e76c41f13462b3963c6e2c572c85ae83777cf7684ac5a190fee2452f7349",
+        "rgb_sha256": "ee5c36f692e65380644237a11658c37a3ca414f82aea4eb86435d522ea1401bd"
+      },
+      "target": {
+        "caption": "A man is swinging a bat at a ball, causing it to fly through the air.",
+        "caption_sha256": "ce44ff652211462c264f1846d09b0cb07903127fb476c5efe512b76a75f56a05",
+        "rgb_sha256": "1468f6381989b2b6ad0037fd601a402e4427f2fa183c9e24a3be108cfa356786"
+      }
+    },
+    "75": {
+      "source": {
+        "caption": "A group of parachutists are jumping out of a plane.",
+        "caption_sha256": "0dafb9cea069ddddd9634eea294d9db2361fd62db40ff1f2db00be952f9f2513",
+        "rgb_sha256": "2afb3d02d06815593e703449ab659abcc0199f3b2d434bf54333522d7f763fb4"
+      },
+      "target": {
+        "caption": "A train is stopped at a station with cars driving by.",
+        "caption_sha256": "89b782062dec4ed1f716d6a87267d30c6aaf69a6f425c2f8d12fff0eda2b384f",
+        "rgb_sha256": "71ec05101080b39a671f4d2af33a0a836ac619af49771044b2cec5e56aa99bdd"
+      }
+    },
+    "76": {
+      "source": {
+        "caption": "A menu with a wine list on it.",
+        "caption_sha256": "24ee5da804a10a8b5309913f9c751acf6f70891f074941c5ce397e4e856f42e7",
+        "rgb_sha256": "a764090cc52687fdce8fb450e925eb2b66c1d5ef4aa8204bf6b110fe7acc3903"
+      },
+      "target": {
+        "caption": "A man holding a wine glass in a store.",
+        "caption_sha256": "a969178317042ba71ee3d2152b5b8e4811322421d15611f2280ff7e6b0a63e25",
+        "rgb_sha256": "d30a8fb15d61aacd3b2885532e346fa474d66c6cbdcb080069d1298768f9b5c3"
+      }
+    },
+    "77": {
+      "source": {
+        "caption": "A blue car with a sign on the roof is driving past a building.",
+        "caption_sha256": "7096d711fa63e54dcba8f570957de36005864248cca2990dd3a98f56f8397822",
+        "rgb_sha256": "53d39979c030f53a5394b7c6b1fd29f7600a153604bb52e935a1084ab6e09012"
+      },
+      "target": {
+        "caption": "A woman is petting a sheep while another sheep stands behind her.",
+        "caption_sha256": "c7322cce1e8b95443febf2733cf2f212a6b95045c9d1bd87d178923cd04c02cc",
+        "rgb_sha256": "2bba8f445f73e590515a5355be0ab61bbdb216af25a59b0df50f71cf865868de"
+      }
+    },
+    "78": {
+      "source": {
+        "caption": "A blue and green bird perched on a branch.",
+        "caption_sha256": "8dbe97d07b7988d85740c09ed17a4ba977c5d3be32e80707bc289008ca384d94",
+        "rgb_sha256": "b3a6e5050fe959fd30d4fad005b2d4871d98b2342b2e2a181727a7de41bb9f8c"
+      },
+      "target": {
+        "caption": "Two ducks swimming in a pond.",
+        "caption_sha256": "ea055127b40bb547783b3ba930b9152722b84e4240c7bc85de13250de0df5114",
+        "rgb_sha256": "9b95c7f3563f0d1b2dc03abc2cb9485684a24e5eb8e6a14279d1b2f0e53ffd04"
+      }
+    },
+    "79": {
+      "source": {
+        "caption": "A beautiful beach with a clear blue sky and a few clouds.",
+        "caption_sha256": "060b209454e8a928337b1bb4be223b4c8c501fb4db080ba141ffbf2cd7676503",
+        "rgb_sha256": "bdb159ed5593ad19124c2329894fe25e27130da77a1eb269bc0864bee1762070"
+      },
+      "target": {
+        "caption": "An elephant stands in a grassy field.",
+        "caption_sha256": "a77b037906cf72da215afc23d6ec7086936eab5906a203aee0bca23e95e9eefc",
+        "rgb_sha256": "194a4a3755ba3ad3ce16a44934d1415006eac30fb217b51302f54b839ca98ca2"
+      }
+    },
+    "80": {
+      "source": {
+        "caption": "A bird with a long beak is standing in the mud.",
+        "caption_sha256": "e99adbb7aa8ff3ef4662f1b3321a5ac81251dc45659a453cf308b2849e4db836",
+        "rgb_sha256": "e8e6e5aa1f6b0582fca42b58f1b3d02982534ab9b138c5cfc1e26d20f45c430b"
+      },
+      "target": {
+        "caption": "Two tennis rackets are on a table.",
+        "caption_sha256": "4c98d061f9ab7452c2f6e274f319c71b47f4769edd9c8524508f3287edced3fd",
+        "rgb_sha256": "efa4de090d1dd136b5617c423a4e8e57242cf977b87f3a246dd3381dd409d7f7"
+      }
+    },
+    "81": {
+      "source": {
+        "caption": "A dog is laying on the ground with its head up.",
+        "caption_sha256": "4d17c13d29f9351e2cd8438148cd63f87b60018b33bf56ed437530b3e239d9f3",
+        "rgb_sha256": "59ff6985c30c3ee9d270018505b1215a65022e957dcf4dd48f38f8ad40893e52"
+      },
+      "target": {
+        "caption": "A skier in a blue and red suit is going down a snowy hill.",
+        "caption_sha256": "40d5f3a8c9dd4c4903f48b978148f8d769ee91f4b6aeb6ce70e27138471bf28b",
+        "rgb_sha256": "b513fe6fe025685bfb7d8b20acc4955a58fa4700945cf5de2870e1ca884a9fae"
+      }
+    },
+    "82": {
+      "source": {
+        "caption": "A train is traveling down the tracks.",
+        "caption_sha256": "bdcd928514c96c151986afa6ed1675aa3e4758933ee2ef91242d86e9923b66c5",
+        "rgb_sha256": "cef651462162d602594bda79e10fdc97473af17d2da5d5c71f1077cc6dcaa295"
+      },
+      "target": {
+        "caption": "A group of people riding bikes down a street.",
+        "caption_sha256": "7fc8f2cc8e826cd0e90664d55697762b58f75f5aed0f9da43c227755850d3a84",
+        "rgb_sha256": "bba4f7450717f24800476bf5530b29d6f021ab86c55ad056a1c5a9d8c0c381f0"
+      }
+    },
+    "83": {
+      "source": {
+        "caption": "A toy fire truck is on display.",
+        "caption_sha256": "581f2f2516a161179d1f5bdf3767a9e121bef78a7d77ddc0c01485a9149c8546",
+        "rgb_sha256": "7fe61a3787b624259d3b310966ff27193fef32c7ddf23a804e9fbf11672389a5"
+      },
+      "target": {
+        "caption": "Two ducks swimming in a pond.",
+        "caption_sha256": "ea055127b40bb547783b3ba930b9152722b84e4240c7bc85de13250de0df5114",
+        "rgb_sha256": "4b26605cd603addb7437131d1a173f12bbe96cf25d77f8c83c3a30149c59874b"
+      }
+    },
+    "84": {
+      "source": {
+        "caption": "A plate of food with rice, chicken, and a spring roll.",
+        "caption_sha256": "f5fa9ab470fca3e8812c2b0c0bdb7f2695ca151a9e4ce0b5f8187427e02175cb",
+        "rgb_sha256": "3ea67fc875989f357810cb40e8a5c85efd7c8dcd0f86bf75e44370430351e122"
+      },
+      "target": {
+        "caption": "A blue train car with a white roof and a window.",
+        "caption_sha256": "0a705d0528ade0ceeb7ad9dd7c5de14f69c9549f6518099a5b9df70585fefd8d",
+        "rgb_sha256": "1d4d84a5831174381d07a01bf4693e1526773f02e308b408ec73c6a47b247a43"
+      }
+    },
+    "85": {
+      "source": {
+        "caption": "Two rotten tomatoes on a rock.",
+        "caption_sha256": "3af3533dab286f7ca42137eb69431dda14523e3e61293f9051699ec19a387741",
+        "rgb_sha256": "528f8c8d15f7f02ba1ada1335b6a06afec227459a338b2ee430ac038cb2b42de"
+      },
+      "target": {
+        "caption": "An elephant is walking through a forest with trees and greenery.",
+        "caption_sha256": "e3799717d9806504288d16e82f9e9745a5f10b710a811f0712691cfee0bffdfc",
+        "rgb_sha256": "cb7d4165dc892e001ea46ac3ac71e08c518a9fbae27480e191a38593066dda37"
+      }
+    },
+    "86": {
+      "source": {
+        "caption": "A white building with a blue roof and a sign on the side.",
+        "caption_sha256": "2cd37cd4d4cafbc1968e73466cd5d48b3bef58f4dacaa4428ed954834a95a465",
+        "rgb_sha256": "913a6ca7d798bba81caafcbbd0174f1609d5525b236f8803c15502ca01b3db3c"
+      },
+      "target": {
+        "caption": "A bird is standing in a cage with a red beak.",
+        "caption_sha256": "f1fa1517c504b79a070fd579227d5514974fc33968b459e64d2c1a133318def4",
+        "rgb_sha256": "fa54afb72d5ee4850087b0c80b16f5b34d0ec8103e4f66e2af3ce2560fa8043a"
+      }
+    },
+    "87": {
+      "source": {
+        "caption": "A large construction site with many cranes and workers.",
+        "caption_sha256": "b8f60bbefbe322a8586c78dfd0cdb69d7bf0a9707c572f61d88c642e103c28f9",
+        "rgb_sha256": "679736d97e45b2f7f27ea48cdc2a583f3b76de26d59a1ba7af9b3bbdad938f5d"
+      },
+      "target": {
+        "caption": "A stop sign is on a pole on a street.",
+        "caption_sha256": "886c455a17b14815b21695f41cf3aa8bb968ea93dffe908e9030da6e3b3473bd",
+        "rgb_sha256": "c4a0f91d1d7a77d1256760276da79b3e7e74d8de6ea75a609e377a4ba1bcfd71"
+      }
+    },
+    "88": {
+      "source": {
+        "caption": "A Yamaha boat with a black and red color scheme.",
+        "caption_sha256": "b4a3d7bfcc61e3c178041123012f838ae65b53eb13f996578773536f03e721ff",
+        "rgb_sha256": "15f97f212689a225bee69bec1a1e21db8909b42b862992f40fa495ebb1435b2e"
+      },
+      "target": {
+        "caption": "A sheep and two lambs are standing in a grassy field.",
+        "caption_sha256": "17b8ede0d6554699ab6b786a36fe695e95237271cfa36d70fa524424fc04fe20",
+        "rgb_sha256": "28cc4bb176df5982b611cf8bf44730137a94b8232e217eb7bf42c6c88617c92c"
+      }
+    },
+    "89": {
+      "source": {
+        "caption": "A double door refrigerator with a lot of food in it.",
+        "caption_sha256": "4d5608274d4f51dbd703c2f2ba38e51bce27adfeab6cd4b61d1847fd37d9d08a",
+        "rgb_sha256": "52f97ec302088fc567d19ea335b89f54ddb546c084d73e28a967ee7a8d539c3c"
+      },
+      "target": {
+        "caption": "A brown horse with a white face is walking through a forest.",
+        "caption_sha256": "dd1fc092ab25ff3e0d7c24e79379d551e9d18e1da5802f79840beebdde12757f",
+        "rgb_sha256": "79486b669348eb2a981743f857c4e987f14475952a5e32622ec4dda430b78ac5"
+      }
+    },
+    "90": {
+      "source": {
+        "caption": "A collection of knives are displayed on a wooden table.",
+        "caption_sha256": "a58715dca7ca27d93a09f4bf1781d578cb6f99a9e3f938a2e708f51d94bd34ce",
+        "rgb_sha256": "eada6cb72ebbca5e5b0666b88e1b536597365301873406ab630aa9374a9430af"
+      },
+      "target": {
+        "caption": "A street with a traffic light and a sign that says no parking.",
+        "caption_sha256": "c19b458f235d81387c11625c0f586fe2a0f6c9cda827386a88a5ff89fb4c735c",
+        "rgb_sha256": "da45828e119756be2f3cc73abcd421320c4100b50c2e2562932b51216c99777e"
+      }
+    },
+    "91": {
+      "source": {
+        "caption": "A fence with yellow flowers on it.",
+        "caption_sha256": "8b5b1b7944c5c08e70690e17ad5f3063e5b5f8967397f3d1fff7b94ff241203b",
+        "rgb_sha256": "1d74134644413b5d5d8cc3ec5ab107d562174618a175365ffb1a0e52a5041804"
+      },
+      "target": {
+        "caption": "A group of people watch an elephant in a zoo.",
+        "caption_sha256": "3fae970c642a2ffd63ca2638917ee8da2ad82eea52b29710ef0c4541fc5360b2",
+        "rgb_sha256": "b5700e699678b0565232390435c11e41f9507fc57c4d52f4a58388c46d1c9864"
+      }
+    },
+    "92": {
+      "source": {
+        "caption": "A woman is speaking at a podium in front of a large red curtain.",
+        "caption_sha256": "f30216fb340320f318f83df7263a7ab2f68862a608c7739e9a5727a6418aa13f",
+        "rgb_sha256": "ce22f98e1b7fb54ad2a734222068aa2fcb656a0447dc69f0aca9394ce804d152"
+      },
+      "target": {
+        "caption": "A herd of sheep graze on a grassy field near the ocean.",
+        "caption_sha256": "13bca9fc22ebd6f2a4fb34a75ba55833660b6a430843c05e04eb093ffa91a4bf",
+        "rgb_sha256": "c5c23c236c632d835302e6e55270168b9e72fed78a2856f6b9d60acea5c96da9"
+      }
+    },
+    "93": {
+      "source": {
+        "caption": "A piece of cheese is on top of a bagel.",
+        "caption_sha256": "ca2ca5c6506b155c0a135625e2c89471f853893ccff392758a4d41c191c3bd0d",
+        "rgb_sha256": "adf25e05469826121448417522d7e2a71c54d8d8324c3d2df06b63db29ff15b5"
+      },
+      "target": {
+        "caption": "An elephant is eating grass in a field.",
+        "caption_sha256": "96c3e13a1382c53b2f329452e342d04da0d0165e2228be5179fb847a0e7f0149",
+        "rgb_sha256": "303b72a38689c5efc270217e07cbd7480b264c2602a3d115c14134893d1e53fc"
+      }
+    },
+    "94": {
+      "source": {
+        "caption": "A bunch of pumpkins with the year 2016 carved into them.",
+        "caption_sha256": "4a96a631229a48f2b47d5013debdc9c0675e91f7372fce6a8ff1bb024673b537",
+        "rgb_sha256": "80e946e9ce5fd768726196c8a2dc4ef497112fe69e943810b02f9730c5144080"
+      },
+      "target": {
+        "caption": "A sheep is standing in a grassy field.",
+        "caption_sha256": "1b39d071060869619fc625aea7619dceef822592fafd203f3993581b26f6528f",
+        "rgb_sha256": "439720de6cd5ab734a8c030d252845c687223c5de89410b2656b73a304fa1bfe"
+      }
+    },
+    "95": {
+      "source": {
+        "caption": "A man wearing a trench coat and handcuffs.",
+        "caption_sha256": "91728b27cfc5e4e70438acbdf7e17e6253a7ad908b17e64af60b2b5e6f5520ae",
+        "rgb_sha256": "28f76bc03a88e4a01ad4213f7bc6ff96c831af004238c3ed7f64d89973ae837f"
+      },
+      "target": {
+        "caption": "A white kitten is laying on a remote control.",
+        "caption_sha256": "32a706e46dd60b6b3d908761fecd6f54fc4add55d5fc9a85747bc13830e07c4b",
+        "rgb_sha256": "9ad5aab5cd86c62603badc99e8e9921507bf6dd116ea0cbacdbfaaf80eea2e24"
+      }
+    },
+    "96": {
+      "source": {
+        "caption": "A black Jeep with a license plate that reads LSD.",
+        "caption_sha256": "99ea447ca4305a20358d038385abcbd3674bad7d9ad7a15384fa68a809a2d647",
+        "rgb_sha256": "b89b33eb33264967603e9c844b07e2787c360bc8463c9fe6272f63f13eeb0a80"
+      },
+      "target": {
+        "caption": "A flock of sheep grazing in a field.",
+        "caption_sha256": "473fc111f4af4b08f583889c4cfe7412b20c756fb115efb90f5a5c06e141429a",
+        "rgb_sha256": "5c3d7c8f1ff21f50daf4f04d885776d2d0f0460e144eade2fc9ecf7e164ae51e"
+      }
+    },
+    "97": {
+      "source": {
+        "caption": "A group of people are looking at a washing machine.",
+        "caption_sha256": "bd3729b597d38fc69c9c1a5c126c6ea77520626aaed68d705c00b8aa61d0169c",
+        "rgb_sha256": "d59d5bd56575612ece36eabe75197aa876ff1ffd0cd0d82d5e7f9f68a1bb1006"
+      },
+      "target": {
+        "caption": "Three men are playing a video game together.",
+        "caption_sha256": "d2500aa86790e30e958cefd69cea7fc5c5301cee4407f30c39788e2bbea79cb0",
+        "rgb_sha256": "c4b4b9577bb6a3fbf2dd77fd2b11febaf8bbb60e3be3d1296f4098264981e5ca"
+      }
+    },
+    "98": {
+      "source": {
+        "caption": "A table with two bowls of food and a plate of rice.",
+        "caption_sha256": "16285171f0afaecef8df859972bde532648a65f9e9034f0a5670fe8291a8295e",
+        "rgb_sha256": "12433d2ab275f800f9aa988807cefac8f0cf26fb0a39a570d997a8120dffc6c9"
+      },
+      "target": {
+        "caption": "A group of people are standing outside of a building.",
+        "caption_sha256": "e7e0a3fceb707edf4ff6e40dc002ddf8204529ff5a0f5bef096ab04e2cb60f86",
+        "rgb_sha256": "f196b208ebe9b79a80c4db26a98bcd059ab86ee97524aaef66e806a6daa56629"
+      }
+    },
+    "99": {
+      "source": {
+        "caption": "A plate of pasta with mushrooms and chicken.",
+        "caption_sha256": "551ac6b6b9fd12fb9683e10a9871be417991495b603d1dc7e4a5a4ed59365290",
+        "rgb_sha256": "bdddd4f27c8df3fffc5b9f1aec35731b5533ca6dce1b94e862f30c5254276ba9"
+      },
+      "target": {
+        "caption": "A cow is drinking from a blue barrel.",
+        "caption_sha256": "4e9684d71aced5e13334ca6ab6bb9a2a306e9649e71a07c1f9e9e173fcdbe529",
+        "rgb_sha256": "b6c4d19ee38cb06413ace423560e54eb14ccbb143c15ee955ff188c0dd3f1c62"
+      }
+    },
+    "100": {
+      "source": {
+        "caption": "A man is lifting weights in a gym.",
+        "caption_sha256": "b1109c70c545621e01c0a296ca7214e31f512c918043f6ffef88c53490ee7a23",
+        "rgb_sha256": "dfb54512daef6c7d05acca25d372ee6a8deec2a3090e28ee83312d6376e1ac27"
+      },
+      "target": {
+        "caption": "A baby with blonde hair is brushing his teeth.",
+        "caption_sha256": "4da6f5601b1d9f634d26ab3e5b2ed05e8207b54cd87d8a96b7e660f191ef625b",
+        "rgb_sha256": "6a6ee87dcaba42e14a4a71c9c28de46db341f941c61b8fd3c6b465ecc286b0b7"
+      }
+    },
+    "101": {
+      "source": {
+        "caption": "Two toasted slices of bread are on a toaster oven.",
+        "caption_sha256": "e56e9aa087c628ce96b44214182d75bd6149b4b3adcc974679c86b9e1db8aab9",
+        "rgb_sha256": "fd169772cc4b01a358ac49c0fb255e2c9b2f40838c4fbf68abeaf3da9794a541"
+      },
+      "target": {
+        "caption": "A bathroom with two sinks and a mirror.",
+        "caption_sha256": "51b86a0eb0e5bec927adeaceb22ee589aad35809e60d7406675e901aa8129fa0",
+        "rgb_sha256": "2375c8fb264bd49ce1ccd92d481546759efe554cc96f79cc341ffcf6f1ed5dec"
+      }
+    },
+    "102": {
+      "source": {
+        "caption": "A manhole cover with a star on it.",
+        "caption_sha256": "2e9afb9d5b4bd6670622372d4d84c7f539043caa6cb0cae5fbcd7bb91834976c",
+        "rgb_sha256": "bb5fbdeac87bda8c4863c22e7b21afd396ba434b9e8acb1043ded2cc2a38501f"
+      },
+      "target": {
+        "caption": "A group of people riding horses play polo.",
+        "caption_sha256": "2b6e8c131908ff432f75656bc01ccbc61787834b8ead1d4a3d124cda3daa52ed",
+        "rgb_sha256": "49b14a187dc5d1f8bfeaaa9cd6a50ccc28d3e7925b646a394728cd14d7e2d9b0"
+      }
+    },
+    "103": {
+      "source": {
+        "caption": "Two children pose in front of a large rock.",
+        "caption_sha256": "802f825a94fd4e26a47d83a64cc23f248569b5a21ceb97a766621372df68a876",
+        "rgb_sha256": "b1f3a8b4b477da73113ddb2bc722da00cbc5d901996972329bc594ba43f580d7"
+      },
+      "target": {
+        "caption": "A train is parked at a station.",
+        "caption_sha256": "ad9087ccc1fdcd1fab87d11d828612ceb81fb4c1ea7396d2f294d9262108b066",
+        "rgb_sha256": "815a1e564b4d6ec668b7603c0ebe9bd638e830ef68d4c6f975dcd2a7f35dd630"
+      }
+    },
+    "104": {
+      "source": {
+        "caption": "A snake is walking on a rocky ground.",
+        "caption_sha256": "de7eb1de62aa415e67fd843de7fcdf50c6041861322f8964ab4f3834f0e1b666",
+        "rgb_sha256": "3f59816f81f8eed51d61f3bab5caaedf110dba7c6af08b7399f3cc196d141224"
+      },
+      "target": {
+        "caption": "People are walking on a platform next to a train.",
+        "caption_sha256": "0d8e791b412fc80a787606bdad70875658f7df0b6802ceb5db58f922ac97c447",
+        "rgb_sha256": "5347ca99fe841c2d97b638285934da1ea84ec24a3805b01463473d4bbeb85083"
+      }
+    },
+    "105": {
+      "source": {
+        "caption": "A person wearing a watch with a black face and a green and white bracelet.",
+        "caption_sha256": "f4f254e08aadc6b11ad9656b08760ec4be6cb092a7188edcecd69fb09e81694e",
+        "rgb_sha256": "30d4a000a3fa7719f226aeca33cd905c2a5ab094992f97e1facc3ce5f053ce7f"
+      },
+      "target": {
+        "caption": "A black car is parked in front of a red building.",
+        "caption_sha256": "cb34ebada4e806e2337ede74492ce5af103a8d5cd7e8aaf451e04030e413b4a4",
+        "rgb_sha256": "dc261fbdc037c1524e5599de8b25db0d4e8aa6fa0354c70472b2a1058d8c2b1c"
+      }
+    },
+    "106": {
+      "source": {
+        "caption": "A woman and a child are in a boat, the woman is wearing a life vest.",
+        "caption_sha256": "3cbcd6feafdc69eafa1e0157415d7ff7cfea56b1cbcdc26024d2637247f87805",
+        "rgb_sha256": "e3497927d8323457d2d4f5364cf18f89631cc46ed29a9d085d8e21f83bb6e23e"
+      },
+      "target": {
+        "caption": "A baseball glove with a blue hat on top.",
+        "caption_sha256": "a2539712612ac2978343317009c9954cded0ff9e5646d2fddc8106bd6512f7dd",
+        "rgb_sha256": "9fe7b5922d1dc4a2d590ee110647c32691f8b3f5496135463dab6af5e4136117"
+      }
+    },
+    "107": {
+      "source": {
+        "caption": "A girl in a red jersey is trying to block a shot by another girl.",
+        "caption_sha256": "5edf47ed1fe85b85c6506cc5787327f1fa67e4b3fe35b66a84c8cd32913b5602",
+        "rgb_sha256": "88051b23eb025ba0f65c12c6a56ce9e00041e2a32f9e6ef78c95948d3878dd25"
+      },
+      "target": {
+        "caption": "A variety of flowers are displayed in vases, including yellow, orange, and red.",
+        "caption_sha256": "ad3b245ddfe3664017f69898802f7e548f2b12718fe101ab65356301474ee2cb",
+        "rgb_sha256": "a805457cb8fba04d0d2ee8f064bb4a5745d677c56946c8633d12d2cabcaeb7da"
+      }
+    },
+    "108": {
+      "source": {
+        "caption": "A black metal railing on a sidewalk.",
+        "caption_sha256": "3695752818e7e0d9e99fcb548e11926b723d266cd752474061bc5fe363cf2dd5",
+        "rgb_sha256": "bbeb82702b7fda9608b6a89cbc1bc483b6be31dd4cef7847ea0ec1deb57a276a"
+      },
+      "target": {
+        "caption": "A bus with the number 1022 on the front is driving down a city street.",
+        "caption_sha256": "91b9936ab0febe13c67fd60706c81a08b79f452c33352bbc98355493e430673e",
+        "rgb_sha256": "651ac6d61c0f7384c339b04bc072bd250a321642838037a375aae82f7938d034"
+      }
+    },
+    "109": {
+      "source": {
+        "caption": "A bird is walking on the beach.",
+        "caption_sha256": "6ded8992bd686d8142215aae1a60cd52c30ef32f22b283469cddbb72c7c0a924",
+        "rgb_sha256": "c38c53736f7942a5ccf0304ffcde46739ea03d4d9b7da087a1ff791d1abd52d3"
+      },
+      "target": {
+        "caption": "A woman is sitting on a bench with her arms raised.",
+        "caption_sha256": "52f39749e44037e2691e20dd7d71fb3c5961adfe52e1a45c4826216d3c663bed",
+        "rgb_sha256": "8561cfda317626b3ccdb83d62d375756e3c9baf2df5c0608939bdab9db0262ec"
+      }
+    },
+    "110": {
+      "source": {
+        "caption": "A large group of people are sitting in a theater.",
+        "caption_sha256": "ab54325f46a9db28c2cf78a62dd82e5eb214ef7d8f63ab01293408bb4659decc",
+        "rgb_sha256": "47ac0a724eaac1f1ec7a9b6a78b6bec3eed80dd99e666ab1070efba080df6b78"
+      },
+      "target": {
+        "caption": "A man is surfing on a wave in the ocean.",
+        "caption_sha256": "c053db4b03a9c15e5cb8bff5d448d1126b3c26c49e8bea1e67c414c9dc42a636",
+        "rgb_sha256": "8de814252921b4a8d520e35248c87d3c854c07efabbd53047a490c53e151fa02"
+      }
+    },
+    "111": {
+      "source": {
+        "caption": "A train car with Pennsylvania on the side.",
+        "caption_sha256": "ebce227fff3472f0db9fd4c6146c2b14515de559c1aa81ba11abb11cff0f4b77",
+        "rgb_sha256": "2d9e7e8ee79cb72d83c7beab4962d9ac865561bb2b16a2f9fa0135436f9668f8"
+      },
+      "target": {
+        "caption": "A cow is walking down a street with a bunch of people and cars.",
+        "caption_sha256": "87d7c6620d0fc7a4d0d8ee0986a734206ad67244e05b0467f9561e84e1336f88",
+        "rgb_sha256": "57b09ac48fb1c2fc068fb4be82c431c84ce4f5fc5ce62c5ffffd79699f70d1a7"
+      }
+    },
+    "112": {
+      "source": {
+        "caption": "A man in a suit stands in the doorway of a blue and white airplane.",
+        "caption_sha256": "494785e561e2788d06d8deb61cda709167bc3847d2a17b3d33a9441b322b8718",
+        "rgb_sha256": "b1909ff5b3480f90218a7263489f19836dce150e6aa57ffa0442794b59e2e1dc"
+      },
+      "target": {
+        "caption": "A white toilet is next to a marble counter.",
+        "caption_sha256": "c4bbf867b1db981036574bf5ad11d90dee13aed9c115e50e1bb8918306daff03",
+        "rgb_sha256": "b030adacbde8f9288610eb5bc5ba28810685531934d3a908f96f23f52762efcb"
+      }
+    },
+    "113": {
+      "source": {
+        "caption": "A black car with a chrome grill and a clock on the front.",
+        "caption_sha256": "50b34ddfd7428d047b8074d6e3a7a8468eccc3a7664f467ce515c988d556ddb1",
+        "rgb_sha256": "b83bd4bc12134b4cdb23e2aeee45558586fa9d51083abdc2d0154a5f63127c11"
+      },
+      "target": {
+        "caption": "A large building with a clock tower and a bridge in front of it.",
+        "caption_sha256": "92ce0008c688c6f3df159758550d14cb2e7f26527f2e16946644aebd6a3e361b",
+        "rgb_sha256": "397a945e227d01c69d43cc927aaad9d64d79df63c26d5ab231163fdcf0cba257"
+      }
+    },
+    "114": {
+      "source": {
+        "caption": "A large display of donuts with yellow icing.",
+        "caption_sha256": "be5eeabdea43d06492f8bb123c774e4748ee5bb7bd1fb8f531cc056b611520d3",
+        "rgb_sha256": "4e6e382d12c92804997e171b165b6e163f1f302eda7e80955e313e09842b96dd"
+      },
+      "target": {
+        "caption": "A white toilet is in a bathroom with a white tiled wall.",
+        "caption_sha256": "db31de465c43f134ba1b4fa9c355ce6ef2ea8b080d5c3cdd2ada48e71f480675",
+        "rgb_sha256": "47e30d3156b10c6cbee39056b1c7f9bb2411c57e2cc03135f672f6e33f14fdad"
+      }
+    },
+    "115": {
+      "source": {
+        "caption": "A large dome with a gold trimmed ceiling.",
+        "caption_sha256": "4356bf2d7da3bb521f9f7099c399a072b8afb6808c87560dc0c43274bdfa1d4a",
+        "rgb_sha256": "3dfc36eaaab64e810a8e5ce4a6a17218d3241bd046921df832e2b6a97c1a36b4"
+      },
+      "target": {
+        "caption": "A herd of zebras drinking water from a pond.",
+        "caption_sha256": "4b5815e123acccbf3990feda7a19a79f4a75532357177a236df55475d3e3c778",
+        "rgb_sha256": "5b31d2299f228d79755ea3dd46f252ab721da242b51ccaa61e4501d908364e85"
+      }
+    },
+    "116": {
+      "source": {
+        "caption": "A group of young men playing a game of football.",
+        "caption_sha256": "8814dc0000d53dcf982849c05187f9e8933d029bd98282c78af6cfd6a8c31282",
+        "rgb_sha256": "89611961efc7a9d96e77bd8b77776698bac4ba4c6c1632a013a75b162e221c42"
+      },
+      "target": {
+        "caption": "A shopping cart is sitting on the sidewalk next to a stop sign.",
+        "caption_sha256": "6499a79dfe56e464d077637251df67ec1e34d7f62836599c22b85fae537819d0",
+        "rgb_sha256": "578d13da5566173d81be36c29ebe129452e50d71aaeb8885553322b789e91b52"
+      }
+    },
+    "117": {
+      "source": {
+        "caption": "A man with a beard and a guitar.",
+        "caption_sha256": "44960fc1ef60d6a96bcc2d03c51efe544d62a18f1b459a305b834f5806da2cff",
+        "rgb_sha256": "6e3aa1e97662c395df38c04c783812bcab6a91f7eb0ac17f295e8a528c91de30"
+      },
+      "target": {
+        "caption": "A giraffe is walking through a grassy field.",
+        "caption_sha256": "d8bf70c27d63921200e513f8d2c21c170cf82c6365303eae260c9807dcc16fb8",
+        "rgb_sha256": "1f8b83ce4a15ede26ae78f4ab1a6fb2ed32ab621c35b4cdb212626e4ea87c169"
+      }
+    },
+    "118": {
+      "source": {
+        "caption": "A group of men in uniforms are standing in a line.",
+        "caption_sha256": "aab275f249b947c8eb05bf12f30aed602cb7a0c74e8faa85b507d901b9621a53",
+        "rgb_sha256": "6cf896bb10ac1d4fc44b770cea66bca8b7ad07b7b01cb47ede104fe9a1fb92f7"
+      },
+      "target": {
+        "caption": "A colorful bus with the word Jako on it.",
+        "caption_sha256": "5d4ee1a7992e435fbf685cac32aa7ab4286075d4cf16a138b74907b4a9482895",
+        "rgb_sha256": "068ccb9f40aaa5e09ea983e81fc046559f3e78bb9753e4b54bc8c0c90964d9c1"
+      }
+    },
+    "119": {
+      "source": {
+        "caption": "A bear is laying in the grass next to a rock.",
+        "caption_sha256": "ebdc9eb4fb4fc3720fa5c059ebd3c130557f22e0f10cc4a2f78b4fbf340b9213",
+        "rgb_sha256": "975fa9ba5d99ec4d1cc900d4bec0f1cd37b4370297b456e7455f3c52e46ae02c"
+      },
+      "target": {
+        "caption": "A yellow train is traveling down the tracks in a small town.",
+        "caption_sha256": "7c3fdd2b835264060c4ff4ced69e29ece3e5bd512b71ae8be4c5d798473a9b33",
+        "rgb_sha256": "0aa1644eb42ef51e6dd02442e948b124bc49247f020a7ffef8a268803c39d3d1"
+      }
+    },
+    "120": {
+      "source": {
+        "caption": "A gator is laying in the water with its mouth open.",
+        "caption_sha256": "9fc1fd4d9440265906318d00e7fc76a8b39c79b20e01ed019bd57f337b8be5a7",
+        "rgb_sha256": "a3de2c0aef363b3c4b684e3cccbfbdbd3b69990bf5ebd862088d204896fc399d"
+      },
+      "target": {
+        "caption": "A white bird is perched on a person's hand.",
+        "caption_sha256": "3646733c2977afd4cd6f90882134362c238012d52f9a8092f7dc0c60fc2eac72",
+        "rgb_sha256": "2204122c65d26b6da166f178b71c1fc8097941c2d296ff8e67a4f8e233de96d3"
+      }
+    },
+    "121": {
+      "source": {
+        "caption": "A black and white insect is perched on a green plant.",
+        "caption_sha256": "280db09439a020ff39039d96ee53f45d4b895008761e992a0d96921d08794e94",
+        "rgb_sha256": "0572149b8bdbcd4e32502ef5f02f2bf39ff60d0343b77c37657d4be4a18d4890"
+      },
+      "target": {
+        "caption": "A street sign is on a pole in front of a fence.",
+        "caption_sha256": "740aafe04a8414b5a440a4f4fe8e1c80017a337d3477b01551a56c44a484d9ed",
+        "rgb_sha256": "3e99746834d234a8f37e7fb3d27c50f68ba09e89e4f44a5009e2203185309d25"
+      }
+    },
+    "122": {
+      "source": {
+        "caption": "A turtle is laying on a rock in the ocean.",
+        "caption_sha256": "07781fd187c7d650222b2f9add6744fff1ce13d71475462a4d63f945f887c896",
+        "rgb_sha256": "20fff3828872ffaf97b5627f86f6ded8d3ce5e9eef5634c5fe5a2bb9b4bd5708"
+      },
+      "target": {
+        "caption": "A plane flies over a beach with many people enjoying the ocean.",
+        "caption_sha256": "66b99f853237b20b65e22efe60b54be9a5b785e4db9d3df8461f6e0f136b5478",
+        "rgb_sha256": "69d0dede1f202c699dd4e71f79b7a5abf233eab4191c8e8e090c3eb6cd1912df"
+      }
+    },
+    "123": {
+      "source": {
+        "caption": "A statue of a woman holding a book.",
+        "caption_sha256": "28456b349f55e1c9b3604bb1dd6299de272dab27f03cba14cefc52e3febfccbd",
+        "rgb_sha256": "6f18063e7623ba672acebb4b004151b999136e0925b54a75a3e337df927f9144"
+      },
+      "target": {
+        "caption": "A man is performing a trick on a skateboard.",
+        "caption_sha256": "b848076f7eba73f165d4289a5c332b0acdf7c2e89d3ef66ecdb87a6ac796443f",
+        "rgb_sha256": "7011b3ea3dc4a7df3da0dd0adada2fcd279bdd23e1c49fa9b993559ec3d70353"
+      }
+    },
+    "124": {
+      "source": {
+        "caption": "A mirror shot of a street with cars and people.",
+        "caption_sha256": "2ce64a2b5fddc0e465be8ecde32242ce76e9e4639c5905471b04c2fd267f9126",
+        "rgb_sha256": "d141cd134c9cd88f8e84fb568b91616a20a8a3e838e86697c12e3b9e5b68fe8e"
+      },
+      "target": {
+        "caption": "A blue sky with a white cloud and a red line.",
+        "caption_sha256": "ee431f9612006153ceab2916aec75fd542fac6a3d7aec7f4ebbedec05bd0eaf9",
+        "rgb_sha256": "ce173d48437d3a151f2d2acc32cc7df40520f355f276d5105f5b872dde2214ed"
+      }
+    },
+    "125": {
+      "source": {
+        "caption": "A cup of tea is on a plate with a spoon in it.",
+        "caption_sha256": "2d4cb9145ad875c2f55954cef8b118e47d55d1ee43e096ecb07069146b1ce374",
+        "rgb_sha256": "e17e5a9fbf8a0d62fbc54542e6794a4be6c581512b0a88148f35e819e5011262"
+      },
+      "target": {
+        "caption": "A woman in a black wetsuit is surfing a wave.",
+        "caption_sha256": "eaef5d93c8af6591478adf0972419775f3e926ab26751cc7292fdb70f51b9b8c",
+        "rgb_sha256": "afb0f0491afc3447ca238606a14663a4f8da33af0d089f42a18ab65548c9d051"
+      }
+    },
+    "126": {
+      "source": {
+        "caption": "A fly with a yellow and black face is sitting on a leaf.",
+        "caption_sha256": "0e2268de20f958f6c0c68beb6ecbb49de4c27210a8d0cd0c5d0c29062f99470d",
+        "rgb_sha256": "40033473a0b19d465616eeb2fb15a84855b38973d512787303caef938940b57f"
+      },
+      "target": {
+        "caption": "A bathroom with a sink, mirror, and towel rack.",
+        "caption_sha256": "3c566da6cc5769f21355658219e657a41c9900d0555846b490e0e87799fa95de",
+        "rgb_sha256": "7475bc4733b1bfb73bab4bf77fc4e4f4bb9934badc42608e8f2764a41b315604"
+      }
+    },
+    "127": {
+      "source": {
+        "caption": "A tree with white flowers and green leaves.",
+        "caption_sha256": "d89758384a2dac3e80390c19bdd312f11cdff4e2940a862bcfbd642f15a219d2",
+        "rgb_sha256": "b92b75332e37b8deee65fe0b3671a4d2fccef8a20b44cff64d59b0bf5cd237db"
+      },
+      "target": {
+        "caption": "A train is on the tracks at a train station.",
+        "caption_sha256": "a4e2579cde2dd8a72bcb71deb42310769ec44d1dc9b71f478522203b015a4ce7",
+        "rgb_sha256": "9bf9ffc5405c77b2c3491a22548e02fa516e4d7741afaee06f53d8c79b88495b"
+      }
+    },
+    "128": {
+      "source": {
+        "caption": "A red car is parked on a red carpet.",
+        "caption_sha256": "e0b89ff9841673efbe8208ab63f4b74b33d171b89cf3123dc2cd47242e1fba01",
+        "rgb_sha256": "55f0f8e7b41b61659debfe1741cb2676b1cb5e51333567392b57849bdd981134"
+      },
+      "target": {
+        "caption": "A small kitchen with a table and chairs.",
+        "caption_sha256": "763edb55c78366e654181ecf500954e38371c7428d04851a78fcd33b966b1dba",
+        "rgb_sha256": "fbdff315946ea295c466e78a7a63c0af810008d3c8e8eb5f34ad82cccad87369"
+      }
+    },
+    "129": {
+      "source": {
+        "caption": "A lit match is on a black background.",
+        "caption_sha256": "bcec51b0f780cbe0f6de5e7fd811ee6515a1d45829ba2e74a40972adea09f272",
+        "rgb_sha256": "2ec08a3faf9d3197dc828c7d7894110c6dc25f3f673ecb1a9f4d7e54d00ea3cd"
+      },
+      "target": {
+        "caption": "A blue train with people on the platform.",
+        "caption_sha256": "e188496828124da96a67684322392939271aca2160450bda73def5eb0b75d547",
+        "rgb_sha256": "56709d48eece78c37bdabbfea17ee81d48112f1856be11362342419dcf7ee159"
+      }
+    },
+    "130": {
+      "source": {
+        "caption": "A pig with a black spot on its ear is looking at the camera.",
+        "caption_sha256": "7261a0a0d0555ad7b9f5d7be55d5b11b0b047211487ef1c307f00cf5afbb9d79",
+        "rgb_sha256": "c71883085c08cc6f673bb24117b3975226106edce562d4acb048eef58565670e"
+      },
+      "target": {
+        "caption": "A black kitten is laying in a bag.",
+        "caption_sha256": "9c7a8e880aa4d2bbeb49b718de312b4bd8a296069d4f2ac38c52efaba83bbf64",
+        "rgb_sha256": "93f58bc264cd76aeaf2391d6a98acd02b6f83bb5b9308743ff9efdde29304e24"
+      }
+    },
+    "131": {
+      "source": {
+        "caption": "A large market with a variety of fruits and vegetables.",
+        "caption_sha256": "c72a8e2389e915f1be3500623e998f43d73be5e798e2f782af8564db770ce462",
+        "rgb_sha256": "9d6720c43ec1d9bd4e1d56f3853529f392e3838f0488498585498aa528705954"
+      },
+      "target": {
+        "caption": "A church with a green roof and a clock tower.",
+        "caption_sha256": "79f6b792f1682247241bf0440de155f7ca98a798eba0c485e34c7b639cd1fc13",
+        "rgb_sha256": "3bac11e3f50b55a0581c613dd551200e641eaea665959946495c6b853710a2b0"
+      }
+    },
+    "132": {
+      "source": {
+        "caption": "People walking in front of a building with a large window.",
+        "caption_sha256": "c2f56532a3c1d396485cfa720afad22f96669aacd23e7c8bbcbdcce716c26b78",
+        "rgb_sha256": "a42ee77213e592228613be3baf7d434a1a7fa4410361d59190b8061e8d5d6cdf"
+      },
+      "target": {
+        "caption": "A group of people are standing under a tent on a beach.",
+        "caption_sha256": "98590ebf162b575093dd0cd1846fd2877ec32e636647c3def841304d80233cbf",
+        "rgb_sha256": "6066877ef848b8f4ab5a5d138e42a4cb4811b09d4023ae7d28a1d98cd9dc59f3"
+      }
+    },
+    "133": {
+      "source": {
+        "caption": "A 30 license plate is shown.",
+        "caption_sha256": "ea9c548028688619000209df2940cd5f0d22d4d65690d81397387995bf373889",
+        "rgb_sha256": "ab979a0b868a9111989f662b87eeb234d8417964dd1a6953622e5817e1a25e4a"
+      },
+      "target": {
+        "caption": "A green truck with a wooden bed is driving down the street.",
+        "caption_sha256": "77fa55ff23456978d60a622448093c9bd3ebb7c372be971974dd601845552a6f",
+        "rgb_sha256": "4849894ef97cfe5664e4881d000d85887096cfc43f35ca3f8ae03879904bd8bb"
+      }
+    },
+    "134": {
+      "source": {
+        "caption": "A hot spring with a blue water and steam.",
+        "caption_sha256": "f340087f69e6efb1cd61c7e4d9ec33f4136618dddc1969a36ef9b3f74e4bb4ea",
+        "rgb_sha256": "87dccb58e0baad6205a125f791c1b10919e7e6674537ddf457177953f24033c9"
+      },
+      "target": {
+        "caption": "A glazed donut sits on a paper plate next to a cup of coffee.",
+        "caption_sha256": "c34c04063e8c1883baaf6d3d7805b6a084a876492abf8d877e104308901c4d23",
+        "rgb_sha256": "172131132fef2671026c03e8a281b52e8539e33825d14d0cb722da6cdd1064f3"
+      }
+    },
+    "135": {
+      "source": {
+        "caption": "A dead plant with a red bug on it.",
+        "caption_sha256": "1cd8a33b9c7883c537c4e002320a5fbb1888f744874507adf614c8fe352d890b",
+        "rgb_sha256": "f5c526c9ec26666f0e80c68daec8ee6ff30c06d66a1cf870c5d03b7472207e4d"
+      },
+      "target": {
+        "caption": "A white dog with a black nose is looking out the window.",
+        "caption_sha256": "825b838ec7a993c1ce2c709261c72e8c17e4f4574111cfbc049aff04cf374c93",
+        "rgb_sha256": "162d9bff00c384111a87820a2ab108ae2242a85969a4fd616a673744dfd827c2"
+      }
+    },
+    "136": {
+      "source": {
+        "caption": "A piano with many keys and a wooden frame.",
+        "caption_sha256": "53171504ab9d71b55548dea008bed4f2698e2e2c54a7cbcb4a60e1e52a3cac78",
+        "rgb_sha256": "91a2e3a40195f912b8f5084452e365d620d9a739dbac71c21a6f59ed4a40fa95"
+      },
+      "target": {
+        "caption": "A church with a clock tower and a red sign.",
+        "caption_sha256": "3e4f2fb53aa4f15b72f947d16f0b9bdafdd8702b146cec020e4f461855e017c3",
+        "rgb_sha256": "ae4f861462aeafd07fd35813094628b820abe975953eb53f69f0a1056bcd8f3b"
+      }
+    },
+    "137": {
+      "source": {
+        "caption": "A black and white photo of a washing machine.",
+        "caption_sha256": "d742cfb1c31948cf65ad9e35d0238bd2a75bb1500ce2d15ec107a190c52f58e4",
+        "rgb_sha256": "9f0ec073dbe0d50f9c89febfc43959e6dcfa618fd2149b56dd23fe31a325c643"
+      },
+      "target": {
+        "caption": "A group of boats are docked in a harbor.",
+        "caption_sha256": "b30900dc774c887cfe35b88a28b60825056c82b285c40da3262735a0c3a5275d",
+        "rgb_sha256": "c703c67fe5e2d10e9da826ce83680d9d25ffa3eba2e0214c38e5829a8deaeae6"
+      }
+    },
+    "138": {
+      "source": {
+        "caption": "A black and white photo of a fish in the ocean.",
+        "caption_sha256": "3fbbed8006bce4d6716798a6c17cec0855983fe4faff8c6f961c8f46e54391a2",
+        "rgb_sha256": "37bb157f2e082c8f8520f5f581fcedb92b3c91bf47ee55e0b7d4835c78716a01"
+      },
+      "target": {
+        "caption": "A truck is parked in front of a house with a plane in the background.",
+        "caption_sha256": "282fbc99fb0bf0338dc71c1b8ea9f1d9c28cdeba363674cc50e96b24fa1bb64b",
+        "rgb_sha256": "bae8fb46e7eb792d738fa617e60a40f3bf82dd1494c7dcfb24537d693d585bd1"
+      }
+    },
+    "139": {
+      "source": {
+        "caption": "A First Niagara ATM machine with a blue light on.",
+        "caption_sha256": "f9f4bb8c94ca76d6f5bdb2799d039a49b46f2bf7df8dc8aa5848a3fb69ac6055",
+        "rgb_sha256": "d2938cb67ecd3b00ef3175163188f02ed2b87b953e48c5d411f1ff3b64f29bae"
+      },
+      "target": {
+        "caption": "A herd of elephants are walking through a forest.",
+        "caption_sha256": "405daa33a434e6317c641f4b9f6a4b7f9234cf5a68a09b35d0ebd414772f03e7",
+        "rgb_sha256": "8c374fe34293b7db267c9768d666d3cfc7b7148abed1067b49d277613569d23a"
+      }
+    },
+    "140": {
+      "source": {
+        "caption": "A bee is flying in front of a flower.",
+        "caption_sha256": "4a297751717c4dd8d1c8835f41c775a3251721a5d6a24255057c84b72a517663",
+        "rgb_sha256": "92772be540b699c5fc2d73e61cd537ceda5d26f3b451c4da2413aa88f363958a"
+      },
+      "target": {
+        "caption": "A refrigerator with a bottle of beer on the door.",
+        "caption_sha256": "b7ec4b9356bf642a7b2ffc87f251d89e5a0cc13cfb8cc33a449d2f2565973ed1",
+        "rgb_sha256": "c24e1681003c6129c5462ca8989075b6f16c75dcf4b13f59fbf53b0d53bfd177"
+      }
+    },
+    "141": {
+      "source": {
+        "caption": "A chandelier with many lights is hanging from the ceiling.",
+        "caption_sha256": "7854d727db354dc6b95a6809d1a907b5799adeddc656c35953f5feb4e64f80ef",
+        "rgb_sha256": "a1ed3d598b12e414680d9c037128acbb9586143384facbc8e02ca017c749c7c6"
+      },
+      "target": {
+        "caption": "A baseball player is swinging a bat at a ball.",
+        "caption_sha256": "222db5433ac0f309346a6a295c5692e06a92484415c9aed73243c1487e0d2e6c",
+        "rgb_sha256": "225099c464ce6392b0b01fb8a3905e01d7fad6e3002311b8df3a9dd2b8da08c7"
+      }
+    },
+    "142": {
+      "source": {
+        "caption": "A worm is laying on a rocky ground.",
+        "caption_sha256": "eb8785c20ca0c4a71f388340d68f8b5c1f3a289c3d01be761f0e28d167e9e206",
+        "rgb_sha256": "f92f6a23644d0cd95dc201aab7688c2b18f896bfe5c086633d10c5b04d22ad0e"
+      },
+      "target": {
+        "caption": "A breakfast plate with eggs and pancakes.",
+        "caption_sha256": "74c3efda3ad8fb1689b63fb13821c52424a6a5825a107d64a14816adc4ab9ab5",
+        "rgb_sha256": "f7918a85d1848fff4936f91d150f3e0d9e2a64aa634c602db056331d6f42595a"
+      }
+    },
+    "143": {
+      "source": {
+        "caption": "A person is driving a car and looking at the side view mirror.",
+        "caption_sha256": "cebaf09a3463f203836c93004987d2f7161f660eaa9a1a79cd51c0589617fb48",
+        "rgb_sha256": "089567755e302b6234cf5839e853e3a5e21dd232382f74a5c819104f6fc74629"
+      },
+      "target": {
+        "caption": "A red and white sign is on a pole.",
+        "caption_sha256": "99fa5abd094bcf4631db2034201bf951c950913a17ccaccb1b154a787a071a45",
+        "rgb_sha256": "7525b1e65c5eaee3c2461a3de2613272c6a4f43a91e33da16b2efcc931e699d2"
+      }
+    },
+    "144": {
+      "source": {
+        "caption": "A bubble is blown by a tree branch.",
+        "caption_sha256": "cd65e12e40fff770f488a33449a9d5f096473acbf5a3db209d02d489a38e8600",
+        "rgb_sha256": "01967d2e6fe812a5f3e34a7d2ad2d849a0d979b0533ce915ad3822c9635e41d6"
+      },
+      "target": {
+        "caption": "A kitchen with a blue wall and a window.",
+        "caption_sha256": "fdca4236b9ca66f8ee29c3d17461ee143b0e6a8f5e32561487132f4b9f301817",
+        "rgb_sha256": "a357f5164d21991a72ed113deef468654416b150e64765ccb9d26d26cb8a3ba9"
+      }
+    },
+    "145": {
+      "source": {
+        "caption": "A box with a fake moon landing label on it.",
+        "caption_sha256": "66a5d75e9cb8b5341b09e3cc1912c70f8a1d57fea8afc56532459cd96403f929",
+        "rgb_sha256": "611b9c9afaac59686a1d82eac89222b59961e7cc624203812da82b99cc294c48"
+      },
+      "target": {
+        "caption": "A group of giraffes are walking through a grassy field.",
+        "caption_sha256": "1a32ca93eb89d91a85f32309fdb9e9f7a70d12276cd961c601dcaa833cea5d64",
+        "rgb_sha256": "95ccb986fdc81e210d86291390078f1c648ae02cdb1ef2c0aa283175fb9e6f1e"
+      }
+    },
+    "146": {
+      "source": {
+        "caption": "Two old fashioned pay phones are mounted on a wall.",
+        "caption_sha256": "884bc0295649215b371dd4a9ec56179ef39d5546ab439f0f52099255633e8550",
+        "rgb_sha256": "bd78a7ce94e0158483553c579fea3b1a6e04ff3957755a7101bf24a4317e1940"
+      },
+      "target": {
+        "caption": "Two blue and yellow trains are parked next to each other.",
+        "caption_sha256": "d83632de4a9ae0ce546caa0925a2bff4994295dffb61e22d430213fc9f1a9e11",
+        "rgb_sha256": "91492864be4ce4e8bd25390967c16f8a37059904b4f8bc485d87b4d94c1921b9"
+      }
+    },
+    "147": {
+      "source": {
+        "caption": "A fountain is located in front of a building.",
+        "caption_sha256": "8b466c0bae1de9045992fb125db33febdead9dcef7b2372b3492b85b0c6c18ad",
+        "rgb_sha256": "b4beb56ca0c6b4c28a15a83fb6e5a1f445f426d081bbc9de5490a22a5315b330"
+      },
+      "target": {
+        "caption": "A soldier is standing on a military truck, looking at a green tarp.",
+        "caption_sha256": "8d8a2a5d33acabea4bc76dfcb8db6c85ea1291d3a73751478c04e396e5d00a65",
+        "rgb_sha256": "ebdde41de5e3526fa6bae3e3c7b94789f1fbd0c235b0b7184c925fc9fe7c3b05"
+      }
+    },
+    "148": {
+      "source": {
+        "caption": "A pan of chicken with toothpicks in it.",
+        "caption_sha256": "341545ac262f25edfd543c1847be09cd3976c0752e919d55f3296b7b2cf9d58c",
+        "rgb_sha256": "be901a65ba058fb4ca99d2f4d8162646ad4602b1c5b5f370199f4cad18a7fe02"
+      },
+      "target": {
+        "caption": "A man in a wetsuit is surfing a wave.",
+        "caption_sha256": "45dd0064edefb84543a9ae6e91eb6524a5e94422f5ca1826640b5d3ede40b0f2",
+        "rgb_sha256": "cc0c3c1f27239886dc4eff852856ebd2a40906aec8dc249b46e8c161521bfc74"
+      }
+    },
+    "149": {
+      "source": {
+        "caption": "A red car is parked next to a green car.",
+        "caption_sha256": "07796477aad5b704d2e7cc404f9007234dc9df3b3e873044314af702d71cdbec",
+        "rgb_sha256": "b05a46a07cf19228ae08646b383d3990c19de771c0c7740cf841ba14dcb8d844"
+      },
+      "target": {
+        "caption": "A man and woman ride on the back of an elephant.",
+        "caption_sha256": "d0fd48469bf56f5c6e0678249135ecc84d9312aad183e7007fa9de216a545920",
+        "rgb_sha256": "66b54eabedcf5a9bb38a2726df4886478192f8e5056ded6730b630a723bb6b61"
+      }
+    },
+    "150": {
+      "source": {
+        "caption": "A house with a thatched roof and a window.",
+        "caption_sha256": "c755430f32d3c19ca6f6b61330087e6513ea0ddd054031cb62460f96489bc5df",
+        "rgb_sha256": "7acf5b4753afb1742863b9809aaf5b35df3d1a10c4a432abd6b7851ab7deb7cc"
+      },
+      "target": {
+        "caption": "A table full of vegetables including broccoli, potatoes, and onions.",
+        "caption_sha256": "dec192af494b8bc1b874f5fa12072474ee27875fcb00f2cac437129ad01cea2f",
+        "rgb_sha256": "a7e321ff933f6952c4a2f02ebf7a1187241bb3f238da7251c761a6d912e640e6"
+      }
+    },
+    "151": {
+      "source": {
+        "caption": "A black car with a yellow rim.",
+        "caption_sha256": "74725560637cc5a4c3a21a7639b84d25476aa48d3f38c238884ec3ac12c992f2",
+        "rgb_sha256": "569abaf4c8ae1fced9603ca7b37c0d5afcd7a5e4493db0a826cbe0cbdb6b74eb"
+      },
+      "target": {
+        "caption": "A train is parked at a station with a man standing next to it.",
+        "caption_sha256": "a122436a5bdb0ed550ba8fb5f72eaa6dcc2c6fb79d5efb71375013852d287da9",
+        "rgb_sha256": "2fce9c4ed8acede0ffd806c175e02b23d1530d38771c319024722aabe9bedc98"
+      }
+    },
+    "152": {
+      "source": {
+        "caption": "A fence is in front of a barn and a house.",
+        "caption_sha256": "86c9bc5155ef7d5305af97780d1d664cba5ce43de5a54f7779fcd01d8830b406",
+        "rgb_sha256": "5f9b405447c3e3c844f03d5c85db2f6df447b7bd741e984cb1f0dfc4c2c23bda"
+      },
+      "target": {
+        "caption": "A giraffe is eating leaves from a tree.",
+        "caption_sha256": "91f21328485277e3d8b09bcae7fef6feedd4a58d110e417849fd530e0879ca65",
+        "rgb_sha256": "588f9fb2e9024aff260f53f2db177f64023bc83b1b751f6d65f48bbd1755a77a"
+      }
+    },
+    "153": {
+      "source": {
+        "caption": "A painting of many umbrellas in different colors.",
+        "caption_sha256": "057f0628e0c78776b5d9ead0013351a94bf07b32b008b23bcb29fd743ac0e012",
+        "rgb_sha256": "026c52abbf82ffd27ecbb8574c44f4a7ef14e6bb583c32968ebeab8338d2bd3c"
+      },
+      "target": {
+        "caption": "A clock tower with the name Bayview Bank on it.",
+        "caption_sha256": "dddcd9307b0332d7bb49965f9ba88f89c069d5d17e77d8c2b9e1de395d9caeb1",
+        "rgb_sha256": "955cee001e4e8488e1a7d914e2bb2b2b77756d5d9b906f635a2001bf7f95384e"
+      }
+    },
+    "154": {
+      "source": {
+        "caption": "A brown and yellow beetle is on a leaf.",
+        "caption_sha256": "162a68caa9838e8d4f93ee6ac0602bcb3df3881d94df7faf462b43c498259b9c",
+        "rgb_sha256": "95462fbcddc40de76f089c74592f4ad16ba4fead9c2ac46f682b08394f011ef0"
+      },
+      "target": {
+        "caption": "A woman is lighting a hot dog on a plate.",
+        "caption_sha256": "31a9a747e6e3e269d39da983d39747779a1ebf5924e5748ce590936b44686dff",
+        "rgb_sha256": "1d87c75c94d10215ad31d3d107bca0cced5a38428773c329fdda771fe2e3a771"
+      }
+    },
+    "155": {
+      "source": {
+        "caption": "A white candle with a black wick is lit.",
+        "caption_sha256": "99b4e43ebd0b75fc1164a19f5338754026bd6dad8f25b99ecfcc1ed56f0b8a6d",
+        "rgb_sha256": "39ff39251e85a0e489c7f2275d643ff1661b548951b5a1d459c1a0c83f665388"
+      },
+      "target": {
+        "caption": "A motorcycle rider is driving down a street with a building in the background.",
+        "caption_sha256": "2de705c521bb90eb435f6d9e2fbd4ee2ebc2442458329dc21b4ba3b8cb35e89c",
+        "rgb_sha256": "84a720eec2f0f71d14f9f91266caaf59a414c7cf78d30f883564ae0a144eff3f"
+      }
+    },
+    "156": {
+      "source": {
+        "caption": "A man in a suit and a woman in a blue shirt are talking to each other.",
+        "caption_sha256": "042c8e2c93edaac82e65611bfcb0087a253308af120ecf4322852c87a0bcdc46",
+        "rgb_sha256": "84c91c03414fd9890c544eb6c6134f406edec31cf38a20331df8ac1b74968342"
+      },
+      "target": {
+        "caption": "A man and a woman are playing frisbee in a field.",
+        "caption_sha256": "754f9cd4db1894d5984fa01b345993d4bf1b6f59db83ca8db75d3ba5cdca6923",
+        "rgb_sha256": "3443d9f2d5a83f0a63f199c9e5d0bdd332435a5e5c9024fc77e2d9e415c5e2dc"
+      }
+    },
+    "157": {
+      "source": {
+        "caption": "Two otters are sitting on a rock in the woods.",
+        "caption_sha256": "b220e9b9f6520efb566c68b8d5c50b55da347f9636c3c829083a1088e8569abf",
+        "rgb_sha256": "8d30184a3c57df34e45ddee310693e09dc053a4344c766a0322abe5259fd0c41"
+      },
+      "target": {
+        "caption": "A kitchen with a stove top oven and a microwave above it.",
+        "caption_sha256": "b3939bc9ed69b3203859683b645e7002d36c8cbf3555e5fd1e27377166cd6ca5",
+        "rgb_sha256": "eb0c9488a950fbb3e4d6f9578e97a4eeca6af7266d0a58c0fa38f10e6e141dc6"
+      }
+    },
+    "158": {
+      "source": {
+        "caption": "A red and black caterpillar is on the ground.",
+        "caption_sha256": "f44389d7871c8f7a22ff74066a47aa816698515494bcbd465bd33a6b47ed83a5",
+        "rgb_sha256": "4154286e3150a783d707358443ca81723238e0c8808406f08b3cdb8476b7e1dd"
+      },
+      "target": {
+        "caption": "Two children and a woman play a video game together.",
+        "caption_sha256": "4433154a717e8d27cf536b5924f0f7995b7f3900e52fcbc6f57047bc3b199418",
+        "rgb_sha256": "7887d4faf4bfb1346f1ec254f2ac4761642512883c45ae1f85b614baf1baf9cb"
+      }
+    },
+    "159": {
+      "source": {
+        "caption": "A person is standing in front of a colorful rock formation.",
+        "caption_sha256": "aeb68ed902c8136037f84b563e6caffae82f8bcc1850c9f625f0b84b6e3d4fa5",
+        "rgb_sha256": "503626eb9fb5373fb0731a4f913c6c2d4377e57805631b456a9fc582cec36389"
+      },
+      "target": {
+        "caption": "A man is performing a trick on a skateboard.",
+        "caption_sha256": "b848076f7eba73f165d4289a5c332b0acdf7c2e89d3ef66ecdb87a6ac796443f",
+        "rgb_sha256": "65ff379213b0cf51e611b122ae160ee18fcb3fe7707b2d0613524a7540cc7ba3"
+      }
+    },
+    "160": {
+      "source": {
+        "caption": "A tall tower with bells on top.",
+        "caption_sha256": "7dc522fd6b99e5bce56a1de8664944d32194ad5c5ed9b16cc233a20a2fc507be",
+        "rgb_sha256": "c668c00c3f134865da25c5326629652f84f6721dbe767c9c2d9c34e9e5e0f7a1"
+      },
+      "target": {
+        "caption": "A man wearing a red shirt and glasses.",
+        "caption_sha256": "dff2af459f49d6a12942a54fb4cddee5ddf14768279c8217372564b957bd3c37",
+        "rgb_sha256": "18e137be86626dc3c1dffc230a2194899963046a7e53b9cbb46f7b28c62888e7"
+      }
+    },
+    "161": {
+      "source": {
+        "caption": "Three blue jellyfish are in a tank.",
+        "caption_sha256": "e35808390a23b754eded06b45d07f2e13d89cc55d64d0145f0d4ff8e259c4f1e",
+        "rgb_sha256": "93de3caecc705b2beccc5829695ee7445a31cbe73700bceac8820a965e6efd44"
+      },
+      "target": {
+        "caption": "A person is holding a hot dog with ketchup and mustard.",
+        "caption_sha256": "09efba49461a42076ec2f1d83370a95de6ebb91bcd99f7e712506c83680371e0",
+        "rgb_sha256": "d0f802de180a7343ac9c85f82bd5a6788cfdbc22922d3f3ee1f867eee9dddb6c"
+      }
+    },
+    "162": {
+      "source": {
+        "caption": "A bulletin board with many signs and papers posted on it.",
+        "caption_sha256": "433a86a5d9e9f84b220fae82e98480f55cba5d9c47dd72338f9db01686f02d83",
+        "rgb_sha256": "1cc0833bc9739d2e440d01d564652264aefa72575a1fb105320487204f85fbb0"
+      },
+      "target": {
+        "caption": "A bicycle is parked in front of a store.",
+        "caption_sha256": "4a8ebfbdcb985eaf8d9e6b59990724f2bccf33b2cc307aed13899ff5d25a3ec6",
+        "rgb_sha256": "6d0c4001d83f1a9ca58da79206ab2fee8da326971ff3e0d19b8f20b4402e90c4"
+      }
+    },
+    "163": {
+      "source": {
+        "caption": "A mountain with snow on it and a cloudy sky.",
+        "caption_sha256": "57a55e652f4e90079308d185d7607852e78cbd32a4ba334a8b5cc0d3f853aeb6",
+        "rgb_sha256": "ea6854fe6d9a34dd6e9ce2af81d54554c4fd84f33851ad7b1a29600bdd3623b0"
+      },
+      "target": {
+        "caption": "A woman and two children are sitting at a table eating hot dogs.",
+        "caption_sha256": "942324639df330a62ffcf9e47e50241a5e5b1bea459ebe9106edd1a30acf7c0a",
+        "rgb_sha256": "af826bf910ce953fae084c25b074858b1f65aaf9409a45b61d864f5579d3f9b5"
+      }
+    },
+    "164": {
+      "source": {
+        "caption": "A black car seat with a black seatbelt.",
+        "caption_sha256": "caf5a885b5492e40534cdb660fd3f0821fcb9f2c29ccab3eade095fc15d8053a",
+        "rgb_sha256": "975803cb043315cfda56af1afd03e84c1c1a450c49c672bdea5428ba983ea253"
+      },
+      "target": {
+        "caption": "Two cows are standing in a field, one is brown and the other is black and white.",
+        "caption_sha256": "bf1726abdf9f499f7a6ecdd0870ba48a9ee09e3efec0da568159a37c8c8c6876",
+        "rgb_sha256": "a2830eb2fce9b1c623799e990914482dc622dfe641e4c8bea9a185bb9cfc16d7"
+      }
+    },
+    "165": {
+      "source": {
+        "caption": "A plate of food with a sandwich and a pickle on it.",
+        "caption_sha256": "145c7cc06c015d87ae6ec2e2f559ca503b8f8e8790cf5fe5169ba244ae7a0c6b",
+        "rgb_sha256": "084160062413ba510f69862734ab38eb98e2b45d722a5242162a0d04c0a186a7"
+      },
+      "target": {
+        "caption": "A giraffe is walking in a grassy field.",
+        "caption_sha256": "d523860127704996f535922d109910bbb0c3849e506d9fdc843e91ed23e23b4d",
+        "rgb_sha256": "26b45f79c877f6ef326884f8128f5e74f762b8703932fcfa8cfd601189a3bd85"
+      }
+    },
+    "166": {
+      "source": {
+        "caption": "A purple car with a wood panel on the back.",
+        "caption_sha256": "02add9b9b464d4f82ef195dd6eb720d81a9442c24df322e0de8f3e2d445c5269",
+        "rgb_sha256": "5679119123efb74ad5bd0ab755ff31b0b57813b9b86563fe0c6762e8a070f326"
+      },
+      "target": {
+        "caption": "A bathroom with a green bucket on the floor.",
+        "caption_sha256": "b3d405e704664163c4429be408c000b9c2096ca7656fe7ea6950d5d91f2c3ba8",
+        "rgb_sha256": "fa271c1bce41cad37e97bf9688c324abddadf2ac37aa4420ff975c9961e56bf5"
+      }
+    },
+    "167": {
+      "source": {
+        "caption": "A container of meat with a spoon in it.",
+        "caption_sha256": "2045938f75dd74e2d2df72bea24764861beff42785a1e13a72841161a49c4a06",
+        "rgb_sha256": "b11de66165f2fae3690a6df913bcc088549b15b5890e5a84dc73f33b4f5e6dc6"
+      },
+      "target": {
+        "caption": "A bunch of bananas are on a metal rack.",
+        "caption_sha256": "e7944a93e3e06046d468b1e8bca3fc81999958b578ee48964248816401018fb4",
+        "rgb_sha256": "455f08ae3a2754f9f605abe3d457b38b471df75700d5bfb086100ff3cd87c44d"
+      }
+    },
+    "168": {
+      "source": {
+        "caption": "A large black ship is docked at a pier.",
+        "caption_sha256": "16926ca29b90d54630811ca44bff6891b3923d785a10a114610fa94a95e3a03e",
+        "rgb_sha256": "ed1aea1218ad88e9969c5b4b0bc03aaf2c3efca9aa3133c70e8deaaa76d5a554"
+      },
+      "target": {
+        "caption": "A giraffe is standing in a fenced area.",
+        "caption_sha256": "5dc2eb32447b46860a3c308cdca7afd23d577331b63b315c44748c086a7a1ff5",
+        "rgb_sha256": "b96a972644dbcdd7530c66509d3060989a58798d725576970c61e2c6adbe090a"
+      }
+    },
+    "169": {
+      "source": {
+        "caption": "A toy store with a shelf full of toys.",
+        "caption_sha256": "d76a18c6437beabc9237c422547680de2221266cff2a4490e10062d2abb69dea",
+        "rgb_sha256": "30382cf9e8da5335d41d2da17fde2e3cc8b15c20b6c2e11cdc436874d2dadf90"
+      },
+      "target": {
+        "caption": "A bench is sitting on a sandy beach.",
+        "caption_sha256": "4aa203defa495e65efbc9b37a79dbbb400eed4c6ff13e1a6e9758dc491dcba12",
+        "rgb_sha256": "eee5446f94ce575a6c1d7ba23a4894e09640365e518bfc7a5beddc18e6b9318e"
+      }
+    },
+    "170": {
+      "source": {
+        "caption": "A bird statue is perched on a rock in a field.",
+        "caption_sha256": "e05b09a1061e799f49f729b4d7dfbf2bc72e02dc172e150a4b3268426c61c9dd",
+        "rgb_sha256": "70043e9ea51b4be8532913d4562c5b0345f3bf54c9575ded3d1860713b5dbcff"
+      },
+      "target": {
+        "caption": "A skateboarder is performing a trick on a ramp.",
+        "caption_sha256": "30a84735ffaf56cf357e387b62b52cd9d318bb21224df6ec5284023855873ab4",
+        "rgb_sha256": "0011bcd4add734df28ce844b070c6462c2341c55d394b779d693ad0817cba6b5"
+      }
+    },
+    "171": {
+      "source": {
+        "caption": "A wooden chair with a yellow cushion on it.",
+        "caption_sha256": "bf69f991de41ea674523b7f52b3c3d3b4bdc60db0c45da9fa45024a8f283a05a",
+        "rgb_sha256": "c32b12a4f0e6c3de972cee5395fe6f7281a1bb41fa61ced720765fb2c183a6c7"
+      },
+      "target": {
+        "caption": "A bed with a tan comforter and a brown blanket.",
+        "caption_sha256": "d586547b79bd049f958670c3a036cc5e2b4e33015b506dec59021bbaa4047e31",
+        "rgb_sha256": "2e34a4e291eb36ea4b4f3f1835a511e0a07f8f67ab80e9b4e8f5ce7a41ac989d"
+      }
+    },
+    "172": {
+      "source": {
+        "caption": "A large white building with a red and green sign that says Up Town.",
+        "caption_sha256": "2ca220775f1a3d4a1143198e4524fea569ba01d4abf98617388be49f08a16a3a",
+        "rgb_sha256": "1fee3dc142a2cd7c639501798ede238670e5e1be2bad923e059efef01c282973"
+      },
+      "target": {
+        "caption": "A bowl of fruit with a banana, apple, and pomegranate.",
+        "caption_sha256": "de192377a91c1fd2a9615d86a11d9248fda15dedbcabc777d67d3afd2d89a3cf",
+        "rgb_sha256": "ae79406b87eb530d9d3967ab3009d86ac22a89471dd90bb797753edee097ed81"
+      }
+    },
+    "173": {
+      "source": {
+        "caption": "Two motorcyclists race on a track, one wearing a blue and white suit.",
+        "caption_sha256": "23f6b1af591b1ca3bf6eb47637c1123d16f10f7262af2e7f721c15caa227ace5",
+        "rgb_sha256": "3ab4d19a7a18d1687a30d2da0a6b29c90ea472f78988aac5656b2561f67618d7"
+      },
+      "target": {
+        "caption": "A brown horse with a white stripe on its face is standing in a stable.",
+        "caption_sha256": "36a08a9c37a4a164f937f7b136fea85a801577948767358c808ae8f1fa4a44e9",
+        "rgb_sha256": "2e5cad995e33d9b38566dd321a19cd8dfb183c40c33c4c8c522485650c492a41"
+      }
+    },
+    "174": {
+      "source": {
+        "caption": "A bar with a large TV and a red counter.",
+        "caption_sha256": "cbcbed30231937033b1b46a067289c53c7b19c378a09cca04680a75ddd7c78c0",
+        "rgb_sha256": "6045114ab4a5667d029da73a00b9749ca7fc7bbc75071d74b8a53929012b36ee"
+      },
+      "target": {
+        "caption": "A black dog with a white nose is laying on a white and black blanket.",
+        "caption_sha256": "905b968074ce5997ba4078f3c84c18bee5dca71dd566b8f49b253e2ba427be94",
+        "rgb_sha256": "891231a853fbb0dce5d0884f51966f280edf1077d0f49b7862529771bab1aed2"
+      }
+    },
+    "175": {
+      "source": {
+        "caption": "Two men are standing in front of a display of ceramic figurines.",
+        "caption_sha256": "0fde395c805ab69afa8dcf15367bb426c4b27b2f2a7e01050990ad289bcae761",
+        "rgb_sha256": "3bc637b01d728937e08861a79a996934b3e6cf74b03e93f5941d645ba301dc76"
+      },
+      "target": {
+        "caption": "A man in a yellow and black hat swings a baseball bat.",
+        "caption_sha256": "d6a715eb1cb897113b0e90fa5ed8b9d35b924bc6af3634298b607b98961ff7aa",
+        "rgb_sha256": "8d21e23a502eef3d9b84962db8f6b42e24be62f9b65e51c9618bdf7c2031d59c"
+      }
+    },
+    "176": {
+      "source": {
+        "caption": "A silver machine with a slot for money.",
+        "caption_sha256": "73a61b4f38df5c28026b6dad6240286d38d3e97cb061e0bc20420209315bda7d",
+        "rgb_sha256": "0e085636115cd8cb78f8dce09281bbd8a87cdc44f1911d224583300c71acbb23"
+      },
+      "target": {
+        "caption": "A group of people are standing in front of a giraffe.",
+        "caption_sha256": "ff1fa8103df2f2ae38244282d1edd5662a81946f0e2856cd862ed8f18ed007c5",
+        "rgb_sha256": "b7cb67b77b2a81c03e5516af75b364dcf1bc719cb40a7222aee01eeaeee5d055"
+      }
+    },
+    "177": {
+      "source": {
+        "caption": "A black car is driving under a large archway.",
+        "caption_sha256": "b59c7edb1d856a8c9ac33b3b5800de89dd4e897de59caada13b83bdf259c88c3",
+        "rgb_sha256": "579e0b624dfa1c4e18748af7631d492237360a46ead36c10f6c6c822805c8a37"
+      },
+      "target": {
+        "caption": "A cat sits on a toilet seat.",
+        "caption_sha256": "f20ae198eb21451f3338f169eb6ef31964a6fab70083eeeea76f5916480ab6c6",
+        "rgb_sha256": "c2525a7c3d77b595cdd9c8ba5a4492e947bbc1f8d8eac69458e4401d43f0b1be"
+      }
+    },
+    "178": {
+      "source": {
+        "caption": "A carnival ride with a dragon on it.",
+        "caption_sha256": "6b70059812c6589988afea07404ec1c39ba330415ded06d31a83f493f742cd2c",
+        "rgb_sha256": "d25007ce098f6308135c6e88ab3c071b0fafa51432681389504dd18894404c52"
+      },
+      "target": {
+        "caption": "A black bear is climbing a tree to reach some fruit.",
+        "caption_sha256": "4d29282ac0d8dcc2751fb58c4c1da85df8f66b0320de69fa8b19115792cfdfd5",
+        "rgb_sha256": "9a09397b2e76bd134d195833098f92da0a46be007a176206afd47331dcc92b03"
+      }
+    },
+    "179": {
+      "source": {
+        "caption": "A leafy green plant with a yellow and black butterfly on it.",
+        "caption_sha256": "d28ce8bdb484200b4e2af8e04c88c91fcb701a6f2a81a6d2b6d033d8f4747f29",
+        "rgb_sha256": "cb0ff6c4ae4fe6d89721a65056cc0f8bb5bda22d2f46f9ccc6c1d74698366e12"
+      },
+      "target": {
+        "caption": "A computer keyboard and a camera are shown in a collage.",
+        "caption_sha256": "4317b3b5d81248bc9561d50e11590d15cc4c016954b62e9d66394e151330f839",
+        "rgb_sha256": "6b563fca9c6925887c830cfefee37fd7918dcd0b752574cbbfe9513952e65e17"
+      }
+    },
+    "180": {
+      "source": {
+        "caption": "An old brown car with a brown top is on display.",
+        "caption_sha256": "24d1667304d7ef81521e8a6aa5ca3df3a13dbc32f369da471f96859605cc15db",
+        "rgb_sha256": "29eb35e0c24920ca92ac8c3417f18a357884101c887a53c85e9705a8a70355db"
+      },
+      "target": {
+        "caption": "A stop sign with a sign underneath it that says \"fasten yo seatbelts\".",
+        "caption_sha256": "bf7fa84360c371e78566fd2839d39c2b39237f04edf465f1a4d8f22511c8d179",
+        "rgb_sha256": "4d196392b7645d5f0a2c4c19fa9aebfbcf38523b6f034b2747a71af1ff687749"
+      }
+    },
+    "181": {
+      "source": {
+        "caption": "A bag full of red yarn.",
+        "caption_sha256": "ca1683449bebf254973c3b28527f84bb19a1b4af6c6c5705081db83e44c77087",
+        "rgb_sha256": "1a4d648eac2746767928218ef6bd5d03b58d1195fdad20ce101685e59f43786e"
+      },
+      "target": {
+        "caption": "A row of fire hydrants are lined up on a sidewalk.",
+        "caption_sha256": "0f7d1c3a933427c5fbd3bc3480789e664a8d7bf5257dc5a5ded62d3d1decd2c8",
+        "rgb_sha256": "d0158f36130f6bbe29407c402539e356482b6f58b8d088f2f74236702f8bc432"
+      }
+    },
+    "182": {
+      "source": {
+        "caption": "A church with a red door and a white steeple.",
+        "caption_sha256": "9149d04233c4898dbb52792b26fb34ae9cf870d3869f8ac3ff6b61b1ae4abbed",
+        "rgb_sha256": "67f6a65cea435e8c0ed7a77053bd45f8e888abe928f5efb67e9f8db298c9fa54"
+      },
+      "target": {
+        "caption": "A man is surfing on a wave in the ocean.",
+        "caption_sha256": "c053db4b03a9c15e5cb8bff5d448d1126b3c26c49e8bea1e67c414c9dc42a636",
+        "rgb_sha256": "f242e8b483da531c65d4db6bd2b122f75edc6d16aad6cd03bb3e29d9f5124b9f"
+      }
+    },
+    "183": {
+      "source": {
+        "caption": "A herd of animals grazing in a field.",
+        "caption_sha256": "ea1a6852212364ec27cfd9c219910663c71a3f7e7bac74a8a85ae5da92d21a96",
+        "rgb_sha256": "1050042afa9f1c67347145aed8eebe6fdf6a4dee714e8e0fcaf2c9477d62589b"
+      },
+      "target": {
+        "caption": "A young boy is holding a donut in his hand.",
+        "caption_sha256": "b3d0ad33348a94d66bde8a4e9da6b29adf0b2abcf8babf5b8d7cac6accbb9e54",
+        "rgb_sha256": "00c90f5c9c17dea2434bb4a0fb34cf05eda75372907f37e4ca3d77d6272d08f7"
+      }
+    },
+    "184": {
+      "source": {
+        "caption": "A stone wall with a plaque on it.",
+        "caption_sha256": "7e58b205eec6a7567412f1bbc55f22092666f2d687e55e5c7e24ddf62114a579",
+        "rgb_sha256": "b2e583bfda500217607eb77a24c46713b6d627ab708c070f60247cfe3e43b9c4"
+      },
+      "target": {
+        "caption": "A black and white photo of a clock tower.",
+        "caption_sha256": "6e0ef7ce09b3af6d0a56f50405cc136ebff3508ef33cfb2f9b159ca66c06e2dd",
+        "rgb_sha256": "f72c2e234a6690a1f3937b17dde468b1a2b93c8aa8fc24a5d8d829e953bd60c9"
+      }
+    },
+    "185": {
+      "source": {
+        "caption": "Two black pots with green plants in them.",
+        "caption_sha256": "6fa234845933c1326e8ed69f2236ded93285b7bbf4c1a635c101b1ab63ecf492",
+        "rgb_sha256": "bdadc0925449c77e64da5a873be80b5e48aa24ce4d941f27793fa0d925a12906"
+      },
+      "target": {
+        "caption": "A large wave is crashing on the beach.",
+        "caption_sha256": "94e3c696575ee02056e5a3b1940b0b55c3fd58a65e106d74436d238b0f50007c",
+        "rgb_sha256": "a84c7a46c4f698979e6fa3f2a0fd7a22e59e620480131d82ee1a4d871aa762be"
+      }
+    },
+    "186": {
+      "source": {
+        "caption": "A man is standing on a bridge with a red shirt and black hair.",
+        "caption_sha256": "a15871df047f8f4ab26fa0548eac170a0c45fd1f57b9f47b290780d59711532e",
+        "rgb_sha256": "94c9aada9707f93f703ff2e633a7baf19ca3019c5b02e854b2510b5746485f88"
+      },
+      "target": {
+        "caption": "A man is taking a selfie in a mirror.",
+        "caption_sha256": "20af992adc7de5dcab4ed482bc167cfe9926f58b90d142e7c84b6bc1ec996055",
+        "rgb_sha256": "03990062feca309509d1e02aebcf174a9978495cd88173bc3d360dbdc81090d8"
+      }
+    },
+    "187": {
+      "source": {
+        "caption": "A church with a cross on top of it.",
+        "caption_sha256": "842b9eb54e51720cb7ae3c9f09a762eecd376953a841137c9c6dc55372f499ad",
+        "rgb_sha256": "1fe8f2e126fc63be31ffbdc4da77239270ab6d5ec86ccc8cfad9377ca583515a"
+      },
+      "target": {
+        "caption": "A woman in a white coat is sitting on a snowboard in the snow.",
+        "caption_sha256": "53485f5857005bd18558428be7953e208d411683a0cd068be5ae8c232c55d6d4",
+        "rgb_sha256": "457a8f5e76badfb24634556a0aee1de8210b9eed352e59e2d47f1c83cdce78a9"
+      }
+    },
+    "188": {
+      "source": {
+        "caption": "Soccer players in red and black uniforms are standing on a field.",
+        "caption_sha256": "a2969ac6caa7ba401a06f9f0052859dc6fd9391a1a2c55028cf46b298b025adb",
+        "rgb_sha256": "019c258b5cf66f64d50f68b8816cd45371452dead8ddf32d1d4016364d21e599"
+      },
+      "target": {
+        "caption": "A sign for the Wisconsin State Fair.",
+        "caption_sha256": "c2abc9eeeb7b8595581c5b2baa72b85158212ec005e2f2bcb632b7ccdea1a9c0",
+        "rgb_sha256": "fb33630e89bf9022e7ee90a253ab98a5ba4739eab9f742f134b7178e968d3a74"
+      }
+    },
+    "189": {
+      "source": {
+        "caption": "A butterfly with a yellow and brown wing.",
+        "caption_sha256": "fb182721ff41a69645e48a57ec5fcb4a0ed98c27f53390753dd2b1bab92a2cb3",
+        "rgb_sha256": "e870f2e5983459bb0235d52b083603afb6cc9db94e25b441d95e04f263261982"
+      },
+      "target": {
+        "caption": "A little girl eating a sandwich.",
+        "caption_sha256": "0a88354184640a6b59024c9c38e063f3cfdd3c27a8f148b2773733272c5c0cec",
+        "rgb_sha256": "fbe520c7a362f7a6c18f274bb1085f12b10cb22e3eaf2a1884226481cb58aff6"
+      }
+    },
+    "190": {
+      "source": {
+        "caption": "A bench is located in front of a cafe.",
+        "caption_sha256": "fb7ad1c0a733fc21a59040fcdfbb32bfde61fa00b7af5e8822463c4c59750e4b",
+        "rgb_sha256": "c977fd72c718f8b8607b6f6a70506a9b9edd7fb49fb897b582a83feecccf318b"
+      },
+      "target": {
+        "caption": "A living room with a fireplace and a bed.",
+        "caption_sha256": "74986a51d625e55343bd909d9043b7bc4e9e57251464c262de333552467b556b",
+        "rgb_sha256": "bb5280e36d240de609baee6c74bfca93ce63b73dfdecc9f15798bb4f6333c35c"
+      }
+    },
+    "191": {
+      "source": {
+        "caption": "A blue and white striped knitted item.",
+        "caption_sha256": "86df72d09f0576f00211c48dd038358f751d7d9be04a5d1d970044cc07debd74",
+        "rgb_sha256": "ed9d6bda827be7ecacc10f2aa6d1726a88ff92f646062a4f9783bd1337c828ed"
+      },
+      "target": {
+        "caption": "A man sits on a red chair with a rope tied to it.",
+        "caption_sha256": "0fd7b626f875887500a47c1dd1f587ed96830c8b335419eb709efe795353d6ca",
+        "rgb_sha256": "1ef180802dac7cc067d7af0734e995d4e318b5ce59cbad623440307300ee0e30"
+      }
+    },
+    "192": {
+      "source": {
+        "caption": "A tank is parked in a field with a wire fence in front of it.",
+        "caption_sha256": "5b7894680e62991f9fed7663f31ff3de9e7e8f2efc3c0546b79d959036a6d414",
+        "rgb_sha256": "c04b7f33838b7beada86d299f1646ff7e4b68bf9b650dd9e178134547b218983"
+      },
+      "target": {
+        "caption": "A herd of sheep are grazing in a field.",
+        "caption_sha256": "e70703431e06cb2205687c807d2fdb08c45fd558f47b66ceb8ca4c70e471e331",
+        "rgb_sha256": "a9d177fd1b50a38522c1742ab8c05f65d1d9fa5356c97e4d96acb1b9860a9692"
+      }
+    },
+    "193": {
+      "source": {
+        "caption": "A leafy plant with a green leaf and a brown leaf.",
+        "caption_sha256": "f6214bc568b341deaf46763eb8120447a173f23251dc5e420c97ee70ab34d9a8",
+        "rgb_sha256": "56ca30ce4ebe598ca68e8d1b07527a2b355cf14727ee7de22699322ae14502bc"
+      },
+      "target": {
+        "caption": "A clock tower with a clock on each side.",
+        "caption_sha256": "6788b00437bd7fc179a3f3feaa8d39123621bbe5381d9a4bc0d7658919f80ab1",
+        "rgb_sha256": "d0319781c32b3581be99ce9e55a69e2b8fe6ea8591eebfb4014f097994385f16"
+      }
+    },
+    "194": {
+      "source": {
+        "caption": "A plate of food with mushrooms and chicken.",
+        "caption_sha256": "8d4de5bb453036703b6206f079791ad48177d676caaf8f769b761756b0f019fe",
+        "rgb_sha256": "954c44fbc928dee824feb35678228c2eb8cd232157e1c619a3edfe44905e8b42"
+      },
+      "target": {
+        "caption": "A man in a blue shirt and white shorts is swinging a tennis racket.",
+        "caption_sha256": "e291f6e436e1576905871bb95afe6ec5310e92d820acb4e806d8f59d7d047b9b",
+        "rgb_sha256": "3f48692187d8b1a457cefbd43c7e660753230e20d294ba14e010bd4ede02e78b"
+      }
+    },
+    "195": {
+      "source": {
+        "caption": "A tree with many green leaves and yellow fruit.",
+        "caption_sha256": "83762826cbfc3bfc0693b09074edd851e343ca8ca9334bfd76f6bfdeb03c7eb5",
+        "rgb_sha256": "5468766bb5466d25f14ca2a372ef5d2be6f42bcffda41194ce5a99b421d5a8ac"
+      },
+      "target": {
+        "caption": "Four people are standing on a snowy mountain, wearing ski gear and posing for a picture.",
+        "caption_sha256": "995023fd02097c71fa979c6a5248c479ca7709e405497e8a0ebff8b33a7d3d64",
+        "rgb_sha256": "6a8f2dc98f1a3c937f40a18f132266e05601395e01f68edd9d42446ace300892"
+      }
+    },
+    "196": {
+      "source": {
+        "caption": "An elephant with its mouth open is standing in front of a man.",
+        "caption_sha256": "5b44b28e9dc601b2f093f9ee534f96214d4d6e8a43b18b62da506103fead47ef",
+        "rgb_sha256": "773f3fa402c8638df6161ff113191d0279a32813dfb00358783f25d108678df0"
+      },
+      "target": {
+        "caption": "A woman in a red bathing suit is paddle boarding in the ocean.",
+        "caption_sha256": "9b448322db1660ab56fc11f7767258f014f2cfc9faaf97cc5e9af1b4b7071c5b",
+        "rgb_sha256": "f367da469ff6a149eb9ca2db22f9425372ad6fdb480ddb11730cbaee132ee559"
+      }
+    },
+    "197": {
+      "source": {
+        "caption": "A white and green tent is set up in a field.",
+        "caption_sha256": "4b64ccd1ea0317ff650a044aa2c2f28023207c50d5ede4d32106cbb9400372e2",
+        "rgb_sha256": "f9841057aa4d7c533b73af126d89a3e457e25b118333ff50a2da46c0ab289f17"
+      },
+      "target": {
+        "caption": "A bird with a long beak walks on the beach.",
+        "caption_sha256": "7dc3b3632cc5495a11f334c831560495f62a749c5b341aa48e61f27ee65a19e4",
+        "rgb_sha256": "f79f47fa2a0bd20d54cfc50858537a4ea5be5771eac825292e6849e3d04ceaec"
+      }
+    },
+    "198": {
+      "source": {
+        "caption": "A man is getting his foot massaged by another man.",
+        "caption_sha256": "0b465d63cf7b785ed69aa585d0ae0a0738db1e99f4cdef7722f9fcd553615dd0",
+        "rgb_sha256": "3f93fb653a9342dd92a377480477ad2e71e7e27c98d33f8a58a7ebcdcc6b0a1f"
+      },
+      "target": {
+        "caption": "A horse is grazing on the beach.",
+        "caption_sha256": "4da55fa720ee17966f73d97e790ccdb903fee6659c053a7468e38200c2346075",
+        "rgb_sha256": "44bb3bbac4e94acb292ea8e0533bd79e47d86353cf922883d50d8f4f401e7ea0"
+      }
+    },
+    "199": {
+      "source": {
+        "caption": "A man stands at a pulpit in front of a pipe organ.",
+        "caption_sha256": "335d75df6a2c6b241e019f257e77cb4c7ec3422ddb5c9bf8481a4801f38327d4",
+        "rgb_sha256": "3093d042c1f537220e2c65915a40d94aee89355124caa75195d75c49978d2f66"
+      },
+      "target": {
+        "caption": "A jockey rides a horse with the number 8 on its back.",
+        "caption_sha256": "8bc5dee40befd7b847bc3c43988638567598487d9d0d7c40d4e07f1968717d13",
+        "rgb_sha256": "5de74b50386b7ba826c22ee6e8a5fc2dad8c03e9258f404abb2a7acfbe5996e9"
+      }
+    }
+  },
+  "provenance": {
+    "pairs_0_99": "37397f35533ae0a71982622ced09799612883cad169a5b922de523500c96cd0e",
+    "pairs_100_199": "e8a944ddaf4db82bda4e774472119188daec205536af5b8821f3036cfa51b1d7"
+  }
+}

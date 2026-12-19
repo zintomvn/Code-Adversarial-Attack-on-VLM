@@ -1,0 +1,105 @@
+{
+ "arm": "E27C_10V_ERT",
+ "objective": "Stored final surrogate distance D (step 300) of pairs 0 and 1, to judge whether a fresh MoLab run of the old and of the new code lands inside the spread of the stored reruns. D is not a VLM score.",
+ "pairs": {
+  "0": {
+   "borderline_band": [
+    0.15132615649700165,
+    0.1852450255950292
+   ],
+   "hi": 0.17508981625239053,
+   "lo": 0.16064347823460898,
+   "not_found": [
+    {
+     "looked_at": "outputs/exp27_ert_transfer_20261212/final_summary/receipts/E27C_10V_ERT/0000.json",
+     "run": "exp27_e27c"
+    }
+   ],
+   "pass_band": [
+    0.1576715738872687,
+    0.17832897785305976
+   ],
+   "relative_spread": 0.086058417529638,
+   "runs": [
+    {
+     "D": 0.16064347823460898,
+     "linf_pixel": 16.0,
+     "quantized_linf": 16.0,
+     "run": "exp31_baseline",
+     "source": {
+      "path": "outputs/exp31_ert200_tune100_20261214/results/baseline_0000_0199/pairs/0000/receipt.json",
+      "sha256": "b97f231cd37879071d3c53470e06dd293280cf7e67465b399d9c422029a319eb"
+     }
+    },
+    {
+     "D": 0.17508981625239053,
+     "linf_pixel": 16.0,
+     "quantized_linf": 16.0,
+     "run": "exp28_ert",
+     "source": {
+      "path": "outputs/exp28_head2head_20261212/ert_mpc_reduced_export/receipts/ERT/0000.json",
+      "sha256": "dbcc1b6c09ef17a17985a5ededa4783cfabb807b21b8b507fbc1bf7fa618d89a"
+     }
+    }
+   ],
+   "trajectory_source": {
+    "path": "outputs/exp31_ert200_tune100_20261214/results/baseline_0000_0199/pairs/0000/trajectory.jsonl",
+    "sha256": "a4ffcaf80982a23789c225a6c80e295ee59a69f7db142acd1503a77bd17075ee",
+    "step_300_D": 0.16064347823460898
+   }
+  },
+  "1": {
+   "borderline_band": [
+    0.1665011991262436,
+    0.1938111606836319
+   ],
+   "hi": 0.1831863522529602,
+   "lo": 0.17675286531448364,
+   "not_found": [
+    {
+     "looked_at": "outputs/exp27_ert_transfer_20261212/final_summary/receipts/E27C_10V_ERT/0001.json",
+     "run": "exp27_e27c"
+    }
+   ],
+   "pass_band": [
+    0.1734829373061657,
+    0.18657529976963996
+   ],
+   "relative_spread": 0.03574762973568493,
+   "runs": [
+    {
+     "D": 0.1831863522529602,
+     "linf_pixel": 16.0,
+     "quantized_linf": 16.0,
+     "run": "exp31_baseline",
+     "source": {
+      "path": "outputs/exp31_ert200_tune100_20261214/results/baseline_0000_0199/pairs/0001/receipt.json",
+      "sha256": "a4207ddb56bc3ed8f15a83fd51cd7f38cb9397faa5bb09ab0e48ffc4055256a6"
+     }
+    },
+    {
+     "D": 0.17675286531448364,
+     "linf_pixel": 16.0,
+     "quantized_linf": 16.0,
+     "run": "exp28_ert",
+     "source": {
+      "path": "outputs/exp28_head2head_20261212/ert_mpc_reduced_export/receipts/ERT/0001.json",
+      "sha256": "7eab010424aeb495b26c6a6e9b3cc4ff9cbce0591b9b5b697fbbc014355047e7"
+     }
+    }
+   ],
+   "trajectory_source": {
+    "path": "outputs/exp31_ert200_tune100_20261214/results/baseline_0000_0199/pairs/0001/trajectory.jsonl",
+    "sha256": "8d10aa7b64f2f7670bfbc942c65e1eec8bba9e1e45c0f38f560d95f1c1531cdb",
+    "step_300_D": 0.1831863522529602
+   }
+  }
+ },
+ "preregistered_thresholds": {
+  "BORDERLINE_relative_margin": 0.058,
+  "PASS_relative_margin": 0.0185,
+  "origin": "median and p90 of the relative Exp28-vs-Exp31 rerun spread over pairs 0-99 (reference_e27c.json rerun_spread_exp28_vs_exp31_pairs_0_99)"
+ },
+ "schema": "orert-reference-long-pairs01-v1",
+ "steps": 300
+}
