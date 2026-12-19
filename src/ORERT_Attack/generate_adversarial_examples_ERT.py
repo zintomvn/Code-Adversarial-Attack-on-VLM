@@ -42,11 +42,7 @@ def to_tensor(pic):
     return img.float()
 
 
-def exp27_layout(batch):
-    """[1, 3, H, W] batch with the Exp27 loader layout (attack.py load_inputs: from_numpy(rgb).permute(2, 0, 1).float()[None]).
-    The values stay in H, W, C order, strides (3, 1, 3W, 3); the DataLoader collate gives contiguous NCHW. Values, dtype and the
-    pixel hash are unchanged. On CUDA the layout picks the cuDNN kernel of the CLIP patch convolution (NHWC for the source/target
-    and adversarial views, NCHW for the target crops, as in Exp27); with TF32 the kernels round differently (MoLab S6)."""
+def build_layout(batch):
     if batch.dim() != 4 or batch.shape[0] != 1:
         raise ValueError(f'expected a [1, 3, H, W] batch, got {tuple(batch.shape)}')
     return batch[0].permute(1, 2, 0).contiguous().permute(2, 0, 1)[None]
@@ -103,9 +99,12 @@ def run_attack(args):
     device = args.device
     pair_ids = list(range(args.pair_start, args.pair_end))
 
+    # transform
     transform_fn = transforms.Compose([
-        transforms.Resize(args.input_res,
-                          interpolation=torchvision.transforms.InterpolationMode.BICUBIC),
+        transforms.Resize(
+            args.input_res,
+            interpolation=torchvision.transforms.InterpolationMode.BICUBIC
+        ),
         transforms.CenterCrop(args.input_res),
         transforms.Lambda(lambda img: img.convert("RGB")),
         transforms.Lambda(lambda img: to_tensor(img)),
@@ -118,10 +117,11 @@ def run_attack(args):
     except FileNotFoundError as error:
         raise FileNotFoundError(f"{error}. Images for pairs {args.pair_start}..{args.pair_end - 1} are required; "
                                 f"lower --pair_end to the pairs whose images exist.") from None
-
+    # loader
     source_loader = torch.utils.data.DataLoader(source_dataset, batch_size=args.batch_size, shuffle=False)
     target_loader = torch.utils.data.DataLoader(target_dataset, batch_size=args.batch_size, shuffle=False)
 
+    # data: graph bank and caption bank
     graphs = load_graphs(args.graph_path)["pairs"]
     bank = load_caption_bank(args.caption_path)["pairs"]
     absent = [i for i in pair_ids if str(i) not in graphs or str(i) not in bank]
@@ -156,9 +156,9 @@ def run_attack(args):
             elif rgb_sha256(image[0]) != expected:
                 raise ValueError(f"Pair {pair}: the {role} pixels differ from the caption-bank image")
 
-        # the DataLoader gives contiguous NCHW; Exp27 hands the models the HWC-strided tensor (see exp27_layout)
-        img_src = exp27_layout(image_org).to(device)
-        img_tgt = exp27_layout(image_tgt).to(device)
+        # the DataLoader gives contiguous NCHW; Exp27 hands the models the HWC-strided tensor (see build_layout)
+        img_src = build_layout(image_org).to(device)
+        img_tgt = build_layout(image_tgt).to(device)
 
         text = build_text(clip_models, dict(source=entry["source"]["caption"], target=entry["target"]["caption"]), graph)
         context = prepare_context(clip_models, img_src, img_tgt, text, pair, graph, args)
