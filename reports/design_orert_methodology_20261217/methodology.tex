@@ -1,0 +1,131 @@
+% Insert in the main manuscript with \input{methodology}.
+% Requires amsmath, amssymb, algorithm, and algorithmic.
+\section{Methodology}
+\label{sec:orert-method}
+
+\subsection{Preliminaries and overview}
+\label{sec:orert-prelim}
+Given a clean source image $x_s$ and a clean target image $x_t$, we seek an image $x_{\mathrm{adv}}=x_s+\delta$ that induces an unseen vision--language model (VLM) to describe the target content. We write images in $[0,1]^{3\times H\times W}$ and constrain $\delta$ to the feasible set
+\begin{equation}
+\mathcal{B}(x_s)=\{\delta:\|\delta\|_\infty\leq\epsilon,\; x_s+\delta\in[0,1]^{3\times H\times W}\}.
+\label{eq:orert-budget}
+\end{equation}
+The attack uses $M$ frozen CLIP surrogates~\cite{orert-clip} and requires no access to the evaluated VLMs during optimization. We denote a surrogate's unit global image and text embeddings by $g_m(x)$ and $h_m(c)$, and the patch tokens entering its last vision block by $H_m(x)$. Let $\mathrm{u}(v)$ denote $\ell_2$ normalization, with a denominator floor for numerical stability. An independent LLaVA-1.5-7B caption bank~\cite{orert-llava} supplies $c_s$ and $c_t$. A fixed graph derived from $c_t$ contains $E$ named entities and an edge set $\mathcal{E}$.
+
+The formulation follows the global and local split of FOA-Attack~\cite{orert-foa}. Its local branch replaces cluster-based correspondences with transport from adversarial patch tokens to caption-grounded target nodes. The global branch aligns multiple adversarial views to a shared, source-aware target vector. Algorithm~\ref{alg:orert} gives the complete update.
+
+\subsection{Global alignment over cropped views}
+\label{sec:orert-global}
+Random crop alignment follows the setting studied by M-Attack~\cite{orert-mattack}. Motivated by the multi-crop gradient averaging in M-Attack-V2~\cite{orert-mattack-v2}, at iteration $t$ we sample $V$ adversarial views $x_a^{t,v}$ and $V$ independently sampled target crops $x_t^{t,v}$. The adversarial branch applies intensity and per-channel gains, as in the augmentation family of IAU-FOA~\cite{orert-iau}, clips the result to the valid intensity range, and then crops and resizes. The clean target branch uses crop-and-resize.
+
+Following the image--text aggregation principle in MPCAttack~\cite{orert-mpc}, define
+\begin{align}
+\phi_m(x,c)&=\mathrm{u}\!\left(\lambda_f g_m(x)+(1-\lambda_f)h_m(c)\right),\\
+s_m&=\phi_m(x_s,c_s),\\
+\bar t_m^t&=\mathrm{u}\!\left(\frac{1}{V}\sum_{v=1}^{V}\phi_m(x_t^{t,v},c_t)\right).
+\label{eq:orert-target}
+\end{align}
+The same target caption embedding is used for every target crop. The result is one shared target vector per surrogate and iteration, against which all adversarial views are compared.
+
+For orthogonal source repulsion (OSR), compute $r_m^t=s_m-(s_m^\top\bar t_m^t)\bar t_m^t$. Set $o_m^t=\mathrm{u}(r_m^t)$ if $\|r_m^t\|_2>10^{-4}$, and set $o_m^t=0$ otherwise. With $u_m^{t,v}=g_m(x_a^{t,v})$, the global objective is
+\begin{align}
+\mathcal{L}_{\mathrm{base}}^t&=\mathcal{L}_G^t+\mathcal{L}_O^t,\\
+\mathcal{L}_G^t&=-\sum_{m=1}^{M}\frac{1}{V}\sum_{v=1}^{V}(u_m^{t,v})^\top\bar t_m^t,\\
+\mathcal{L}_O^t&=\frac{1}{MV}\sum_{m=1}^{M}\sum_{v=1}^{V}(u_m^{t,v})^\top o_m^t.
+\label{eq:orert-base}
+\end{align}
+The adversarial side uses the image embedding $u_m^{t,v}$. The source and target directions are held fixed during differentiation. When $o_m^t\neq0$, its unit norm and orthogonality to $\bar t_m^t$ imply that the corresponding summand is proportional to cosine attraction toward $\mathrm{u}(\bar t_m^t-o_m^t/M)$. Thus the implemented sum/mean reductions rotate the target away from the source by $\arctan(1/M)$ when the residual is active, or $18.43^\circ$ for $M=3$.
+
+\subsection{Caption-grounded target nodes}
+\label{sec:orert-nodes}
+We build the target nodes once per image pair and surrogate. For legibility, we suppress the surrogate index in the local branch. We use a MaskCLIP-style dense value projection~\cite{orert-maskclip} to obtain normalized dense features $d_i$ in the CLIP image--text space from the full clean target. For entity phrase $e$, let $h_e$ be the text feature of the prompted phrase and $h_{\mathrm{bg}}$ the normalized mean embedding of four generic background prompts. The patch scores and weights are
+\begin{align}
+\gamma_{ie}&=d_i^\top h_e-d_i^\top h_{\mathrm{bg}},\\
+w_{ie}&=\operatorname{softmax}_{i}\!\left(\operatorname{zscore}_{i}(\gamma_{ie})/\tau_h\right),
+\label{eq:orert-grounding}
+\end{align}
+where the population standard deviation in the patchwise $z$-score is floored at $10^{-6}$. The dense features supply the grounding weights. The vectors used for transport are pooled from the pre-final-block tokens $H_i$.
+
+Let $p_i^{\mathrm{tgt}}\in[0,1]^2$ be the patch center on the full clean target and $\mu=\tfrac12[\operatorname{mean}_i H_i(x_s)+\operatorname{mean}_i H_i(x_t)]$. Each entity node has a prototype $z_e$ and position $q_e$ given by
+\begin{align}
+z_e&=\mathrm{u}\!\left(\sum_i w_{ie}H_i(x_t)-\mu\right), &
+q_e&=\sum_i w_{ie}p_i^{\mathrm{tgt}}.
+\label{eq:orert-proto}
+\end{align}
+We append four scene prototypes by pooling all tokens within each image quadrant, subtracting $\mu$, and normalizing. The $K=E+4$ target nodes are assigned mass $b_k=\beta/E$ for entity nodes and $b_k=(1-\beta)/4$ for scene nodes. This marginal reserves transport mass for every named entity. The implementation uses the two endpoints of each graph edge and builds an undirected neighborhood $\mathcal N(e)$.
+
+\subsection{Entity--relation transport}
+\label{sec:orert-transport}
+For one surrogate and one adversarial view, set $a_i=\mathrm{u}(H_i(x_a^{t,v})-\mu)$. We use raw cosine distance $D_{ik}=1-a_i^\top z_k$ and its view-normalized version $C^0_{ik}=D_{ik}/\max(\operatorname{mean}_{i,k}D_{ik},10^{-12})$. For a cost $C$, let $\mathsf{Plan}(C)$ denote the approximate solution of the entropy-regularized transport problem
+\begin{align}
+\underset{T\geq0,\;T^\top\mathbf1=b}{\operatorname{minimize}}\; &
+  \langle T,C\rangle+\varepsilon_{\mathrm{OT}}\sum_{i,k}T_{ik}(\log T_{ik}-1)\nonumber\\
+  &+\kappa\,\mathrm{KL}\!\left(T\mathbf1\,\middle\|\,\tfrac1N\mathbf1\right),
+\label{eq:orert-ot}
+\end{align}
+where $N$ is the patch count and $\mathrm{KL}(r\|s)=\sum_i[r_i\log(r_i/s_i)-r_i+s_i]$. We use log-domain generalized Sinkhorn scaling~\cite{orert-sinkhorn}. The patch update uses exponent $\kappa/(\kappa+\varepsilon_{\mathrm{OT}})$ and the final node update enforces $b$ up to floating-point precision.
+
+\paragraph{Relative layout in the plan.}
+Let $p_i$ be an adversarial patch center mapped from its crop back to full-image coordinates. Starting with $T^{(0)}=\mathsf{Plan}(C^0)$, the location recovered for node $f$ under plan $T$ is $\hat p_f(T)=\sum_i T_{if}p_i/\sum_i T_{if}$. For a connected entity $e$, penalize assignments that deviate from the expected offset relative to its neighbors:
+\begin{equation}
+R_{ie}(T)=\frac{1}{|\mathcal N(e)|}\sum_{f\in\mathcal N(e)}
+ \bigl\|p_i-\bigl(\hat p_f(T)+q_e-q_f\bigr)\bigr\|_2^2.
+\label{eq:orert-relcost}
+\end{equation}
+Set $R_{ik}=0$ for scene and isolated nodes. Divide $R$ by its mean over patches and entity columns plus $10^{-6}$, yielding $\tilde R$. For $j=0,\ldots,J-1$, re-solve $T^{(j+1)}=\mathsf{Plan}(C^0+\eta\tilde R(T^{(j)}))$. Here $J=2$, so the full step uses one feature-only solve and two relation-aware solves. Each solve uses the current spatial cost and the original feature cost $C^0$.
+
+\paragraph{Local losses at a fixed plan.}
+Use $\bar T=\operatorname{stopgrad}(T^{(J)})$ to construct $\hat z_k=\mathrm{u}(\sum_i\bar T_{ik}a_i)$. Define the per-surrogate, per-view losses
+\begin{align}
+\ell_E &= \sum_{i,k}\bar T_{ik}D_{ik},\\
+\ell_R &= \frac{1}{|\mathcal{E}|}\sum_{(e,f)\in\mathcal{E}}
+  \left[1-\cos\bigl(\hat z_e-\hat z_f,\;z_e-z_f\bigr)\right],\\
+\mathcal{L}_{\mathrm{loc}}^t &= \frac{1}{MV}\sum_{m=1}^{M}\sum_{v=1}^{V}
+   \bigl(\ell_E^{m,v}+\lambda_R\ell_R^{m,v}\bigr).
+\label{eq:orert-local}
+\end{align}
+For an edgeless graph we set $\ell_R=0$. The layout cost in Eq.~\eqref{eq:orert-relcost} changes the assignments used by both local terms. The relation loss compares feature differences and supplies a direct gradient through $a_i$ with $\bar T$ fixed. The entity-and-scene energy $\ell_E$ uses the raw distance $D$, whereas the solver uses $C^0$.
+
+\subsection{Gradient mixing and projected update}
+\label{sec:orert-update}
+Let $g_b=\nabla_\delta\mathcal L_{\mathrm{base}}^t$ and $g_\ell=\nabla_\delta\mathcal L_{\mathrm{loc}}^t$. Both gradients are measured in the original pixel coordinates after backpropagating through view construction. For $\|g_\ell\|_2>0$, we use
+\begin{equation}
+ g=g_b+\rho\frac{\|g_b\|_2}{\|g_\ell\|_2}g_\ell,
+ \qquad
+ \delta^{t+1}=\Pi_{\mathcal{B}(x_s)}\!\left(\delta^t-\alpha\,\operatorname{sign}(g)\right).
+\label{eq:orert-update}
+\end{equation}
+If $g_\ell=0$, set $g=g_b$. The ratio $\rho$ controls the norm of the local contribution before the sign operation. We start from $\delta^0=0$ and use no momentum.
+
+\begin{algorithm}[tb]
+\caption{OR-ERT for a source--target image pair}
+\label{alg:orert}
+\begin{algorithmic}[1]
+\REQUIRE Clean images $x_s,x_t$, independent captions $c_s,c_t$, target graph $\mathcal{E}$ and its entity phrases, frozen CLIP surrogates, iterations $S$, views $V$, step size $\alpha$, budget $\epsilon$
+\ENSURE Adversarial image $x_s+\delta^S$
+\STATE $\delta^0\gets0$. Build $s_m,\mu_m,z_m,q_m,b$ for each surrogate.
+\FOR{$t=0,\ldots,S-1$}
+    \STATE Sample $V$ target crops and $V$ augmented adversarial views of $x_s+\delta^t$.
+    \STATE Build $\bar t_m^t$ and $o_m^t$. Compute $g_b$ from Eq.~\eqref{eq:orert-base}.
+    \FOR{each surrogate $m$ and adversarial view $v$}
+        \STATE Encode patch tokens and map their centers to full-image coordinates.
+        \STATE $T^{(0)}\gets\mathsf{Plan}(C^0)$ via Eq.~\eqref{eq:orert-ot}.
+        \FOR{$j=0,\ldots,J-1$}
+            \STATE Recompute $\tilde R$ from $T^{(j)}$ using Eq.~\eqref{eq:orert-relcost}.
+            \STATE $T^{(j+1)}\gets\mathsf{Plan}(C^0+\eta\tilde R)$.
+        \ENDFOR
+        \STATE Evaluate $\ell_E^{m,v}$ and $\ell_R^{m,v}$ at fixed $T^{(J)}$.
+    \ENDFOR
+    \STATE Average local losses and compute $g_\ell$ via Eq.~\eqref{eq:orert-local}.
+    \STATE Mix gradients and update $\delta^{t+1}$ via Eq.~\eqref{eq:orert-update}.
+\ENDFOR
+\RETURN $x_s+\delta^S$
+\end{algorithmic}
+\end{algorithm}
+
+\paragraph{Implementation details.}
+The default ensemble comprises CLIP ViT-B/16, ViT-B/32, and LAION ViT-g/14 at $224\times224$. We use $S=300$, $V=10$, $\epsilon=16/255$, $\alpha=1/255$, and seed 2023. Each intensity factor in $\{0.25,0.5,1,2,4\}$ is used twice per iteration. Independent channel gains are sampled uniformly in $[0.5,1.5]$. Crop candidates use a uniform area fraction in $[0.5,0.9]$ and a log-uniform aspect ratio in $[3/4,4/3]$. Resizing is bilinear with antialiasing. We prompt entity phrases as \emph{a photo of \{entity\}} and use \emph{a photo of something}, \emph{a photo of the background}, \emph{a blurry photo}, and \emph{a photo of a texture} for $h_{\mathrm{bg}}$. Other defaults are $\lambda_f=0.6$, $\beta=0.6$, $\tau_h=0.5$, $\varepsilon_{\mathrm{OT}}=0.1$, $\kappa=0.5$, 30 Sinkhorn iterations per solve, $\eta=0.5$, $J=2$, $\lambda_R=0.5$, and $\rho=0.3$.
+
+% Place this paragraph in Experimental Setup in the full paper.
+\paragraph{Transfer evaluation.}
+For each evaluated VLM, its caption of the clean target is the reference for scoring that VLM's caption of the adversarial image. The judge is \texttt{gpt-4o-mini}. This evaluation is carried out separately from the independent LLaVA bank and the frozen surrogates used to construct the perturbation. Report the average judge score and the fraction of scores at or above the specified threshold, with comparisons paired by FOA image-pair ID.

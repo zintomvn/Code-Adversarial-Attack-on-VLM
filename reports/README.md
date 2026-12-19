@@ -1,5 +1,9 @@
 # Tóm tắt kết quả giả thuyết
 
+## Novelty, so sánh 200 cặp và kế hoạch ablation (16/12/2026)
+
+[Báo cáo](novelty_ablation_20261216/REPORT_vi.md) · [Bản nháp Methodology](novelty_ablation_20261216/METHODOLOGY_DRAFT_en.md). Tính lại từ điểm đã lưu, không chạy attack. FOA 0–199 × 4 VLM, AvgSim ERT **0,667**, M-Attack-v2 0,578, MPCAttack 0,570, FOA 0,476. Trên cặp 100–199, ERT hơn M-Attack-v2 +0,092, CI95 [+0,067; +0,117]. ρ 0,45 so với 0,15: +0,0245 [+0,009; +0,040] trên cặp 0–99, thăm dò. OSR tương đương việc xoay đích ra xa nguồn 18,43°, không phải loss mới. ERT chưa hơn OT (+0,004, CI chứa 0). Đề xuất bốn nhánh quyết định trên cặp 100–199: NO_LOCAL, OT_MATCHED, NO_OSR, SHUFFLED_GRAPH. **Chưa chạy.**
+
 ## Exp31 — ERT 200 cặp và tuning 100 cặp (14/12/2026)
 
 [Kế hoạch thí nghiệm và phân tích Exp30](exp31_ert200_tune100_20261214/PLAN_vi.md) · [Trạng thái MoLab](exp31_ert200_tune100_20261214/EXECUTION_STATUS_vi.md). Exp30 hoàn tất 88 lượt, 4.400 bước ở 50 bước/lượt và đã qua kiểm ZIP/hash. `lambda_low` cho D trung bình thấp hơn baseline 0,00210 nhưng chỉ thắng 4/8 cặp; proxy E/R cũng thấp hơn. Tín hiệu chưa ổn định, nên giữ đủ 11 cấu hình OFAT cho tuning 300 bước trên 100 cặp. Kế hoạch tái lập ERT gốc trên 200 cặp. Cần tạo và khóa bank LLaVA cùng graph cho 100–199 trước khi mở shard mới.
