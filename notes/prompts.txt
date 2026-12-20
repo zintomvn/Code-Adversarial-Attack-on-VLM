@@ -9,4 +9,71 @@ có thể chỉnh parameter id từ đâu tới đâu để biết là chạy t�
 tất cả code thì gom vào một file và lệnh chạy đầy đủ để tôi chạy dài
 
 
+role: bạn là một AI researcher 
+context: hiện tại tôi đang cần chạy 1000 ảnh adversarial attack với baseline ert
+hiện giờ đã có 200 ảnh trong exp 31
+đang chạy 300 samples
+task: 
+- 
+- ảnh phải được đồng bộ qua drive 
+
+
+RULE check:
+- ảnh adversarial đã được lưu lại khi chạy xong 
+- 
+
+
+Những chỗ phải sửa:
+
+┌────────────────────────────────┬─────────────────────────────┬──────────────────────────────────────────────────┐
+│              Chỗ               │          Hiện tại           │                     Cần đổi                      │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py: RANGE_START,    │ 200, 500                    │ 500, 1000. chunk_grid neo theo RANGE_START, nên  │
+│ RANGE_END                      │                             │ số chunk tự đánh lại từ 1.                       │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py: DRIVE_BASE      │ Exp29_N500                  │ Exp29_N1000, để không lẫn với dữ liệu cũ.        │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py: INPUTS_ZIP_NAME │ exp29_pairs200_499.zip      │ exp29_pairs500_999.zip. Sha256 và kích thước     │
+│                                │                             │ được build_n500.py ghi lại tự động.              │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│                                │ A = 200 đến 349, B = 350    │ Thêm lane mới, ví dụ C, D, E, F, mỗi lane 125    │
+│ exp29_core.py: LANES           │ đến 499                     │ pair. Làn A và B cũ không dùng lại được vì kiểm  │
+│                                │                             │ tra dải.                                         │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py:                 │ thư mục gốc trên Drive hiện │ ID thư mục gốc của Drive tài khoản Google mới,   │
+│ DRIVE_ROOT_FILE_ID             │  tại                        │ hoặc dùng lại ID cũ nếu bạn chia sẻ thư mục đó   │
+│                                │                             │ cho tài khoản kia với quyền chỉnh sửa.           │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_run.py dòng 97 và 99     │ báo lỗi nếu zip không đúng  │ Đổi thông báo, logic lấy từ RANGE_*.             │
+│                                │ pair 200 đến 499            │                                                  │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ Template notebook              │ tiêu đề, văn bản và         │ Cập nhật tiêu đề, dropdown lane và nội dung.     │
+│                                │ dropdown nói 200 đến 499    │                                                  │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ tests/test_exp29_n500_prep.py  │ giả định 300 pair           │ Cập nhật theo dải mới.                           │
+└────────────────────────────────┴─────────────────────────────┴──────────────────────────────────────────────────┘
+
+
+
+Paper
+
+Dùng skill trong @skills/AI-Research-SKILLs-main/ dựa vào code và method trong các experiment  
+
+bám theo format trong 
+- Code-Adversarial-Attack-on-VLM\papers\latex\ijcnn_conference_latex_template\IEEEtran_HOWTO.pdf
+- papers trong folder papers\Baseline papers, dùng format của FOA Attack, M-Attack, M-Attack-V2
+viết 
+task: viết cho tôi phần methodology 
+contraint: 
+- căn sao phần methodology 
+
+
+Tương tự vậy chạy tiếp 500 samples cuối trong datasets chia thành các notebook như sau: 
+- 500 samples chia thành 3 phần: 200 (500-649), 100 , 200, 
+- chia ra 3 notebook, trong đó 2 notebook cho account minhducc2kg chạy 1 notebook 200 samples (500-699) và 100 samples (700, 799) trong desktop 1
+- desktop 2 dùng 1 notebook với account lmduc23@clc 200 samples (800, 999)
+
+contraint: 
+- Khởi động lại notebook để chạy cho hết session 12 giờ
+- 200 samples thì tách ra 2 đợt chạy 
 
