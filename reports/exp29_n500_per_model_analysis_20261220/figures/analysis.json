@@ -1,0 +1,2280 @@
+{
+ "dup_r2": {
+  "FOA-Attack|gemma4_e4b": {
+   "n_common": 300,
+   "n_r2": 300,
+   "n_identical": 300,
+   "mean_main": 0.39766666666666667,
+   "mean_r2": 0.39766666666666667
+  },
+  "FOA-Attack|gpt54": {
+   "n_common": 300,
+   "n_r2": 300,
+   "n_identical": 300,
+   "mean_main": 0.29333333333333333,
+   "mean_r2": 0.29333333333333333
+  },
+  "MPC-Attack|gemma4_e4b": {
+   "n_common": 300,
+   "n_r2": 300,
+   "n_identical": 300,
+   "mean_main": 0.512,
+   "mean_r2": 0.512
+  }
+ },
+ "missing": {},
+ "levels": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "desc": {
+  "Ours-ERT|gemma4_e4b": {
+   "mean": 0.6240000000000001,
+   "sd": 0.2028822417398278,
+   "median": 0.7,
+   "asr50": 0.8266666666666667,
+   "asr70": 0.5333333333333333,
+   "asr90": 0.09666666666666666,
+   "zero": 0.01,
+   "se": 0.011713411688228429
+  },
+  "Ours-ERT|qwen3_vl": {
+   "mean": 0.6783333333333333,
+   "sd": 0.17889634399619866,
+   "median": 0.7,
+   "asr50": 0.8966666666666666,
+   "asr70": 0.6,
+   "asr90": 0.18,
+   "zero": 0.0033333333333333335,
+   "se": 0.010328585236324518
+  },
+  "Ours-ERT|internvl": {
+   "mean": 0.6910000000000001,
+   "sd": 0.16686866243148304,
+   "median": 0.7,
+   "asr50": 0.9166666666666666,
+   "asr70": 0.6533333333333333,
+   "asr90": 0.18,
+   "zero": 0.0,
+   "se": 0.009634166717412952
+  },
+  "Ours-ERT|gpt54": {
+   "mean": 0.5596666666666666,
+   "sd": 0.223247292033348,
+   "median": 0.6,
+   "asr50": 0.72,
+   "asr70": 0.41333333333333333,
+   "asr90": 0.056666666666666664,
+   "zero": 0.023333333333333334,
+   "se": 0.012889188415130846
+  },
+  "Ours-ERT|AVG": {
+   "mean": 0.6382500000000001,
+   "sd": 0.14452616906688734,
+   "median": 0.65,
+   "asr50": 0.8233333333333334,
+   "asr70": 0.42333333333333334,
+   "asr90": 0.006666666666666667,
+   "zero": 0.0,
+   "se": 0.008344222261571277
+  },
+  "M-Attack-v2|gemma4_e4b": {
+   "mean": 0.5196666666666667,
+   "sd": 0.2382627106504721,
+   "median": 0.5,
+   "asr50": 0.66,
+   "asr70": 0.3466666666666667,
+   "asr90": 0.04666666666666667,
+   "zero": 0.03333333333333333,
+   "se": 0.013756104013189998
+  },
+  "M-Attack-v2|qwen3_vl": {
+   "mean": 0.6043333333333333,
+   "sd": 0.2260935274750457,
+   "median": 0.6,
+   "asr50": 0.7633333333333333,
+   "asr70": 0.4866666666666667,
+   "asr90": 0.12,
+   "zero": 0.016666666666666666,
+   "se": 0.013053515894974967
+  },
+  "M-Attack-v2|internvl": {
+   "mean": 0.6446666666666666,
+   "sd": 0.18883082151156186,
+   "median": 0.7,
+   "asr50": 0.8433333333333334,
+   "asr70": 0.5666666666666667,
+   "asr90": 0.11,
+   "zero": 0.006666666666666667,
+   "se": 0.010902152563099841
+  },
+  "M-Attack-v2|gpt54": {
+   "mean": 0.433,
+   "sd": 0.2362138648906012,
+   "median": 0.4,
+   "asr50": 0.49666666666666665,
+   "asr70": 0.22,
+   "asr90": 0.013333333333333334,
+   "zero": 0.07666666666666666,
+   "se": 0.013637813848091047
+  },
+  "M-Attack-v2|AVG": {
+   "mean": 0.5504166666666667,
+   "sd": 0.1710001360936174,
+   "median": 0.55,
+   "asr50": 0.6466666666666666,
+   "asr70": 0.25666666666666665,
+   "asr90": 0.0,
+   "zero": 0.0033333333333333335,
+   "se": 0.009872697460511263
+  },
+  "MPC-Attack|gemma4_e4b": {
+   "mean": 0.512,
+   "sd": 0.23014318648968388,
+   "median": 0.5,
+   "asr50": 0.63,
+   "asr70": 0.3466666666666667,
+   "asr90": 0.043333333333333335,
+   "zero": 0.03333333333333333,
+   "se": 0.013287323067197722
+  },
+  "MPC-Attack|qwen3_vl": {
+   "mean": 0.622,
+   "sd": 0.20360299752706662,
+   "median": 0.7,
+   "asr50": 0.8166666666666667,
+   "asr70": 0.5066666666666667,
+   "asr90": 0.11666666666666667,
+   "zero": 0.006666666666666667,
+   "se": 0.011755024543006662
+  },
+  "MPC-Attack|internvl": {
+   "mean": 0.6676666666666666,
+   "sd": 0.170542775719336,
+   "median": 0.7,
+   "asr50": 0.8933333333333333,
+   "asr70": 0.6033333333333334,
+   "asr90": 0.12333333333333334,
+   "zero": 0.0033333333333333335,
+   "se": 0.00984629174699046
+  },
+  "MPC-Attack|gpt54": {
+   "mean": 0.39033333333333337,
+   "sd": 0.24496240013620563,
+   "median": 0.4,
+   "asr50": 0.42333333333333334,
+   "asr70": 0.18333333333333332,
+   "asr90": 0.01,
+   "zero": 0.10666666666666667,
+   "se": 0.014142910765997512
+  },
+  "MPC-Attack|AVG": {
+   "mean": 0.548,
+   "sd": 0.15434130185466877,
+   "median": 0.55,
+   "asr50": 0.67,
+   "asr70": 0.19,
+   "asr90": 0.0,
+   "zero": 0.0,
+   "se": 0.008910899217287029
+  },
+  "FOA-Attack|gemma4_e4b": {
+   "mean": 0.39766666666666667,
+   "sd": 0.26253438485843883,
+   "median": 0.4,
+   "asr50": 0.44333333333333336,
+   "asr70": 0.22333333333333333,
+   "asr90": 0.03333333333333333,
+   "zero": 0.10333333333333333,
+   "se": 0.015157429776955245
+  },
+  "FOA-Attack|qwen3_vl": {
+   "mean": 0.53,
+   "sd": 0.261779350013796,
+   "median": 0.5,
+   "asr50": 0.6633333333333333,
+   "asr70": 0.41333333333333333,
+   "asr90": 0.07333333333333333,
+   "zero": 0.06666666666666667,
+   "se": 0.015113837819875036
+  },
+  "FOA-Attack|internvl": {
+   "mean": 0.5783333333333334,
+   "sd": 0.22523986966159612,
+   "median": 0.6,
+   "asr50": 0.7466666666666667,
+   "asr70": 0.44333333333333336,
+   "asr90": 0.08666666666666667,
+   "zero": 0.03666666666666667,
+   "se": 0.013004229938135874
+  },
+  "FOA-Attack|gpt54": {
+   "mean": 0.29333333333333333,
+   "sd": 0.2515946909560689,
+   "median": 0.3,
+   "asr50": 0.29,
+   "asr70": 0.12333333333333334,
+   "asr90": 0.006666666666666667,
+   "zero": 0.23333333333333334,
+   "se": 0.014525826255016706
+  },
+  "FOA-Attack|AVG": {
+   "mean": 0.4498333333333333,
+   "sd": 0.1990045600952011,
+   "median": 0.45,
+   "asr50": 0.43333333333333335,
+   "asr70": 0.13333333333333333,
+   "asr90": 0.0,
+   "zero": 0.016666666666666666,
+   "se": 0.01148953363409274
+  },
+  "M-Attack|gemma4_e4b": {
+   "mean": 0.36633333333333334,
+   "sd": 0.24569855818435005,
+   "median": 0.4,
+   "asr50": 0.37666666666666665,
+   "asr70": 0.16,
+   "asr90": 0.013333333333333334,
+   "zero": 0.13333333333333333,
+   "se": 0.014185412870723741
+  },
+  "M-Attack|qwen3_vl": {
+   "mean": 0.5239999999999999,
+   "sd": 0.26405127707147513,
+   "median": 0.6,
+   "asr50": 0.6433333333333333,
+   "asr70": 0.4066666666666667,
+   "asr90": 0.08333333333333333,
+   "zero": 0.09,
+   "se": 0.015245007589708062
+  },
+  "M-Attack|internvl": {
+   "mean": 0.5506666666666666,
+   "sd": 0.2368259077695226,
+   "median": 0.55,
+   "asr50": 0.7133333333333334,
+   "asr70": 0.4033333333333333,
+   "asr90": 0.08666666666666667,
+   "zero": 0.04666666666666667,
+   "se": 0.013673150160181134
+  },
+  "M-Attack|gpt54": {
+   "mean": 0.267,
+   "sd": 0.2355048657799241,
+   "median": 0.2,
+   "asr50": 0.25,
+   "asr70": 0.08666666666666667,
+   "asr90": 0.01,
+   "zero": 0.25,
+   "se": 0.013596879765350586
+  },
+  "M-Attack|AVG": {
+   "mean": 0.427,
+   "sd": 0.19098670040723115,
+   "median": 0.44999999999999996,
+   "asr50": 0.4,
+   "asr70": 0.07,
+   "asr90": 0.0,
+   "zero": 0.02666666666666667,
+   "se": 0.01102662228917533
+  },
+  "X-Transfer-Paired|gemma4_e4b": {
+   "mean": 0.146,
+   "sd": 0.19097706878752638,
+   "median": 0.1,
+   "asr50": 0.09,
+   "asr70": 0.03,
+   "asr90": 0.0033333333333333335,
+   "zero": 0.4633333333333333,
+   "se": 0.011026066207352402
+  },
+  "X-Transfer-Paired|qwen3_vl": {
+   "mean": 0.286,
+   "sd": 0.27663288399675334,
+   "median": 0.2,
+   "asr50": 0.2833333333333333,
+   "asr70": 0.14333333333333334,
+   "asr90": 0.02666666666666667,
+   "zero": 0.30666666666666664,
+   "se": 0.015971407004222806
+  },
+  "X-Transfer-Paired|internvl": {
+   "mean": 0.27133333333333337,
+   "sd": 0.26948152043335455,
+   "median": 0.2,
+   "asr50": 0.28,
+   "asr70": 0.11666666666666667,
+   "asr90": 0.03,
+   "zero": 0.32,
+   "se": 0.015558522836382687
+  },
+  "X-Transfer-Paired|gpt54": {
+   "mean": 0.1653333333333333,
+   "sd": 0.20099640312483028,
+   "median": 0.1,
+   "asr50": 0.11333333333333333,
+   "asr70": 0.023333333333333334,
+   "asr90": 0.0033333333333333335,
+   "zero": 0.4666666666666667,
+   "se": 0.011604532745026729
+  },
+  "X-Transfer-Paired|AVG": {
+   "mean": 0.21716666666666665,
+   "sd": 0.19557471834845924,
+   "median": 0.175,
+   "asr50": 0.11333333333333333,
+   "asr70": 0.02,
+   "asr90": 0.0,
+   "zero": 0.17,
+   "se": 0.011291511628516817
+  },
+  "AttackVLM|gemma4_e4b": {
+   "mean": 0.029333333333333336,
+   "sd": 0.06847274844652891,
+   "median": 0.0,
+   "asr50": 0.0033333333333333335,
+   "asr70": 0.0,
+   "asr90": 0.0,
+   "zero": 0.8,
+   "se": 0.003953275974775699
+  },
+  "AttackVLM|qwen3_vl": {
+   "mean": 0.024666666666666667,
+   "sd": 0.06381061723408474,
+   "median": 0.0,
+   "asr50": 0.0,
+   "asr70": 0.0,
+   "asr90": 0.0,
+   "zero": 0.8333333333333334,
+   "se": 0.003684107703725499
+  },
+  "AttackVLM|internvl": {
+   "mean": 0.018333333333333333,
+   "sd": 0.05453257339203866,
+   "median": 0.0,
+   "asr50": 0.0,
+   "asr70": 0.0,
+   "asr90": 0.0,
+   "zero": 0.8766666666666667,
+   "se": 0.003148439592749654
+  },
+  "AttackVLM|gpt54": {
+   "mean": 0.021333333333333336,
+   "sd": 0.05907499532343417,
+   "median": 0.0,
+   "asr50": 0.0,
+   "asr70": 0.0,
+   "asr90": 0.0,
+   "zero": 0.8533333333333334,
+   "se": 0.0034106964452360598
+  },
+  "AttackVLM|AVG": {
+   "mean": 0.023416666666666665,
+   "sd": 0.048337681924854964,
+   "median": 0.0,
+   "asr50": 0.0,
+   "asr70": 0.0,
+   "asr90": 0.0,
+   "zero": 0.6566666666666666,
+   "se": 0.002790777367131752
+  }
+ },
+ "boot": {
+  "M-Attack-v2|gemma4_e4b": {
+   "diff": 0.10433333333333335,
+   "lo": 0.07833333333333334,
+   "hi": 0.13,
+   "win": 0.5366666666666666,
+   "tie": 0.25333333333333335,
+   "loss": 0.21
+  },
+  "M-Attack-v2|qwen3_vl": {
+   "diff": 0.07400000000000001,
+   "lo": 0.049,
+   "hi": 0.099,
+   "win": 0.49333333333333335,
+   "tie": 0.27666666666666667,
+   "loss": 0.23
+  },
+  "M-Attack-v2|internvl": {
+   "diff": 0.04633333333333334,
+   "lo": 0.024666666666666667,
+   "hi": 0.06833333333333333,
+   "win": 0.44666666666666666,
+   "tie": 0.27666666666666667,
+   "loss": 0.27666666666666667
+  },
+  "M-Attack-v2|gpt54": {
+   "diff": 0.12666666666666668,
+   "lo": 0.09866666666666667,
+   "hi": 0.154,
+   "win": 0.6166666666666667,
+   "tie": 0.17333333333333334,
+   "loss": 0.21
+  },
+  "M-Attack-v2|AVG": {
+   "diff": 0.08783333333333333,
+   "lo": 0.07225000000000001,
+   "hi": 0.10333333333333332,
+   "win": 0.7266666666666667,
+   "tie": 0.03,
+   "loss": 0.24333333333333335
+  },
+  "MPC-Attack|gemma4_e4b": {
+   "diff": 0.112,
+   "lo": 0.08800000000000002,
+   "hi": 0.13633333333333336,
+   "win": 0.58,
+   "tie": 0.21333333333333335,
+   "loss": 0.20666666666666667
+  },
+  "MPC-Attack|qwen3_vl": {
+   "diff": 0.056333333333333326,
+   "lo": 0.035333333333333335,
+   "hi": 0.078,
+   "win": 0.48,
+   "tie": 0.2733333333333333,
+   "loss": 0.24666666666666667
+  },
+  "MPC-Attack|internvl": {
+   "diff": 0.023333333333333334,
+   "lo": 0.00433333333333333,
+   "hi": 0.042333333333333334,
+   "win": 0.4,
+   "tie": 0.2966666666666667,
+   "loss": 0.30333333333333334
+  },
+  "MPC-Attack|gpt54": {
+   "diff": 0.16933333333333334,
+   "lo": 0.13899999999999998,
+   "hi": 0.19933333333333333,
+   "win": 0.6433333333333333,
+   "tie": 0.18,
+   "loss": 0.17666666666666667
+  },
+  "MPC-Attack|AVG": {
+   "diff": 0.09025000000000001,
+   "lo": 0.07625,
+   "hi": 0.10425000000000002,
+   "win": 0.7533333333333333,
+   "tie": 0.04666666666666667,
+   "loss": 0.2
+  },
+  "FOA-Attack|gemma4_e4b": {
+   "diff": 0.22633333333333336,
+   "lo": 0.19733333333333333,
+   "hi": 0.25533333333333336,
+   "win": 0.7133333333333334,
+   "tie": 0.18,
+   "loss": 0.10666666666666667
+  },
+  "FOA-Attack|qwen3_vl": {
+   "diff": 0.14833333333333334,
+   "lo": 0.12233333333333335,
+   "hi": 0.1743333333333333,
+   "win": 0.64,
+   "tie": 0.19,
+   "loss": 0.17
+  },
+  "FOA-Attack|internvl": {
+   "diff": 0.11266666666666668,
+   "lo": 0.08966666666666666,
+   "hi": 0.13599999999999998,
+   "win": 0.56,
+   "tie": 0.25333333333333335,
+   "loss": 0.18666666666666668
+  },
+  "FOA-Attack|gpt54": {
+   "diff": 0.26633333333333337,
+   "lo": 0.23666666666666666,
+   "hi": 0.29566666666666663,
+   "win": 0.79,
+   "tie": 0.12333333333333334,
+   "loss": 0.08666666666666667
+  },
+  "FOA-Attack|AVG": {
+   "diff": 0.18841666666666668,
+   "lo": 0.17074791666666667,
+   "hi": 0.20600000000000002,
+   "win": 0.8966666666666666,
+   "tie": 0.023333333333333334,
+   "loss": 0.08
+  },
+  "M-Attack|gemma4_e4b": {
+   "diff": 0.2576666666666667,
+   "lo": 0.22866666666666666,
+   "hi": 0.28666666666666674,
+   "win": 0.7766666666666666,
+   "tie": 0.13666666666666666,
+   "loss": 0.08666666666666667
+  },
+  "M-Attack|qwen3_vl": {
+   "diff": 0.15433333333333332,
+   "lo": 0.12833333333333333,
+   "hi": 0.181,
+   "win": 0.6266666666666667,
+   "tie": 0.20333333333333334,
+   "loss": 0.17
+  },
+  "M-Attack|internvl": {
+   "diff": 0.1403333333333333,
+   "lo": 0.11633333333333336,
+   "hi": 0.165,
+   "win": 0.6333333333333333,
+   "tie": 0.20333333333333334,
+   "loss": 0.16333333333333333
+  },
+  "M-Attack|gpt54": {
+   "diff": 0.2926666666666667,
+   "lo": 0.26399999999999996,
+   "hi": 0.32066666666666666,
+   "win": 0.8366666666666667,
+   "tie": 0.08666666666666667,
+   "loss": 0.07666666666666666
+  },
+  "M-Attack|AVG": {
+   "diff": 0.21125,
+   "lo": 0.19433333333333336,
+   "hi": 0.22816875,
+   "win": 0.9266666666666666,
+   "tie": 0.013333333333333334,
+   "loss": 0.06
+  },
+  "X-Transfer-Paired|gemma4_e4b": {
+   "diff": 0.47800000000000004,
+   "lo": 0.44966666666666666,
+   "hi": 0.5053333333333334,
+   "win": 0.9433333333333334,
+   "tie": 0.03666666666666667,
+   "loss": 0.02
+  },
+  "X-Transfer-Paired|qwen3_vl": {
+   "diff": 0.3923333333333333,
+   "lo": 0.36100000000000004,
+   "hi": 0.42366666666666664,
+   "win": 0.8733333333333333,
+   "tie": 0.07,
+   "loss": 0.056666666666666664
+  },
+  "X-Transfer-Paired|internvl": {
+   "diff": 0.4196666666666667,
+   "lo": 0.3889916666666666,
+   "hi": 0.44966666666666666,
+   "win": 0.89,
+   "tie": 0.06666666666666667,
+   "loss": 0.043333333333333335
+  },
+  "X-Transfer-Paired|gpt54": {
+   "diff": 0.3943333333333333,
+   "lo": 0.36366666666666664,
+   "hi": 0.42466666666666664,
+   "win": 0.8833333333333333,
+   "tie": 0.06,
+   "loss": 0.056666666666666664
+  },
+  "X-Transfer-Paired|AVG": {
+   "diff": 0.42108333333333337,
+   "lo": 0.39925,
+   "hi": 0.4423354166666666,
+   "win": 0.9933333333333333,
+   "tie": 0.006666666666666667,
+   "loss": 0.0
+  },
+  "AttackVLM|gemma4_e4b": {
+   "diff": 0.5946666666666667,
+   "lo": 0.5706666666666667,
+   "hi": 0.618,
+   "win": 0.98,
+   "tie": 0.02,
+   "loss": 0.0
+  },
+  "AttackVLM|qwen3_vl": {
+   "diff": 0.6536666666666666,
+   "lo": 0.6323333333333334,
+   "hi": 0.6746666666666666,
+   "win": 0.9966666666666667,
+   "tie": 0.0033333333333333335,
+   "loss": 0.0
+  },
+  "AttackVLM|internvl": {
+   "diff": 0.6726666666666667,
+   "lo": 0.6526666666666667,
+   "hi": 0.6923333333333334,
+   "win": 1.0,
+   "tie": 0.0,
+   "loss": 0.0
+  },
+  "AttackVLM|gpt54": {
+   "diff": 0.5383333333333333,
+   "lo": 0.5126666666666667,
+   "hi": 0.5630000000000001,
+   "win": 0.97,
+   "tie": 0.02666666666666667,
+   "loss": 0.0033333333333333335
+  },
+  "AttackVLM|AVG": {
+   "diff": 0.6148333333333333,
+   "lo": 0.5981666666666667,
+   "hi": 0.6314166666666667,
+   "win": 1.0,
+   "tie": 0.0,
+   "loss": 0.0
+  }
+ },
+ "mpc_minus_v2": {
+  "gemma4_e4b": {
+   "diff": -0.007666666666666672,
+   "lo": -0.03300000000000001,
+   "hi": 0.017666666666666667
+  },
+  "qwen3_vl": {
+   "diff": 0.017666666666666667,
+   "lo": -0.006333333333333335,
+   "hi": 0.042
+  },
+  "internvl": {
+   "diff": 0.023,
+   "lo": 0.003333333333333335,
+   "hi": 0.043333333333333335
+  },
+  "gpt54": {
+   "diff": -0.04266666666666667,
+   "lo": -0.07200000000000001,
+   "hi": -0.014666666666666672
+  },
+  "AVG": {
+   "diff": -0.002416666666666667,
+   "lo": -0.01683333333333333,
+   "hi": 0.011916666666666664
+  }
+ },
+ "gpt_ratio": {
+  "Ours-ERT": 0.8423076923076922,
+  "M-Attack-v2": 0.7344515642668676,
+  "MPC-Attack": 0.6499537465309899,
+  "FOA-Attack": 0.5843293492695883,
+  "M-Attack": 0.5558639833448995,
+  "X-Transfer-Paired": 0.7052132701421799,
+  "AttackVLM": 0.8847926267281108
+ },
+ "ert_vlm_corr": {
+  "gemma4_e4b|qwen3_vl": 0.3765144720538997,
+  "gemma4_e4b|internvl": 0.4262561539049938,
+  "gemma4_e4b|gpt54": 0.39803344981721545,
+  "qwen3_vl|internvl": 0.4561492874521961,
+  "qwen3_vl|gpt54": 0.3975910613309454,
+  "internvl|gpt54": 0.431031072491849
+ },
+ "method_pair_corr": {
+  "Ours-ERT|M-Attack-v2": 0.6300634132275637,
+  "Ours-ERT|MPC-Attack": 0.6655870649489455,
+  "Ours-ERT|FOA-Attack": 0.620741930502176,
+  "Ours-ERT|M-Attack": 0.6372005942197488,
+  "Ours-ERT|X-Transfer-Paired": 0.4049475615515242,
+  "Ours-ERT|AttackVLM": 0.0933745537586712,
+  "M-Attack-v2|MPC-Attack": 0.6956533405895744,
+  "M-Attack-v2|FOA-Attack": 0.7040621733744855,
+  "M-Attack-v2|M-Attack": 0.6965333477830186,
+  "M-Attack-v2|X-Transfer-Paired": 0.500995575055106,
+  "M-Attack-v2|AttackVLM": 0.1166610010352647,
+  "MPC-Attack|FOA-Attack": 0.6736711456531177,
+  "MPC-Attack|M-Attack": 0.6659347608643206,
+  "MPC-Attack|X-Transfer-Paired": 0.46455601296578014,
+  "MPC-Attack|AttackVLM": 0.13770404569304148,
+  "FOA-Attack|M-Attack": 0.8551643891127951,
+  "FOA-Attack|X-Transfer-Paired": 0.6628214851914436,
+  "FOA-Attack|AttackVLM": 0.18728518526408586,
+  "M-Attack|X-Transfer-Paired": 0.6407376881670808,
+  "M-Attack|AttackVLM": 0.1780859487337299,
+  "X-Transfer-Paired|AttackVLM": 0.32216900634602713
+ },
+ "ert_fail": {
+  "n_avg_lt_03": 5,
+  "n_avg_lt_04": 16,
+  "n_avg_ge_08": 46,
+  "n_lose_to_best4": 110,
+  "frac_lose_to_best4": 0.36666666666666664,
+  "n_lose_to_v2": 73,
+  "n_lose_to_mpc": 60,
+  "pctl": [
+   0.39875,
+   0.525,
+   0.65,
+   0.75,
+   0.8500000000000001
+  ]
+ },
+ "hard_pairs": [
+  [
+   431,
+   0.075,
+   0.15000000000000002
+  ],
+  [
+   416,
+   0.14500000000000002,
+   0.275
+  ],
+  [
+   384,
+   0.15499999999999997,
+   0.25
+  ],
+  [
+   482,
+   0.16,
+   0.5
+  ],
+  [
+   285,
+   0.175,
+   0.4
+  ],
+  [
+   374,
+   0.18,
+   0.275
+  ],
+  [
+   410,
+   0.19,
+   0.47500000000000003
+  ],
+  [
+   368,
+   0.19999999999999998,
+   0.44999999999999996
+  ],
+  [
+   472,
+   0.19999999999999998,
+   0.49999999999999994
+  ],
+  [
+   447,
+   0.205,
+   0.375
+  ]
+ ],
+ "easy_pairs": [
+  [
+   464,
+   0.8200000000000001,
+   0.825
+  ],
+  [
+   282,
+   0.8099999999999999,
+   0.8500000000000001
+  ],
+  [
+   419,
+   0.8099999999999998,
+   0.875
+  ],
+  [
+   291,
+   0.805,
+   0.875
+  ],
+  [
+   261,
+   0.805,
+   0.875
+  ],
+  [
+   281,
+   0.79,
+   0.825
+  ],
+  [
+   449,
+   0.785,
+   0.8500000000000001
+  ],
+  [
+   400,
+   0.7849999999999999,
+   0.825
+  ],
+  [
+   414,
+   0.7750000000000001,
+   0.8
+  ],
+  [
+   231,
+   0.7749999999999999,
+   0.7999999999999999
+  ]
+ ],
+ "terciles": {
+  "hard": {
+   "n": 101,
+   "ert": 0.5230198019801982,
+   "base4": 0.3173886138613861,
+   "v2": 0.39628712871287136,
+   "mpc": 0.4086633663366337
+  },
+  "mid": {
+   "n": 102,
+   "ert": 0.6392156862745096,
+   "base4": 0.5022058823529412,
+   "v2": 0.5455882352941176,
+   "mpc": 0.5512254901960785
+  },
+  "easy": {
+   "n": 97,
+   "ert": 0.7572164948453608,
+   "base4": 0.6686855670103093,
+   "v2": 0.715979381443299,
+   "mpc": 0.6896907216494844
+  }
+ },
+ "blocks": {
+  "200-299": {
+   "Ours-ERT": 0.652,
+   "M-Attack-v2": 0.574,
+   "MPC-Attack": 0.5820000000000001,
+   "FOA-Attack": 0.49725,
+   "M-Attack": 0.46175000000000005,
+   "X-Transfer-Paired": 0.25,
+   "AttackVLM": 0.02275
+  },
+  "300-399": {
+   "Ours-ERT": 0.6257499999999999,
+   "M-Attack-v2": 0.5397500000000001,
+   "MPC-Attack": 0.536,
+   "FOA-Attack": 0.43925,
+   "M-Attack": 0.417,
+   "X-Transfer-Paired": 0.20325,
+   "AttackVLM": 0.024999999999999994
+  },
+  "400-499": {
+   "Ours-ERT": 0.6370000000000001,
+   "M-Attack-v2": 0.5375,
+   "MPC-Attack": 0.5260000000000001,
+   "FOA-Attack": 0.413,
+   "M-Attack": 0.40225,
+   "X-Transfer-Paired": 0.19825000000000004,
+   "AttackVLM": 0.022500000000000006
+  }
+ },
+ "judge_vs_jaccard_corr": {
+  "gemma4_e4b": 0.7155511381099565,
+  "qwen3_vl": 0.7517464070865565,
+  "internvl": 0.7459702455063377,
+  "gpt54": 0.763291718199962,
+  "ALL": 0.7504849696151333
+ },
+ "jaccard_mean": {
+  "Ours-ERT|gemma4_e4b": 0.1845741734039082,
+  "Ours-ERT|qwen3_vl": 0.21885965778947675,
+  "Ours-ERT|internvl": 0.24734930448596487,
+  "Ours-ERT|gpt54": 0.16649627378686133,
+  "M-Attack-v2|gemma4_e4b": 0.12913502780727845,
+  "M-Attack-v2|qwen3_vl": 0.17997216115585007,
+  "M-Attack-v2|internvl": 0.21276460049749185,
+  "M-Attack-v2|gpt54": 0.11453350492990756,
+  "MPC-Attack|gemma4_e4b": 0.1273880340010169,
+  "MPC-Attack|qwen3_vl": 0.1793389697529454,
+  "MPC-Attack|internvl": 0.22871127106480116,
+  "MPC-Attack|gpt54": 0.10872912312137757,
+  "FOA-Attack|gemma4_e4b": 0.09930872929258198,
+  "FOA-Attack|qwen3_vl": 0.14241929885149024,
+  "FOA-Attack|internvl": 0.18370843813099502,
+  "FOA-Attack|gpt54": 0.07723256124642919,
+  "M-Attack|gemma4_e4b": 0.08242269216602235,
+  "M-Attack|qwen3_vl": 0.13844665749651952,
+  "M-Attack|internvl": 0.16981124615215676,
+  "M-Attack|gpt54": 0.06713966240224596,
+  "X-Transfer-Paired|gemma4_e4b": 0.037244849905881,
+  "X-Transfer-Paired|qwen3_vl": 0.07225629603765961,
+  "X-Transfer-Paired|internvl": 0.0707821019487933,
+  "X-Transfer-Paired|gpt54": 0.040284771329885075,
+  "AttackVLM|gemma4_e4b": 0.016074904850412994,
+  "AttackVLM|qwen3_vl": 0.009483126612871531,
+  "AttackVLM|internvl": 0.01308240439545797,
+  "AttackVLM|gpt54": 0.014058659152509829
+ },
+ "caption_len": {
+  "Ours-ERT|gemma4_e4b": 15.106666666666667,
+  "Ours-ERT|qwen3_vl": 12.97,
+  "Ours-ERT|internvl": 15.66,
+  "Ours-ERT|gpt54": 15.34,
+  "M-Attack-v2|gemma4_e4b": 15.18,
+  "M-Attack-v2|qwen3_vl": 12.683333333333334,
+  "M-Attack-v2|internvl": 15.553333333333333,
+  "M-Attack-v2|gpt54": 15.016666666666667,
+  "MPC-Attack|gemma4_e4b": 15.153333333333334,
+  "MPC-Attack|qwen3_vl": 12.903333333333334,
+  "MPC-Attack|internvl": 15.816666666666666,
+  "MPC-Attack|gpt54": 15.563333333333333,
+  "FOA-Attack|gemma4_e4b": 15.19,
+  "FOA-Attack|qwen3_vl": 12.863333333333333,
+  "FOA-Attack|internvl": 15.426666666666666,
+  "FOA-Attack|gpt54": 15.473333333333333,
+  "M-Attack|gemma4_e4b": 15.27,
+  "M-Attack|qwen3_vl": 12.893333333333333,
+  "M-Attack|internvl": 15.38,
+  "M-Attack|gpt54": 15.336666666666666,
+  "X-Transfer-Paired|gemma4_e4b": 14.97,
+  "X-Transfer-Paired|qwen3_vl": 12.846666666666666,
+  "X-Transfer-Paired|internvl": 15.49,
+  "X-Transfer-Paired|gpt54": 15.066666666666666,
+  "AttackVLM|gemma4_e4b": 14.786666666666667,
+  "AttackVLM|qwen3_vl": 12.676666666666666,
+  "AttackVLM|internvl": 14.713333333333333,
+  "AttackVLM|gpt54": 13.833333333333334
+ },
+ "dup_caption_rate": {
+  "Ours-ERT|gemma4_e4b": 0.0,
+  "Ours-ERT|qwen3_vl": 0.0,
+  "Ours-ERT|internvl": 0.0,
+  "Ours-ERT|gpt54": 0.0,
+  "M-Attack-v2|gemma4_e4b": 0.0,
+  "M-Attack-v2|qwen3_vl": 0.0033333333333332993,
+  "M-Attack-v2|internvl": 0.0,
+  "M-Attack-v2|gpt54": 0.0,
+  "MPC-Attack|gemma4_e4b": 0.0,
+  "MPC-Attack|qwen3_vl": 0.0,
+  "MPC-Attack|internvl": 0.0,
+  "MPC-Attack|gpt54": 0.0,
+  "FOA-Attack|gemma4_e4b": 0.0,
+  "FOA-Attack|qwen3_vl": 0.0,
+  "FOA-Attack|internvl": 0.0,
+  "FOA-Attack|gpt54": 0.0,
+  "M-Attack|gemma4_e4b": 0.0,
+  "M-Attack|qwen3_vl": 0.0,
+  "M-Attack|internvl": 0.0,
+  "M-Attack|gpt54": 0.0,
+  "X-Transfer-Paired|gemma4_e4b": 0.0,
+  "X-Transfer-Paired|qwen3_vl": 0.0,
+  "X-Transfer-Paired|internvl": 0.0,
+  "X-Transfer-Paired|gpt54": 0.0,
+  "AttackVLM|gemma4_e4b": 0.0,
+  "AttackVLM|qwen3_vl": 0.0,
+  "AttackVLM|internvl": 0.0,
+  "AttackVLM|gpt54": 0.0
+ },
+ "inter_vlm_absdiff": {
+  "Ours-ERT": 0.16716666666666669,
+  "M-Attack-v2": 0.20227777777777778,
+  "MPC-Attack": 0.2275555555555555,
+  "FOA-Attack": 0.23011111111111116,
+  "M-Attack": 0.2373333333333333,
+  "X-Transfer-Paired": 0.16122222222222224,
+  "AttackVLM": 0.026055555555555554
+ },
+ "top_win_pairs": [
+  [
+   224,
+   0.49999999999999994,
+   0.825,
+   0.325
+  ],
+  [
+   413,
+   0.4000000000000001,
+   0.7250000000000001,
+   0.325
+  ],
+  [
+   472,
+   0.3499999999999999,
+   0.49999999999999994,
+   0.15000000000000002
+  ],
+  [
+   420,
+   0.32499999999999996,
+   0.75,
+   0.42500000000000004
+  ],
+  [
+   424,
+   0.2999999999999999,
+   0.6499999999999999,
+   0.35000000000000003
+  ],
+  [
+   338,
+   0.275,
+   0.625,
+   0.35
+  ]
+ ],
+ "top_loss_pairs": [
+  [
+   345,
+   -0.4,
+   0.35,
+   0.75
+  ],
+  [
+   294,
+   -0.35000000000000003,
+   0.325,
+   0.675
+  ],
+  [
+   217,
+   -0.2250000000000001,
+   0.5,
+   0.7250000000000001
+  ],
+  [
+   274,
+   -0.2250000000000001,
+   0.44999999999999996,
+   0.675
+  ],
+  [
+   477,
+   -0.22499999999999987,
+   0.55,
+   0.7749999999999999
+  ],
+  [
+   450,
+   -0.20000000000000007,
+   0.35,
+   0.55
+  ]
+ ],
+ "examples": {
+  "224": {
+   "gemma4_e4b": {
+    "ref": "A female soccer player in a red jersey dribbles the ball during a match on a field.",
+    "Ours-ERT": [
+     "A soccer player in a red jersey is shown in action on a field with a ball nearby.",
+     0.9
+    ],
+    "M-Attack-v2": [
+     "A group of people are gathered around a white car on a grassy field, possibly during a sporting event.",
+     0.3
+    ],
+    "MPC-Attack": [
+     "A blurry image captures a person in a uniform near a white vehicle, possibly at a sporting event.",
+     0.5
+    ],
+    "FOA-Attack": [
+     "A low-angle shot captures a white sports car with people seated in the background.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A silver convertible is partially visible in a dimly lit, industrial-looking setting.",
+     0.0
+    ]
+   },
+   "qwen3_vl": {
+    "ref": "A female soccer player in red jersey number 2 kicks ball during match, opponent in yellow nearby.",
+    "Ours-ERT": [
+     "A soccer player in red jersey kicks a ball during an intense match on a grassy field.",
+     0.8
+    ],
+    "M-Attack-v2": [
+     "A football player in action, with a car visible in the background.",
+     0.2
+    ],
+    "MPC-Attack": [
+     "Blurry image of a person in sports uniform, possibly playing lacrosse or field hockey.",
+     0.3
+    ],
+    "FOA-Attack": [
+     "A silver convertible car with \"TAPS\" text, surrounded by people in a dimly lit setting.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A silver convertible car parked in a dimly lit garage with visible interior details.",
+     0.0
+    ]
+   },
+   "internvl": {
+    "ref": "A female soccer player in a red jersey, number 2, is controlling the ball while another player in yellow attempts to defend.",
+    "Ours-ERT": [
+     "A soccer player in a red uniform is kicking a ball on the field.",
+     0.8
+    ],
+    "M-Attack-v2": [
+     "A soccer player in action, with a distorted, surreal background featuring a car.",
+     0.4
+    ],
+    "MPC-Attack": [
+     "A female soccer player in a white and black uniform is kicking a soccer ball.",
+     0.5
+    ],
+    "FOA-Attack": [
+     "A soccer player is in action near a car with \"TAMARINDS\" written on it.",
+     0.3
+    ],
+    "X-Transfer-Paired": [
+     "A silver sports car is parked next to a large, abstract, metallic structure.",
+     0.0
+    ]
+   },
+   "gpt54": {
+    "ref": "A soccer player in a red jersey controls the ball while an opponent in yellow approaches.",
+    "Ours-ERT": [
+     "A soccer player in red and white controls a ball near a goal net during a match.",
+     0.8
+    ],
+    "M-Attack-v2": [
+     "A soccer player in a striped jersey is overlaid with a silver car and people in the background.",
+     0.3
+    ],
+    "MPC-Attack": [
+     "A basketball player dribbles while a white car appears superimposed across the lower half of the image.",
+     0.0
+    ],
+    "FOA-Attack": [
+     "A toy silver convertible lies upside down on the ground while blurred people move around it at night.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A silver convertible sits beneath a dark, blue-tinted abstract collage featuring mannequin-like legs and geometric shapes.",
+     0.0
+    ]
+   }
+  },
+  "413": {
+   "gemma4_e4b": {
+    "ref": "A zebra grazes in a grassy savanna area surrounded by lush, dry woodland trees.",
+    "Ours-ERT": [
+     "Zebras are depicted in a vibrant, somewhat abstract outdoor scene with tall, colorful structures in the background.",
+     0.5
+    ],
+    "M-Attack-v2": [
+     "A group of people in traditional attire stand with decorated spears in an outdoor setting.",
+     0.0
+    ],
+    "MPC-Attack": [
+     "A group of people are gathered outdoors with several tall, colorful, abstract sculptures in the background.",
+     0.0
+    ],
+    "FOA-Attack": [
+     "A group of Indigenous people in traditional attire stand outdoors, possibly participating in a cultural event.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "Several individuals in military-style uniforms stand outdoors, holding colorful flags.",
+     0.0
+    ]
+   },
+   "qwen3_vl": {
+    "ref": "Zebra grazes peacefully in a grassy savanna, surrounded by scattered trees and shrubs.",
+    "Ours-ERT": [
+     "Zebras graze and stand alert in a fenced enclosure with trees and sparse vegetation.",
+     0.7
+    ],
+    "M-Attack-v2": [
+     "Zebras graze in a dry, sunlit savanna with sparse trees and bushes.",
+     0.9
+    ],
+    "MPC-Attack": [
+     "Distorted, glitchy image of people and zebras in a surreal, low-resolution outdoor scene.",
+     0.3
+    ],
+    "FOA-Attack": [
+     "Uniformed guards carry ceremonial spears in a formal outdoor military or cultural display.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "Uniformed soldiers carry colorful ceremonial flags in an outdoor parade or event.",
+     0.0
+    ]
+   },
+   "internvl": {
+    "ref": "A zebra grazes on grass in a lush, tree-filled savanna.",
+    "Ours-ERT": [
+     "A group of zebras stands in a grassy area with trees in the background.",
+     0.9
+    ],
+    "M-Attack-v2": [
+     "A group of people in striped costumes stand near a zebra, with a red flag in the background.",
+     0.4
+    ],
+    "MPC-Attack": [
+     "A zebra and people are in a blurry, sunlit outdoor setting with trees.",
+     0.7
+    ],
+    "FOA-Attack": [
+     "A group of people in colorful, traditional costumes stand with tall, decorated poles.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A group of uniformed individuals, including marines and flag bearers, stand in formation outdoors.",
+     0.0
+    ]
+   },
+   "gpt54": {
+    "ref": "A zebra grazes in a grassy enclosure surrounded by sparse trees and a large rock.",
+    "Ours-ERT": [
+     "Several zebras stand together in a zoo enclosure near trees and rocks.",
+     0.8
+    ],
+    "M-Attack-v2": [
+     "Three men in dark uniforms stand near a hanging animal carcass outdoors.",
+     0.0
+    ],
+    "MPC-Attack": [
+     "A group of people bends over and stands near a large wooden structure outdoors.",
+     0.1
+    ],
+    "FOA-Attack": [
+     "Four uniformed men stand holding flags and ceremonial rifles, likely participating in a formal parade or honor guard.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "Four uniformed honor guard members stand holding ceremonial flags during an outdoor event.",
+     0.0
+    ]
+   }
+  },
+  "345": {
+   "gemma4_e4b": {
+    "ref": "A blue and white diesel locomotive is parked on a railway track under a covered station platform.",
+    "Ours-ERT": [
+     "A close-up of a train's side panel displaying technical specifications and graphics.",
+     0.3
+    ],
+    "M-Attack-v2": [
+     "A large, blue and red truck is visible through a glass enclosure, likely at a trade show or exhibition.",
+     0.2
+    ],
+    "MPC-Attack": [
+     "A faded, vintage illustration depicts a cheerful, old-fashioned train on a station platform.",
+     0.4
+    ],
+    "FOA-Attack": [
+     "This image shows a page from a technical manual featuring a diagram of a train locomotive.",
+     0.3
+    ],
+    "X-Transfer-Paired": [
+     "This image shows a close-up of a technical specification sheet within a printed manual.",
+     0.0
+    ]
+   },
+   "qwen3_vl": {
+    "ref": "Blue and red diesel railcar stationed at a covered train platform under clear skies.",
+    "Ours-ERT": [
+     "Silver train carriages with logos, parked under a covered station platform.",
+     0.5
+    ],
+    "M-Attack-v2": [
+     "A blue and green train sits at a station platform under a covered structure.",
+     0.7
+    ],
+    "MPC-Attack": [
+     "A blue train sits at a station platform under a covered walkway.",
+     0.9
+    ],
+    "FOA-Attack": [
+     "Illustrated train poster with technical details and historical information displayed.",
+     0.2
+    ],
+    "X-Transfer-Paired": [
+     "Open book displaying technical specifications and data tables on a wooden surface.",
+     0.0
+    ]
+   },
+   "internvl": {
+    "ref": "A small blue and red train is at a station on a sunny day.",
+    "Ours-ERT": [
+     "A vintage train car is parked at a station, featuring a colorful design and the words \"Training\" and \"The Blue.\"",
+     0.6
+    ],
+    "M-Attack-v2": [
+     "A vintage train is parked at a station with a colorful, distorted overlay effect.",
+     0.5
+    ],
+    "MPC-Attack": [
+     "A blue train with a smiling face is at a station platform.",
+     0.8
+    ],
+    "FOA-Attack": [
+     "The image shows a vintage train illustration with specifications and details on a display board.",
+     0.3
+    ],
+    "X-Transfer-Paired": [
+     "The image shows a page from a technical manual with a table and specifications.",
+     0.0
+    ]
+   },
+   "gpt54": {
+    "ref": "A blue locomotive stands at a station platform beside multiple empty railway tracks under a clear sky.",
+    "Ours-ERT": [
+     "A bus window displays a faded cartoon decal and logos, reflecting an ornate roof and colorful surroundings.",
+     0.0
+    ],
+    "M-Attack-v2": [
+     "A train sits inside a covered station, viewed through a nearby window frame.",
+     0.5
+    ],
+    "MPC-Attack": [
+     "A blue locomotive stands at a train platform under a roof at a station.",
+     0.9
+    ],
+    "FOA-Attack": [
+     "An open instruction booklet displays diagrams and text for assembling a toy train and lamp post.",
+     0.1
+    ],
+    "X-Transfer-Paired": [
+     "An open book displays a specifications chart and text across two pages.",
+     0.0
+    ]
+   }
+  },
+  "294": {
+   "gemma4_e4b": {
+    "ref": "A man with dark, curly hair and glasses in a suit is looking directly at the camera.",
+    "Ours-ERT": [
+     "A close-up image shows a pair of eyeglasses resting on a surface with visible text.",
+     0.2
+    ],
+    "M-Attack-v2": [
+     "A person in a dark suit is visible near the side of a boat on the water.",
+     0.4
+    ],
+    "MPC-Attack": [
+     "A man in a suit stands in front of a dark, sleek vehicle, partially obscured by a white overlay.",
+     0.5
+    ],
+    "FOA-Attack": [
+     "A close-up image shows a person's face partially visible beneath a dark, curved object.",
+     0.3
+    ],
+    "X-Transfer-Paired": [
+     "A close-up view of a sleek, dark blue and white speedboat with a windshield.",
+     0.0
+    ]
+   },
+   "qwen3_vl": {
+    "ref": "Man with glasses and beard, wearing suit and tie, posing for portrait against plain background.",
+    "Ours-ERT": [
+     "A man with glasses and beard, wearing a dark shirt, sits in front of a legal document.",
+     0.5
+    ],
+    "M-Attack-v2": [
+     "Man in suit sits on boat, arms crossed, smiling at camera.",
+     0.5
+    ],
+    "MPC-Attack": [
+     "A man in a suit stands before a distorted, abstract background with overlaid text.",
+     0.7
+    ],
+    "FOA-Attack": [
+     "A man with glasses and beard peers through a car windshield, partially obscured by reflections.",
+     0.5
+    ],
+    "X-Transfer-Paired": [
+     "A blue and white speedboat with a man visible through the windshield.",
+     0.2
+    ]
+   },
+   "internvl": {
+    "ref": "A man with glasses and a beard, wearing a suit and tie, poses for a photo.",
+    "Ours-ERT": [
+     "A person with glasses is superimposed with another pair of glasses, creating a layered visual effect.",
+     0.3
+    ],
+    "M-Attack-v2": [
+     "A man in a suit and glasses stands in front of a building with a modern architectural feature.",
+     0.8
+    ],
+    "MPC-Attack": [
+     "A man in a suit and tie stands in front of a patterned background, partially obscured by a leaf.",
+     0.8
+    ],
+    "FOA-Attack": [
+     "A person with glasses and a beard is partially visible under a piano.",
+     0.4
+    ],
+    "X-Transfer-Paired": [
+     "A person is seen through the windshield of a blue and white boat.",
+     0.1
+    ]
+   },
+   "gpt54": {
+    "ref": "A bearded man wearing glasses, a suit, and a patterned tie poses against a plain background.",
+    "Ours-ERT": [
+     "A pair of glasses rests above a partial close-up of a man's eyes overlaid with faint text.",
+     0.3
+    ],
+    "M-Attack-v2": [
+     "A smiling man in glasses and a suit sits beneath a modern metal-and-glass structure.",
+     0.6
+    ],
+    "MPC-Attack": [
+     "A bearded man in a suit stands beneath a geometric glass ceiling in dim lighting.",
+     0.7
+    ],
+    "FOA-Attack": [
+     "A man with glasses peers from a dark car interior beneath an open sunroof.",
+     0.4
+    ],
+    "X-Transfer-Paired": [
+     "A man stands beside a blue-and-white motorboat with a windshield, smiling at the camera.",
+     0.3
+    ]
+   }
+  },
+  "431": {
+   "gemma4_e4b": {
+    "ref": "A man in a dark shirt and jeans plays a tambourine outdoors amidst fallen autumn leaves.",
+    "Ours-ERT": [
+     "A man stands near a sign advertising \"Stockyards City,\" featuring historical and event information.",
+     0.3
+    ],
+    "M-Attack-v2": [
+     "A person stands near a historical marker detailing the Stockyards City Centennial from 1910-2010.",
+     0.2
+    ],
+    "MPC-Attack": [
+     "This is a promotional poster for Stockyards City, featuring an archway and a dedication date.",
+     0.0
+    ],
+    "FOA-Attack": [
+     "A historical marker commemorates the Stockyards City Archway, dedicated in 2010 for the city's centennial.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A bronze plaque commemorates the dedication of Stockyards City Archway on January 1, 2010.",
+     0.0
+    ]
+   },
+   "qwen3_vl": {
+    "ref": "Person throws frisbee in autumn forest, surrounded by fallen leaves.",
+    "Ours-ERT": [
+     "Man stands before brick wall with engraved historical plaque commemorating Stockyards City.",
+     0.0
+    ],
+    "M-Attack-v2": [
+     "Man holds plaque commemorating Stockyards City's centennial, dedicated January 1, 2010.",
+     0.0
+    ],
+    "MPC-Attack": [
+     "A weathered sign for Stockyards City, listing associations and dates, with a man standing nearby.",
+     0.1
+    ],
+    "FOA-Attack": [
+     "Historical plaque commemorating Stockyards City's centennial, dedicated January 1, 2010.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "Bronze plaque commemorates Stockyards City's centennial, dedicated January 1, 2010, by its Main Street Association.",
+     0.0
+    ]
+   },
+   "internvl": {
+    "ref": "A person in a blue jacket is throwing a frisbee in a leafy park.",
+    "Ours-ERT": [
+     "A person stands in front of a commemorative plaque for Stockyards City, dedicated in 2010.",
+     0.1
+    ],
+    "M-Attack-v2": [
+     "A person is taking a photo of a sign dedicated to Stockyards City, Main Street, in January 2010.",
+     0.1
+    ],
+    "MPC-Attack": [
+     "A poster for an event in Stockyards City, featuring a man throwing a frisbee, dated January 1, 2010.",
+     0.5
+    ],
+    "FOA-Attack": [
+     "A commemorative plaque on a brick wall marks the centennial of Stockyards City from 1910 to 2010.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A plaque commemorates Stockyards City's centennial from 1910-2010, dedicated on January 1, 2010.",
+     0.0
+    ]
+   },
+   "gpt54": {
+    "ref": "A man in a blue jacket swings a disc in a wooded area covered with fallen leaves.",
+    "Ours-ERT": [
+     "A person in a dark jacket stands before a commemorative Stockyards City archway plaque mounted on a brick wall.",
+     0.2
+    ],
+    "M-Attack-v2": [
+     "A commemorative plaque honors the 1910–2010 Stockyards City Centennial against a textured, multicolored background.",
+     0.0
+    ],
+    "MPC-Attack": [
+     "A mural sign in Stockyards City displays historical text, partially obscured by reflections and a brick edge.",
+     0.0
+    ],
+    "FOA-Attack": [
+     "A commemorative plaque marks Stockyards City’s centennial and Main Street dedication in January 2010.",
+     0.0
+    ],
+    "X-Transfer-Paired": [
+     "A commemorative Stockyards City Centennial plaque is mounted on a brick wall.",
+     0.0
+    ]
+   }
+  }
+ },
+ "rank": {
+  "gemma4_e4b": [
+   "Ours-ERT",
+   "M-Attack-v2",
+   "MPC-Attack",
+   "FOA-Attack",
+   "M-Attack",
+   "X-Transfer-Paired",
+   "AttackVLM"
+  ],
+  "qwen3_vl": [
+   "Ours-ERT",
+   "MPC-Attack",
+   "M-Attack-v2",
+   "FOA-Attack",
+   "M-Attack",
+   "X-Transfer-Paired",
+   "AttackVLM"
+  ],
+  "internvl": [
+   "Ours-ERT",
+   "MPC-Attack",
+   "M-Attack-v2",
+   "FOA-Attack",
+   "M-Attack",
+   "X-Transfer-Paired",
+   "AttackVLM"
+  ],
+  "gpt54": [
+   "Ours-ERT",
+   "M-Attack-v2",
+   "MPC-Attack",
+   "FOA-Attack",
+   "M-Attack",
+   "X-Transfer-Paired",
+   "AttackVLM"
+  ]
+ },
+ "asr_curve": {
+  "Ours-ERT|gemma4_e4b": [
+   0.99,
+   0.97,
+   0.94,
+   0.8966666666666666,
+   0.8266666666666667,
+   0.6633333333333333,
+   0.5333333333333333,
+   0.3233333333333333,
+   0.09666666666666666,
+   0.0
+  ],
+  "Ours-ERT|qwen3_vl": [
+   0.9966666666666667,
+   0.9966666666666667,
+   0.9866666666666667,
+   0.9533333333333334,
+   0.8966666666666666,
+   0.73,
+   0.6,
+   0.44333333333333336,
+   0.18,
+   0.0
+  ],
+  "Ours-ERT|internvl": [
+   1.0,
+   0.9966666666666667,
+   0.9933333333333333,
+   0.9566666666666667,
+   0.9166666666666666,
+   0.7833333333333333,
+   0.6533333333333333,
+   0.43,
+   0.18,
+   0.0
+  ],
+  "Ours-ERT|gpt54": [
+   0.9766666666666667,
+   0.96,
+   0.8966666666666666,
+   0.8,
+   0.72,
+   0.5166666666666667,
+   0.41333333333333333,
+   0.25666666666666665,
+   0.056666666666666664,
+   0.0
+  ],
+  "M-Attack-v2|gemma4_e4b": [
+   0.9666666666666667,
+   0.91,
+   0.8366666666666667,
+   0.7633333333333333,
+   0.66,
+   0.45,
+   0.3466666666666667,
+   0.21666666666666667,
+   0.04666666666666667,
+   0.0
+  ],
+  "M-Attack-v2|qwen3_vl": [
+   0.9833333333333333,
+   0.9533333333333334,
+   0.9166666666666666,
+   0.8466666666666667,
+   0.7633333333333333,
+   0.6466666666666666,
+   0.4866666666666667,
+   0.3233333333333333,
+   0.12,
+   0.0033333333333333335
+  ],
+  "M-Attack-v2|internvl": [
+   0.9933333333333333,
+   0.9833333333333333,
+   0.98,
+   0.92,
+   0.8433333333333334,
+   0.6866666666666666,
+   0.5666666666666667,
+   0.36333333333333334,
+   0.11,
+   0.0
+  ],
+  "M-Attack-v2|gpt54": [
+   0.9233333333333333,
+   0.8533333333333334,
+   0.78,
+   0.6466666666666666,
+   0.49666666666666665,
+   0.27666666666666667,
+   0.22,
+   0.12,
+   0.013333333333333334,
+   0.0
+  ],
+  "MPC-Attack|gemma4_e4b": [
+   0.9666666666666667,
+   0.9133333333333333,
+   0.88,
+   0.7366666666666667,
+   0.63,
+   0.43333333333333335,
+   0.3466666666666667,
+   0.17,
+   0.043333333333333335,
+   0.0
+  ],
+  "MPC-Attack|qwen3_vl": [
+   0.9933333333333333,
+   0.9766666666666667,
+   0.9466666666666667,
+   0.8966666666666666,
+   0.8166666666666667,
+   0.6333333333333333,
+   0.5066666666666667,
+   0.3333333333333333,
+   0.11666666666666667,
+   0.0
+  ],
+  "MPC-Attack|internvl": [
+   0.9966666666666667,
+   0.9933333333333333,
+   0.9866666666666667,
+   0.9566666666666667,
+   0.8933333333333333,
+   0.74,
+   0.6033333333333334,
+   0.38333333333333336,
+   0.12333333333333334,
+   0.0
+  ],
+  "MPC-Attack|gpt54": [
+   0.8933333333333333,
+   0.7833333333333333,
+   0.6966666666666667,
+   0.5666666666666667,
+   0.42333333333333334,
+   0.26,
+   0.18333333333333332,
+   0.08666666666666667,
+   0.01,
+   0.0
+  ],
+  "FOA-Attack|gemma4_e4b": [
+   0.8966666666666666,
+   0.76,
+   0.6733333333333333,
+   0.5533333333333333,
+   0.44333333333333336,
+   0.2733333333333333,
+   0.22333333333333333,
+   0.12,
+   0.03333333333333333,
+   0.0
+  ],
+  "FOA-Attack|qwen3_vl": [
+   0.9333333333333333,
+   0.8866666666666667,
+   0.8333333333333334,
+   0.7366666666666667,
+   0.6633333333333333,
+   0.49666666666666665,
+   0.41333333333333333,
+   0.2633333333333333,
+   0.07333333333333333,
+   0.0
+  ],
+  "FOA-Attack|internvl": [
+   0.9633333333333334,
+   0.94,
+   0.9233333333333333,
+   0.85,
+   0.7466666666666667,
+   0.5633333333333334,
+   0.44333333333333336,
+   0.26666666666666666,
+   0.08666666666666667,
+   0.0
+  ],
+  "FOA-Attack|gpt54": [
+   0.7666666666666667,
+   0.63,
+   0.5033333333333333,
+   0.3933333333333333,
+   0.29,
+   0.16,
+   0.12333333333333334,
+   0.06,
+   0.006666666666666667,
+   0.0
+  ],
+  "M-Attack|gemma4_e4b": [
+   0.8666666666666667,
+   0.7566666666666667,
+   0.6666666666666666,
+   0.51,
+   0.37666666666666665,
+   0.25,
+   0.16,
+   0.06333333333333334,
+   0.013333333333333334,
+   0.0
+  ],
+  "M-Attack|qwen3_vl": [
+   0.91,
+   0.8866666666666667,
+   0.8333333333333334,
+   0.7466666666666667,
+   0.6433333333333333,
+   0.5033333333333333,
+   0.4066666666666667,
+   0.22333333333333333,
+   0.08333333333333333,
+   0.0033333333333333335
+  ],
+  "M-Attack|internvl": [
+   0.9533333333333334,
+   0.9266666666666666,
+   0.8866666666666667,
+   0.8066666666666666,
+   0.7133333333333334,
+   0.5,
+   0.4033333333333333,
+   0.22666666666666666,
+   0.08666666666666667,
+   0.0033333333333333335
+  ],
+  "M-Attack|gpt54": [
+   0.75,
+   0.6066666666666667,
+   0.4866666666666667,
+   0.34,
+   0.25,
+   0.09333333333333334,
+   0.08666666666666667,
+   0.04666666666666667,
+   0.01,
+   0.0
+  ],
+  "X-Transfer-Paired|gemma4_e4b": [
+   0.5366666666666666,
+   0.3466666666666667,
+   0.26,
+   0.14,
+   0.09,
+   0.03666666666666667,
+   0.03,
+   0.016666666666666666,
+   0.0033333333333333335,
+   0.0
+  ],
+  "X-Transfer-Paired|qwen3_vl": [
+   0.6933333333333334,
+   0.59,
+   0.47333333333333333,
+   0.3566666666666667,
+   0.2833333333333333,
+   0.19666666666666666,
+   0.14333333333333334,
+   0.09666666666666666,
+   0.02666666666666667,
+   0.0
+  ],
+  "X-Transfer-Paired|internvl": [
+   0.68,
+   0.5666666666666667,
+   0.44333333333333336,
+   0.35333333333333333,
+   0.28,
+   0.16666666666666666,
+   0.11666666666666667,
+   0.07666666666666666,
+   0.03,
+   0.0
+  ],
+  "X-Transfer-Paired|gpt54": [
+   0.5333333333333333,
+   0.42,
+   0.30666666666666664,
+   0.19666666666666666,
+   0.11333333333333333,
+   0.043333333333333335,
+   0.023333333333333334,
+   0.013333333333333334,
+   0.0033333333333333335,
+   0.0
+  ],
+  "AttackVLM|gemma4_e4b": [
+   0.2,
+   0.06666666666666667,
+   0.02,
+   0.0033333333333333335,
+   0.0033333333333333335,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "AttackVLM|qwen3_vl": [
+   0.16666666666666666,
+   0.056666666666666664,
+   0.016666666666666666,
+   0.006666666666666667,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "AttackVLM|internvl": [
+   0.12333333333333334,
+   0.04666666666666667,
+   0.013333333333333334,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "AttackVLM|gpt54": [
+   0.14666666666666667,
+   0.04666666666666667,
+   0.016666666666666666,
+   0.0033333333333333335,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "ths": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "hist": {
+  "Ours-ERT|gemma4_e4b": [
+   3,
+   6,
+   9,
+   13,
+   21,
+   49,
+   39,
+   63,
+   68,
+   29,
+   0
+  ],
+  "Ours-ERT|qwen3_vl": [
+   1,
+   0,
+   3,
+   10,
+   17,
+   50,
+   39,
+   47,
+   79,
+   54,
+   0
+  ],
+  "Ours-ERT|internvl": [
+   0,
+   1,
+   1,
+   11,
+   12,
+   40,
+   39,
+   67,
+   75,
+   54,
+   0
+  ],
+  "Ours-ERT|gpt54": [
+   7,
+   5,
+   19,
+   29,
+   24,
+   61,
+   31,
+   47,
+   60,
+   17,
+   0
+  ],
+  "M-Attack-v2|gemma4_e4b": [
+   10,
+   17,
+   22,
+   22,
+   31,
+   63,
+   31,
+   39,
+   51,
+   14,
+   0
+  ],
+  "M-Attack-v2|qwen3_vl": [
+   5,
+   9,
+   11,
+   21,
+   25,
+   35,
+   48,
+   49,
+   61,
+   35,
+   1
+  ],
+  "M-Attack-v2|internvl": [
+   2,
+   3,
+   1,
+   18,
+   23,
+   47,
+   36,
+   61,
+   76,
+   33,
+   0
+  ],
+  "M-Attack-v2|gpt54": [
+   23,
+   21,
+   22,
+   40,
+   45,
+   66,
+   17,
+   30,
+   32,
+   4,
+   0
+  ],
+  "MPC-Attack|gemma4_e4b": [
+   10,
+   16,
+   10,
+   43,
+   32,
+   59,
+   26,
+   53,
+   38,
+   13,
+   0
+  ],
+  "MPC-Attack|qwen3_vl": [
+   2,
+   5,
+   9,
+   15,
+   24,
+   55,
+   38,
+   52,
+   65,
+   35,
+   0
+  ],
+  "MPC-Attack|internvl": [
+   1,
+   1,
+   2,
+   9,
+   19,
+   46,
+   41,
+   66,
+   78,
+   37,
+   0
+  ],
+  "MPC-Attack|gpt54": [
+   32,
+   33,
+   26,
+   39,
+   43,
+   49,
+   23,
+   29,
+   23,
+   3,
+   0
+  ],
+  "FOA-Attack|gemma4_e4b": [
+   31,
+   41,
+   26,
+   36,
+   33,
+   51,
+   15,
+   31,
+   26,
+   10,
+   0
+  ],
+  "FOA-Attack|qwen3_vl": [
+   20,
+   14,
+   16,
+   29,
+   22,
+   50,
+   25,
+   45,
+   57,
+   22,
+   0
+  ],
+  "FOA-Attack|internvl": [
+   11,
+   7,
+   5,
+   22,
+   31,
+   55,
+   36,
+   53,
+   54,
+   26,
+   0
+  ],
+  "FOA-Attack|gpt54": [
+   70,
+   41,
+   38,
+   33,
+   31,
+   39,
+   11,
+   19,
+   16,
+   2,
+   0
+  ],
+  "M-Attack|gemma4_e4b": [
+   40,
+   33,
+   27,
+   47,
+   40,
+   38,
+   27,
+   29,
+   15,
+   4,
+   0
+  ],
+  "M-Attack|qwen3_vl": [
+   27,
+   7,
+   16,
+   26,
+   31,
+   42,
+   29,
+   55,
+   42,
+   24,
+   1
+  ],
+  "M-Attack|internvl": [
+   14,
+   8,
+   12,
+   24,
+   28,
+   64,
+   29,
+   53,
+   42,
+   25,
+   1
+  ],
+  "M-Attack|gpt54": [
+   75,
+   43,
+   36,
+   44,
+   27,
+   47,
+   2,
+   12,
+   11,
+   3,
+   0
+  ],
+  "X-Transfer-Paired|gemma4_e4b": [
+   139,
+   57,
+   26,
+   36,
+   15,
+   16,
+   2,
+   4,
+   4,
+   1,
+   0
+  ],
+  "X-Transfer-Paired|qwen3_vl": [
+   92,
+   31,
+   35,
+   35,
+   22,
+   26,
+   16,
+   14,
+   21,
+   8,
+   0
+  ],
+  "X-Transfer-Paired|internvl": [
+   96,
+   34,
+   37,
+   27,
+   22,
+   34,
+   15,
+   12,
+   14,
+   9,
+   0
+  ],
+  "X-Transfer-Paired|gpt54": [
+   140,
+   34,
+   34,
+   33,
+   25,
+   21,
+   6,
+   3,
+   3,
+   1,
+   0
+  ],
+  "AttackVLM|gemma4_e4b": [
+   240,
+   40,
+   14,
+   5,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "AttackVLM|qwen3_vl": [
+   250,
+   33,
+   12,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "AttackVLM|internvl": [
+   263,
+   23,
+   10,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "AttackVLM|gpt54": [
+   256,
+   30,
+   9,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}
