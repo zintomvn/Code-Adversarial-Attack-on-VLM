@@ -1,2 +1,6 @@
 !*/tests/
 !*/tests/**
+
+# Python bytecode inside re-included tests/
+__pycache__/
+*.pyc

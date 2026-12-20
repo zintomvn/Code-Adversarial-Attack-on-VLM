@@ -68,3 +68,24 @@ api_keys.yaml
 .playwright-mcp/
 reports/*.zip
 skills/*.zip
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.synctex.gz
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# Editor and OS junk
+.vscode/
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+
+# Experiment archives (regenerated from scripts)
+src/exp/*.zip
