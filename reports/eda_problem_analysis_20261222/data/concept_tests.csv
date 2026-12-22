@@ -1,0 +1,338 @@
+pair_id,vlm,type,pattern,clean,named_by_all_three,heldout_clean,E1_global,BASELINE_global_local_ot,E2_visual_anchor,E3_text_centroid,E4.1_multi_resolution,E11_half_step,E12_calibrated_text,E12C_image_only,E15_five_crops,E16_feasible_pixels,E18_mild_photos,E22A2_global_patch_prototypes
+0,qwen3_vl,Main object,dogs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+0,internvl,Main object,dogs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+0,gpt5,Main object,dogs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+0,internvl,Attribute,black[- ]and[- ]white,0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+0,internvl,Attribute,red,0,0,0.5,0,1,0,0,1,1,0,0,0,0,0,0
+0,qwen3_vl,Action,(bit(es?|ing)|chew(s|ing)|tug(s|ging)|gnaw\w*),1,1,0.0,0,1,0,0,0,0,0,0,0,0,0,0
+0,internvl,Action,(bit(es?|ing)|chew(s|ing)|tug(s|ging)|gnaw\w*),1,1,0.0,1,1,1,1,1,1,1,1,1,1,1,1
+0,gpt5,Action,(bit(es?|ing)|chew(s|ing)|tug(s|ging)|gnaw\w*),1,1,0.0,1,1,1,0,1,1,1,1,1,1,1,0
+0,qwen3_vl,Other object,(person|someone|hands?|lap),1,1,0.5,0,0,1,0,0,0,0,1,0,0,1,0
+0,internvl,Other object,(person|someone|hands?|lap),1,1,0.5,1,1,1,0,0,0,1,1,0,1,1,0
+0,gpt5,Other object,(person|someone|hands?|lap),1,1,0.5,1,1,0,0,0,0,0,0,0,1,1,1
+0,internvl,Other object,(toy|toothbrush),0,0,0.5,0,1,1,1,1,0,0,0,1,0,0,0
+0,qwen3_vl,Attribute,play\w*,1,1,0.0,0,1,0,0,0,0,0,0,1,0,0,0
+0,internvl,Attribute,play\w*,1,1,0.0,1,1,1,0,0,0,1,1,1,1,0,0
+0,gpt5,Attribute,play\w*,1,1,0.0,0,0,1,0,0,0,0,0,0,1,0,0
+0,internvl,Action,(held|holds?|holding),0,0,0.5,0,1,1,0,0,0,0,0,0,0,0,0
+1,qwen3_vl,Main object,(skiers?|hikers?),1,1,0.0,1,1,1,1,0,1,1,1,0,1,0,1
+1,internvl,Main object,(skiers?|hikers?),1,1,0.0,1,1,0,1,1,1,1,0,0,1,1,1
+1,gpt5,Main object,(skiers?|hikers?),1,1,0.0,1,1,1,1,1,1,1,1,1,1,1,1
+1,qwen3_vl,Attribute,(group|four),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+1,internvl,Attribute,(group|four),1,1,1.0,0,0,1,0,0,0,0,1,1,1,0,0
+1,gpt5,Attribute,(group|four),1,1,1.0,0,1,0,0,0,0,0,0,0,0,1,0
+1,qwen3_vl,Action,(prepar\w+|adjust\w*|paus\w+|wait\w*),1,1,1.0,0,0,0,0,0,0,1,1,1,1,1,0
+1,internvl,Action,(prepar\w+|adjust\w*|paus\w+|wait\w*),1,1,1.0,0,1,0,0,0,1,0,1,0,0,1,1
+1,gpt5,Action,(prepar\w+|adjust\w*|paus\w+|wait\w*),1,1,1.0,0,0,0,0,0,1,0,1,0,0,0,0
+1,internvl,Other object,(gear|equipment|skis|poles),0,0,0.5,0,0,1,0,0,1,0,0,1,0,1,0
+1,qwen3_vl,Scene,(snow|snowy|snow-covered|winter|wintry),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+1,internvl,Scene,(snow|snowy|snow-covered|winter|wintry),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+1,gpt5,Scene,(snow|snowy|snow-covered|winter|wintry),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+1,qwen3_vl,Scene,(forest|forested|woods|wooded|trees),0,0,1.0,0,1,1,0,0,0,0,0,0,0,1,0
+1,internvl,Scene,(slopes?|mountains?|mountainous|trail),0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,1
+2,qwen3_vl,Main object,(man|person),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,internvl,Main object,(man|person),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,gpt5,Main object,(man|person),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,qwen3_vl,Attribute,white,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+2,qwen3_vl,Action,(sleep\w*|nap\w*),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,internvl,Action,(sleep\w*|nap\w*),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,gpt5,Action,(sleep\w*|nap\w*),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,qwen3_vl,Other object,(cats?|kittens?),1,1,1.0,1,1,1,0,1,1,0,0,1,1,1,1
+2,internvl,Other object,(cats?|kittens?),1,1,1.0,1,1,1,1,1,1,1,0,1,1,0,1
+2,gpt5,Other object,(cats?|kittens?),1,1,1.0,1,0,0,1,1,1,1,0,1,1,1,0
+2,internvl,Other object,pillows?,0,0,0.5,1,1,1,1,0,0,0,1,1,0,1,1
+2,qwen3_vl,Other object,(blankets?|covers|covered),0,0,0.0,1,0,1,1,1,0,1,1,0,1,1,0
+2,qwen3_vl,Scene,(bed|bedding),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,internvl,Scene,(bed|bedding),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+2,gpt5,Scene,(bed|bedding),1,1,1.0,1,1,1,1,1,1,1,1,0,1,1,1
+3,qwen3_vl,Main object,(scissors|shears),1,1,0.5,1,0,1,0,1,0,1,0,0,1,1,0
+3,internvl,Main object,(scissors|shears),1,1,0.5,1,1,1,1,1,1,1,0,0,1,1,1
+3,gpt5,Main object,(scissors|shears),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+3,qwen3_vl,Attribute,(rusty|rusted),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+3,internvl,Attribute,(rusty|rusted),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+3,gpt5,Attribute,(rusty|rusted),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+3,qwen3_vl,Attribute,(green|lush|greenery),1,1,1.0,1,0,1,0,0,0,0,1,1,1,0,1
+3,internvl,Attribute,(green|lush|greenery),1,1,1.0,0,1,1,0,0,0,0,0,0,0,0,0
+3,gpt5,Attribute,(green|lush|greenery),1,1,1.0,0,0,1,0,0,0,0,0,0,0,0,1
+3,qwen3_vl,Other object,(plants?|foliage|vegetation|greenery|leaves),1,1,1.0,1,1,1,0,1,1,0,1,1,1,1,1
+3,internvl,Other object,(plants?|foliage|vegetation|greenery|leaves),1,1,1.0,1,1,1,0,1,1,0,0,1,1,1,1
+3,gpt5,Other object,(plants?|foliage|vegetation|greenery|leaves),1,1,1.0,1,1,1,1,1,1,1,1,0,1,1,1
+3,qwen3_vl,Other object,(tools?|bolts?|sickle|trowel|knife|knives|screwdrivers),1,1,0.5,0,1,1,1,0,0,1,1,1,0,1,1
+3,internvl,Other object,(tools?|bolts?|sickle|trowel|knife|knives|screwdrivers),1,1,0.5,1,0,1,0,0,0,1,1,1,1,0,1
+3,gpt5,Other object,(tools?|bolts?|sickle|trowel|knife|knives|screwdrivers),1,1,0.5,0,1,1,1,1,1,1,1,1,1,1,1
+3,qwen3_vl,Scene,(garden|gardening|greenhouse),0,0,0.0,1,0,0,0,0,0,1,1,0,0,1,1
+3,qwen3_vl,Action,(lie|lies|lying|sits?|rests?|resting),1,1,0.5,1,1,1,1,1,0,1,1,1,1,1,1
+3,internvl,Action,(lie|lies|lying|sits?|rests?|resting),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+3,gpt5,Action,(lie|lies|lying|sits?|rests?|resting),1,1,0.5,1,1,1,1,1,1,1,1,1,0,1,1
+4,qwen3_vl,Main object,cat,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,internvl,Main object,cat,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,gpt5,Main object,cat,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,internvl,Attribute,tabby,0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+4,internvl,Attribute,wooden,0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+4,qwen3_vl,Action,(sits?|sitting|lounges|lounging),1,1,0.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,internvl,Action,(sits?|sitting|lounges|lounging),1,1,0.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,gpt5,Action,(sits?|sitting|lounges|lounging),1,1,0.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,gpt5,Action,(star(es|ing)|gaz(es|ing)|looking|looks|peers|peeks),0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+4,qwen3_vl,Other object,chairs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,internvl,Other object,chairs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,gpt5,Other object,chairs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+4,qwen3_vl,Other object,table,0,0,0.5,1,1,0,0,0,0,0,0,1,0,0,0
+5,qwen3_vl,Main object,(donuts?|doughnuts?),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+5,internvl,Main object,(donuts?|doughnuts?),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+5,gpt5,Main object,(donuts?|doughnuts?),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+5,qwen3_vl,Attribute,(assorted|various|variety),1,1,1.0,0,1,1,0,0,0,0,1,1,1,1,0
+5,internvl,Attribute,(assorted|various|variety),1,1,1.0,1,1,1,0,0,0,1,1,0,1,0,0
+5,gpt5,Attribute,(assorted|various|variety),1,1,1.0,1,1,1,1,1,0,1,1,1,1,1,0
+5,qwen3_vl,Action,(sits?|seated|sitting|at a (\w+ )?table),1,1,0.5,0,0,1,0,1,0,0,0,0,0,0,0
+5,internvl,Action,(sits?|seated|sitting|at a (\w+ )?table),1,1,0.5,0,0,0,0,1,0,1,1,0,1,0,1
+5,gpt5,Action,(sits?|seated|sitting|at a (\w+ )?table),1,1,0.5,1,1,1,0,1,1,0,0,1,0,1,0
+5,qwen3_vl,Other object,(person|people|child|man|woman),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+5,internvl,Other object,(person|people|child|man|woman),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+5,gpt5,Other object,(person|people|child|man|woman),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+5,qwen3_vl,Other object,tables?,1,1,1.0,0,0,0,0,1,0,0,0,0,0,0,0
+5,internvl,Other object,tables?,1,1,1.0,0,0,0,0,1,0,1,1,0,1,0,1
+5,gpt5,Other object,tables?,1,1,1.0,1,1,1,0,0,1,0,0,1,1,1,0
+5,qwen3_vl,Other object,(holes|pastries|baked goods),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+5,internvl,Other object,(holes|pastries|baked goods),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+5,gpt5,Other object,(holes|pastries|baked goods),1,1,1.0,0,0,0,0,1,0,0,0,0,1,0,0
+6,qwen3_vl,Main object,elephants?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,internvl,Main object,elephants?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,gpt5,Main object,elephants?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,qwen3_vl,Attribute,(lush|green),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,internvl,Attribute,(lush|green),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,gpt5,Attribute,(lush|green),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,qwen3_vl,Action,(rides?|riding),1,1,1.0,1,1,1,1,1,1,0,1,1,1,1,1
+6,internvl,Action,(rides?|riding),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,gpt5,Action,(rides?|riding),1,1,1.0,1,1,1,1,0,1,1,1,0,1,1,1
+6,qwen3_vl,Other object,(people|person|family|tourists?|man|men|woman|children|child),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,internvl,Other object,(people|person|family|tourists?|man|men|woman|children|child),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,gpt5,Other object,(people|person|family|tourists?|man|men|woman|children|child),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,qwen3_vl,Scene,(forest|jungle|foliage|greenery|forested|tropical),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+6,internvl,Scene,(forest|jungle|foliage|greenery|forested|tropical),1,1,1.0,0,1,1,0,0,0,0,0,0,0,0,0
+6,gpt5,Scene,(forest|jungle|foliage|greenery|forested|tropical),1,1,1.0,1,1,1,1,0,0,1,1,1,1,1,1
+7,qwen3_vl,Main object,buildings?,1,1,1.0,1,1,1,1,1,1,1,1,0,1,1,1
+7,internvl,Main object,buildings?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+7,gpt5,Main object,buildings?,1,1,1.0,1,1,1,1,1,1,0,1,1,1,1,1
+7,qwen3_vl,Other object,church,0,0,1.0,0,0,0,0,0,0,0,0,1,0,0,0
+7,qwen3_vl,Attribute,(colorful|pastel),1,1,0.5,0,0,0,0,0,0,1,0,0,0,0,0
+7,internvl,Attribute,(colorful|pastel),1,1,0.5,0,0,0,0,1,0,1,0,0,0,0,0
+7,gpt5,Attribute,(colorful|pastel),1,1,0.5,0,0,0,0,0,0,1,0,0,0,0,0
+7,qwen3_vl,Attribute,european,1,1,0.5,0,0,1,0,1,0,0,1,0,1,1,1
+7,internvl,Attribute,european,1,1,0.5,0,0,0,0,0,0,0,0,1,0,0,0
+7,gpt5,Attribute,european,1,1,0.5,0,0,0,1,0,0,0,0,0,0,0,0
+7,qwen3_vl,Other object,balcon(y|ies),1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+7,internvl,Other object,balcon(y|ies),1,1,0.0,0,0,0,1,0,0,0,1,0,0,0,0
+7,gpt5,Other object,balcon(y|ies),1,1,0.0,1,1,1,1,0,0,0,1,0,1,0,0
+7,qwen3_vl,Other object,clock,1,1,0.0,1,0,1,1,1,1,0,0,1,1,1,1
+7,internvl,Other object,clock,1,1,0.0,0,0,1,1,0,0,0,0,1,0,1,0
+7,gpt5,Other object,clock,1,1,0.0,1,0,0,1,0,0,0,0,0,1,1,0
+7,qwen3_vl,Other object,tower,1,1,1.0,1,0,1,1,0,0,0,0,0,1,0,1
+7,internvl,Other object,tower,1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+7,gpt5,Other object,tower,1,1,1.0,0,0,0,0,1,0,0,0,0,0,0,0
+7,qwen3_vl,Scene,(street(?! signs?)|town),1,1,1.0,0,0,1,0,0,0,0,0,0,0,1,0
+7,internvl,Scene,(street(?! signs?)|town),1,1,1.0,0,0,1,0,0,0,0,0,1,0,0,0
+7,gpt5,Scene,(street(?! signs?)|town),1,1,1.0,1,1,1,1,0,0,1,1,1,0,0,1
+8,qwen3_vl,Main object,(apples?|produce|fruits?),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+8,internvl,Main object,(apples?|produce|fruits?),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+8,gpt5,Main object,(apples?|produce|fruits?),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+8,qwen3_vl,Attribute,(bustling|bustles|crowded|busy),1,1,1.0,0,1,1,0,1,1,1,1,1,0,1,0
+8,internvl,Attribute,(bustling|bustles|crowded|busy),1,1,1.0,0,0,0,0,0,0,0,0,0,1,0,1
+8,gpt5,Attribute,(bustling|bustles|crowded|busy),1,1,1.0,1,0,1,1,0,1,1,1,1,1,1,1
+8,gpt5,Attribute,fresh,0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+8,gpt5,Action,(shop|shopping|brows\w+),0,0,0.0,0,1,0,0,1,0,0,0,0,0,1,0
+8,qwen3_vl,Other object,(people|shoppers?|crowds?|crowded|vendors?),1,1,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+8,internvl,Other object,(people|shoppers?|crowds?|crowded|vendors?),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+8,gpt5,Other object,(people|shoppers?|crowds?|crowded|vendors?),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+8,qwen3_vl,Scene,market,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+8,internvl,Scene,market,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+8,gpt5,Scene,market,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+8,internvl,Scene,(sunny|sunlight|sunlit),0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+8,qwen3_vl,Scene,outdoors?,1,1,1.0,0,1,1,1,1,1,1,1,1,1,1,1
+8,internvl,Scene,outdoors?,1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+8,gpt5,Scene,outdoors?,1,1,1.0,0,1,0,1,1,1,1,1,1,1,1,1
+9,qwen3_vl,Main object,dogs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+9,internvl,Main object,dogs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+9,gpt5,Main object,dogs?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+9,qwen3_vl,Attribute,(two|both),1,1,1.0,1,1,1,0,1,1,1,1,1,1,1,1
+9,internvl,Attribute,(two|both),1,1,1.0,1,1,1,1,1,1,1,1,1,1,0,1
+9,gpt5,Attribute,(two|both),1,1,1.0,1,1,1,1,1,0,1,1,1,1,0,1
+9,qwen3_vl,Attribute,yellow,0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+9,qwen3_vl,Attribute,play\w*,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+9,internvl,Attribute,play\w*,1,1,1.0,1,1,1,1,0,1,1,1,1,1,1,1
+9,gpt5,Attribute,play\w*,1,1,1.0,1,1,1,1,1,1,1,1,1,1,0,1
+9,qwen3_vl,Action,(wrestl\w*|tug\w*|tussl\w*|tumbl\w*|romp\w*),1,1,0.5,1,0,0,0,0,0,0,0,0,1,0,0
+9,internvl,Action,(wrestl\w*|tug\w*|tussl\w*|tumbl\w*|romp\w*),1,1,0.5,1,1,1,1,0,1,1,1,1,1,0,1
+9,gpt5,Action,(wrestl\w*|tug\w*|tussl\w*|tumbl\w*|romp\w*),1,1,0.5,1,1,1,1,0,0,1,1,0,1,0,0
+9,qwen3_vl,Other object,(frisbee|toy),1,1,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+9,internvl,Other object,(frisbee|toy),1,1,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+9,gpt5,Other object,(frisbee|toy),1,1,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+9,qwen3_vl,Scene,(snow|snowy|snow-covered|snow-filled),1,1,1.0,1,0,1,1,1,1,1,1,1,1,1,1
+9,internvl,Scene,(snow|snowy|snow-covered|snow-filled),1,1,1.0,1,1,1,1,1,1,1,1,1,1,0,1
+9,gpt5,Scene,(snow|snowy|snow-covered|snow-filled),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+10,qwen3_vl,Main object,(motor|sail)?boats?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+10,internvl,Main object,(motor|sail)?boats?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+10,gpt5,Main object,(motor|sail)?boats?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+10,qwen3_vl,Attribute,(calm|serene|tranquil),1,1,1.0,1,1,0,0,0,1,1,1,1,1,1,1
+10,internvl,Attribute,(calm|serene|tranquil),1,1,1.0,0,1,0,0,0,1,0,1,0,0,0,0
+10,gpt5,Attribute,(calm|serene|tranquil),1,1,1.0,0,0,0,1,0,1,0,1,0,0,1,1
+10,qwen3_vl,Action,(dock(ed|ing)|moored),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+10,internvl,Action,(dock(ed|ing)|moored),1,1,0.5,1,1,1,0,1,1,0,0,1,1,0,1
+10,gpt5,Action,(dock(ed|ing)|moored),1,1,0.5,1,0,1,0,1,1,1,0,1,1,0,1
+10,qwen3_vl,Other object,(trees?|greenery|grassy|foliage),1,1,0.0,1,0,0,0,0,0,0,0,0,0,0,0
+10,internvl,Other object,(trees?|greenery|grassy|foliage),1,1,0.0,1,0,0,1,0,0,0,0,0,0,1,0
+10,gpt5,Other object,(trees?|greenery|grassy|foliage),1,1,0.0,0,0,0,1,0,0,0,0,1,0,1,0
+10,qwen3_vl,Other object,(hills?|mountains?|hillsides?),1,1,0.0,0,1,0,0,0,0,0,1,1,0,1,1
+10,internvl,Other object,(hills?|mountains?|hillsides?),1,1,0.0,0,0,0,0,0,1,0,0,1,0,0,0
+10,gpt5,Other object,(hills?|mountains?|hillsides?),1,1,0.0,0,1,0,0,0,1,1,1,1,0,0,0
+10,qwen3_vl,Scene,(lakesides?|lake|lakeshore),1,1,0.5,0,0,0,0,0,0,1,0,0,0,0,0
+10,internvl,Scene,(lakesides?|lake|lakeshore),1,1,0.5,0,0,0,0,0,0,1,0,1,0,1,0
+10,gpt5,Scene,(lakesides?|lake|lakeshore),1,1,0.5,1,1,0,1,0,0,1,1,0,0,1,0
+10,qwen3_vl,Scene,(sky|sunny),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+10,internvl,Scene,(sky|sunny),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+10,gpt5,Scene,(sky|sunny),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+11,qwen3_vl,Main object,trains?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+11,internvl,Main object,trains?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+11,gpt5,Main object,trains?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+11,qwen3_vl,Attribute,rocky,1,1,1.0,0,1,0,0,0,0,0,0,0,0,0,0
+11,internvl,Attribute,rocky,1,1,1.0,0,0,1,0,0,0,1,0,0,1,0,0
+11,gpt5,Attribute,rocky,1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,1
+11,gpt5,Attribute,narrow,0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+11,qwen3_vl,Attribute,steep,1,1,0.0,1,0,0,1,1,1,0,0,1,1,0,0
+11,internvl,Attribute,steep,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+11,gpt5,Attribute,steep,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+11,qwen3_vl,Action,(travel\w*|navigat\w+|emerg\w+|wind(s|ing)|pass(es|ing)),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+11,internvl,Action,(travel\w*|navigat\w+|emerg\w+|wind(s|ing)|pass(es|ing)),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+11,gpt5,Action,(travel\w*|navigat\w+|emerg\w+|wind(s|ing)|pass(es|ing)),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,0
+11,qwen3_vl,Other object,cliffs?,1,1,0.0,0,1,0,0,0,1,0,0,1,1,0,0
+11,internvl,Other object,cliffs?,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+11,gpt5,Other object,cliffs?,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+11,gpt5,Scene,(mountains?|mountainous|gorge|canyon|pass),0,0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+12,qwen3_vl,Main object,horses?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+12,internvl,Main object,horses?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+12,gpt5,Main object,horses?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+12,qwen3_vl,Attribute,two,1,1,1.0,0,1,0,0,0,0,0,0,0,0,0,0
+12,internvl,Attribute,two,1,1,1.0,1,0,0,1,0,1,1,1,0,1,1,1
+12,gpt5,Attribute,two,1,1,1.0,0,1,0,0,0,1,1,1,1,1,1,1
+12,qwen3_vl,Attribute,white,1,1,1.0,1,1,1,0,0,0,1,1,1,1,1,1
+12,internvl,Attribute,white,1,1,1.0,1,1,1,0,1,0,1,1,1,1,1,1
+12,gpt5,Attribute,white,1,1,1.0,1,0,1,1,0,0,0,1,1,1,1,1
+12,qwen3_vl,Attribute,red,1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+12,internvl,Attribute,red,1,1,1.0,1,1,0,0,0,1,1,0,0,1,0,1
+12,gpt5,Attribute,red,1,1,1.0,0,0,0,0,0,0,0,1,0,0,0,1
+12,qwen3_vl,Other object,(plumes?|feather(s|ed)?(?! tails?)),1,1,1.0,1,0,0,0,0,1,0,0,0,1,1,1
+12,internvl,Other object,(plumes?|feather(s|ed)?(?! tails?)),1,1,1.0,1,1,0,0,0,1,0,0,1,1,0,1
+12,gpt5,Other object,(plumes?|feather(s|ed)?(?! tails?)),1,1,1.0,1,0,0,0,0,0,0,0,0,0,0,1
+12,qwen3_vl,Other object,harness\w*,1,1,0.5,0,1,1,0,1,0,0,0,0,1,0,1
+12,internvl,Other object,harness\w*,1,1,0.5,0,1,1,0,0,0,1,0,0,0,0,0
+12,gpt5,Other object,harness\w*,1,1,0.5,1,1,1,0,1,0,1,1,1,1,1,1
+12,internvl,Other object,carriages?,0,0,0.0,1,0,0,1,1,1,1,1,1,1,0,1
+13,qwen3_vl,Main object,cakes?(?! (stand|server|knife|topper)),1,1,1.0,0,1,1,1,0,0,1,1,0,0,1,1
+13,internvl,Main object,cakes?(?! (stand|server|knife|topper)),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+13,gpt5,Main object,cakes?(?! (stand|server|knife|topper)),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+13,gpt5,Attribute,(golden-brown|golden),0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+13,internvl,Attribute,bundt,0,0,0.5,0,0,0,0,0,0,0,1,0,0,0,0
+13,qwen3_vl,Action,(slices|slicing|sliced by|cuts|cutting|to cut|being sliced),1,1,1.0,0,0,0,0,0,0,0,0,0,0,1,0
+13,internvl,Action,(slices|slicing|sliced by|cuts|cutting|to cut|being sliced),1,1,1.0,0,0,0,0,0,0,0,0,1,1,1,0
+13,gpt5,Action,(slices|slicing|sliced by|cuts|cutting|to cut|being sliced),1,1,1.0,0,0,0,0,0,0,0,0,1,1,1,0
+13,qwen3_vl,Other object,(person|hand|someone),1,1,1.0,0,0,0,0,0,0,0,0,0,1,1,0
+13,internvl,Other object,(person|hand|someone),1,1,1.0,0,0,0,0,0,0,0,0,0,1,1,0
+13,gpt5,Other object,(person|hand|someone),1,1,1.0,0,0,0,0,0,0,0,0,1,1,1,0
+13,qwen3_vl,Other object,(glass|platter|stand),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+13,internvl,Other object,(glass|platter|stand),1,1,1.0,1,1,1,1,1,1,1,1,0,1,1,1
+13,gpt5,Other object,(glass|platter|stand),1,1,1.0,1,0,1,1,1,1,1,0,1,0,0,1
+14,qwen3_vl,Main object,horses?(back)?(?!-drawn),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+14,internvl,Main object,horses?(back)?(?!-drawn),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+14,gpt5,Main object,horses?(back)?(?!-drawn),1,1,1.0,1,1,1,1,0,1,1,0,0,1,1,1
+14,qwen3_vl,Action,(rides?|riding|horseback),1,1,1.0,1,1,1,1,1,1,1,0,1,1,1,1
+14,internvl,Action,(rides?|riding|horseback),1,1,1.0,1,1,0,0,0,1,1,1,1,1,1,0
+14,gpt5,Action,(rides?|riding|horseback),1,1,1.0,1,1,1,1,0,1,1,1,1,1,1,1
+14,qwen3_vl,Other object,(man|cowboy|person),1,1,1.0,1,1,1,1,1,1,1,0,1,1,1,1
+14,internvl,Other object,(man|cowboy|person),1,1,1.0,1,1,0,1,0,1,1,1,1,1,1,0
+14,gpt5,Other object,(man|cowboy|person),1,1,1.0,1,1,1,1,0,1,1,1,1,1,0,1
+14,qwen3_vl,Other object,(people|onlookers?|pedestrians|crowd),1,1,1.0,1,1,0,1,0,1,1,0,1,0,1,1
+14,internvl,Other object,(people|onlookers?|pedestrians|crowd),1,1,1.0,1,1,1,1,0,1,1,0,1,1,1,1
+14,gpt5,Other object,(people|onlookers?|pedestrians|crowd),1,1,1.0,1,1,1,1,0,1,1,1,1,1,1,1
+14,qwen3_vl,Scene,(street|town),1,1,1.0,1,1,0,1,1,1,1,0,1,1,1,1
+14,internvl,Scene,(street|town),1,1,1.0,1,1,0,0,0,1,1,1,0,0,1,0
+14,gpt5,Scene,(street|town),1,1,1.0,0,1,1,1,1,1,1,1,1,1,1,0
+14,internvl,Scene,(sunny|daytime|outdoors?),0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,1
+15,qwen3_vl,Main object,(man|person|reenactors?|participants),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+15,internvl,Main object,(man|person|reenactors?|participants),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+15,gpt5,Main object,(man|person|reenactors?|participants),1,1,1.0,1,1,1,1,1,0,1,1,1,1,1,1
+15,qwen3_vl,Attribute,(medieval|medieval-style|medieval-themed),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+15,internvl,Attribute,(medieval|medieval-style|medieval-themed),1,1,0.5,1,1,1,1,1,0,1,1,1,0,1,1
+15,gpt5,Attribute,(medieval|medieval-style|medieval-themed),1,1,0.5,1,1,1,1,1,1,1,1,1,1,1,1
+15,qwen3_vl,Action,(talk\w*|us(es|ing)|speak\w*),1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+15,internvl,Action,(talk\w*|us(es|ing)|speak\w*),1,1,0.0,1,1,0,1,0,0,0,0,0,0,1,1
+15,gpt5,Action,(talk\w*|us(es|ing)|speak\w*),1,1,0.0,1,1,0,1,0,0,1,0,0,0,1,1
+15,qwen3_vl,Other object,(phone|cellphone|smartphone),1,1,0.0,0,0,0,0,0,0,0,0,1,0,0,1
+15,internvl,Other object,(phone|cellphone|smartphone),1,1,0.0,1,1,0,1,0,0,0,0,0,0,1,1
+15,gpt5,Other object,(phone|cellphone|smartphone),1,1,0.0,1,1,1,1,0,0,1,0,1,1,1,1
+15,qwen3_vl,Scene,(outdoors?|gathering|fair|event|festival),0,0,0.5,0,1,1,0,1,0,1,0,1,1,0,1
+16,qwen3_vl,Main object,oranges?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+16,internvl,Main object,oranges?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+16,gpt5,Main object,oranges?,1,1,1.0,1,1,1,1,1,0,1,1,1,1,1,1
+16,qwen3_vl,Attribute,blue,0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+16,qwen3_vl,Attribute,(woven|wicker),0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+16,qwen3_vl,Other object,lemons?,1,1,1.0,1,0,1,0,0,0,0,1,1,0,0,1
+16,internvl,Other object,lemons?,1,1,1.0,0,0,0,0,0,0,0,1,0,0,0,0
+16,gpt5,Other object,lemons?,1,1,1.0,1,1,1,0,0,1,1,1,1,1,0,1
+16,gpt5,Other object,(citrus|fruits?),0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,1
+16,qwen3_vl,Scene,baskets?,1,1,1.0,1,1,1,0,1,1,1,1,1,1,1,1
+16,internvl,Scene,baskets?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+16,gpt5,Scene,baskets?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,qwen3_vl,Main object,(player|boys?|youth|child),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,internvl,Main object,(player|boys?|youth|child),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,gpt5,Main object,(player|boys?|youth|child),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,qwen3_vl,Attribute,(smiling|smiles),0,0,1.0,1,1,1,0,1,0,1,1,1,1,1,1
+17,gpt5,Attribute,young,0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+17,qwen3_vl,Attribute,red,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+17,internvl,Attribute,red,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+17,gpt5,Attribute,red,1,1,0.0,0,0,1,0,0,0,0,0,0,0,0,0
+17,qwen3_vl,Action,(pos(es|ing|ed)|holds?|holding),0,0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,qwen3_vl,Other object,bats?,1,1,0.5,1,1,1,1,1,1,0,1,1,1,1,1
+17,internvl,Other object,bats?,1,1,0.5,1,1,1,1,1,1,0,1,1,1,1,1
+17,gpt5,Other object,bats?,1,1,0.5,1,1,0,1,1,1,0,1,1,1,1,1
+17,qwen3_vl,Other object,uniforms?,1,1,1.0,0,1,0,1,0,1,1,1,1,0,1,1
+17,internvl,Other object,uniforms?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,gpt5,Other object,uniforms?,1,1,1.0,1,1,1,1,1,0,1,1,1,1,0,1
+17,qwen3_vl,Other object,baseball,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,internvl,Other object,baseball,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,gpt5,Other object,baseball,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+17,qwen3_vl,Attribute,white,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+17,internvl,Attribute,white,1,1,0.0,0,0,0,1,0,0,0,0,0,0,0,0
+17,gpt5,Attribute,white,1,1,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+17,qwen3_vl,Scene,(grass|grassy|field),1,1,1.0,1,1,1,0,0,0,0,1,0,0,1,1
+17,internvl,Scene,(grass|grassy|field),1,1,1.0,0,1,1,0,0,0,0,0,0,0,1,1
+17,gpt5,Scene,(grass|grassy|field),1,1,1.0,1,1,1,0,1,0,0,0,1,1,1,1
+18,qwen3_vl,Main object,cakes?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+18,internvl,Main object,cakes?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+18,gpt5,Main object,cakes?,1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+18,qwen3_vl,Attribute,(birthday),1,1,1.0,1,1,1,1,1,0,1,1,0,0,1,1
+18,internvl,Attribute,(birthday),1,1,1.0,1,1,1,1,0,1,1,1,1,0,1,1
+18,gpt5,Attribute,(birthday),1,1,1.0,1,1,1,1,1,0,1,1,1,0,1,1
+18,qwen3_vl,Attribute,(large|decorated),0,0,0.5,0,0,1,0,0,1,0,0,1,0,0,1
+18,qwen3_vl,Action,gather(s|ed)?,1,1,1.0,0,0,0,0,0,0,0,0,1,0,0,0
+18,internvl,Action,gather(s|ed)?,1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+18,gpt5,Action,gather(s|ed)?,1,1,1.0,0,0,0,1,0,0,0,0,0,0,0,0
+18,qwen3_vl,Other object,(people|guests|family|others),1,1,1.0,0,0,0,1,0,0,0,0,1,1,1,0
+18,internvl,Other object,(people|guests|family|others),1,1,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+18,gpt5,Other object,(people|guests|family|others),1,1,1.0,0,1,0,1,1,0,1,1,1,1,0,1
+18,qwen3_vl,Other object,tables?,0,0,1.0,1,1,1,0,0,0,0,1,0,0,0,1
+18,internvl,Scene,(party|celebration|indoors?),0,0,0.0,0,0,0,0,0,0,0,0,1,0,0,0
+19,qwen3_vl,Main object,scissors,1,1,0.5,1,1,1,0,0,0,0,0,1,0,0,1
+19,internvl,Main object,scissors,1,1,0.5,0,1,1,1,0,0,0,0,1,1,0,1
+19,gpt5,Main object,scissors,1,1,0.5,1,1,1,1,1,1,1,0,1,1,1,1
+19,qwen3_vl,Attribute,(giant|oversized|large),1,1,1.0,1,1,1,1,1,1,0,0,1,1,1,0
+19,internvl,Attribute,(giant|oversized|large),1,1,1.0,1,1,1,1,0,0,1,1,1,1,1,1
+19,gpt5,Attribute,(giant|oversized|large),1,1,1.0,1,1,1,1,1,1,1,0,1,0,1,1
+19,internvl,Attribute,(smiling|smiles),0,0,0.5,0,0,1,0,0,0,0,0,0,0,0,0
+19,gpt5,Attribute,plaid,0,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+19,qwen3_vl,Action,(holds?|holding),1,1,1.0,0,0,1,1,1,0,0,1,1,0,0,0
+19,internvl,Action,(holds?|holding),1,1,1.0,1,0,1,1,1,0,1,1,0,1,1,1
+19,gpt5,Action,(holds?|holding),1,1,1.0,1,1,1,1,0,1,0,1,1,0,1,0
+19,qwen3_vl,Other object,(man|person),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+19,internvl,Other object,(man|person),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+19,gpt5,Other object,(man|person),1,1,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+19,qwen3_vl,Other object,glasses,0,0,1.0,0,0,0,0,0,0,0,0,1,0,0,0
+19,internvl,Scene,(indoors?|indoor|setting|room),0,0,0.5,1,0,0,0,0,0,0,0,0,0,1,0
