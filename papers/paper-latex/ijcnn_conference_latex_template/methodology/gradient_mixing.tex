@@ -1,0 +1,17 @@
+\subsection{Gradient mixing}
+\label{sec:gradient_mixing}
+
+Global and local feature objectives may yield gradients of different magnitudes. To control their relative contribution, we compute $\mathbf g_c=\nabla_\delta(\mathcal L_G+\mathcal L_{\mathrm{OSR}})$ and $\mathbf g_f=\nabla_\delta(\mathcal L_E+\lambda_R\mathcal L_R)$ after propagating the view gradients back to the original image coordinates. We choose the adaptive weight in \eqref{eq:total_loss} as
+\begin{equation}
+    \gamma_r=\rho\frac{\|\mathbf g_c\|_2}{\|\mathbf g_f\|_2},
+    \qquad
+    \mathbf g^r=\mathbf g_c+\gamma_r\mathbf g_f,
+    \label{eq:mixed_gradient}
+\end{equation}
+where $\rho$ specifies the relative norm of the fine-grained contribution. If $\mathbf g_f=0$, we set $\gamma_r=0$. Treating $\gamma_r$ as fixed during the update, $\mathbf g^r$ is the gradient of the step-wise total loss in \eqref{eq:total_loss}. We update the perturbation by projected sign descent:
+\begin{equation}
+    \delta^{r+1}=\mathcal P_{\mathcal B}
+        \big(\delta^r-\alpha\,\operatorname{sign}(\mathbf g^r)\big),
+    \label{eq:perturbation_update}
+\end{equation}
+where $\alpha$ is the step size and $\mathcal P_{\mathcal B}$ projects onto the feasible set in \eqref{eq:total_loss}. Starting from $\delta^0=0$, the target anchors and transport assignments are recomputed at each iteration until the final adversarial image is obtained.

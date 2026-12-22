@@ -9,4 +9,150 @@ có thể chỉnh parameter id từ đâu tới đâu để biết là chạy t�
 tất cả code thì gom vào một file và lệnh chạy đầy đủ để tôi chạy dài
 
 
+role: bạn là một AI researcher 
+context: hiện tại tôi đang cần chạy 1000 ảnh adversarial attack với baseline ert
+hiện giờ đã có 200 ảnh trong exp 31
+đang chạy 300 samples
+task: 
+- 
+- ảnh phải được đồng bộ qua drive 
+
+
+RULE check:
+- ảnh adversarial đã được lưu lại khi chạy xong 
+- 
+
+
+Những chỗ phải sửa:
+
+┌────────────────────────────────┬─────────────────────────────┬──────────────────────────────────────────────────┐
+│              Chỗ               │          Hiện tại           │                     Cần đổi                      │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py: RANGE_START,    │ 200, 500                    │ 500, 1000. chunk_grid neo theo RANGE_START, nên  │
+│ RANGE_END                      │                             │ số chunk tự đánh lại từ 1.                       │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py: DRIVE_BASE      │ Exp29_N500                  │ Exp29_N1000, để không lẫn với dữ liệu cũ.        │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py: INPUTS_ZIP_NAME │ exp29_pairs200_499.zip      │ exp29_pairs500_999.zip. Sha256 và kích thước     │
+│                                │                             │ được build_n500.py ghi lại tự động.              │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│                                │ A = 200 đến 349, B = 350    │ Thêm lane mới, ví dụ C, D, E, F, mỗi lane 125    │
+│ exp29_core.py: LANES           │ đến 499                     │ pair. Làn A và B cũ không dùng lại được vì kiểm  │
+│                                │                             │ tra dải.                                         │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_core.py:                 │ thư mục gốc trên Drive hiện │ ID thư mục gốc của Drive tài khoản Google mới,   │
+│ DRIVE_ROOT_FILE_ID             │  tại                        │ hoặc dùng lại ID cũ nếu bạn chia sẻ thư mục đó   │
+│                                │                             │ cho tài khoản kia với quyền chỉnh sửa.           │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ exp29_run.py dòng 97 và 99     │ báo lỗi nếu zip không đúng  │ Đổi thông báo, logic lấy từ RANGE_*.             │
+│                                │ pair 200 đến 499            │                                                  │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ Template notebook              │ tiêu đề, văn bản và         │ Cập nhật tiêu đề, dropdown lane và nội dung.     │
+│                                │ dropdown nói 200 đến 499    │                                                  │
+├────────────────────────────────┼─────────────────────────────┼──────────────────────────────────────────────────┤
+│ tests/test_exp29_n500_prep.py  │ giả định 300 pair           │ Cập nhật theo dải mới.                           │
+└────────────────────────────────┴─────────────────────────────┴──────────────────────────────────────────────────┘
+
+
+
+Paper
+
+# Methodology
+
+role: you are an AI researcher 
+Dùng skill research trong @skills/AI-Research-SKILLs-main/ dựa vào code và method trong các experiment  
+context: đọc các paper trong Baseline paper và lấy đó làm format 
+bám theo format trong 
+- Code-Adversarial-Attack-on-VLM\papers\latex\ijcnn_conference_latex_template\IEEEtran_HOWTO.pdf
+- papers trong folder papers\Baseline papers, dùng format của FOA Attack, M-Attack, M-Attack-V2
+task: viết cho tôi phần methodology cho paper dựa vào các phần tôi đã chia sẵn trong papers\paper-latex\ijcnn_conference_latex_template\main.tex
+contraint: 
+- tách ra thành folder để ghi cho phần methodology trong latex không ghi chung vào một file main.tex
+- viết giống các paper
+- trình bày khoa học, văn phong phải tựa tựa các paper trước đó không chế
+- chạy xong thì check lại bằng model gpt 6.2 sol high và đánh giá, sửa lại nếu chưa đạt
+
+
+
+# Problem Analysis + Infor
+
+role: you are an AI researcher 
+Dùng skill research trong `@skills/AI-Research-SKILLs-main/` dựa vào code và related work trong các experiment  
+context: đọc các paper trong Baseline paper và lấy đó làm format 
+bám theo format trong 
+- Code-Adversarial-Attack-on-VLM\papers\latex\ijcnn_conference_latex_template\IEEEtran_HOWTO.pdf
+- papers trong folder papers\Baseline papers, dùng format của FOA Attack, M-Attack, M-Attack-V2
+task: viết cho tôi phần related work cho paper dựa vào các phần tôi đã chia sẵn trong papers\paper-latex\ijcnn_conference_latex_template\main.tex
+contraint: 
+- tách ra thành folder để ghi cho phần related_work trong latex không ghi chung vào một file main.tex
+- viết giống các paper
+- trình bày khoa học, văn phong phải tựa tựa các paper trước đó không chế
+- chạy xong thì check lại bằng một sub agent model gpt 6.2 sol high và đánh giá và review đưa ra (không dùng context đã có trong contex), sửa lại nếu chưa đạt
+
+- không viết các phần set up dư trong experiement vào methodology
+- Xem cách hành văn đầy đủ của các paper tôi đưa để đối chứng
+
+role: you are an AI engineer
+Dùng skill research trong `@skills/AI-Research-SKILLs-main/` dựa vào kết quả và code trong các experiment phân tích problem
+context: đọc các paper trong papers/Baseline papers,  papers/samples và lấy đó làm format
+
+task: thêm cho tôi thông tin dưới đây vào paper và lược bỏ các thành phần không liên quan về note của IEEE Student 1
+Lê Minh Đức (Duc Le)
+email: lmduc23@clc.fitus.edu.vn Faculty of Information Technology, University of Science,
+Vietnam National University, Ho Chi Minh City, Vietnam 
+Student 2
+Lê Trường Thịnh (Thinh Le)
+email: ltthinh23@clc.fitus.edu.vn
+Faculty of Information Technology, University of Science,
+Vietnam National University, Ho Chi Minh City, Vietnam
+
+Supervisor:
+Giáo sư Lê Hoài Bắc (Bac Le)
+email: lhbac@fit.edu.vn
+[https://dblp.uni-trier.de/pid/93/5448.html](https://dblp.uni-trier.de/pid/93/5448.html) (xem các paper có thông tin thầy và format lại)
+Faculty of Information Technology, University of Science,
+Vietnam National University, Ho Chi Minh City, Vietnam
+
+Thêm cho tôi phần problem analysis dựa vào phân tích của các paper trước, ghi ra những phần chính (trình bày như analysis trong các paper lớn), ghi những kết quả và insight trọng tâm (có thể lấy paper M-Attack làm ví dụ), thêm có ảnh nhỏ (làm bằng python) về phân tích 
+
+
+contraint: 
+- tách ra thành folder để ghi cho phần problem_analysis trong latex không ghi chung vào một file main.tex
+- viết giống các paper
+- trình bày khoa học, văn phong phải tựa tựa các paper trước đó không chế
+- chạy xong thì check lại bằng một sub agent model gpt 6.3 astra xhigh và đánh giá và review đưa ra nhận xét (không dùng context đã có trong contex), sửa lại nếu chưa đạt 97 điểm (đánh giá lối hành văn khoa học, cấu trúc, những thành phần thừa, 
+- Xem cách hành văn đầy đủ của các paper tôi đưa để đối chứng
+
+
+
+
+
+# Analysis
+
+role: you are an AI engineer
+Dùng skill research trong ``@skills/AI-Research-SKILLs-main/`` dựa vào kết quả và code trong các experiment 
+
+task: 
+Thêm cho tôi phần problem analysis dựa vào phân tích các exp trước exp 26 của các paper trước, ghi ra những phần chính, ghi những kết quả và insight trọng tâm (có thể lấy format trong paper M-Attack về analysis để tìm ra problems làm ví dụ), thêm có ảnh nhỏ (làm bằng python) về phân tích 
+Lưu ý đây là problem analysis để chỉ ra có những problem nào để phương pháp tôi giải quyết (không phải đo thực nghiệm của method)
+
+contraint: 
+- tách ra thành folder để ghi cho phần problem_analysis trong latex không ghi chung vào một file main.tex
+- viết giống các paper
+- trình bày khoa học, văn phong phải tựa tựa các paper trước đó không chế
+- chạy xong thì check lại bằng một sub agent model opus xhigh và đánh giá và review đưa ra nhận xét (không dùng context đã có trong contex), sửa lại nếu chưa đạt 97 điểm (đánh giá lối hành văn khoa học, cấu trúc, những thành phần thừa, 
+- Xem cách hành văn đầy đủ của các paper tôi đưa để đối chứng
+
+
+
+
+
+Tương tự vậy chạy tiếp 500 samples cuối trong datasets chia thành các notebook như sau: 
+- 500 samples chia thành 3 phần: 200 (500-649), 100 , 200, 
+- chia ra 3 notebook, trong đó 2 notebook cho account minhducc2kg chạy 1 notebook 200 samples (500-699) và 100 samples (700, 799) trong desktop 1
+- desktop 2 dùng 1 notebook với account lmduc23@clc 200 samples (800, 999)
+
+contraint: 
+- Khởi động lại notebook để chạy cho hết session 12 giờ
+- 200 samples thì tách ra 2 đợt chạy 
 
