@@ -1,0 +1,14 @@
+\section{Methodology}
+\label{sec:methodology}
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/methodology_visualization_v2.pdf}
+    \caption{Schematic overview of OR-ERT. Coarse-grained alignment combines global attraction and orthogonal repulsion, while fine-grained alignment transports adversarial patches to caption-grounded nodes. The gradients are mixed for perturbation optimization. Every branch uses the same surrogate ensemble. The source anchor and target nodes are computed from the full clean images, and graph links illustrate entity endpoint connectivity.}
+    \label{fig:methodology}
+\end{figure*}
+
+\input{methodology/preliminaries}
+\input{methodology/coarse_alignment}
+\input{methodology/fine_alignment}
+\input{methodology/gradient_mixing}
