@@ -1,0 +1,153 @@
+\section{Problem Analysis}
+\label{sec:problem_analysis}
+
+We investigate which target content is lost when perturbations optimized on surrogate CLIP models are transferred to unseen VLMs, and how local alignment interacts with the global objective. For 20 image pairs, we optimize a single-crop version of the global objective in Section~\ref{sec:coarse_alignment}, which combines attraction to the target and repulsion from the source, and compare how three VLMs caption the clean target and the adversarial image. We observe two problems: 1) the captions retain the main object of the target but often omit the content around it; and 2) the gradient of a local loss based on visual prototypes can oppose the repulsion term of the global objective.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/problem_analysis_v2.pdf}
+    \caption{Analysis on 20 image pairs. (a) Target concepts mentioned in the captions of clean targets and of adversarial images from the global objective. (b) Cosine similarity between the gradient of the added prototype loss and the attraction, repulsion, and global gradients.}
+    \label{fig:problem_analysis}
+\end{figure}
+
+\noindent\textbf{Object bias and compositional drift.}
+From the VLM captions of each clean target, we manually list the main object, which all three VLMs name, and the attributes, actions, other objects, and scene mentioned with it. For each VLM, we measure by keyword matching how often its captions mention the concepts that the other two name for the clean target. As shown in Fig.~\ref{fig:problem_analysis}(a), 97\% of the adversarial captions still name the main object, whereas the mention rate of the remaining concepts falls from 86\% on clean targets to 55\%, with the largest drop for attributes (80\% to 41\%). The gap narrows but remains when two VLMs not used to build the lists caption the clean targets (71\%). For example, when the target shows a person cutting a cake, one VLM describes the adversarial image as ``A cake with a decorative topper sits on a table~\ldots'', without the person or the action. We refer to this loss of content around a preserved main object as compositional drift. It is consistent with the object bias of CLIP~\cite{schrodi2025two}, and weak attribute binding and relational understanding~\cite{yuksekgonul2023when} may also contribute. Local alignment with visual clusters does not resolve the drift: the rate for the remaining concepts is 57\% with the local loss of FOA-Attack~\cite{jia2025foa} added, and 55\% with a prototype loss that pulls adversarial patches towards $k$-means centers of the target patches. A possible reason is that visual clusters do not identify the entities they depict or the relations between them.
+
+\noindent\textbf{Gradient conflict}
+Following~\cite{yu2020gradient}, we regard two gradients as conflicting if their cosine similarity is negative. We examine the prototype loss, which assigns centers to patches according to the clean source image. As shown in Fig.~\ref{fig:problem_analysis}(b), the conflict is mild and concentrated in the repulsion term: over the last 150 iterations, the mean cosine similarity is $-0.16$ with the repulsion gradient, $0.04$ with the attraction gradient, and $-0.04$ with the global gradient. This may occur because the assignment follows the source content that repulsion suppresses. Under a fixed loss weight, the norm ratio of the local to the global gradient also rises from 0.53 to 0.69 during optimization, so the local loss gains influence.
+
+These observations motivate OR-ERT. To reduce compositional drift, it replaces visual clusters with caption-grounded entity nodes and scene nodes, and aligns the relations between entities (Section~\ref{sec:fine_alignment}). To limit the gradient conflict, it recomputes the patch assignment from the current adversarial image and fixes the norm ratio of the local to the global gradient (Section~\ref{sec:gradient_mixing}).
+\section{Methodology}
+\label{sec:methodology}
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/methodology_visualization_v2.pdf}
+    \caption{Overview of ORERT. Coarse-grained alignment combines global attraction and orthogonal repulsion, while fine-grained alignment transports adversarial patches to caption-grounded nodes. The gradients are mixed for perturbation optimization. Every branch uses the same surrogate ensemble. The source anchor and target nodes are computed from the full clean images, and graph links illustrate entity endpoint connectivity.}
+    \label{fig:methodology}
+\end{figure*}
+
+\subsection{Preliminaries}
+\label{sec:preliminaries}
+
+Given a clean source image $x_s$ and target image $x_t$, our goal is to generate an adversarial image $x_a=x_s+\delta$ that induces an unseen VLM to describe the target content. We use an ensemble of $M$ frozen CLIP models~\cite{radford2021clip}. For surrogate $m$, $f_m$ and $h_m$ denote its normalized image and text embeddings, respectively, and $\mathbf H_m(x)$ denotes the patch tokens entering its final vision block. The clean captions $c_s$ and $c_t$ are obtained from an independent LLaVA model~\cite{liu2024improved}. We denote $\ell_2$ normalization by $\widehat{\mathbf u}=\mathbf u/\|\mathbf u\|_2$, with a small denominator floor for numerical stability.
+
+As illustrated in Fig.~\ref{fig:methodology}, ORERT jointly aligns global representations and the local structure of the target image. At iteration $r$, the perturbation is updated by minimizing the following step-wise objective:
+\begin{equation}
+\begin{aligned}
+    &\mathcal L_{}^r
+       =\mathcal L_G+\mathcal L_{\mathrm{OSR}}
+          +\gamma_r(\mathcal L_E+\lambda_R\mathcal L_R),\\
+    &\mathrm{s.t.}\quad \|\delta\|_\infty\leq\epsilon,\quad
+                         x_s+\delta\in[0,255]^{H\times W\times3}.
+\end{aligned}
+\label{eq:total_loss}
+\end{equation}
+The feasible set for the perturbation is denoted by $\mathcal B$. Here, $\mathcal L_G$ and $\mathcal L_{\mathrm{OSR}}$ guide coarse-grained attraction and repulsion, whereas $\mathcal L_E$ and $\mathcal L_R$ align local entities and their relations. The coefficient $\lambda_R$ weights relation alignment, and $\gamma_r$ is determined from the gradient norms and held fixed during the current update (Section~\ref{sec:gradient_mixing}).
+\subsection{The proposed orthogonal repulsion in coarse-grained alignment}
+\label{sec:coarse_alignment}
+
+\noindent\textbf{Global loss function.}
+Following multi-crop alignment~\cite{li2025mattack,zhao2026mattackv2}, we construct $V$ independently cropped and resized views $x_{a,v}^r$ and $x_{t,v}^r$ of the adversarial and target images at each iteration. Following IAU-FOA~\cite{jia2026iau}, we apply intensity scaling and random channel-wise gains to the adversarial image and clip to valid pixel values before cropping. Motivated by image--text feature aggregation~\cite{li2026mpc}, we combine the visual embedding with the corresponding caption embedding and normalize:
+\begin{equation}
+    \mathbf z_m(x,c)=
+    \frac{\lambda f_m(x)+(1-\lambda)h_m(c)}
+         {\|\lambda f_m(x)+(1-\lambda)h_m(c)\|_2}.
+    \label{eq:fusion}
+\end{equation}
+Here, $\lambda$ controls the image contribution. We compute the fixed source anchor $\mathbf s_m=\mathbf z_m(x_s,c_s)$ from the full clean source image. The target anchor $\mathbf t_m^r$ is the normalized mean of $\{\mathbf z_m(x_{t,v}^r,c_t)\}_{v=1}^V$. Thus, all adversarial views of a surrogate are attracted to the same aggregated target direction through
+\begin{equation}
+    \mathcal L_G=-\frac{1}{V}\sum_{m=1}^{M}\sum_{v=1}^{V}
+                   f_m(x_{a,v}^r)^\top\mathbf t_m^r.
+    \label{eq:global_loss}
+\end{equation}
+
+\noindent\textbf{Orthogonal repulsion loss function.}
+Direct repulsion from the source anchor can interfere with the target attraction when the two anchors share a feature component. We remove the projection of the source onto the target direction and retain the orthogonal residual:
+\begin{equation}
+    \mathbf r_m^r=\mathbf s_m-
+        (\mathbf s_m^\top\mathbf t_m^r)\mathbf t_m^r,\qquad
+    \mathbf o_m^r=\widehat{\mathbf r_m^r}.
+    \label{eq:source_residual}
+\end{equation}
+If the residual norm does not exceed a small threshold, the repulsion direction is set to zero. As shown in Fig.~\ref{fig:methodology}, $\mathbf o_m^r$ is perpendicular to the target direction in the embedding space. The repulsion objective is
+\begin{equation}
+    \mathcal L_{\mathrm{OSR}}=\frac{1}{MV}
+        \sum_{m=1}^{M}\sum_{v=1}^{V}
+        f_m(x_{a,v}^r)^\top\mathbf o_m^r.
+    \label{eq:repulsion_loss}
+\end{equation}
+Combining \eqref{eq:global_loss} and \eqref{eq:repulsion_loss} corresponds to attraction towards the direction $\mathbf t_m^r-\mathbf o_m^r/M$. For an active residual, this rotates the target by $\arctan(1/M)$ away from the orthogonal source component.
+\subsection{The proposed Patch-to-Node method in fine-grained alignment}
+\label{sec:fine_alignment}
+
+FOA-Attack~\cite{jia2025foa} and IAU-FOA~\cite{jia2026iau} summarize local visual patterns with cluster centers whose identities are determined by visual similarity. We use caption-grounded entity nodes and scene nodes to guide alignment of individual target entities and their relationships. For clarity, we omit the surrogate and view indices in the local formulation.
+
+\noindent\textbf{Scene graph representation.}
+From the clean target caption, we construct a graph $\mathcal G_t=(\mathcal V_t,\mathcal E_t)$, where $\mathcal V_t=\{e_j\}_{j=1}^{E}$ contains entity phrases and $\mathcal E_t$ contains the endpoint pairs of explicitly described relations. The undirected edge connections specify the entity pairs for relational alignment, as illustrated in Fig.~\ref{fig:methodology}.
+
+\noindent\textbf{Graph grounding.}
+To associate each entity with visual evidence, we obtain unit-normalized dense features $\mathbf d_i$ from the full clean target using the MaskCLIP value-projection approach~\cite{zhou2022maskclip}. Let $\mathbf w_j$ and $\mathbf w_b$ represent the normalized text embedding of \emph{a photo of $e_j$} and the normalized mean embedding of generic background prompts, respectively. We derive the grounding weight of target patch $i$ for entity $j$ as
+\begin{equation}
+\begin{aligned}
+    s_{ij}&=\mathbf d_i^\top(\mathbf w_j-\mathbf w_b),\\
+    \omega_{ij}&=\operatorname{softmax}_i
+             \big(\operatorname{zscore}_i(s_{ij})/\tau\big),
+\end{aligned}
+\label{eq:ground_weights}
+\end{equation}
+where scores are standardized over target patches and $\tau>0$ controls grounding concentration. To establish a common feature origin, we center the local tokens by the mean of the source and target patch means, denoted by $\boldsymbol\mu$. Using the original target patch tokens $\mathbf h_i^t$ and their normalized coordinates $\mathbf p_i^t$, we construct the entity prototypes and positions as
+\begin{equation}
+\begin{aligned}
+    \mathbf v_j &= \sum_{i=1}^{N}\omega_{ij}\mathbf h_i^t
+                    -\boldsymbol\mu,\qquad
+    \mathbf z_j=\widehat{\mathbf v_j},\\
+    \mathbf q_j &= \sum_{i=1}^{N}\omega_{ij}\mathbf p_i^t,
+    \quad j=1,\ldots,E.
+\end{aligned}
+\label{eq:entity_nodes}
+\end{equation}
+Here, $N$ denotes the number of patches. We mean-pool, center, and normalize the patch features in each target quadrant to form four scene nodes $\mathbf z_{E+1},\ldots,\mathbf z_{E+4}$. The $E$ entities share a fraction $\beta$ of the transport mass equally, and the scene nodes divide the remainder equally. We compute all nodes once per image pair and surrogate.
+
+\noindent\textbf{Entity-relation optimal transport.}
+Matching each entity by appearance alone can yield a different spatial arrangement from that of the target. We use the graph edges to refine patch assignments according to relative position and to align feature differences between matched entities.
+
+For each adversarial view, we subtract $\boldsymbol\mu$ from each patch token and normalize the result to obtain $\mathbf a_i$. Let $D_{ij}=1-\mathbf a_i^\top\mathbf z_j$ denote its cosine distance to entity or scene node $j$. We divide these distances by their mean to initialize the transport cost. Generalized Sinkhorn iterations~\cite{chizat2018scaling,jia2026iau} assign mass $\Pi_{ij}$ from patch $i$ to node $j$. We fix each node's mass and relax the uniform patch marginal with a Kullback--Leibler penalty so that weakly matched patches can contribute less.
+
+Let $\mathbf p_i^a$ denote the center of patch $i$ in normalized full-image coordinates and $\bar{\mathbf p}_k$ the centroid of patch centers weighted by the current assignments to entity $k$. Each neighbor $k\in\mathcal N(j)$ predicts the position of entity $j$ by adding the target offset $\mathbf q_j-\mathbf q_k$ to $\bar{\mathbf p}_k$. We define the spatial cost as the mean squared error of these predictions,
+\begin{equation}
+    R_{ij}=\frac{1}{|\mathcal N(j)|}
+       \sum_{k\in\mathcal N(j)}
+       \|\mathbf p_i^a-\bar{\mathbf p}_k
+                  -(\mathbf q_j-\mathbf q_k)\|_2^2.
+    \label{eq:relation_cost}
+\end{equation}
+Scene nodes and isolated entities incur zero spatial cost. At each round, we divide $R_{ij}$ by its mean over patches and entity nodes plus a small constant, add the normalized cost to the initial cost with weight $\eta$, and recompute the assignments.
+
+The local matching loss $\ell_E=\sum_{i,j}\Pi_{ij}D_{ij}$ weights the original cosine distances to all entity and scene nodes by the final assignments. For each entity, we normalize the weighted sum $\sum_i\Pi_{ij}\mathbf a_i$ to obtain $\widetilde{\mathbf z}_j$. We then align the direction of the feature difference along each edge with its target counterpart,
+\begin{equation}
+    \ell_R=\frac{1}{|\mathcal E_t|}
+       \sum_{(j,k)\in\mathcal E_t}
+          \big[1-\cos(\widetilde{\mathbf z}_j-\widetilde{\mathbf z}_k,
+                       \mathbf z_j-\mathbf z_k)\big].
+    \label{eq:relation_loss}
+\end{equation}
+For graphs without edges, $\ell_R=0$. We average $\ell_E$ and $\ell_R$ over views and surrogates to obtain $\mathcal L_E$ and $\mathcal L_R$ in \eqref{eq:total_loss}, holding the assignments fixed during differentiation.
+\subsection{Gradient mixing}
+\label{sec:gradient_mixing}
+
+Global and local feature objectives may yield gradients of different magnitudes. To control their relative contribution, we compute $\mathbf g_c=\nabla_\delta(\mathcal L_G+\mathcal L_{\mathrm{OSR}})$ and $\mathbf g_f=\nabla_\delta(\mathcal L_E+\lambda_R\mathcal L_R)$ after propagating the view gradients back to the original image coordinates. We choose the adaptive weight in \eqref{eq:total_loss} as
+\begin{equation}
+    \gamma_r=\rho\frac{\|\mathbf g_c\|_2}{\|\mathbf g_f\|_2},
+    \qquad
+    \mathbf g^r=\mathbf g_c+\gamma_r\mathbf g_f,
+    \label{eq:mixed_gradient}
+\end{equation}
+where $\rho$ specifies the relative norm of the fine-grained contribution. If $\mathbf g_f=0$, we set $\gamma_r=0$. Treating $\gamma_r$ as fixed during the update, $\mathbf g^r$ is the gradient of the step-wise total loss in \eqref{eq:total_loss}. We update the perturbation by projected sign descent:
+\begin{equation}
+    \delta^{r+1}=\mathcal P_{\mathcal B}
+        \big(\delta^r-\alpha\,\operatorname{sign}(\mathbf g^r)\big),
+    \label{eq:perturbation_update}
+\end{equation}
+where $\alpha$ is the step size and $\mathcal P_{\mathcal B}$ projects onto the feasible set in \eqref{eq:total_loss}. Starting from $\delta^0=0$, the target anchors and transport assignments are recomputed at each iteration until the final adversarial image is obtained.
+

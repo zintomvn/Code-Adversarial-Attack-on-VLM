@@ -1,0 +1,119 @@
+\section{Experiments}
+% Queue the two-column comparison table for the page containing Section V-C.
+﻿\begin{table*}[!t]
+    \centering
+    \caption{ASR (\%) and AvgSim on open-weight VLMs. Bold and underlined values indicate the best and second-best results, respectively.}
+    \label{tab:open_weight_comparison}
+    \renewcommand{\arraystretch}{1.1}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+        \hline
+        & \multicolumn{2}{c}{Qwen3-VL-8B-Instruct} & \multicolumn{2}{c}{InternVL3-8B} & \multicolumn{2}{c}{Gemma4-E4B} & \multicolumn{2}{c}{Mean} \\
+        \cline{2-3}\cline{4-5}\cline{6-7}\cline{8-9}
+        Method & ASR & AvgSim & ASR & AvgSim & ASR & AvgSim & ASR & AvgSim \\
+        \hline
+        AttackVLM~\cite{zhao2023attackvlm} & 0.0 & 0.0263 & 0.0 & 0.0229 & 0.0 & 0.0307 & 0.0 & 0.0266 \\
+        X-Transfer (paired)~\cite{huang2025xtransfer} & 16.9 & 0.2711 & 13.5 & 0.2599 & 3.5 & 0.1353 & 11.3 & 0.2221 \\
+        M-Attack~\cite{li2025mattack} & 44.0 & 0.4985 & 47.4 & 0.5335 & 22.2 & 0.3488 & 37.9 & 0.4603 \\
+        FOA-Attack~\cite{jia2025foa} & 46.1 & 0.5209 & 52.1 & 0.5635 & 25.7 & 0.3852 & 41.3 & 0.4899 \\
+        M-Attack-V2~\cite{zhao2026mattackv2} & \underline{64.2} & \underline{0.6226} & 67.9 & 0.6392 & 41.7 & 0.5010 & 57.9 & 0.5876 \\
+        MPCAttack~\cite{li2026mpc} & 61.1 & 0.6177 & \underline{75.1} & \underline{0.6782} & \underline{44.1} & \underline{0.5059} & \underline{60.1} & \underline{0.6006} \\
+        \hline
+        OR-ERT (ours) & \textbf{75.6} & \textbf{0.6839} & \textbf{79.8} & \textbf{0.6980} & \textbf{64.3} & \textbf{0.6228} & \textbf{73.2} & \textbf{0.6682} \\
+        \hline
+    \end{tabular*}
+\end{table*}
+\subsection{Experimental Setup}
+\label{sec:experimental_setup}
+
+\noindent\textbf{Datasets.}
+We use the first 1000 image pairs with source images from the NIPS 2017 Adversarial Attacks and Defenses Competition dataset and targets from the MSCOCO validation set. We resize and center-crop the images to $224\times224$ pixels. We optimize hyperparameters using the first 100 pairs.
+
+\noindent\textbf{Surrogate and victim models.}
+Following~\cite{jia2025foa,li2025mattack}, we use an ensemble of three CLIP surrogates~\cite{radford2021clip}, namely ViT-B/16, ViT-B/32, and ViT-g-14-laion2B-s12B-b42K. An independent LLaVA-1.5-7B~\cite{liu2024improved} generates source and target captions for optimization. We evaluate transferability to n open-weight VLMs (Qwen3-VL-8B-Instruct~\cite{bai2025qwen3vl}, InternVL3-8B~\cite{zhu2025internvl3}, and Gemma-4-E4B-it~\cite{gemma2026gemma4}) and m closed-source VLMs (GPT-5.4~\cite{openai2026gpt54}).
+
+\noindent\textbf{Implementation settings.}
+We run 300 iterations with an $\ell_\infty$ budget of $\epsilon=16$ and step size $\alpha=1$ on the $[0,255]$ pixel scale. At each iteration, we sample $V=10$ crops per image with area fractions in $[0.5,0.9]$. For the adversarial views, we use each intensity factor in $\{0.25,0.5,1,2,4\}$ twice and sample channel gains from $[0.5,1.5]$. Each target graph contains up to four entity phrases. We set $\lambda=0.6$, $\tau=0.5$, and $\beta=0.6$. We use two relation refinement rounds and 30 Sinkhorn iterations per transport plan, with entropy and patch marginal regularization weights of 0.1 and 0.5, respectively. All experiments are conducted on an NVIDIA RTX PRO 6000 Blackwell GPU with 96 GB of GPU memory.
+
+\noindent\textbf{Competitive methods.}
+We compare ORERT with 6 transfer-based adversarial attack methods for VLMs, including: AttackVLM~\cite{zhao2023attackvlm}, FOA-Attack~\cite{jia2025foa}, M-Attack~\cite{li2025mattack}, M-Attack-V2~\cite{zhao2026mattackv2}, MPCAttack~\cite{li2026mpc}, and the paired variant of X-Transfer~\cite{huang2025xtransfer}.  All methods follow their original settings to generate adversarial examples.
+
+\noindent\textbf{Evaluation metrics.}
+Following~\cite{li2025mattack,jia2025foa}, we adopt the widely used LLM-as-a-judge framework. Each victim VLM describes the adversarial image and the clean target separately using the prompt \emph{Describe this image in one concise sentence, no longer than 20 words.} Model gpt-4o-mini scores the adversarial caption against the same VLM's clean target caption. We report average similarity score (AvgSim) and the attack success rate (ASR), defined as the percentage of pairs with the scores exceeds 0.5.
+
+\subsection{Hyper-parameter Tuning}
+\label{sec:hyperparameter_tuning}
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/hyperparameter_tuning.pdf}
+    \caption{Effects of (a) the gradient norm ratio $\rho$ and (b) the relation loss weight $\lambda_R$ on AvgSim and ASR for each victim VLM. Filled markers indicate the default values, which are evaluated in a separate run for each panel.}
+    \label{fig:hyperparameter_tuning}
+\end{figure}
+
+We vary one hyper-parameter at a time and report the results for each victim VLM in Fig.~\ref{fig:hyperparameter_tuning}. Increasing $\rho$ from 0.15 to 0.30 improves AvgSim on all four VLMs, showing the benefit of a stronger fine-grained contribution. A further increase to 0.45 brings only a small average gain that is not statistically significant.
+
+Varying the relation loss weight $\lambda_R$ or the spatial cost weight $\eta$ from 0.25 to 0.75 yields no detectable change in AvgSim averaged over the four VLMs. A larger $\lambda_R$ increases ASR mainly on GPT-5.4, but AvgSim does not improve consistently across the VLMs. We therefore retain $\rho=0.30$ and $\lambda_R=\eta=0.50$.
+
+\subsection{Comparison of Different Attack Methods}
+\label{sec:comparison}
+
+\noindent\textbf{Open-weight VLMs.}
+Table~\ref{tab:open_weight_comparison} compares OR-ERT with six attacks on the same 1,000 image pairs. OR-ERT achieves the highest ASR and AvgSim on all three VLMs, with a mean ASR of 73.2\% compared with 60.1\% for MPCAttack~\cite{li2026mpc} and 41.3\% for FOA-Attack~\cite{jia2025foa}. On Qwen3-VL, OR-ERT outperforms M-Attack-V2~\cite{zhao2026mattackv2} by 11.4 percentage points in ASR. On InternVL3 and Gemma-4, the gains over MPCAttack are 4.7 and 20.2 points, respectively.
+
+\noindent\textbf{Closed-source VLM.}
+On GPT-5.4, M-Attack-V2~\cite{zhao2026mattackv2} achieves the highest ASR among the baselines (Table~\ref{tab:closed_source_comparison}). OR-ERT improves ASR from 28.8\% to 49.7\% and AvgSim from 0.4217 to 0.5490.
+
+\begin{table}[!t]
+    \centering
+    \caption{ASR (\%) and AvgSim on the closed-source VLM.}
+    \label{tab:closed_source_comparison}
+    \renewcommand{\arraystretch}{1.1}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+        \hline
+        & \multicolumn{2}{c}{GPT-5.4} \\
+        \cline{2-3}
+        Method & ASR & AvgSim \\
+        \hline
+        AttackVLM~\cite{zhao2023attackvlm} & 0.0 & 0.0222 \\
+        X-Transfer (paired)~\cite{huang2025xtransfer} & 3.8 & 0.1525 \\
+        M-Attack~\cite{li2025mattack} & 11.1 & 0.2673 \\
+        FOA-Attack~\cite{jia2025foa} & 15.2 & 0.2958 \\
+        M-Attack-V2~\cite{zhao2026mattackv2} & \underline{28.8} & \underline{0.4217} \\
+        MPCAttack~\cite{li2026mpc} & 24.8 & 0.3749 \\
+        \hline
+        OR-ERT (ours) & \textbf{49.7} & \textbf{0.5490} \\
+        \hline
+    \end{tabular*}
+\end{table}
+
+\subsection{Ablation Study}
+\label{sec:ablation}
+
+\begin{table}[!t]
+    \centering
+    \caption{ASR (\%) and AvgSim on 100 development pairs.}
+    \label{tab:local_ablation}
+    \renewcommand{\arraystretch}{1.1}
+    \setlength{\tabcolsep}{2.5pt}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+        \hline
+        & \multicolumn{2}{c}{Global only} & \multicolumn{2}{c}{$+$ Local OT} & \multicolumn{2}{c}{$+$ ERT} \\
+        \cline{2-3}\cline{4-5}\cline{6-7}
+        VLM & ASR & AvgSim & ASR & AvgSim & ASR & AvgSim \\
+        \hline
+        Qwen3-VL  & 82 & 0.6940 & \underline{83} & \underline{0.7130} & \textbf{91} & \textbf{0.7420} \\
+        InternVL3 & 82 & 0.7030 & \textbf{93} & \textbf{0.7370} & \underline{84} & \underline{0.7330} \\
+        Gemma-4   & \textbf{70} & \underline{0.6380} & 62 & 0.6350 & \underline{68} & \textbf{0.6550} \\
+        GPT-5.4   & \underline{50} & \underline{0.5650} & 48 & 0.5540 & \textbf{58} & \textbf{0.5920} \\
+        \hline
+        Mean      & 71.00 & 0.6500 & \underline{71.50} & \underline{0.6598} & \textbf{75.25} & \textbf{0.6805} \\
+        \hline
+    \end{tabular*}
+\end{table}
+
+\noindent\textbf{Effect of local alignment.}
+We keep the ten-view global objective fixed and evaluate all three variants on the first 100 image pairs (Table~\ref{tab:local_ablation}). Adding ERT raises mean ASR from 71.00\% to 75.25\% and mean AvgSim from 0.6500 to 0.6805. On Gemma-4, AvgSim increases despite a two-point drop in ASR.
+
+\noindent\textbf{ERT vs.\ local OT.}
+Following FOA-Attack~\cite{jia2025foa}, our local optimal transport (OT) baseline matches patches to $k$-means clusters. ERT outperforms local OT on both metrics on three of the four VLMs. The largest gains occur on GPT-5.4, where ASR rises from 48\% to 58\% and AvgSim from 0.554 to 0.592. On InternVL3, local OT leads by 9 percentage points in ASR and 0.004 in AvgSim.
+

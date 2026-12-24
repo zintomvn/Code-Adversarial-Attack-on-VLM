@@ -1,3 +1,12 @@
+\section{Related Work}
+\label{sec:related_work}
+
+\subsection{Vision-Language Models}
+
+Vision-language models (VLMs) integrate pre-trained visual representations with language models for multimodal understanding. CLIP~\cite{radford2021clip} learns a shared image--text embedding space, while BLIP-2~\cite{li2023blip2} and LLaVA~\cite{liu2024improved} connect visual encoders to language generation. The use of pre-trained visual representations motivates encoder-based robustness evaluation on unseen VLMs.
+\subsection{Transfer-Based Adversarial Attacks}
+
+Transfer-based attacks generate adversarial examples on accessible surrogates for evaluation on unseen models. AttackVLM~\cite{zhao2023attackvlm} demonstrates the effectiveness of image-to-image feature matching for targeted transfer. AdvDiffVLM~\cite{guo2025advdiff} and AnyAttack~\cite{zhang2025anyattack} explore unrestricted diffusion-based attacks and learned perturbation generation, respectively, while X-Transfer~\cite{huang2025xtransfer} studies surrogate selection for universal attacks. To exploit cross-modal semantics, CoA~\cite{xie2025coa} iteratively updates image--text representations, and MPCAttack~\cite{li2026mpc} jointly matches features from different pre-training paradigms using a target--source contrastive objective. TGGR~\cite{huang2026tggr} further refines conflicting image-target gradients with text-target guidance.
 \subsection{Fine-Grained and Relational Alignment}
 
 M-Attack~\cite{li2025mattack} introduces crop-level feature matching, and M-Attack-V2~\cite{zhao2026mattackv2} improves multi-view optimization through gradient averaging, auxiliary targets, and patch momentum. OT-Attack~\cite{qin2026otattack} applies optimal transport to augmented image--text feature sets. FOA-Attack~\cite{jia2025foa} extends global alignment to clustered patch features, and IAU-FOA~\cite{jia2026iau} introduces photometric augmentation and confidence-adaptive unbalanced transport.

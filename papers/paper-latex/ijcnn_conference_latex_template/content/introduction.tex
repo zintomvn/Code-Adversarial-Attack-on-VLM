@@ -1,0 +1,15 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Vision-language models (VLMs) have achieved remarkable progress in image captioning, visual question answering, and visual reasoning~\cite{li2023blip2,liu2024improved}. However, their vulnerability to adversarial examples poses a challenge to reliable deployment~\cite{zhao2023attackvlm,jia2025foa}. Evaluating closed-source VLMs is particularly challenging because their parameters and gradients are inaccessible. Transfer-based targeted attacks use surrogate encoders to craft small perturbations that induce unseen VLMs to describe a specified target image.
+
+Recent attacks improve transferability through crop-level matching~\cite{li2025mattack,zhao2026mattackv2} and local feature alignment~\cite{jia2025foa}. However, visual clusters provide limited guidance on which entities and relations to align. In our analysis of 20 image pairs (Section~\ref{sec:problem_analysis}), global alignment preserves the main target object in 97\% of adversarial captions, while the mention rate of other target concepts falls from 86\% to 55\%. We refer to this phenomenon as compositional drift. Furthermore, direct source repulsion can interfere with target attraction when their representations share a common component. We also observe conflict between the local prototype and source repulsion gradients, together with increasing relative magnitude of the local gradient during optimization.
+
+To address these limitations, we propose Orthogonal Repulsion and Entity-Relation Transport (OR-ERT), a targeted transfer-based attack that combines coarse-grained alignment of image--text representations with fine-grained alignment of the target scene. Our main contributions are as follows.
+
+\begin{itemize}
+    \item We project the fused source representation onto the subspace orthogonal to the target anchor and use the resulting residual for coarse-grained repulsion.
+    \item We transport adversarial patches to caption-grounded entity nodes and four spatial scene nodes, aligning relative positions and feature differences between connected entities. Norm-based gradient mixing controls the relative contribution of local alignment.
+    \item Experiment results.
+\end{itemize}
+
