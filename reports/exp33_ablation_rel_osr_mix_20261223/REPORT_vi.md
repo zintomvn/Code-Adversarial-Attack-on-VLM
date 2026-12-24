@@ -126,17 +126,30 @@ Hiệu ứng theo VLM không lặp lại giữa hai lane: Qwen3-VL giảm ở B 
 Cả ba nhánh trong một lane dùng chung một cột đối chứng nên các chênh lệch cùng dấu không phải bằng chứng độc lập.
 Không diễn giải theo VLM.
 
-### 5.5. Khoảng cách surrogate D (thấp hơn là gần đích hơn)
+### 5.5. Kho?ng c?ch cosine t?i ??ch khi b?t OSR
 
-| Cấu hình | Lane A | Lane B | Gộp 100 cặp | Chênh gộp so với ERT |
-|---|---|---|---|---|
-| ERT | 0,1716 | 0,1733 | 0,1724 | — |
-| w/o relation | 0,1719 | 0,1748 | 0,1734 | +0,0009 |
-| w/o OSR | 0,1657 | 0,1694 | 0,1676 | −0,0049 |
-| w/o mixing | 0,1724 | 0,1724 | 0,1724 | 0,0000 |
+D l? trung b?nh tr?n ba CLIP surrogate c?a 1 tr? cosine similarity gi?a embedding to?n ?nh sau perturbation v? vector ??ch c? ??nh. Vector ??ch k?t h?p embedding ?nh ??ch s?ch v?i embedding v?n b?n ??ch. D ???c ghi sau b??c c?p nh?t. Gi? tr? th?p h?n ngh?a l? g?n ??ch h?n.
 
-Bỏ OSR đưa ảnh gần đích hơn trên surrogate ở cả hai lane (không còn lực đẩy khỏi nguồn cạnh tranh) nhưng AvgSim
-trên VLM không tăng tương ứng. Số D là phân tích thăm dò, không có trong protocol.
+| C?p FOA | Kh?ng OSR | C? OSR | ? c? ? kh?ng | T?ng | Gi?m | B?ng |
+|---|---:|---:|---:|---:|---:|---:|
+| 0?49 | 0,16570 | 0,17156 | +0,00587 | 39 | 11 | 0 |
+| 50?99 | 0,16944 | 0,17329 | +0,00385 | 36 | 14 | 0 |
+| **0?99** | **0,16757** | **0,17243** | **+0,00486** | **75** | **25** | **0** |
+
+T?nh t? final_D trong receipts c?a ert v? no_osr. CI95% c?a ? g?p l? [+0,00323; +0,00645], t?nh b?ng bootstrap percentile gh?p c?p v?i 10.000 l?n l?y m?u v? seed 42. ??y l? ph?n t?ch th?m d?.
+
+#### C?c th?nh ph?n loss ? b??c 300
+
+So s?nh trace c?a anchor ch?y l?i v? no_osr tr?n 10 c?p 0?4 v? 50?54.
+
+| Loss | Kh?ng OSR | C? OSR | T?ng | Gi?m | B?ng |
+|---|---:|---:|---:|---:|---:|
+| Global target G | ?2,481146 | ?2,461251 | 10 | 0 | 0 |
+| Orthogonal source O | 0,085743 | 0,029870 | 0 | 10 | 0 |
+| Entity L_E | 0,587704 | 0,583504 | 4 | 6 | 0 |
+| Relation L_R | 0,234462 | 0,234299 | 5 | 5 | 0 |
+
+L_E t?ng ? c?c c?p 1, 3, 50, 54. L_R t?ng ? c?c c?p 1, 3, 52, 53, 54. C?c c?p c?n l?i gi?m t??ng ?ng. Trace l?u gi? tr? loss d?ng scalar. C?n ?o cosine gi?a gradient local v? gradient global tr?n c?ng tr?ng th?i ?? ki?m tra gradient conflict tr?n 100 c?p.
 
 ### 5.5b. Theo nhóm cặp (AvgSim)
 
